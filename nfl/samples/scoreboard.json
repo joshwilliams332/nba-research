@@ -452,6 +452,11 @@
          "value": 0.0,
          "displayValue": "0",
          "period": 2
+        },
+        {
+         "value": 0.0,
+         "displayValue": "0",
+         "period": 3
         }
        ],
        "statistics": [],
@@ -593,6 +598,11 @@
          "value": 21.0,
          "displayValue": "21",
          "period": 2
+        },
+        {
+         "value": 0.0,
+         "displayValue": "0",
+         "period": 3
         }
        ],
        "statistics": [],
@@ -622,71 +632,94 @@
      "notes": [],
      "situation": {
       "lastPlay": {
-       "id": "4018730932266",
+       "id": "4018730932394",
        "type": {
-        "id": "65",
-        "text": "End of Half",
-        "abbreviation": "EH"
+        "id": "5",
+        "text": "Rush",
+        "abbreviation": "RUSH"
        },
-       "text": "END QUARTER 2",
+       "text": "(13:03) R.Stevenson left end to LAC 15 for 24 yards (T.Jefferson).\nPenalty on LAC-T.Tart, Defensive Offside, declined.",
        "scoreValue": 0,
        "team": {
-        "id": "24"
+        "id": "17"
        },
        "probability": {
         "tiePercentage": 0.0,
-        "homeWinPercentage": 0.1357,
-        "awayWinPercentage": 0.8643000000000001,
+        "homeWinPercentage": 0.0736,
+        "awayWinPercentage": 0.9264,
         "secondsLeft": 0
        },
-       "statYardage": 0,
+       "statYardage": 24,
        "drive": {
-        "description": "3 plays, 14 yards, 0:21",
+        "description": "4 plays, 52 yards, 1:57",
         "start": {
-         "yardLine": 28,
-         "text": "LAC 28"
-        },
-        "end": {
-         "yardLine": 42,
-         "text": "LAC 42"
+         "yardLine": 67,
+         "text": "NE 33"
         },
         "timeElapsed": {
-         "displayValue": "0:21"
-        },
-        "result": "END OF HALF"
+         "displayValue": "1:57"
+        }
        },
        "start": {
-        "yardLine": 42,
+        "yardLine": 39,
         "team": {
-         "id": "24"
+         "id": "17"
         }
        },
        "end": {
-        "yardLine": 42,
+        "yardLine": 15,
         "team": {
-         "id": "24"
+         "id": "17"
         }
-       }
+       },
+       "athletesInvolved": [
+        {
+         "id": "4569173",
+         "fullName": "Rhamondre Stevenson",
+         "displayName": "Rhamondre Stevenson",
+         "shortName": "R. Stevenson",
+         "links": [
+          {
+           "rel": [
+            "playercard",
+            "desktop",
+            "athlete"
+           ],
+           "href": "https://www.espn.com/nfl/player/_/id/4569173/rhamondre-stevenson"
+          }
+         ],
+         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4569173.png",
+         "jersey": "38",
+         "position": "RB",
+         "team": {
+          "id": "17"
+         }
+        }
+       ]
       },
       "down": 1,
-      "yardLine": 42,
+      "yardLine": 15,
       "distance": 10,
-      "isRedZone": false,
+      "downDistanceText": "1st & 10 at LAC 15",
+      "shortDownDistanceText": "1st & 10",
+      "possessionText": "LAC 15",
+      "isRedZone": true,
       "homeTimeouts": 3,
-      "awayTimeouts": 3
+      "awayTimeouts": 3,
+      "possession": "17"
      },
      "status": {
-      "clock": 0.0,
-      "displayClock": "0:00",
-      "period": 2,
+      "clock": 783.0,
+      "displayClock": "13:03",
+      "period": 3,
       "type": {
-       "id": "23",
-       "name": "STATUS_HALFTIME",
+       "id": "2",
+       "name": "STATUS_IN_PROGRESS",
        "state": "in",
        "completed": false,
-       "description": "Halftime",
-       "detail": "Halftime",
-       "shortDetail": "Halftime"
+       "description": "In Progress",
+       "detail": "13:03 - 3rd Quarter",
+       "shortDetail": "13:03 - 3rd"
       },
       "isTBDFlex": false
      },
@@ -706,8 +739,8 @@
        "abbreviation": "PYDS",
        "leaders": [
         {
-         "displayValue": "10/14, 114 YDS, 2 TD, 1 INT",
-         "value": 114.0,
+         "displayValue": "12/16, 136 YDS, 2 TD, 1 INT",
+         "value": 136.0,
          "athlete": {
           "id": "4240391",
           "fullName": "Tommy DeVito",
@@ -786,13 +819,13 @@
        "abbreviation": "RECYDS",
        "leaders": [
         {
-         "displayValue": "3 REC, 36 YDS",
-         "value": 36.0,
+         "displayValue": "2 REC, 51 YDS",
+         "value": 51.0,
          "athlete": {
-          "id": "4686612",
-          "fullName": "Tre' Harris",
-          "displayName": "Tre' Harris",
-          "shortName": "T. Harris",
+          "id": "4831959",
+          "fullName": "Eli Raridon",
+          "displayName": "Eli Raridon",
+          "shortName": "E. Raridon",
           "links": [
            {
             "rel": [
@@ -800,21 +833,21 @@
              "desktop",
              "athlete"
             ],
-            "href": "https://www.espn.com/nfl/player/_/id/4686612/tre-harris"
+            "href": "https://www.espn.com/nfl/player/_/id/4831959/eli-raridon"
            }
           ],
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4686612.png",
-          "jersey": "9",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4831959.png",
+          "jersey": "82",
           "position": {
-           "abbreviation": "WR"
+           "abbreviation": "TE"
           },
           "team": {
-           "id": "24"
+           "id": "17"
           },
           "active": true
          },
          "team": {
-          "id": "24"
+          "id": "17"
          }
         }
        ]
@@ -892,10 +925,10 @@
     }
    ],
    "weather": {
-    "displayValue": "3",
+    "displayValue": "6",
     "temperature": 70,
     "highTemperature": 70,
-    "conditionId": "Partly sunny",
+    "conditionId": "Mostly cloudy",
     "link": {
      "language": "en-US",
      "rel": [
@@ -909,17 +942,17 @@
     }
    },
    "status": {
-    "clock": 0.0,
-    "displayClock": "0:00",
-    "period": 2,
+    "clock": 783.0,
+    "displayClock": "13:03",
+    "period": 3,
     "type": {
-     "id": "23",
-     "name": "STATUS_HALFTIME",
+     "id": "2",
+     "name": "STATUS_IN_PROGRESS",
      "state": "in",
      "completed": false,
-     "description": "Halftime",
-     "detail": "Halftime",
-     "shortDetail": "Halftime"
+     "description": "In Progress",
+     "detail": "13:03 - 3rd Quarter",
+     "shortDetail": "13:03 - 3rd"
     }
    }
   },
@@ -1249,70 +1282,71 @@
      "notes": [],
      "situation": {
       "lastPlay": {
-       "id": "4018730921779",
+       "id": "4018730921911",
        "type": {
-        "id": "21",
-        "text": "Timeout",
-        "abbreviation": "TO"
+        "id": "65",
+        "text": "End of Half",
+        "abbreviation": "EH"
        },
-       "text": "Timeout #2 by WAS at 01:09.",
+       "text": "END QUARTER 2",
        "scoreValue": 0,
        "team": {
-        "id": "22"
+        "id": "28"
        },
        "probability": {
         "tiePercentage": 0.0,
-        "homeWinPercentage": 0.4135,
-        "awayWinPercentage": 0.5865,
+        "homeWinPercentage": 0.4008,
+        "awayWinPercentage": 0.5992,
         "secondsLeft": 0
        },
        "statYardage": 0,
        "drive": {
-        "description": "2 plays, 9 yards, 0:44",
+        "description": "1 play, -1 yard, 0:09",
         "start": {
-         "yardLine": 34,
-         "text": "ARI 34"
+         "yardLine": 94,
+         "text": "WSH 6"
+        },
+        "end": {
+         "yardLine": 94,
+         "text": "WSH 6"
         },
         "timeElapsed": {
-         "displayValue": "0:44"
-        }
+         "displayValue": "0:09"
+        },
+        "result": "END OF HALF"
        },
        "start": {
-        "yardLine": 43,
+        "yardLine": 95,
         "team": {
-         "id": "22"
+         "id": "28"
         }
        },
        "end": {
-        "yardLine": 43,
+        "yardLine": 95,
         "team": {
-         "id": "22"
+         "id": "28"
         }
        }
       },
-      "down": 2,
-      "yardLine": 43,
+      "down": 1,
+      "yardLine": 95,
       "distance": 11,
-      "downDistanceText": "2nd & 11 at ARI 43",
-      "shortDownDistanceText": "2nd & 11",
-      "possessionText": "ARI 43",
       "isRedZone": false,
-      "homeTimeouts": 2,
-      "awayTimeouts": 1,
-      "possession": "22"
+      "homeTimeouts": 3,
+      "awayTimeouts": 3
      },
      "status": {
-      "clock": 69.0,
-      "displayClock": "1:09",
+      "clock": 0.0,
+      "displayClock": "0:00",
       "period": 2,
       "type": {
-       "id": "2",
-       "name": "STATUS_IN_PROGRESS",
+       "id": "23",
+       "name": "STATUS_HALFTIME",
        "state": "in",
        "completed": false,
-       "description": "In Progress",
-       "detail": "1:09 - 2nd Quarter",
-       "shortDetail": "1:09 - 2nd"
+       "description": "Halftime",
+       "detail": "Halftime",
+       "shortDetail": "Halftime"
       },
       "isTBDFlex": false
      },
@@ -1535,17 +1569,17 @@
     }
    },
    "status": {
-    "clock": 69.0,
-    "displayClock": "1:09",
+    "clock": 0.0,
+    "displayClock": "0:00",
     "period": 2,
     "type": {
-     "id": "2",
-     "name": "STATUS_IN_PROGRESS",
+     "id": "23",
+     "name": "STATUS_HALFTIME",
      "state": "in",
      "completed": false,
-     "description": "In Progress",
-     "detail": "1:09 - 2nd Quarter",
-     "shortDetail": "1:09 - 2nd"
+     "description": "Halftime",
+     "detail": "Halftime",
+     "shortDetail": "Halftime"
     }
    }
   },
@@ -1835,7 +1869,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
         "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/sea.png"
        },
-       "score": "14",
+       "score": "17",
        "linescores": [
         {
          "value": 0.0,
@@ -1843,8 +1877,8 @@
          "period": 1
         },
         {
-         "value": 14.0,
-         "displayValue": "14",
+         "value": 17.0,
+         "displayValue": "17",
          "period": 2
         }
        ],
@@ -1875,93 +1909,71 @@
      "notes": [],
      "situation": {
       "lastPlay": {
-       "id": "4018730911759",
+       "id": "4018730912101",
        "type": {
-        "id": "3",
-        "text": "Pass Incompletion"
+        "id": "65",
+        "text": "End of Half",
+        "abbreviation": "EH"
        },
-       "text": " (Shotgun) M.Jones pass incomplete short right to K.Allen.",
+       "text": "END QUARTER 2",
        "scoreValue": 0,
        "team": {
-        "id": "25"
+        "id": "26"
        },
        "probability": {
         "tiePercentage": 0.0,
-        "homeWinPercentage": 0.1812,
-        "awayWinPercentage": 0.8188,
+        "homeWinPercentage": 0.1028,
+        "awayWinPercentage": 0.8972,
         "secondsLeft": 0
        },
        "statYardage": 0,
        "drive": {
-        "description": "2 plays, 2 yards, 0:42",
+        "description": "10 plays, 46 yards, 3:20",
         "start": {
-         "yardLine": 32,
-         "text": "SF 32"
+         "yardLine": 71,
+         "text": "SEA 29"
+        },
+        "end": {
+         "yardLine": 25,
+         "text": "SF 25"
         },
         "timeElapsed": {
-         "displayValue": "0:42"
-        }
+         "displayValue": "3:20"
+        },
+        "result": "FG"
        },
        "start": {
-        "yardLine": 34,
+        "yardLine": 65,
         "team": {
-         "id": "25"
+         "id": "26"
         }
        },
        "end": {
-        "yardLine": 34,
+        "yardLine": 65,
         "team": {
-         "id": "25"
+         "id": "26"
         }
-       },
-       "athletesInvolved": [
-        {
-         "id": "15818",
-         "fullName": "Keenan Allen",
-         "displayName": "Keenan Allen",
-         "shortName": "K. Allen",
-         "links": [
-          {
-           "rel": [
-            "playercard",
-            "desktop",
-            "athlete"
-           ],
-           "href": "https://www.espn.com/nfl/player/_/id/15818/keenan-allen"
-          }
-         ],
-         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/15818.png",
-         "jersey": "3",
-         "position": "WR",
-         "team": {
-          "id": "25"
-         }
-        }
-       ]
+       }
       },
-      "down": 3,
-      "yardLine": 34,
-      "distance": 8,
-      "downDistanceText": "3rd & 8 at SF 34",
-      "shortDownDistanceText": "3rd & 8",
-      "possessionText": "SF 34",
+      "down": 1,
+      "yardLine": 65,
+      "distance": 10,
       "isRedZone": false,
-      "homeTimeouts": 2,
-      "awayTimeouts": 3,
-      "possession": "25"
+      "homeTimeouts": 3,
+      "awayTimeouts": 3
      },
      "status": {
-      "clock": 220.0,
-      "displayClock": "3:40",
+      "clock": 0.0,
+      "displayClock": "0:00",
       "period": 2,
       "type": {
-       "id": "2",
-       "name": "STATUS_IN_PROGRESS",
+       "id": "23",
+       "name": "STATUS_HALFTIME",
        "state": "in",
        "completed": false,
-       "description": "In Progress",
-       "detail": "3:40 - 2nd Quarter",
-       "shortDetail": "3:40 - 2nd"
+       "description": "Halftime",
+       "detail": "Halftime",
+       "shortDetail": "Halftime"
       },
       "isTBDFlex": false
      },
@@ -1981,8 +1993,8 @@
        "abbreviation": "PYDS",
        "leaders": [
         {
-         "displayValue": "11/13, 141 YDS, 2 TD",
-         "value": 141.0,
+         "displayValue": "15/17, 175 YDS, 2 TD",
+         "value": 175.0,
          "athlete": {
           "id": "3912547",
           "fullName": "Sam Darnold",
@@ -2021,8 +2033,8 @@
        "abbreviation": "RYDS",
        "leaders": [
         {
-         "displayValue": "6 CAR, 33 YDS",
-         "value": 33.0,
+         "displayValue": "6 CAR, 34 YDS",
+         "value": 34.0,
          "athlete": {
           "id": "3117251",
           "fullName": "Christian McCaffrey",
@@ -2061,8 +2073,8 @@
        "abbreviation": "RECYDS",
        "leaders": [
         {
-         "displayValue": "4 REC, 98 YDS, 1 TD",
-         "value": 98.0,
+         "displayValue": "5 REC, 110 YDS, 1 TD",
+         "value": 110.0,
          "athlete": {
           "id": "4430878",
           "fullName": "Jaxon Smith-Njigba",
@@ -2167,10 +2179,10 @@
     }
    ],
    "weather": {
-    "displayValue": "7",
+    "displayValue": "6",
     "temperature": 67,
     "highTemperature": 67,
-    "conditionId": "Cloudy",
+    "conditionId": "Mostly cloudy",
     "link": {
      "language": "en-US",
      "rel": [
@@ -2184,17 +2196,17 @@
     }
    },
    "status": {
-    "clock": 220.0,
-    "displayClock": "3:40",
+    "clock": 0.0,
+    "displayClock": "0:00",
     "period": 2,
     "type": {
-     "id": "2",
-     "name": "STATUS_IN_PROGRESS",
+     "id": "23",
+     "name": "STATUS_HALFTIME",
      "state": "in",
      "completed": false,
-     "description": "In Progress",
-     "detail": "3:40 - 2nd Quarter",
-     "shortDetail": "3:40 - 2nd"
+     "description": "Halftime",
+     "detail": "Halftime",
+     "shortDetail": "Halftime"
     }
    }
   },
@@ -6138,7 +6150,7 @@
      "headlines": [
       {
        "type": "Recap",
-       "description": "\u2014 Chris Rodriguez scored three touchdowns for the first time in his NFL career, Trevor Lawrence added another score and the Jacksonville Jaguars beat the Tennessee Titans 37-20 on Sunday to create the longest winning streak in the series.",
+       "description": "\u2014 The Jacksonville Jaguars had no issues without their top two playmakers, receiver Parker Washington and running back Bhayshul Tuten.",
        "shortLinkText": "Chris Rodriguez scores 3 TDs, and Jaguars beat Titans 37-20 for 6th straight win in series",
        "video": [
         {
@@ -7865,8 +7877,8 @@
      },
      "tickets": [
       {
-       "summary": "Tickets as low as $34",
-       "numberAvailable": 2955,
+       "summary": "Tickets as low as $31",
+       "numberAvailable": 2784,
        "links": [
         {
          "href": "https://www.vividseats.com/cleveland-browns-tickets-cleveland-huntington-bank-field-3-8-2026/production/6489440?wsUser=717"
@@ -7952,7 +7964,7 @@
         "shortDisplayName": "ML",
         "home": {
          "close": {
-          "odds": "-261",
+          "odds": "-256",
           "link": {
            "language": "en-US",
            "rel": [
@@ -7984,7 +7996,7 @@
         },
         "away": {
          "close": {
-          "odds": "+215",
+          "odds": "+211",
           "link": {
            "language": "en-US",
            "rel": [
@@ -8093,7 +8105,7 @@
         "over": {
          "close": {
           "line": "o37.5",
-          "odds": "-108",
+          "odds": "-104",
           "link": {
            "language": "en-US",
            "rel": [
@@ -8127,7 +8139,7 @@
         "under": {
          "close": {
           "line": "u37.5",
-          "odds": "-111",
+          "odds": "-115",
           "link": {
            "language": "en-US",
            "rel": [
@@ -12171,8 +12183,8 @@
      },
      "tickets": [
       {
-       "summary": "Tickets as low as $43",
-       "numberAvailable": 4245,
+       "summary": "Tickets as low as $41",
+       "numberAvailable": 4218,
        "links": [
         {
          "href": "https://www.vividseats.com/tampa-bay-buccaneers-tickets-tampa-raymond-james-stadium-3-2-2027/production/6496258?wsUser=717"

@@ -1,5 +1,5 @@
 {
- "timestamp": "2026-11-29T22:39:28Z",
+ "timestamp": "2026-11-29T22:54:06Z",
  "status": "success",
  "season": {
   "year": 2026,
@@ -13,11 +13,11 @@
    "displayName": "Arizona Cardinals",
    "injuries": [
     {
-     "id": "650480",
-     "longComment": "Simon sustained a calf injury in the Cardinals' Week 11 loss to the Chiefs. The linebacker has since recovered from the issue and is all set to suit up for Sunday's contest against the Commanders as the reserve option behind Mack Wilson.",
-     "shortComment": "Simon (calf) is active for Sunday's game against the Commanders, Darren Urban of the Cardinals' official site reports.",
-     "status": "Active",
-     "date": "2026-11-29T20:23Z",
+     "id": "650533",
+     "longComment": "Simon exited the second quarter of Sunday's contest with a shoulder injury. The reserve linebacker is primarily a special teamer, leaving Karson Sharar or Baron Browning most likely to absorb his snaps while he undergoes further evaluation.",
+     "shortComment": "Simon (shoulder) is questionable to return to Sunday's game against the Commanders, Josh Weinfuss of ESPN.com reports.",
+     "status": "Questionable",
+     "date": "2026-11-29T22:33Z",
      "athlete": {
       "firstName": "Cody",
       "lastName": "Simon",
@@ -586,14 +586,14 @@
       "notes": {
        "items": [
         {
-         "id": "650480",
+         "id": "650533",
          "type": "news",
-         "date": "2026-11-29T20:23Z",
-         "headline": "Simon (calf) is active for Sunday's game against the Commanders, Darren Urban of the Cardinals' official site reports.",
-         "text": "Simon sustained a calf injury in the Cardinals' Week 11 loss to the Chiefs. The linebacker has since recovered from the issue and is all set to suit up for Sunday's contest against the Commanders as the reserve option behind Mack Wilson.",
+         "date": "2026-11-29T22:33Z",
+         "headline": "Simon (shoulder) is questionable to return to Sunday's game against the Commanders, Josh Weinfuss of ESPN.com reports.",
+         "text": "Simon exited the second quarter of Sunday's contest with a shoulder injury. The reserve linebacker is primarily a special teamer, leaving Karson Sharar or Baron Browning most likely to absorb his snaps while he undergoes further evaluation.",
          "source": "RotoWire",
          "injury": {
-          "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2026/athletes/4429071/injuries/650480?lang=en&region=us"
+          "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2026/athletes/4429071/injuries/650533?lang=en&region=us"
          }
         }
        ]
@@ -611,10 +611,19 @@
       "state": "basic"
      },
      "type": {
-      "id": "0",
-      "name": "INJURY_STATUS_ACTIVE",
-      "description": "active",
-      "abbreviation": "A"
+      "id": "2",
+      "name": "INJURY_STATUS_QUESTIONABLE",
+      "description": "questionable",
+      "abbreviation": "Q"
+     },
+     "details": {
+      "fantasyStatus": {
+       "description": "QUESTIONABLE",
+       "abbreviation": "QUESTIONABLE"
+      },
+      "type": "Shoulder",
+      "location": "Arm",
+      "returnDate": "2026-11-29"
      }
     },
     {
@@ -15184,6 +15193,608 @@
    "displayName": "Atlanta Falcons",
    "injuries": [
     {
+     "id": "650532",
+     "longComment": "The Falcons hung with the Vikings for large swaths of the first three quarters, but Minnesota's swarming defense eventually caught up with Michael Penix, who found the majority of the success he did have when targeting Drake London. Pitts therefore had a quiet afternoon overall while also helping in pass protection at times, and he's now recorded 23 receiving yards or fewer in four of the last five games. Pitts will take a middling 32-289-4 line on the season into a Week 13 home matchup against the Lions next Sunday.",
+     "shortComment": "Pitts brought in three of five targets for 19 yards in the Falcons' 28-14 loss to the Vikings on Sunday.",
+     "status": "Active",
+     "date": "2026-11-29T22:30Z",
+     "athlete": {
+      "firstName": "Kyle",
+      "lastName": "Pitts Sr.",
+      "displayName": "Kyle Pitts Sr.",
+      "shortName": "K. Pitts Sr.",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4360248/kyle-pitts-sr",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en-US",
+        "rel": [
+         "stats",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/stats/_/id/4360248/kyle-pitts-sr",
+        "text": "Stats",
+        "shortText": "Stats",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en-US",
+        "rel": [
+         "stats",
+         "sportscenter",
+         "app",
+         "athlete"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:4360248&section=stats",
+        "text": "Stats",
+        "shortText": "Stats",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en-US",
+        "rel": [
+         "splits",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/splits/_/id/4360248/kyle-pitts-sr",
+        "text": "Splits",
+        "shortText": "Splits",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en-US",
+        "rel": [
+         "gamelog",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/gamelog/_/id/4360248/kyle-pitts-sr",
+        "text": "Game Log",
+        "shortText": "Game Log",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en-US",
+        "rel": [
+         "gamelog",
+         "sportscenter",
+         "app",
+         "athlete"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:4360248&section=gamelog",
+        "text": "Game Log",
+        "shortText": "Game Log",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en-US",
+        "rel": [
+         "news",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/news/_/id/4360248/kyle-pitts-sr",
+        "text": "News",
+        "shortText": "News",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en-US",
+        "rel": [
+         "news",
+         "sportscenter",
+         "app",
+         "athlete"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:4360248&section=news",
+        "text": "News",
+        "shortText": "News",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en-US",
+        "rel": [
+         "bio",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/bio/_/id/4360248/kyle-pitts-sr",
+        "text": "Bio",
+        "shortText": "Bio",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en-US",
+        "rel": [
+         "bio",
+         "sportscenter",
+         "app",
+         "athlete"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:4360248&section=bio",
+        "text": "Bio",
+        "shortText": "Bio",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en-US",
+        "rel": [
+         "overview",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4360248/kyle-pitts-sr",
+        "text": "Overview",
+        "shortText": "Overview",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en-US",
+        "rel": [
+         "overview",
+         "sportscenter",
+         "app",
+         "athlete"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:4360248",
+        "text": "Overview",
+        "shortText": "Overview",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "headshot": {
+       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4360248.png",
+       "alt": "Kyle Pitts Sr."
+      },
+      "position": {
+       "id": "7",
+       "name": "Tight End",
+       "displayName": "Tight End",
+       "abbreviation": "TE",
+       "leaf": true
+      },
+      "team": {
+       "id": "1",
+       "uid": "s:20~l:28~t:1",
+       "slug": "atlanta-falcons",
+       "name": "Falcons",
+       "abbreviation": "ATL",
+       "displayName": "Atlanta Falcons",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "default"
+         ],
+         "lastUpdated": "2024-06-25T18:44Z"
+        },
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/atl.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "dark"
+         ],
+         "lastUpdated": "2024-06-25T18:44Z"
+        },
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "scoreboard"
+         ],
+         "lastUpdated": "2024-06-25T18:44Z"
+        },
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/atl.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "scoreboard",
+          "dark"
+         ],
+         "lastUpdated": "2024-06-25T18:44Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/49fd392a-86fe-4df3-1b77-9bbfa18b2ad5/logos/grayscale.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "grayscale"
+         ],
+         "lastUpdated": "2026-03-31T12:54Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/49fd392a-86fe-4df3-1b77-9bbfa18b2ad5/logos/primary_logo_on_white_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_on_white_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/49fd392a-86fe-4df3-1b77-9bbfa18b2ad5/logos/primary_logo_on_black_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_on_black_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/49fd392a-86fe-4df3-1b77-9bbfa18b2ad5/logos/primary_logo_on_primary_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_on_primary_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/49fd392a-86fe-4df3-1b77-9bbfa18b2ad5/logos/primary_logo_on_secondary_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_on_secondary_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/49fd392a-86fe-4df3-1b77-9bbfa18b2ad5/logos/primary_logo_black.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_black"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/49fd392a-86fe-4df3-1b77-9bbfa18b2ad5/logos/primary_logo_white.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_white"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/49fd392a-86fe-4df3-1b77-9bbfa18b2ad5/logos/secondary_logo_on_white_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_on_white_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/49fd392a-86fe-4df3-1b77-9bbfa18b2ad5/logos/secondary_logo_on_black_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_on_black_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/49fd392a-86fe-4df3-1b77-9bbfa18b2ad5/logos/secondary_logo_on_primary_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_on_primary_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/49fd392a-86fe-4df3-1b77-9bbfa18b2ad5/logos/secondary_logo_on_secondary_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_on_secondary_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/49fd392a-86fe-4df3-1b77-9bbfa18b2ad5/logos/secondary_logo_black.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_black"
+         ],
+         "lastUpdated": "2026-02-13T03:12Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/49fd392a-86fe-4df3-1b77-9bbfa18b2ad5/logos/secondary_logo_white.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_white"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        }
+       ],
+       "links": [
+        {
+         "language": "en-US",
+         "rel": [
+          "clubhouse",
+          "desktop",
+          "team"
+         ],
+         "href": "https://www.espn.com/nfl/team/_/name/atl/atlanta-falcons",
+         "text": "Clubhouse",
+         "shortText": "Clubhouse",
+         "isExternal": false,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "roster",
+          "desktop",
+          "team"
+         ],
+         "href": "https://www.espn.com/nfl/team/roster/_/name/atl/atlanta-falcons",
+         "text": "Roster",
+         "shortText": "Roster",
+         "isExternal": false,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "roster",
+          "sportscenter",
+          "app",
+          "team"
+         ],
+         "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:1&section=roster",
+         "text": "Roster",
+         "shortText": "Roster",
+         "isExternal": false,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "stats",
+          "desktop",
+          "team"
+         ],
+         "href": "https://www.espn.com/nfl/team/stats/_/name/atl/atlanta-falcons",
+         "text": "Statistics",
+         "shortText": "Statistics",
+         "isExternal": false,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "stats",
+          "sportscenter",
+          "app",
+          "team"
+         ],
+         "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:1&section=stats",
+         "text": "Statistics",
+         "shortText": "Statistics",
+         "isExternal": false,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "schedule",
+          "desktop",
+          "team"
+         ],
+         "href": "https://www.espn.com/nfl/team/schedule/_/name/atl",
+         "text": "Schedule",
+         "shortText": "Schedule",
+         "isExternal": false,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "schedule",
+          "sportscenter",
+          "app",
+          "team"
+         ],
+         "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:1&section=scores",
+         "text": "Schedule",
+         "shortText": "Schedule",
+         "isExternal": false,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "photos",
+          "desktop",
+          "team"
+         ],
+         "href": "https://www.espn.com/nfl/team/photos/_/name/atl",
+         "text": "photos",
+         "shortText": "photos",
+         "isExternal": false,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "tickets",
+          "desktop",
+          "team"
+         ],
+         "href": "https://www.vividseats.com/atlanta-falcons-tickets--sports-nfl-football/performer/51?wsUser=717",
+         "text": "Tickets",
+         "shortText": "Tickets",
+         "isExternal": true,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "draftpicks",
+          "desktop",
+          "team"
+         ],
+         "href": "https://www.espn.com/nfl/draft/teams/_/name/atl/atlanta-falcons",
+         "text": "Draft Picks",
+         "shortText": "Draft Picks",
+         "isExternal": false,
+         "isPremium": true
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "transactions",
+          "desktop",
+          "team"
+         ],
+         "href": "https://www.espn.com/nfl/team/transactions/_/name/atl",
+         "text": "Transactions",
+         "shortText": "Transactions",
+         "isExternal": false,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "injuries",
+          "desktop",
+          "team"
+         ],
+         "href": "https://www.espn.com/nfl/team/injuries/_/name/atl",
+         "text": "Injuries",
+         "shortText": "Injuries",
+         "isExternal": false,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "depthchart",
+          "desktop",
+          "team"
+         ],
+         "href": "https://www.espn.com/nfl/team/depth/_/name/atl",
+         "text": "Depth Chart",
+         "shortText": "Depth Chart",
+         "isExternal": false,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "depthchart",
+          "sportscenter",
+          "app",
+          "team"
+         ],
+         "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:1&section=depthchart",
+         "text": "Depth Chart",
+         "shortText": "Depth Chart",
+         "isExternal": false,
+         "isPremium": false
+        }
+       ]
+      },
+      "notes": {
+       "items": [
+        {
+         "id": "650532",
+         "type": "news",
+         "date": "2026-11-29T22:30Z",
+         "headline": "Pitts brought in three of five targets for 19 yards in the Falcons' 28-14 loss to the Vikings on Sunday.",
+         "text": "The Falcons hung with the Vikings for large swaths of the first three quarters, but Minnesota's swarming defense eventually caught up with Michael Penix, who found the majority of the success he did have when targeting Drake London. Pitts therefore had a quiet afternoon overall while also helping in pass protection at times, and he's now recorded 23 receiving yards or fewer in four of the last five games. Pitts will take a middling 32-289-4 line on the season into a Week 13 home matchup against the Lions next Sunday.",
+         "source": "RotoWire"
+        }
+       ]
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "0",
+      "name": "INJURY_STATUS_ACTIVE",
+      "description": "active",
+      "abbreviation": "A"
+     }
+    },
+    {
      "id": "650506",
      "longComment": "London comfortably led the Falcons in receptions, receiving yards and targets on the afternoon, and his numbers were all the more noteworthy when factoring in Michael Penix threw for a modest 175 yards and was intercepted three times. London has furnished a combined 12-217-0 line over Atlanta's last two games sandwiched around a Week 11 bye, and he's now only 91 receiving yards short of his second career 1,000-yard season heading into a Week 13 home matchup against the Lions next Sunday.",
      "shortComment": "London secured six of 10 targets for 108 yards in the Falcons' 28-14 loss to the Vikings on Sunday.",
@@ -29730,608 +30341,6 @@
          "date": "2026-11-16T17:37Z",
          "headline": "",
          "text": "",
-         "source": "RotoWire"
-        }
-       ]
-      },
-      "status": {
-       "id": "1",
-       "name": "Active",
-       "type": "active",
-       "abbreviation": "Active"
-      }
-     },
-     "source": {
-      "id": "1",
-      "description": "basic/manual",
-      "state": "basic"
-     },
-     "type": {
-      "id": "0",
-      "name": "INJURY_STATUS_ACTIVE",
-      "description": "active",
-      "abbreviation": "A"
-     }
-    },
-    {
-     "id": "648005",
-     "longComment": "Penix struggled while the game was still in question, but he did manage to pad his stats some down the stretch as the Falcons unsuccessfully tried to overcome their deficit. Penix connected with eight different targets overall on the afternoon, and he ultimately finished with a season high in passing yards. Penix has now tossed six interceptions in the last three games, however, and he'll look to regroup during the Week 11 bye before tackling a difficult matchup against the Vikings on the road on Sunday, Nov. 29.",
-     "shortComment": "Penix completed 23 of 43 passes for 286 yards with no touchdowns and one interception and rushed four times for 29 yards in the Falcons' 35-13 loss to the Chiefs on Sunday. He also fumbled once but recovered.",
-     "status": "Active",
-     "date": "2026-11-15T23:30Z",
-     "athlete": {
-      "firstName": "Michael",
-      "lastName": "Penix Jr.",
-      "displayName": "Michael Penix Jr.",
-      "shortName": "M. Penix Jr.",
-      "links": [
-       {
-        "language": "en-US",
-        "rel": [
-         "playercard",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/_/id/4360423/michael-penix-jr",
-        "text": "Player Card",
-        "shortText": "Player Card",
-        "isExternal": false,
-        "isPremium": false
-       },
-       {
-        "language": "en-US",
-        "rel": [
-         "stats",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/stats/_/id/4360423/michael-penix-jr",
-        "text": "Stats",
-        "shortText": "Stats",
-        "isExternal": false,
-        "isPremium": false
-       },
-       {
-        "language": "en-US",
-        "rel": [
-         "stats",
-         "sportscenter",
-         "app",
-         "athlete"
-        ],
-        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:4360423&section=stats",
-        "text": "Stats",
-        "shortText": "Stats",
-        "isExternal": false,
-        "isPremium": false
-       },
-       {
-        "language": "en-US",
-        "rel": [
-         "splits",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/splits/_/id/4360423/michael-penix-jr",
-        "text": "Splits",
-        "shortText": "Splits",
-        "isExternal": false,
-        "isPremium": false
-       },
-       {
-        "language": "en-US",
-        "rel": [
-         "gamelog",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/gamelog/_/id/4360423/michael-penix-jr",
-        "text": "Game Log",
-        "shortText": "Game Log",
-        "isExternal": false,
-        "isPremium": false
-       },
-       {
-        "language": "en-US",
-        "rel": [
-         "gamelog",
-         "sportscenter",
-         "app",
-         "athlete"
-        ],
-        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:4360423&section=gamelog",
-        "text": "Game Log",
-        "shortText": "Game Log",
-        "isExternal": false,
-        "isPremium": false
-       },
-       {
-        "language": "en-US",
-        "rel": [
-         "news",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/news/_/id/4360423/michael-penix-jr",
-        "text": "News",
-        "shortText": "News",
-        "isExternal": false,
-        "isPremium": false
-       },
-       {
-        "language": "en-US",
-        "rel": [
-         "news",
-         "sportscenter",
-         "app",
-         "athlete"
-        ],
-        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:4360423&section=news",
-        "text": "News",
-        "shortText": "News",
-        "isExternal": false,
-        "isPremium": false
-       },
-       {
-        "language": "en-US",
-        "rel": [
-         "bio",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/bio/_/id/4360423/michael-penix-jr",
-        "text": "Bio",
-        "shortText": "Bio",
-        "isExternal": false,
-        "isPremium": false
-       },
-       {
-        "language": "en-US",
-        "rel": [
-         "bio",
-         "sportscenter",
-         "app",
-         "athlete"
-        ],
-        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:4360423&section=bio",
-        "text": "Bio",
-        "shortText": "Bio",
-        "isExternal": false,
-        "isPremium": false
-       },
-       {
-        "language": "en-US",
-        "rel": [
-         "overview",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/_/id/4360423/michael-penix-jr",
-        "text": "Overview",
-        "shortText": "Overview",
-        "isExternal": false,
-        "isPremium": false
-       },
-       {
-        "language": "en-US",
-        "rel": [
-         "overview",
-         "sportscenter",
-         "app",
-         "athlete"
-        ],
-        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:4360423",
-        "text": "Overview",
-        "shortText": "Overview",
-        "isExternal": false,
-        "isPremium": false
-       }
-      ],
-      "headshot": {
-       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4360423.png",
-       "alt": "Michael Penix Jr."
-      },
-      "position": {
-       "id": "8",
-       "name": "Quarterback",
-       "displayName": "Quarterback",
-       "abbreviation": "QB",
-       "leaf": true
-      },
-      "team": {
-       "id": "1",
-       "uid": "s:20~l:28~t:1",
-       "slug": "atlanta-falcons",
-       "name": "Falcons",
-       "abbreviation": "ATL",
-       "displayName": "Atlanta Falcons",
-       "logos": [
-        {
-         "href": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png",
-         "width": 500,
-         "height": 500,
-         "alt": "",
-         "rel": [
-          "full",
-          "default"
-         ],
-         "lastUpdated": "2024-06-25T18:44Z"
-        },
-        {
-         "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/atl.png",
-         "width": 500,
-         "height": 500,
-         "alt": "",
-         "rel": [
-          "full",
-          "dark"
-         ],
-         "lastUpdated": "2024-06-25T18:44Z"
-        },
-        {
-         "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
-         "width": 500,
-         "height": 500,
-         "alt": "",
-         "rel": [
-          "full",
-          "scoreboard"
-         ],
-         "lastUpdated": "2024-06-25T18:44Z"
-        },
-        {
-         "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/atl.png",
-         "width": 500,
-         "height": 500,
-         "alt": "",
-         "rel": [
-          "full",
-          "scoreboard",
-          "dark"
-         ],
-         "lastUpdated": "2024-06-25T18:44Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/49fd392a-86fe-4df3-1b77-9bbfa18b2ad5/logos/grayscale.png",
-         "width": 500,
-         "height": 500,
-         "alt": "",
-         "rel": [
-          "full",
-          "grayscale"
-         ],
-         "lastUpdated": "2026-03-31T12:54Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/49fd392a-86fe-4df3-1b77-9bbfa18b2ad5/logos/primary_logo_on_white_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_on_white_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/49fd392a-86fe-4df3-1b77-9bbfa18b2ad5/logos/primary_logo_on_black_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_on_black_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/49fd392a-86fe-4df3-1b77-9bbfa18b2ad5/logos/primary_logo_on_primary_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_on_primary_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/49fd392a-86fe-4df3-1b77-9bbfa18b2ad5/logos/primary_logo_on_secondary_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_on_secondary_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/49fd392a-86fe-4df3-1b77-9bbfa18b2ad5/logos/primary_logo_black.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_black"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/49fd392a-86fe-4df3-1b77-9bbfa18b2ad5/logos/primary_logo_white.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_white"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/49fd392a-86fe-4df3-1b77-9bbfa18b2ad5/logos/secondary_logo_on_white_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_on_white_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/49fd392a-86fe-4df3-1b77-9bbfa18b2ad5/logos/secondary_logo_on_black_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_on_black_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/49fd392a-86fe-4df3-1b77-9bbfa18b2ad5/logos/secondary_logo_on_primary_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_on_primary_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/49fd392a-86fe-4df3-1b77-9bbfa18b2ad5/logos/secondary_logo_on_secondary_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_on_secondary_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/49fd392a-86fe-4df3-1b77-9bbfa18b2ad5/logos/secondary_logo_black.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_black"
-         ],
-         "lastUpdated": "2026-02-13T03:12Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/49fd392a-86fe-4df3-1b77-9bbfa18b2ad5/logos/secondary_logo_white.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_white"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        }
-       ],
-       "links": [
-        {
-         "language": "en-US",
-         "rel": [
-          "clubhouse",
-          "desktop",
-          "team"
-         ],
-         "href": "https://www.espn.com/nfl/team/_/name/atl/atlanta-falcons",
-         "text": "Clubhouse",
-         "shortText": "Clubhouse",
-         "isExternal": false,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "roster",
-          "desktop",
-          "team"
-         ],
-         "href": "https://www.espn.com/nfl/team/roster/_/name/atl/atlanta-falcons",
-         "text": "Roster",
-         "shortText": "Roster",
-         "isExternal": false,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "roster",
-          "sportscenter",
-          "app",
-          "team"
-         ],
-         "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:1&section=roster",
-         "text": "Roster",
-         "shortText": "Roster",
-         "isExternal": false,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "stats",
-          "desktop",
-          "team"
-         ],
-         "href": "https://www.espn.com/nfl/team/stats/_/name/atl/atlanta-falcons",
-         "text": "Statistics",
-         "shortText": "Statistics",
-         "isExternal": false,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "stats",
-          "sportscenter",
-          "app",
-          "team"
-         ],
-         "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:1&section=stats",
-         "text": "Statistics",
-         "shortText": "Statistics",
-         "isExternal": false,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "schedule",
-          "desktop",
-          "team"
-         ],
-         "href": "https://www.espn.com/nfl/team/schedule/_/name/atl",
-         "text": "Schedule",
-         "shortText": "Schedule",
-         "isExternal": false,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "schedule",
-          "sportscenter",
-          "app",
-          "team"
-         ],
-         "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:1&section=scores",
-         "text": "Schedule",
-         "shortText": "Schedule",
-         "isExternal": false,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "photos",
-          "desktop",
-          "team"
-         ],
-         "href": "https://www.espn.com/nfl/team/photos/_/name/atl",
-         "text": "photos",
-         "shortText": "photos",
-         "isExternal": false,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "tickets",
-          "desktop",
-          "team"
-         ],
-         "href": "https://www.vividseats.com/atlanta-falcons-tickets--sports-nfl-football/performer/51?wsUser=717",
-         "text": "Tickets",
-         "shortText": "Tickets",
-         "isExternal": true,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "draftpicks",
-          "desktop",
-          "team"
-         ],
-         "href": "https://www.espn.com/nfl/draft/teams/_/name/atl/atlanta-falcons",
-         "text": "Draft Picks",
-         "shortText": "Draft Picks",
-         "isExternal": false,
-         "isPremium": true
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "transactions",
-          "desktop",
-          "team"
-         ],
-         "href": "https://www.espn.com/nfl/team/transactions/_/name/atl",
-         "text": "Transactions",
-         "shortText": "Transactions",
-         "isExternal": false,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "injuries",
-          "desktop",
-          "team"
-         ],
-         "href": "https://www.espn.com/nfl/team/injuries/_/name/atl",
-         "text": "Injuries",
-         "shortText": "Injuries",
-         "isExternal": false,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "depthchart",
-          "desktop",
-          "team"
-         ],
-         "href": "https://www.espn.com/nfl/team/depth/_/name/atl",
-         "text": "Depth Chart",
-         "shortText": "Depth Chart",
-         "isExternal": false,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "depthchart",
-          "sportscenter",
-          "app",
-          "team"
-         ],
-         "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:1&section=depthchart",
-         "text": "Depth Chart",
-         "shortText": "Depth Chart",
-         "isExternal": false,
-         "isPremium": false
-        }
-       ]
-      },
-      "notes": {
-       "items": [
-        {
-         "id": "648005",
-         "type": "news",
-         "date": "2026-11-15T23:30Z",
-         "headline": "Penix completed 23 of 43 passes for 286 yards with no touchdowns and one interception and rushed four times for 29 yards in the Falcons' 35-13 loss to the Chiefs on Sunday. He also fumbled once but recovered.",
-         "text": "Penix struggled while the game was still in question, but he did manage to pad his stats some down the stretch as the Falcons unsuccessfully tried to overcome their deficit. Penix connected with eight different targets overall on the afternoon, and he ultimately finished with a season high in passing yards. Penix has now tossed six interceptions in the last three games, however, and he'll look to regroup during the Week 11 bye before tackling a difficult matchup against the Vikings on the road on Sunday, Nov. 29.",
          "source": "RotoWire"
         }
        ]
@@ -183138,7 +183147,7 @@
       },
       "type": "Shoulder",
       "location": "Arm",
-      "detail": "Not Specified",
+      "detail": "Stinger",
       "side": "Right",
       "returnDate": "2026-12-06"
      }
@@ -409686,6 +409695,621 @@
    "displayName": "San Francisco 49ers",
    "injuries": [
     {
+     "id": "650534",
+     "longComment": "Buckner picked up the injury while attempting to tackle Zach Charbonnet in the second quarter, and the former has gone to the locker room to be evaluated by medical staff. James Thompson, Sebastian Valdez and C.J. West are all in line for more snaps on the interior defensive line for as long as Buckner is out of the game.",
+     "shortComment": "Buckner (stinger) is questionable to return to Sunday's game against the Seahawks, Jennifer Lee Chan of NBC Sports Bay Area reports.",
+     "status": "Questionable",
+     "date": "2026-11-29T22:36Z",
+     "athlete": {
+      "firstName": "DeForest",
+      "lastName": "Buckner",
+      "displayName": "DeForest Buckner",
+      "shortName": "D. Buckner",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/2971282/deforest-buckner",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en-US",
+        "rel": [
+         "stats",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/stats/_/id/2971282/deforest-buckner",
+        "text": "Stats",
+        "shortText": "Stats",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en-US",
+        "rel": [
+         "stats",
+         "sportscenter",
+         "app",
+         "athlete"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:2971282&section=stats",
+        "text": "Stats",
+        "shortText": "Stats",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en-US",
+        "rel": [
+         "splits",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/splits/_/id/2971282/deforest-buckner",
+        "text": "Splits",
+        "shortText": "Splits",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en-US",
+        "rel": [
+         "gamelog",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/gamelog/_/id/2971282/deforest-buckner",
+        "text": "Game Log",
+        "shortText": "Game Log",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en-US",
+        "rel": [
+         "gamelog",
+         "sportscenter",
+         "app",
+         "athlete"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:2971282&section=gamelog",
+        "text": "Game Log",
+        "shortText": "Game Log",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en-US",
+        "rel": [
+         "news",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/news/_/id/2971282/deforest-buckner",
+        "text": "News",
+        "shortText": "News",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en-US",
+        "rel": [
+         "news",
+         "sportscenter",
+         "app",
+         "athlete"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:2971282&section=news",
+        "text": "News",
+        "shortText": "News",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en-US",
+        "rel": [
+         "bio",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/bio/_/id/2971282/deforest-buckner",
+        "text": "Bio",
+        "shortText": "Bio",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en-US",
+        "rel": [
+         "bio",
+         "sportscenter",
+         "app",
+         "athlete"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:2971282&section=bio",
+        "text": "Bio",
+        "shortText": "Bio",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en-US",
+        "rel": [
+         "overview",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/2971282/deforest-buckner",
+        "text": "Overview",
+        "shortText": "Overview",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en-US",
+        "rel": [
+         "overview",
+         "sportscenter",
+         "app",
+         "athlete"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:2971282",
+        "text": "Overview",
+        "shortText": "Overview",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "headshot": {
+       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/2971282.png",
+       "alt": "DeForest Buckner"
+      },
+      "position": {
+       "id": "32",
+       "name": "Defensive Tackle",
+       "displayName": "Defensive Tackle",
+       "abbreviation": "DT",
+       "leaf": true
+      },
+      "team": {
+       "id": "25",
+       "uid": "s:20~l:28~t:25",
+       "slug": "san-francisco-49ers",
+       "name": "49ers",
+       "abbreviation": "SF",
+       "displayName": "San Francisco 49ers",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "default"
+         ],
+         "lastUpdated": "2024-06-25T18:56Z"
+        },
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/sf.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "dark"
+         ],
+         "lastUpdated": "2024-06-25T18:56Z"
+        },
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "scoreboard"
+         ],
+         "lastUpdated": "2024-06-25T18:56Z"
+        },
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/sf.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "scoreboard",
+          "dark"
+         ],
+         "lastUpdated": "2024-06-25T18:57Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/grayscale.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "grayscale"
+         ],
+         "lastUpdated": "2026-03-31T12:54Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/primary_logo_on_white_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_on_white_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/primary_logo_on_black_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_on_black_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/primary_logo_on_primary_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_on_primary_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/primary_logo_on_secondary_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_on_secondary_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/primary_logo_black.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_black"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/primary_logo_white.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_white"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/secondary_logo_on_white_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_on_white_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/secondary_logo_on_black_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_on_black_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/secondary_logo_on_primary_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_on_primary_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/secondary_logo_on_secondary_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_on_secondary_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/secondary_logo_black.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_black"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/secondary_logo_white.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_white"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        }
+       ],
+       "links": [
+        {
+         "language": "en-US",
+         "rel": [
+          "clubhouse",
+          "desktop",
+          "team"
+         ],
+         "href": "https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers",
+         "text": "Clubhouse",
+         "shortText": "Clubhouse",
+         "isExternal": false,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "roster",
+          "desktop",
+          "team"
+         ],
+         "href": "https://www.espn.com/nfl/team/roster/_/name/sf/san-francisco-49ers",
+         "text": "Roster",
+         "shortText": "Roster",
+         "isExternal": false,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "roster",
+          "sportscenter",
+          "app",
+          "team"
+         ],
+         "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:25&section=roster",
+         "text": "Roster",
+         "shortText": "Roster",
+         "isExternal": false,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "stats",
+          "desktop",
+          "team"
+         ],
+         "href": "https://www.espn.com/nfl/team/stats/_/name/sf/san-francisco-49ers",
+         "text": "Statistics",
+         "shortText": "Statistics",
+         "isExternal": false,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "stats",
+          "sportscenter",
+          "app",
+          "team"
+         ],
+         "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:25&section=stats",
+         "text": "Statistics",
+         "shortText": "Statistics",
+         "isExternal": false,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "schedule",
+          "desktop",
+          "team"
+         ],
+         "href": "https://www.espn.com/nfl/team/schedule/_/name/sf",
+         "text": "Schedule",
+         "shortText": "Schedule",
+         "isExternal": false,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "schedule",
+          "sportscenter",
+          "app",
+          "team"
+         ],
+         "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:25&section=scores",
+         "text": "Schedule",
+         "shortText": "Schedule",
+         "isExternal": false,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "photos",
+          "desktop",
+          "team"
+         ],
+         "href": "https://www.espn.com/nfl/team/photos/_/name/sf",
+         "text": "photos",
+         "shortText": "photos",
+         "isExternal": false,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "tickets",
+          "desktop",
+          "team"
+         ],
+         "href": "https://www.vividseats.com/san-francisco-49ers-tickets--sports-nfl-football/performer/758?wsUser=717",
+         "text": "Tickets",
+         "shortText": "Tickets",
+         "isExternal": true,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "draftpicks",
+          "desktop",
+          "team"
+         ],
+         "href": "https://www.espn.com/nfl/draft/teams/_/name/sf/san-francisco-49ers",
+         "text": "Draft Picks",
+         "shortText": "Draft Picks",
+         "isExternal": false,
+         "isPremium": true
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "transactions",
+          "desktop",
+          "team"
+         ],
+         "href": "https://www.espn.com/nfl/team/transactions/_/name/sf",
+         "text": "Transactions",
+         "shortText": "Transactions",
+         "isExternal": false,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "injuries",
+          "desktop",
+          "team"
+         ],
+         "href": "https://www.espn.com/nfl/team/injuries/_/name/sf",
+         "text": "Injuries",
+         "shortText": "Injuries",
+         "isExternal": false,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "depthchart",
+          "desktop",
+          "team"
+         ],
+         "href": "https://www.espn.com/nfl/team/depth/_/name/sf",
+         "text": "Depth Chart",
+         "shortText": "Depth Chart",
+         "isExternal": false,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "depthchart",
+          "sportscenter",
+          "app",
+          "team"
+         ],
+         "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:25&section=depthchart",
+         "text": "Depth Chart",
+         "shortText": "Depth Chart",
+         "isExternal": false,
+         "isPremium": false
+        }
+       ]
+      },
+      "notes": {
+       "items": [
+        {
+         "id": "650534",
+         "type": "news",
+         "date": "2026-11-29T22:36Z",
+         "headline": "Buckner (stinger) is questionable to return to Sunday's game against the Seahawks, Jennifer Lee Chan of NBC Sports Bay Area reports.",
+         "text": "Buckner picked up the injury while attempting to tackle Zach Charbonnet in the second quarter, and the former has gone to the locker room to be evaluated by medical staff. James Thompson, Sebastian Valdez and C.J. West are all in line for more snaps on the interior defensive line for as long as Buckner is out of the game.",
+         "source": "RotoWire",
+         "injury": {
+          "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2026/athletes/2971282/injuries/650534?lang=en&region=us"
+         }
+        }
+       ]
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "2",
+      "name": "INJURY_STATUS_QUESTIONABLE",
+      "description": "questionable",
+      "abbreviation": "Q"
+     },
+     "details": {
+      "fantasyStatus": {
+       "description": "QUESTIONABLE",
+       "abbreviation": "QUESTIONABLE"
+      },
+      "type": "Shoulder",
+      "location": "Arm",
+      "detail": "Stinger",
+      "returnDate": "2026-11-29"
+     }
+    },
+    {
      "id": "-2086703",
      "longComment": "",
      "shortComment": "",
@@ -424222,608 +424846,6 @@
          "date": "2026-11-24T03:09Z",
          "headline": "James rushed twice for seven yards during Sunday night's 35-10 win over the Vikings.",
          "text": "James went without a touch on offense for the majority of the game, but he was able to turn the team's final two carries of the game into seven yards late in the fourth quarter. The running back was on the field for five offensive plays, and he'll remain the team's No. 3 option behind Christian McCaffrey and Kaelon Black in Week 12 against the Seahawks.",
-         "source": "RotoWire"
-        }
-       ]
-      },
-      "status": {
-       "id": "1",
-       "name": "Active",
-       "type": "active",
-       "abbreviation": "Active"
-      }
-     },
-     "source": {
-      "id": "1",
-      "description": "basic/manual",
-      "state": "basic"
-     },
-     "type": {
-      "id": "0",
-      "name": "INJURY_STATUS_ACTIVE",
-      "description": "active",
-      "abbreviation": "A"
-     }
-    },
-    {
-     "id": "649513",
-     "longComment": "Juszczyk was able to reel in his first two passes since Week 7, notching his fourth multi-catch performance of the year. The fullback has now caught 10 of 13 targets for 89 yards and two touchdowns while also adding a four-yard rush over nine contests to open the 2026 season.",
-     "shortComment": "Juszczyk caught both of his targets for 13 yards during Sunday night's 35-10 win over the Vikings.",
-     "status": "Active",
-     "date": "2026-11-24T02:40Z",
-     "athlete": {
-      "firstName": "Kyle",
-      "lastName": "Juszczyk",
-      "displayName": "Kyle Juszczyk",
-      "shortName": "K. Juszczyk",
-      "links": [
-       {
-        "language": "en-US",
-        "rel": [
-         "playercard",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/_/id/16002/kyle-juszczyk",
-        "text": "Player Card",
-        "shortText": "Player Card",
-        "isExternal": false,
-        "isPremium": false
-       },
-       {
-        "language": "en-US",
-        "rel": [
-         "stats",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/stats/_/id/16002/kyle-juszczyk",
-        "text": "Stats",
-        "shortText": "Stats",
-        "isExternal": false,
-        "isPremium": false
-       },
-       {
-        "language": "en-US",
-        "rel": [
-         "stats",
-         "sportscenter",
-         "app",
-         "athlete"
-        ],
-        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:16002&section=stats",
-        "text": "Stats",
-        "shortText": "Stats",
-        "isExternal": false,
-        "isPremium": false
-       },
-       {
-        "language": "en-US",
-        "rel": [
-         "splits",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/splits/_/id/16002/kyle-juszczyk",
-        "text": "Splits",
-        "shortText": "Splits",
-        "isExternal": false,
-        "isPremium": false
-       },
-       {
-        "language": "en-US",
-        "rel": [
-         "gamelog",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/gamelog/_/id/16002/kyle-juszczyk",
-        "text": "Game Log",
-        "shortText": "Game Log",
-        "isExternal": false,
-        "isPremium": false
-       },
-       {
-        "language": "en-US",
-        "rel": [
-         "gamelog",
-         "sportscenter",
-         "app",
-         "athlete"
-        ],
-        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:16002&section=gamelog",
-        "text": "Game Log",
-        "shortText": "Game Log",
-        "isExternal": false,
-        "isPremium": false
-       },
-       {
-        "language": "en-US",
-        "rel": [
-         "news",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/news/_/id/16002/kyle-juszczyk",
-        "text": "News",
-        "shortText": "News",
-        "isExternal": false,
-        "isPremium": false
-       },
-       {
-        "language": "en-US",
-        "rel": [
-         "news",
-         "sportscenter",
-         "app",
-         "athlete"
-        ],
-        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:16002&section=news",
-        "text": "News",
-        "shortText": "News",
-        "isExternal": false,
-        "isPremium": false
-       },
-       {
-        "language": "en-US",
-        "rel": [
-         "bio",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/bio/_/id/16002/kyle-juszczyk",
-        "text": "Bio",
-        "shortText": "Bio",
-        "isExternal": false,
-        "isPremium": false
-       },
-       {
-        "language": "en-US",
-        "rel": [
-         "bio",
-         "sportscenter",
-         "app",
-         "athlete"
-        ],
-        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:16002&section=bio",
-        "text": "Bio",
-        "shortText": "Bio",
-        "isExternal": false,
-        "isPremium": false
-       },
-       {
-        "language": "en-US",
-        "rel": [
-         "overview",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/_/id/16002/kyle-juszczyk",
-        "text": "Overview",
-        "shortText": "Overview",
-        "isExternal": false,
-        "isPremium": false
-       },
-       {
-        "language": "en-US",
-        "rel": [
-         "overview",
-         "sportscenter",
-         "app",
-         "athlete"
-        ],
-        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:16002",
-        "text": "Overview",
-        "shortText": "Overview",
-        "isExternal": false,
-        "isPremium": false
-       }
-      ],
-      "headshot": {
-       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/16002.png",
-       "alt": "Kyle Juszczyk"
-      },
-      "position": {
-       "id": "10",
-       "name": "Fullback",
-       "displayName": "Fullback",
-       "abbreviation": "FB",
-       "leaf": true
-      },
-      "team": {
-       "id": "25",
-       "uid": "s:20~l:28~t:25",
-       "slug": "san-francisco-49ers",
-       "name": "49ers",
-       "abbreviation": "SF",
-       "displayName": "San Francisco 49ers",
-       "logos": [
-        {
-         "href": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
-         "width": 500,
-         "height": 500,
-         "alt": "",
-         "rel": [
-          "full",
-          "default"
-         ],
-         "lastUpdated": "2024-06-25T18:56Z"
-        },
-        {
-         "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/sf.png",
-         "width": 500,
-         "height": 500,
-         "alt": "",
-         "rel": [
-          "full",
-          "dark"
-         ],
-         "lastUpdated": "2024-06-25T18:56Z"
-        },
-        {
-         "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
-         "width": 500,
-         "height": 500,
-         "alt": "",
-         "rel": [
-          "full",
-          "scoreboard"
-         ],
-         "lastUpdated": "2024-06-25T18:56Z"
-        },
-        {
-         "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/sf.png",
-         "width": 500,
-         "height": 500,
-         "alt": "",
-         "rel": [
-          "full",
-          "scoreboard",
-          "dark"
-         ],
-         "lastUpdated": "2024-06-25T18:57Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/grayscale.png",
-         "width": 500,
-         "height": 500,
-         "alt": "",
-         "rel": [
-          "full",
-          "grayscale"
-         ],
-         "lastUpdated": "2026-03-31T12:54Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/primary_logo_on_white_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_on_white_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/primary_logo_on_black_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_on_black_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/primary_logo_on_primary_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_on_primary_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/primary_logo_on_secondary_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_on_secondary_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/primary_logo_black.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_black"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/primary_logo_white.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_white"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/secondary_logo_on_white_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_on_white_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/secondary_logo_on_black_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_on_black_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/secondary_logo_on_primary_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_on_primary_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/secondary_logo_on_secondary_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_on_secondary_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/secondary_logo_black.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_black"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/secondary_logo_white.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_white"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        }
-       ],
-       "links": [
-        {
-         "language": "en-US",
-         "rel": [
-          "clubhouse",
-          "desktop",
-          "team"
-         ],
-         "href": "https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers",
-         "text": "Clubhouse",
-         "shortText": "Clubhouse",
-         "isExternal": false,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "roster",
-          "desktop",
-          "team"
-         ],
-         "href": "https://www.espn.com/nfl/team/roster/_/name/sf/san-francisco-49ers",
-         "text": "Roster",
-         "shortText": "Roster",
-         "isExternal": false,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "roster",
-          "sportscenter",
-          "app",
-          "team"
-         ],
-         "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:25&section=roster",
-         "text": "Roster",
-         "shortText": "Roster",
-         "isExternal": false,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "stats",
-          "desktop",
-          "team"
-         ],
-         "href": "https://www.espn.com/nfl/team/stats/_/name/sf/san-francisco-49ers",
-         "text": "Statistics",
-         "shortText": "Statistics",
-         "isExternal": false,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "stats",
-          "sportscenter",
-          "app",
-          "team"
-         ],
-         "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:25&section=stats",
-         "text": "Statistics",
-         "shortText": "Statistics",
-         "isExternal": false,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "schedule",
-          "desktop",
-          "team"
-         ],
-         "href": "https://www.espn.com/nfl/team/schedule/_/name/sf",
-         "text": "Schedule",
-         "shortText": "Schedule",
-         "isExternal": false,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "schedule",
-          "sportscenter",
-          "app",
-          "team"
-         ],
-         "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:25&section=scores",
-         "text": "Schedule",
-         "shortText": "Schedule",
-         "isExternal": false,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "photos",
-          "desktop",
-          "team"
-         ],
-         "href": "https://www.espn.com/nfl/team/photos/_/name/sf",
-         "text": "photos",
-         "shortText": "photos",
-         "isExternal": false,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "tickets",
-          "desktop",
-          "team"
-         ],
-         "href": "https://www.vividseats.com/san-francisco-49ers-tickets--sports-nfl-football/performer/758?wsUser=717",
-         "text": "Tickets",
-         "shortText": "Tickets",
-         "isExternal": true,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "draftpicks",
-          "desktop",
-          "team"
-         ],
-         "href": "https://www.espn.com/nfl/draft/teams/_/name/sf/san-francisco-49ers",
-         "text": "Draft Picks",
-         "shortText": "Draft Picks",
-         "isExternal": false,
-         "isPremium": true
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "transactions",
-          "desktop",
-          "team"
-         ],
-         "href": "https://www.espn.com/nfl/team/transactions/_/name/sf",
-         "text": "Transactions",
-         "shortText": "Transactions",
-         "isExternal": false,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "injuries",
-          "desktop",
-          "team"
-         ],
-         "href": "https://www.espn.com/nfl/team/injuries/_/name/sf",
-         "text": "Injuries",
-         "shortText": "Injuries",
-         "isExternal": false,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "depthchart",
-          "desktop",
-          "team"
-         ],
-         "href": "https://www.espn.com/nfl/team/depth/_/name/sf",
-         "text": "Depth Chart",
-         "shortText": "Depth Chart",
-         "isExternal": false,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "depthchart",
-          "sportscenter",
-          "app",
-          "team"
-         ],
-         "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:25&section=depthchart",
-         "text": "Depth Chart",
-         "shortText": "Depth Chart",
-         "isExternal": false,
-         "isPremium": false
-        }
-       ]
-      },
-      "notes": {
-       "items": [
-        {
-         "id": "649513",
-         "type": "news",
-         "date": "2026-11-24T02:40Z",
-         "headline": "Juszczyk caught both of his targets for 13 yards during Sunday night's 35-10 win over the Vikings.",
-         "text": "Juszczyk was able to reel in his first two passes since Week 7, notching his fourth multi-catch performance of the year. The fullback has now caught 10 of 13 targets for 89 yards and two touchdowns while also adding a four-yard rush over nine contests to open the 2026 season.",
          "source": "RotoWire"
         }
        ]
@@ -470383,6 +470405,608 @@
    "displayName": "Washington Commanders",
    "injuries": [
     {
+     "id": "650531",
+     "longComment": "It appeared as though the fifth-year wide receiver was done for the day after he was carted to the locker room. However, he's been cleared by medical staff to return after being evaluated for a hip injury. Burks should return to his WR3 role behind Stefon Diggs and Antonio Williams.",
+     "shortComment": "Burks (hip) has been cleared to return to Sunday's game against the Cardinals, Tashan Reed of The Washington Post reports.",
+     "status": "Active",
+     "date": "2026-11-29T22:27Z",
+     "athlete": {
+      "firstName": "Treylon",
+      "lastName": "Burks",
+      "displayName": "Treylon Burks",
+      "shortName": "T. Burks",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4567156/treylon-burks",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en-US",
+        "rel": [
+         "stats",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/stats/_/id/4567156/treylon-burks",
+        "text": "Stats",
+        "shortText": "Stats",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en-US",
+        "rel": [
+         "stats",
+         "sportscenter",
+         "app",
+         "athlete"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:4567156&section=stats",
+        "text": "Stats",
+        "shortText": "Stats",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en-US",
+        "rel": [
+         "splits",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/splits/_/id/4567156/treylon-burks",
+        "text": "Splits",
+        "shortText": "Splits",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en-US",
+        "rel": [
+         "gamelog",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/gamelog/_/id/4567156/treylon-burks",
+        "text": "Game Log",
+        "shortText": "Game Log",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en-US",
+        "rel": [
+         "gamelog",
+         "sportscenter",
+         "app",
+         "athlete"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:4567156&section=gamelog",
+        "text": "Game Log",
+        "shortText": "Game Log",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en-US",
+        "rel": [
+         "news",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/news/_/id/4567156/treylon-burks",
+        "text": "News",
+        "shortText": "News",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en-US",
+        "rel": [
+         "news",
+         "sportscenter",
+         "app",
+         "athlete"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:4567156&section=news",
+        "text": "News",
+        "shortText": "News",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en-US",
+        "rel": [
+         "bio",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/bio/_/id/4567156/treylon-burks",
+        "text": "Bio",
+        "shortText": "Bio",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en-US",
+        "rel": [
+         "bio",
+         "sportscenter",
+         "app",
+         "athlete"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:4567156&section=bio",
+        "text": "Bio",
+        "shortText": "Bio",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en-US",
+        "rel": [
+         "overview",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4567156/treylon-burks",
+        "text": "Overview",
+        "shortText": "Overview",
+        "isExternal": false,
+        "isPremium": false
+       },
+       {
+        "language": "en-US",
+        "rel": [
+         "overview",
+         "sportscenter",
+         "app",
+         "athlete"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:4567156",
+        "text": "Overview",
+        "shortText": "Overview",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "headshot": {
+       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4567156.png",
+       "alt": "Treylon Burks"
+      },
+      "position": {
+       "id": "1",
+       "name": "Wide Receiver",
+       "displayName": "Wide Receiver",
+       "abbreviation": "WR",
+       "leaf": true
+      },
+      "team": {
+       "id": "28",
+       "uid": "s:20~l:28~t:28",
+       "slug": "washington-commanders",
+       "name": "Commanders",
+       "abbreviation": "WSH",
+       "displayName": "Washington Commanders",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "default"
+         ],
+         "lastUpdated": "2024-06-25T18:58Z"
+        },
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/wsh.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "dark"
+         ],
+         "lastUpdated": "2024-06-25T18:58Z"
+        },
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "scoreboard"
+         ],
+         "lastUpdated": "2024-06-25T18:58Z"
+        },
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/wsh.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "scoreboard",
+          "dark"
+         ],
+         "lastUpdated": "2024-06-25T18:58Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/fbeaf73e-6d6c-cca4-0809-713d9d741f90/logos/grayscale.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "grayscale"
+         ],
+         "lastUpdated": "2026-03-31T12:53Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/fbeaf73e-6d6c-cca4-0809-713d9d741f90/logos/primary_logo_on_white_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_on_white_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/fbeaf73e-6d6c-cca4-0809-713d9d741f90/logos/primary_logo_on_black_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_on_black_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/fbeaf73e-6d6c-cca4-0809-713d9d741f90/logos/primary_logo_on_primary_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_on_primary_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/fbeaf73e-6d6c-cca4-0809-713d9d741f90/logos/primary_logo_on_secondary_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_on_secondary_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/fbeaf73e-6d6c-cca4-0809-713d9d741f90/logos/primary_logo_black.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_black"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/fbeaf73e-6d6c-cca4-0809-713d9d741f90/logos/primary_logo_white.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_white"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/fbeaf73e-6d6c-cca4-0809-713d9d741f90/logos/secondary_logo_on_white_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_on_white_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/fbeaf73e-6d6c-cca4-0809-713d9d741f90/logos/secondary_logo_on_black_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_on_black_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/fbeaf73e-6d6c-cca4-0809-713d9d741f90/logos/secondary_logo_on_primary_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_on_primary_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/fbeaf73e-6d6c-cca4-0809-713d9d741f90/logos/secondary_logo_on_secondary_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_on_secondary_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/fbeaf73e-6d6c-cca4-0809-713d9d741f90/logos/secondary_logo_black.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_black"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/fbeaf73e-6d6c-cca4-0809-713d9d741f90/logos/secondary_logo_white.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_white"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        }
+       ],
+       "links": [
+        {
+         "language": "en-US",
+         "rel": [
+          "clubhouse",
+          "desktop",
+          "team"
+         ],
+         "href": "https://www.espn.com/nfl/team/_/name/wsh/washington-commanders",
+         "text": "Clubhouse",
+         "shortText": "Clubhouse",
+         "isExternal": false,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "roster",
+          "desktop",
+          "team"
+         ],
+         "href": "https://www.espn.com/nfl/team/roster/_/name/wsh/washington-commanders",
+         "text": "Roster",
+         "shortText": "Roster",
+         "isExternal": false,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "roster",
+          "sportscenter",
+          "app",
+          "team"
+         ],
+         "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:28&section=roster",
+         "text": "Roster",
+         "shortText": "Roster",
+         "isExternal": false,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "stats",
+          "desktop",
+          "team"
+         ],
+         "href": "https://www.espn.com/nfl/team/stats/_/name/wsh/washington-commanders",
+         "text": "Statistics",
+         "shortText": "Statistics",
+         "isExternal": false,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "stats",
+          "sportscenter",
+          "app",
+          "team"
+         ],
+         "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:28&section=stats",
+         "text": "Statistics",
+         "shortText": "Statistics",
+         "isExternal": false,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "schedule",
+          "desktop",
+          "team"
+         ],
+         "href": "https://www.espn.com/nfl/team/schedule/_/name/wsh",
+         "text": "Schedule",
+         "shortText": "Schedule",
+         "isExternal": false,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "schedule",
+          "sportscenter",
+          "app",
+          "team"
+         ],
+         "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:28&section=scores",
+         "text": "Schedule",
+         "shortText": "Schedule",
+         "isExternal": false,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "photos",
+          "desktop",
+          "team"
+         ],
+         "href": "https://www.espn.com/nfl/team/photos/_/name/wsh",
+         "text": "photos",
+         "shortText": "photos",
+         "isExternal": false,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "tickets",
+          "desktop",
+          "team"
+         ],
+         "href": "https://www.vividseats.com/washington-commanders-tickets--sports-nfl-football/performer/925?wsUser=717",
+         "text": "Tickets",
+         "shortText": "Tickets",
+         "isExternal": true,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "draftpicks",
+          "desktop",
+          "team"
+         ],
+         "href": "https://www.espn.com/nfl/draft/teams/_/name/wsh/washington-commanders",
+         "text": "Draft Picks",
+         "shortText": "Draft Picks",
+         "isExternal": false,
+         "isPremium": true
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "transactions",
+          "desktop",
+          "team"
+         ],
+         "href": "https://www.espn.com/nfl/team/transactions/_/name/wsh",
+         "text": "Transactions",
+         "shortText": "Transactions",
+         "isExternal": false,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "injuries",
+          "desktop",
+          "team"
+         ],
+         "href": "https://www.espn.com/nfl/team/injuries/_/name/wsh",
+         "text": "Injuries",
+         "shortText": "Injuries",
+         "isExternal": false,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "depthchart",
+          "desktop",
+          "team"
+         ],
+         "href": "https://www.espn.com/nfl/team/depth/_/name/wsh",
+         "text": "Depth Chart",
+         "shortText": "Depth Chart",
+         "isExternal": false,
+         "isPremium": false
+        },
+        {
+         "language": "en-US",
+         "rel": [
+          "depthchart",
+          "sportscenter",
+          "app",
+          "team"
+         ],
+         "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:28&section=depthchart",
+         "text": "Depth Chart",
+         "shortText": "Depth Chart",
+         "isExternal": false,
+         "isPremium": false
+        }
+       ]
+      },
+      "notes": {
+       "items": [
+        {
+         "id": "650531",
+         "type": "news",
+         "date": "2026-11-29T22:27Z",
+         "headline": "Burks (hip) has been cleared to return to Sunday's game against the Cardinals, Tashan Reed of The Washington Post reports.",
+         "text": "It appeared as though the fifth-year wide receiver was done for the day after he was carted to the locker room. However, he's been cleared by medical staff to return after being evaluated for a hip injury. Burks should return to his WR3 role behind Stefon Diggs and Antonio Williams.",
+         "source": "RotoWire"
+        }
+       ]
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "0",
+      "name": "INJURY_STATUS_ACTIVE",
+      "description": "active",
+      "abbreviation": "A"
+     }
+    },
+    {
      "id": "650525",
      "longComment": "McCaffrey took a hit to the helmet while making a tackle on a kickoff return. He's mostly operated on special teams this season, but his absence further depletes a Commanders wide receiver group that could be without Treylon Burks (hip) for the rest of Sunday's game. Rachaad White and Antonio Williams are in line to serve as the Commanders' returners on kickoffs and punts while McCaffrey is sidelined.",
      "shortComment": "McCaffrey is being evaluated for a possible concussion and is questionable to return to Sunday's game against the Cardinals.",
@@ -470994,608 +471618,6 @@
       "type": "Head",
       "location": "Head",
       "returnDate": "2026-11-29"
-     }
-    },
-    {
-     "id": "650517",
-     "longComment": "Burks appeared to suffer the injury while being hit on an attempted catch in the first quarter. He was carted to the locker room, where he is being evaluated by medical staff to determine whether he can return to Sunday's game. Van Jefferson and Luke McCaffrey are both poised for more work in the Commanders' offense while Burks is sidelined.",
-     "shortComment": "Burks (hip) is questionable to return to Sunday's game against the Cardinals.",
-     "status": "Active",
-     "date": "2026-11-29T21:58Z",
-     "athlete": {
-      "firstName": "Treylon",
-      "lastName": "Burks",
-      "displayName": "Treylon Burks",
-      "shortName": "T. Burks",
-      "links": [
-       {
-        "language": "en-US",
-        "rel": [
-         "playercard",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/_/id/4567156/treylon-burks",
-        "text": "Player Card",
-        "shortText": "Player Card",
-        "isExternal": false,
-        "isPremium": false
-       },
-       {
-        "language": "en-US",
-        "rel": [
-         "stats",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/stats/_/id/4567156/treylon-burks",
-        "text": "Stats",
-        "shortText": "Stats",
-        "isExternal": false,
-        "isPremium": false
-       },
-       {
-        "language": "en-US",
-        "rel": [
-         "stats",
-         "sportscenter",
-         "app",
-         "athlete"
-        ],
-        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:4567156&section=stats",
-        "text": "Stats",
-        "shortText": "Stats",
-        "isExternal": false,
-        "isPremium": false
-       },
-       {
-        "language": "en-US",
-        "rel": [
-         "splits",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/splits/_/id/4567156/treylon-burks",
-        "text": "Splits",
-        "shortText": "Splits",
-        "isExternal": false,
-        "isPremium": false
-       },
-       {
-        "language": "en-US",
-        "rel": [
-         "gamelog",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/gamelog/_/id/4567156/treylon-burks",
-        "text": "Game Log",
-        "shortText": "Game Log",
-        "isExternal": false,
-        "isPremium": false
-       },
-       {
-        "language": "en-US",
-        "rel": [
-         "gamelog",
-         "sportscenter",
-         "app",
-         "athlete"
-        ],
-        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:4567156&section=gamelog",
-        "text": "Game Log",
-        "shortText": "Game Log",
-        "isExternal": false,
-        "isPremium": false
-       },
-       {
-        "language": "en-US",
-        "rel": [
-         "news",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/news/_/id/4567156/treylon-burks",
-        "text": "News",
-        "shortText": "News",
-        "isExternal": false,
-        "isPremium": false
-       },
-       {
-        "language": "en-US",
-        "rel": [
-         "news",
-         "sportscenter",
-         "app",
-         "athlete"
-        ],
-        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:4567156&section=news",
-        "text": "News",
-        "shortText": "News",
-        "isExternal": false,
-        "isPremium": false
-       },
-       {
-        "language": "en-US",
-        "rel": [
-         "bio",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/bio/_/id/4567156/treylon-burks",
-        "text": "Bio",
-        "shortText": "Bio",
-        "isExternal": false,
-        "isPremium": false
-       },
-       {
-        "language": "en-US",
-        "rel": [
-         "bio",
-         "sportscenter",
-         "app",
-         "athlete"
-        ],
-        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:4567156&section=bio",
-        "text": "Bio",
-        "shortText": "Bio",
-        "isExternal": false,
-        "isPremium": false
-       },
-       {
-        "language": "en-US",
-        "rel": [
-         "overview",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/_/id/4567156/treylon-burks",
-        "text": "Overview",
-        "shortText": "Overview",
-        "isExternal": false,
-        "isPremium": false
-       },
-       {
-        "language": "en-US",
-        "rel": [
-         "overview",
-         "sportscenter",
-         "app",
-         "athlete"
-        ],
-        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:4567156",
-        "text": "Overview",
-        "shortText": "Overview",
-        "isExternal": false,
-        "isPremium": false
-       }
-      ],
-      "headshot": {
-       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4567156.png",
-       "alt": "Treylon Burks"
-      },
-      "position": {
-       "id": "1",
-       "name": "Wide Receiver",
-       "displayName": "Wide Receiver",
-       "abbreviation": "WR",
-       "leaf": true
-      },
-      "team": {
-       "id": "28",
-       "uid": "s:20~l:28~t:28",
-       "slug": "washington-commanders",
-       "name": "Commanders",
-       "abbreviation": "WSH",
-       "displayName": "Washington Commanders",
-       "logos": [
-        {
-         "href": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
-         "width": 500,
-         "height": 500,
-         "alt": "",
-         "rel": [
-          "full",
-          "default"
-         ],
-         "lastUpdated": "2024-06-25T18:58Z"
-        },
-        {
-         "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/wsh.png",
-         "width": 500,
-         "height": 500,
-         "alt": "",
-         "rel": [
-          "full",
-          "dark"
-         ],
-         "lastUpdated": "2024-06-25T18:58Z"
-        },
-        {
-         "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
-         "width": 500,
-         "height": 500,
-         "alt": "",
-         "rel": [
-          "full",
-          "scoreboard"
-         ],
-         "lastUpdated": "2024-06-25T18:58Z"
-        },
-        {
-         "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/wsh.png",
-         "width": 500,
-         "height": 500,
-         "alt": "",
-         "rel": [
-          "full",
-          "scoreboard",
-          "dark"
-         ],
-         "lastUpdated": "2024-06-25T18:58Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/fbeaf73e-6d6c-cca4-0809-713d9d741f90/logos/grayscale.png",
-         "width": 500,
-         "height": 500,
-         "alt": "",
-         "rel": [
-          "full",
-          "grayscale"
-         ],
-         "lastUpdated": "2026-03-31T12:53Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/fbeaf73e-6d6c-cca4-0809-713d9d741f90/logos/primary_logo_on_white_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_on_white_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/fbeaf73e-6d6c-cca4-0809-713d9d741f90/logos/primary_logo_on_black_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_on_black_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/fbeaf73e-6d6c-cca4-0809-713d9d741f90/logos/primary_logo_on_primary_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_on_primary_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/fbeaf73e-6d6c-cca4-0809-713d9d741f90/logos/primary_logo_on_secondary_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_on_secondary_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/fbeaf73e-6d6c-cca4-0809-713d9d741f90/logos/primary_logo_black.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_black"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/fbeaf73e-6d6c-cca4-0809-713d9d741f90/logos/primary_logo_white.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_white"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/fbeaf73e-6d6c-cca4-0809-713d9d741f90/logos/secondary_logo_on_white_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_on_white_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/fbeaf73e-6d6c-cca4-0809-713d9d741f90/logos/secondary_logo_on_black_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_on_black_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/fbeaf73e-6d6c-cca4-0809-713d9d741f90/logos/secondary_logo_on_primary_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_on_primary_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/fbeaf73e-6d6c-cca4-0809-713d9d741f90/logos/secondary_logo_on_secondary_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_on_secondary_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/fbeaf73e-6d6c-cca4-0809-713d9d741f90/logos/secondary_logo_black.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_black"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/fbeaf73e-6d6c-cca4-0809-713d9d741f90/logos/secondary_logo_white.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_white"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        }
-       ],
-       "links": [
-        {
-         "language": "en-US",
-         "rel": [
-          "clubhouse",
-          "desktop",
-          "team"
-         ],
-         "href": "https://www.espn.com/nfl/team/_/name/wsh/washington-commanders",
-         "text": "Clubhouse",
-         "shortText": "Clubhouse",
-         "isExternal": false,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "roster",
-          "desktop",
-          "team"
-         ],
-         "href": "https://www.espn.com/nfl/team/roster/_/name/wsh/washington-commanders",
-         "text": "Roster",
-         "shortText": "Roster",
-         "isExternal": false,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "roster",
-          "sportscenter",
-          "app",
-          "team"
-         ],
-         "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:28&section=roster",
-         "text": "Roster",
-         "shortText": "Roster",
-         "isExternal": false,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "stats",
-          "desktop",
-          "team"
-         ],
-         "href": "https://www.espn.com/nfl/team/stats/_/name/wsh/washington-commanders",
-         "text": "Statistics",
-         "shortText": "Statistics",
-         "isExternal": false,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "stats",
-          "sportscenter",
-          "app",
-          "team"
-         ],
-         "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:28&section=stats",
-         "text": "Statistics",
-         "shortText": "Statistics",
-         "isExternal": false,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "schedule",
-          "desktop",
-          "team"
-         ],
-         "href": "https://www.espn.com/nfl/team/schedule/_/name/wsh",
-         "text": "Schedule",
-         "shortText": "Schedule",
-         "isExternal": false,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "schedule",
-          "sportscenter",
-          "app",
-          "team"
-         ],
-         "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:28&section=scores",
-         "text": "Schedule",
-         "shortText": "Schedule",
-         "isExternal": false,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "photos",
-          "desktop",
-          "team"
-         ],
-         "href": "https://www.espn.com/nfl/team/photos/_/name/wsh",
-         "text": "photos",
-         "shortText": "photos",
-         "isExternal": false,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "tickets",
-          "desktop",
-          "team"
-         ],
-         "href": "https://www.vividseats.com/washington-commanders-tickets--sports-nfl-football/performer/925?wsUser=717",
-         "text": "Tickets",
-         "shortText": "Tickets",
-         "isExternal": true,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "draftpicks",
-          "desktop",
-          "team"
-         ],
-         "href": "https://www.espn.com/nfl/draft/teams/_/name/wsh/washington-commanders",
-         "text": "Draft Picks",
-         "shortText": "Draft Picks",
-         "isExternal": false,
-         "isPremium": true
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "transactions",
-          "desktop",
-          "team"
-         ],
-         "href": "https://www.espn.com/nfl/team/transactions/_/name/wsh",
-         "text": "Transactions",
-         "shortText": "Transactions",
-         "isExternal": false,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "injuries",
-          "desktop",
-          "team"
-         ],
-         "href": "https://www.espn.com/nfl/team/injuries/_/name/wsh",
-         "text": "Injuries",
-         "shortText": "Injuries",
-         "isExternal": false,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "depthchart",
-          "desktop",
-          "team"
-         ],
-         "href": "https://www.espn.com/nfl/team/depth/_/name/wsh",
-         "text": "Depth Chart",
-         "shortText": "Depth Chart",
-         "isExternal": false,
-         "isPremium": false
-        },
-        {
-         "language": "en-US",
-         "rel": [
-          "depthchart",
-          "sportscenter",
-          "app",
-          "team"
-         ],
-         "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:28&section=depthchart",
-         "text": "Depth Chart",
-         "shortText": "Depth Chart",
-         "isExternal": false,
-         "isPremium": false
-        }
-       ]
-      },
-      "notes": {
-       "items": [
-        {
-         "id": "-2086751",
-         "type": "news",
-         "date": "2026-11-29T22:25Z",
-         "headline": "",
-         "text": "",
-         "source": "RotoWire"
-        }
-       ]
-      },
-      "status": {
-       "id": "1",
-       "name": "Active",
-       "type": "active",
-       "abbreviation": "Active"
-      }
-     },
-     "source": {
-      "id": "1",
-      "description": "basic/manual",
-      "state": "basic"
-     },
-     "type": {
-      "id": "0",
-      "name": "INJURY_STATUS_ACTIVE",
-      "description": "active",
-      "abbreviation": "A"
      }
     },
     {
