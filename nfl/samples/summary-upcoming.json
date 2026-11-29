@@ -179,15 +179,15 @@
    "temperature": 49,
    "highTemperature": 49,
    "lowTemperature": 49,
-   "conditionId": "7",
-   "gust": 29,
-   "precipitation": 49,
+   "conditionId": "18",
+   "gust": 38,
+   "precipitation": 68,
    "link": {
     "language": "en-US",
     "rel": [
      "45202"
     ],
-    "href": "http://www.accuweather.com/en/us/paycor-stadium-oh/45212/hourly-weather-forecast/53622_poi?day=2&hbhhour=13&lang=en-us",
+    "href": "http://www.accuweather.com/en/us/paycor-stadium-oh/45212/hourly-weather-forecast/53622_poi?day=1&hbhhour=13&lang=en-us",
     "text": "Weather",
     "shortText": "Weather",
     "isExternal": true,
@@ -551,6 +551,8 @@
      "homeShootoutScore": "0",
      "awayShootoutScore": "0",
      "gameResult": "W",
+     "leagueName": "National Football League",
+     "leagueAbbreviation": "NFL",
      "opponent": {
       "id": "23",
       "uid": "s:20~l:28~t:23",
@@ -615,9 +617,7 @@
        }
       ]
      },
-     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
-     "leagueName": "National Football League",
-     "leagueAbbreviation": "NFL"
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png"
     },
     {
      "id": "401873078",
@@ -677,7 +677,7 @@
          "full",
          "dark"
         ],
-        "lastUpdated": "2024-06-25T18:58Z"
+        "lastUpdated": "2022-11-17T18:02Z"
        },
        {
         "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
@@ -798,6 +798,8 @@
      "homeShootoutScore": "0",
      "awayShootoutScore": "0",
      "gameResult": "W",
+     "leagueName": "National Football League",
+     "leagueAbbreviation": "NFL",
      "opponent": {
       "id": "19",
       "uid": "s:20~l:28~t:19",
@@ -862,9 +864,7 @@
        }
       ]
      },
-     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
-     "leagueName": "National Football League",
-     "leagueAbbreviation": "NFL"
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png"
     },
     {
      "id": "401873011",
@@ -976,8 +976,6 @@
      "homeShootoutScore": "0",
      "awayShootoutScore": "0",
      "gameResult": "W",
-     "leagueName": "National Football League",
-     "leagueAbbreviation": "NFL",
      "opponent": {
       "id": "5",
       "uid": "s:20~l:28~t:5",
@@ -1042,7 +1040,9 @@
        }
       ]
      },
-     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png"
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
+     "leagueName": "National Football League",
+     "leagueAbbreviation": "NFL"
     },
     {
      "id": "401873055",
@@ -1154,8 +1154,6 @@
      "homeShootoutScore": "0",
      "awayShootoutScore": "0",
      "gameResult": "L",
-     "leagueName": "National Football League",
-     "leagueAbbreviation": "NFL",
      "opponent": {
       "id": "3",
       "uid": "s:20~l:28~t:3",
@@ -1220,7 +1218,9 @@
        }
       ]
      },
-     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png"
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
+     "leagueName": "National Football League",
+     "leagueAbbreviation": "NFL"
     }
    ]
   }
@@ -2676,7 +2676,7 @@
   {
    "provider": {
     "id": "100",
-    "name": "DraftKings",
+    "name": "Draft Kings",
     "priority": 1,
     "logos": [
      {
@@ -2694,14 +2694,14 @@
     ]
    },
    "details": "CIN -9.5",
-   "overUnder": 48.5,
+   "overUnder": 47.5,
    "spread": -9.5,
-   "overOdds": -109.0,
-   "underOdds": -110.0,
+   "overOdds": -116.0,
+   "underOdds": -104.0,
    "awayTeamOdds": {
     "favorite": false,
     "underdog": true,
-    "moneyLine": 415,
+    "moneyLine": 419,
     "spreadOdds": -109.0,
     "team": {
      "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2026/teams/18?lang=en&region=us"
@@ -2712,7 +2712,7 @@
    "homeTeamOdds": {
     "favorite": true,
     "underdog": false,
-    "moneyLine": -546,
+    "moneyLine": -553,
     "spreadOdds": -110.0,
     "team": {
      "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2026/teams/4?lang=en&region=us"
@@ -2727,7 +2727,7 @@
       "home",
       "desktop",
       "bets",
-      "draftkings"
+      "draft-kings"
      ],
      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118135%3Foutcomes%3D0ML84695568_1",
      "text": "Home Bet",
@@ -2751,7 +2751,7 @@
       "away",
       "desktop",
       "bets",
-      "draftkings"
+      "draft-kings"
      ],
      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118135%3Foutcomes%3D0ML84695568_3",
      "text": "Away Bet",
@@ -2824,7 +2824,7 @@
       "desktop",
       "bets"
      ],
-     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118135%3Foutcomes%3D0OU84695568O4850_1",
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118135%3Foutcomes%3D0OU84695568O4750_1",
      "text": "Over Odds",
      "shortText": "Over Odds",
      "isExternal": true,
@@ -2837,7 +2837,7 @@
        "gameId": 401873087,
        "betSide": "over",
        "betType": "straight",
-       "betDetails": "Over:48.5"
+       "betDetails": "Over:47.5"
       }
      }
     },
@@ -2848,7 +2848,7 @@
       "desktop",
       "bets"
      ],
-     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118135%3Foutcomes%3D0OU84695568U4850_3",
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118135%3Foutcomes%3D0OU84695568U4750_3",
      "text": "Under Odds",
      "shortText": "Under Odds",
      "isExternal": true,
@@ -2861,7 +2861,7 @@
        "gameId": 401873087,
        "betSide": "under",
        "betType": "straight",
-       "betDetails": "Under:48.5"
+       "betDetails": "Under:47.5"
       }
      }
     },
@@ -2884,14 +2884,14 @@
     "shortDisplayName": "ML",
     "home": {
      "close": {
-      "odds": "-546",
+      "odds": "-553",
       "link": {
        "language": "en-US",
        "rel": [
         "home",
         "desktop",
         "bets",
-        "draftkings"
+        "draft-kings"
        ],
        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118135%3Foutcomes%3D0ML84695568_1",
        "text": "Home Bet",
@@ -2916,14 +2916,14 @@
     },
     "away": {
      "close": {
-      "odds": "+415",
+      "odds": "+419",
       "link": {
        "language": "en-US",
        "rel": [
         "away",
         "desktop",
         "bets",
-        "draftkings"
+        "draft-kings"
        ],
        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118135%3Foutcomes%3D0ML84695568_3",
        "text": "Away Bet",
@@ -3024,8 +3024,8 @@
     "shortDisplayName": "Total",
     "over": {
      "close": {
-      "line": "o48.5",
-      "odds": "-109",
+      "line": "o47.5",
+      "odds": "-116",
       "link": {
        "language": "en-US",
        "rel": [
@@ -3033,7 +3033,7 @@
         "desktop",
         "bets"
        ],
-       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118135%3Foutcomes%3D0OU84695568O4850_1",
+       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118135%3Foutcomes%3D0OU84695568O4750_1",
        "text": "Over Odds",
        "shortText": "Over Odds",
        "isExternal": true,
@@ -3046,7 +3046,7 @@
          "gameId": 401873087,
          "betSide": "over",
          "betType": "straight",
-         "betDetails": "Over:48.5"
+         "betDetails": "Over:47.5"
         }
        }
       }
@@ -3058,8 +3058,8 @@
     },
     "under": {
      "close": {
-      "line": "u48.5",
-      "odds": "-110",
+      "line": "u47.5",
+      "odds": "-104",
       "link": {
        "language": "en-US",
        "rel": [
@@ -3067,7 +3067,7 @@
         "desktop",
         "bets"
        ],
-       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118135%3Foutcomes%3D0OU84695568U4850_3",
+       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118135%3Foutcomes%3D0OU84695568U4750_3",
        "text": "Under Odds",
        "shortText": "Under Odds",
        "isExternal": true,
@@ -3080,7 +3080,7 @@
          "gameId": 401873087,
          "betSide": "under",
          "betType": "straight",
-         "betDetails": "Under:48.5"
+         "betDetails": "Under:47.5"
         }
        }
       }
@@ -3255,153 +3255,6 @@
    "records": []
   }
  ],
- "article": {
-  "id": 50599475,
-  "nowId": "1-50599475",
-  "contentKey": "50599475-1-22-1",
-  "dataSourceIdentifier": "3e7d1a1cb50b8",
-  "publishedkey": "nfl401873087",
-  "type": "Preview",
-  "gameId": "401873087",
-  "headline": "Bengals look to get back on track when they host the Saints on a short week",
-  "description": "Most coaches don't like coming off a Monday night game the week of Thanksgiving because of changes to the practice schedule and a short week of preparation becoming even more condensed.",
-  "title": "Bengals look to get back on track when they host the Saints on a short week",
-  "linkText": "Bengals look to get back on track when they host the Saints on a short week",
-  "categorized": "2026-11-26T00:37:33Z",
-  "originallyPosted": "2026-11-26T00:37:32Z",
-  "lastModified": "2026-11-26T00:37:33Z",
-  "published": "2026-11-26T00:37:32Z",
-  "root": "nfl",
-  "section": "NFL",
-  "source": "AP",
-  "images": [],
-  "video": [],
-  "categories": [
-   {
-    "id": 9572,
-    "type": "league",
-    "uid": "s:20~l:28",
-    "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
-    "description": "NFL",
-    "sportId": 28,
-    "leagueId": 28,
-    "league": {
-     "id": 28,
-     "description": "NFL",
-     "abbreviation": "NFL",
-     "links": {
-      "mobile": {
-       "leagues": {
-        "href": "https://www.espn.com/nfl/"
-       }
-      },
-      "web": {
-       "leagues": {
-        "href": "https://www.espn.com/nfl/"
-       }
-      }
-     }
-    }
-   },
-   {
-    "id": 2664,
-    "type": "team",
-    "uid": "s:20~l:28~t:4",
-    "guid": "75b8623b-8926-b411-0476-3d3602b78523",
-    "description": "Cincinnati Bengals",
-    "sportId": 28,
-    "teamId": 4,
-    "team": {
-     "id": 4,
-     "description": "Cincinnati Bengals",
-     "abbreviation": "CIN",
-     "shortDisplayName": "Bengals",
-     "links": {
-      "mobile": {
-       "teams": {
-        "href": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals"
-       }
-      },
-      "web": {
-       "teams": {
-        "href": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals"
-       }
-      }
-     }
-    }
-   },
-   {
-    "id": 2035,
-    "type": "team",
-    "uid": "s:20~l:28~t:18",
-    "guid": "97d2f6c9-2f22-459c-306a-046941ccab2a",
-    "description": "New Orleans Saints",
-    "sportId": 28,
-    "teamId": 18,
-    "team": {
-     "id": 18,
-     "description": "New Orleans Saints",
-     "abbreviation": "NO",
-     "shortDisplayName": "Saints",
-     "links": {
-      "mobile": {
-       "teams": {
-        "href": "https://www.espn.com/nfl/team/_/name/no/new-orleans-saints"
-       }
-      },
-      "web": {
-       "teams": {
-        "href": "https://www.espn.com/nfl/team/_/name/no/new-orleans-saints"
-       }
-      }
-     }
-    }
-   },
-   {
-    "type": "event",
-    "uid": "s:20~l:28~e:401873087",
-    "guid": "a86e3654-f19f-3c34-a29a-b161469f16fd",
-    "description": "New Orleans Saints @ Cincinnati Bengals",
-    "eventId": 401873087,
-    "event": {
-     "id": 401873087,
-     "sport": "football",
-     "league": "nfl",
-     "description": "New Orleans Saints @ Cincinnati Bengals"
-    }
-   }
-  ],
-  "keywords": [
-   "NFL",
-   "Cincinnati Bengals",
-   "New Orleans Saints",
-   "New Orleans Saints @ Cincinnati Bengals"
-  ],
-  "story": "Most coaches don't like coming off a Monday night game the week of Thanksgiving because of changes to the practice schedule and a short week of preparation becoming even more condensed.\n\n\r\n              <a href=\"http://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals\">Cincinnati Bengals</a> coach Zac Taylor is welcoming it, especially after his squad <a href=\"https://apnews.com/article/bengals-commanders-score-48443bd54b10c334344a4bb983369e01\">lost 22-20 at Washington</a> on Monday night to end a five-game winning streak.\n\n\r\n              \u201cWe had a good stretch there, almost two months without losing a game, and then you get one and you remember what losing feels like. So you want to get back on track. I\u2019m thankful we have a short week so we don\u2019t have a lot of time to think about it,\u201d Taylor said. \u201cI think it\u2019s a great opportunity for us to have a short week, get back on the field and go find ourselves a win and get back in that mindset.\u201d\n\n\r\n              The Bengals (7-3) have a one-game lead over Cleveland and Pittsburgh in the AFC North. According to the NFL's Next Gen Stats, they have a 79% chance to win the division and 97% shot to make the playoffs. A loss on Sunday, though, along with a Browns win against the Raiders, would even the division race with Cincinnati visiting Cleveland on Dec. 6.\n\n\r\n              The Saints (3-7) have struggled this season, but they are 2-1 against the AFC North, including a win at Baltimore in Week 2.\n\n\r\n              Even though most of the focus will be on quarterbacks <a href=\"http://www.espn.com/nfl/player/_/id/3915511/joe-burrow\">Joe Burrow</a> and Tyler Slough, the game does feature two of the better pass rush groups in the league. Cincinnati is tied for seventh in the league with 29 sacks and New Orleans is 10th with 28.\n\n\r\n              Bengals defensive end <a href=\"http://www.espn.com/nfl/player/_/id/4240754/boye-mafe\">Boye Mafe</a> is third in the league with a career-high 9 1/2 sacks, including three against Washington. New Orleans edge rushers <a href=\"http://www.espn.com/nfl/player/_/id/3918310/carl-granderson\">Carl Granderson</a> and <a href=\"http://www.espn.com/nfl/player/_/id/4241986/chase-young\">Chase Young</a> are also in the top 10 in sacks. Granderson is tied for sixth at 8 1/2 and Young has eight, which is tied for eighth.\n\n\r\n              Burrow has done a better job moving up in the pocket and scrambling during the last two games, which could benefit him against the Saints' talented duo.\n\n\r\n              \u201cIt\u2019s very similar (to Washington). They\u2019ve got good linebackers that are good rushers and they play to their strengths. I\u2019ve got respect for these guys. So we\u2019ll have our work cut out for us for sure,\u201d Burrow said.\n\n\r\n              Cincinnati is giving up 10.7 yards per scramble run, second most in the league. Shough has 204 yards on 25 scrambles.\n\n\r\n              \u201cThey do a good job of creating one-on-ones. We have to do a really good job just from a protection standpoint and then obviously go playing and going out there and attacking too. So they\u2019re one of the better teams and they\u2019re obviously playing at a really high level right now,\u201d Shough said.\n\n\r\n              <hl2>Need to know</hl2>\r\n              New Orleans (3-7) at Cincinnati (7-3).\n\n\r\n              When/where to watch: Sunday, 1 p.m. EST, CBS.\n\n\r\n              Latest odds: Bengals by 10.\n\n\r\n              Against the spread: Saints 4-6; Bengals 5-5.\n\n\r\n              Last week: Saints lost to Bears 21-13; Bengals lost to Commanders 22-20.\n\n\r\n              Last meeting: Bengals beat Saints 30-26 on Oct. 16, 2022, in New Orleans.\n\n\r\n              Series record: Bengals lead 8-7.\n\n\r\n              <hl2>Matchup to watch</hl2>\r\n              Bengals TE <a href=\"http://www.espn.com/nfl/player/_/id/3116164/mike-gesicki\">Mike Gesicki</a> versus Saints safety <a href=\"http://www.espn.com/nfl/player/_/id/3931399/justin-reid\">Justin Reid</a>. Gesicki has six touchdown catches, tied for third among tight ends, and is averaging a career-high 9.9 yards per target. Reid has allowed three touchdowns when covering tight ends, most among NFL safeties, and 11.8 yards per target.\n\n\r\n              <hl2>Stats and stuff</hl2>\r\n              \u2014 The Bengals have won two of the past three in the series.\n\n\r\n              \u2014 This is a matchup of two of the better red-zone offenses in the league. Cincinnati has scored a TD on 28 of 39 trips, and its 71.8% conversion rate is third in the league. New Orleans is fourth at 71%, with TDs on 22 of 31 drives.\n\n\r\n              \u2014 Shough has completed at least 25 passes in a league-best seven games this season and has a TD pass in five straight games.\n\n\r\n              \u2014 Saints WR <a href=\"http://www.espn.com/nfl/player/_/id/4361370/chris-olave\">Chris Olave</a> is sixth in the league with 886 receiving yards. He has five games with at least nine catches, including nine for 102 yards against Chicago last week.\n\n\r\n              \u2014 Burrow leads the league with 3,095 passing yards, 29 touchdown passes and a 74.2% completion rate. He is just the fourth player in league history, and first since Drew Brees in 2016, to have at least 3,000 passing yards, 25 TD passes and a 70% completion rate through the first 10 games of a season.\n\n\r\n              \u2014 Bengals WRs <a href=\"http://www.espn.com/nfl/player/_/id/4362628/ja'marr-chase\">Ja'Marr Chase</a> and <a href=\"http://www.espn.com/nfl/player/_/id/4239993/tee-higgins\">Tee Higgins</a> are on pace to become just the fourth teammate duo since 1966 to each rank in the top five in both receiving yards and touchdowns in a season. Both are tied for fourth with seven receiving scores while Chase is fourth with 909 receiving yards and Higgins is fifth with 867. Wes Chandler and Kellen Winslow of the 1982 Chargers were the last to do it.\n\n\r\n              ------\n\n\r\n              AP Sports Writer Brett Martel in New Orleans contributed to this report.\n\n\r\n              ------\n\n\r\n              \r\n                <a href=\"https://apnews.com/hub/nfl\">See AP\u2019s full NFL coverage here</a>",
-  "allowContentReactions": false,
-  "allowSearch": true,
-  "isLiveBlog": false,
-  "links": {
-   "api": {
-    "self": {
-     "href": "https://content.core.api.espn.com/v1/sports/news/50599475"
-    }
-   },
-   "app": {
-    "sportscenter": {
-     "href": "sportscenter://x-callback-url/showStory?uid=50599475"
-    }
-   },
-   "mobile": {
-    "href": "http://m.espn.go.com/nfl/story?storyId=50599475"
-   },
-   "web": {
-    "href": "http://www.espn.com/nfl/preview?gameId=401873087"
-   }
-  },
-  "premium": false
- },
- "winprobability": [],
  "predictor": {
   "header": "Matchup Predictor",
   "homeTeam": {
@@ -3413,6 +3266,7 @@
    "gameProjection": "19.1"
   }
  },
+ "winprobability": [],
  "news": {
   "header": "NFL News",
   "link": {
@@ -6099,7 +5953,7 @@
       "awayTeamOdds": {
        "favorite": false,
        "underdog": true,
-       "moneyLine": 415,
+       "moneyLine": 419,
        "spreadOdds": -109.0,
        "open": {
         "favorite": false,
@@ -6138,12 +5992,12 @@
          "american": "-109"
         },
         "moneyLine": {
-         "value": 5.15,
-         "displayValue": "83/20",
-         "alternateDisplayValue": "+415",
-         "decimal": 5.15,
-         "fraction": "83/20",
-         "american": "+415"
+         "value": 5.19,
+         "displayValue": "419/100",
+         "alternateDisplayValue": "+419",
+         "decimal": 5.19,
+         "fraction": "419/100",
+         "american": "+419"
         }
        },
        "team": {
@@ -6153,7 +6007,7 @@
       "homeTeamOdds": {
        "favorite": true,
        "underdog": false,
-       "moneyLine": -546,
+       "moneyLine": -553,
        "spreadOdds": -110.0,
        "open": {
         "favorite": true,
@@ -6193,11 +6047,11 @@
         },
         "moneyLine": {
          "value": 1.18,
-         "displayValue": "50/273",
-         "alternateDisplayValue": "-546",
+         "displayValue": "100/553",
+         "alternateDisplayValue": "-553",
          "decimal": 1.18,
-         "fraction": "50/273",
-         "american": "-546"
+         "fraction": "100/553",
+         "american": "-553"
         }
        },
        "team": {
@@ -6206,24 +6060,24 @@
       },
       "current": {
        "over": {
-        "value": 1.91,
-        "displayValue": "100/109",
-        "alternateDisplayValue": "-109",
-        "decimal": 1.91,
-        "fraction": "100/109",
-        "american": "-109"
+        "value": 1.86,
+        "displayValue": "25/29",
+        "alternateDisplayValue": "-116",
+        "decimal": 1.86,
+        "fraction": "25/29",
+        "american": "-116"
        },
        "under": {
-        "value": 1.9,
-        "displayValue": "10/11",
-        "alternateDisplayValue": "-110",
-        "decimal": 1.9,
-        "fraction": "10/11",
-        "american": "-110"
+        "value": 1.96,
+        "displayValue": "25/26",
+        "alternateDisplayValue": "-104",
+        "decimal": 1.96,
+        "fraction": "25/26",
+        "american": "-104"
        },
        "total": {
-        "alternateDisplayValue": "48.5",
-        "american": "48.5"
+        "alternateDisplayValue": "47.5",
+        "american": "47.5"
        }
       },
       "propBets": [
@@ -6657,7 +6511,159 @@
    ]
   }
  },
+ "article": {
+  "id": 50599475,
+  "nowId": "1-50599475",
+  "contentKey": "50599475-1-22-1",
+  "dataSourceIdentifier": "3e7d1a1cb50b8",
+  "publishedkey": "nfl401873087",
+  "type": "Preview",
+  "gameId": "401873087",
+  "headline": "Bengals look to get back on track when they host the Saints on a short week",
+  "description": "Most coaches don't like coming off a Monday night game the week of Thanksgiving because of changes to the practice schedule and a short week of preparation becoming even more condensed.",
+  "title": "Bengals look to get back on track when they host the Saints on a short week",
+  "linkText": "Bengals look to get back on track when they host the Saints on a short week",
+  "categorized": "2026-11-26T00:37:33Z",
+  "originallyPosted": "2026-11-26T00:37:32Z",
+  "lastModified": "2026-11-26T00:37:33Z",
+  "published": "2026-11-26T00:37:32Z",
+  "root": "nfl",
+  "section": "NFL",
+  "source": "AP",
+  "images": [],
+  "video": [],
+  "categories": [
+   {
+    "id": 9572,
+    "type": "league",
+    "uid": "s:20~l:28",
+    "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
+    "description": "NFL",
+    "sportId": 28,
+    "leagueId": 28,
+    "league": {
+     "id": 28,
+     "description": "NFL",
+     "abbreviation": "NFL",
+     "links": {
+      "mobile": {
+       "leagues": {
+        "href": "https://www.espn.com/nfl/"
+       }
+      },
+      "web": {
+       "leagues": {
+        "href": "https://www.espn.com/nfl/"
+       }
+      }
+     }
+    }
+   },
+   {
+    "id": 2664,
+    "type": "team",
+    "uid": "s:20~l:28~t:4",
+    "guid": "75b8623b-8926-b411-0476-3d3602b78523",
+    "description": "Cincinnati Bengals",
+    "sportId": 28,
+    "teamId": 4,
+    "team": {
+     "id": 4,
+     "description": "Cincinnati Bengals",
+     "abbreviation": "CIN",
+     "shortDisplayName": "Bengals",
+     "links": {
+      "mobile": {
+       "teams": {
+        "href": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals"
+       }
+      },
+      "web": {
+       "teams": {
+        "href": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals"
+       }
+      }
+     }
+    }
+   },
+   {
+    "id": 2035,
+    "type": "team",
+    "uid": "s:20~l:28~t:18",
+    "guid": "97d2f6c9-2f22-459c-306a-046941ccab2a",
+    "description": "New Orleans Saints",
+    "sportId": 28,
+    "teamId": 18,
+    "team": {
+     "id": 18,
+     "description": "New Orleans Saints",
+     "abbreviation": "NO",
+     "shortDisplayName": "Saints",
+     "links": {
+      "mobile": {
+       "teams": {
+        "href": "https://www.espn.com/nfl/team/_/name/no/new-orleans-saints"
+       }
+      },
+      "web": {
+       "teams": {
+        "href": "https://www.espn.com/nfl/team/_/name/no/new-orleans-saints"
+       }
+      }
+     }
+    }
+   },
+   {
+    "type": "event",
+    "uid": "s:20~l:28~e:401873087",
+    "guid": "a86e3654-f19f-3c34-a29a-b161469f16fd",
+    "description": "New Orleans Saints @ Cincinnati Bengals",
+    "eventId": 401873087,
+    "event": {
+     "id": 401873087,
+     "sport": "football",
+     "league": "nfl",
+     "description": "New Orleans Saints @ Cincinnati Bengals"
+    }
+   }
+  ],
+  "keywords": [
+   "NFL",
+   "Cincinnati Bengals",
+   "New Orleans Saints",
+   "New Orleans Saints @ Cincinnati Bengals"
+  ],
+  "story": "Most coaches don't like coming off a Monday night game the week of Thanksgiving because of changes to the practice schedule and a short week of preparation becoming even more condensed.\n\n\r\n              <a href=\"http://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals\">Cincinnati Bengals</a> coach Zac Taylor is welcoming it, especially after his squad <a href=\"https://apnews.com/article/bengals-commanders-score-48443bd54b10c334344a4bb983369e01\">lost 22-20 at Washington</a> on Monday night to end a five-game winning streak.\n\n\r\n              \u201cWe had a good stretch there, almost two months without losing a game, and then you get one and you remember what losing feels like. So you want to get back on track. I\u2019m thankful we have a short week so we don\u2019t have a lot of time to think about it,\u201d Taylor said. \u201cI think it\u2019s a great opportunity for us to have a short week, get back on the field and go find ourselves a win and get back in that mindset.\u201d\n\n\r\n              The Bengals (7-3) have a one-game lead over Cleveland and Pittsburgh in the AFC North. According to the NFL's Next Gen Stats, they have a 79% chance to win the division and 97% shot to make the playoffs. A loss on Sunday, though, along with a Browns win against the Raiders, would even the division race with Cincinnati visiting Cleveland on Dec. 6.\n\n\r\n              The Saints (3-7) have struggled this season, but they are 2-1 against the AFC North, including a win at Baltimore in Week 2.\n\n\r\n              Even though most of the focus will be on quarterbacks <a href=\"http://www.espn.com/nfl/player/_/id/3915511/joe-burrow\">Joe Burrow</a> and Tyler Slough, the game does feature two of the better pass rush groups in the league. Cincinnati is tied for seventh in the league with 29 sacks and New Orleans is 10th with 28.\n\n\r\n              Bengals defensive end <a href=\"http://www.espn.com/nfl/player/_/id/4240754/boye-mafe\">Boye Mafe</a> is third in the league with a career-high 9 1/2 sacks, including three against Washington. New Orleans edge rushers <a href=\"http://www.espn.com/nfl/player/_/id/3918310/carl-granderson\">Carl Granderson</a> and <a href=\"http://www.espn.com/nfl/player/_/id/4241986/chase-young\">Chase Young</a> are also in the top 10 in sacks. Granderson is tied for sixth at 8 1/2 and Young has eight, which is tied for eighth.\n\n\r\n              Burrow has done a better job moving up in the pocket and scrambling during the last two games, which could benefit him against the Saints' talented duo.\n\n\r\n              \u201cIt\u2019s very similar (to Washington). They\u2019ve got good linebackers that are good rushers and they play to their strengths. I\u2019ve got respect for these guys. So we\u2019ll have our work cut out for us for sure,\u201d Burrow said.\n\n\r\n              Cincinnati is giving up 10.7 yards per scramble run, second most in the league. Shough has 204 yards on 25 scrambles.\n\n\r\n              \u201cThey do a good job of creating one-on-ones. We have to do a really good job just from a protection standpoint and then obviously go playing and going out there and attacking too. So they\u2019re one of the better teams and they\u2019re obviously playing at a really high level right now,\u201d Shough said.\n\n\r\n              <hl2>Need to know</hl2>\r\n              New Orleans (3-7) at Cincinnati (7-3).\n\n\r\n              When/where to watch: Sunday, 1 p.m. EST, CBS.\n\n\r\n              Latest odds: Bengals by 10.\n\n\r\n              Against the spread: Saints 4-6; Bengals 5-5.\n\n\r\n              Last week: Saints lost to Bears 21-13; Bengals lost to Commanders 22-20.\n\n\r\n              Last meeting: Bengals beat Saints 30-26 on Oct. 16, 2022, in New Orleans.\n\n\r\n              Series record: Bengals lead 8-7.\n\n\r\n              <hl2>Matchup to watch</hl2>\r\n              Bengals TE <a href=\"http://www.espn.com/nfl/player/_/id/3116164/mike-gesicki\">Mike Gesicki</a> versus Saints safety <a href=\"http://www.espn.com/nfl/player/_/id/3931399/justin-reid\">Justin Reid</a>. Gesicki has six touchdown catches, tied for third among tight ends, and is averaging a career-high 9.9 yards per target. Reid has allowed three touchdowns when covering tight ends, most among NFL safeties, and 11.8 yards per target.\n\n\r\n              <hl2>Stats and stuff</hl2>\r\n              \u2014 The Bengals have won two of the past three in the series.\n\n\r\n              \u2014 This is a matchup of two of the better red-zone offenses in the league. Cincinnati has scored a TD on 28 of 39 trips, and its 71.8% conversion rate is third in the league. New Orleans is fourth at 71%, with TDs on 22 of 31 drives.\n\n\r\n              \u2014 Shough has completed at least 25 passes in a league-best seven games this season and has a TD pass in five straight games.\n\n\r\n              \u2014 Saints WR <a href=\"http://www.espn.com/nfl/player/_/id/4361370/chris-olave\">Chris Olave</a> is sixth in the league with 886 receiving yards. He has five games with at least nine catches, including nine for 102 yards against Chicago last week.\n\n\r\n              \u2014 Burrow leads the league with 3,095 passing yards, 29 touchdown passes and a 74.2% completion rate. He is just the fourth player in league history, and first since Drew Brees in 2016, to have at least 3,000 passing yards, 25 TD passes and a 70% completion rate through the first 10 games of a season.\n\n\r\n              \u2014 Bengals WRs <a href=\"http://www.espn.com/nfl/player/_/id/4362628/ja'marr-chase\">Ja'Marr Chase</a> and <a href=\"http://www.espn.com/nfl/player/_/id/4239993/tee-higgins\">Tee Higgins</a> are on pace to become just the fourth teammate duo since 1966 to each rank in the top five in both receiving yards and touchdowns in a season. Both are tied for fourth with seven receiving scores while Chase is fourth with 909 receiving yards and Higgins is fifth with 867. Wes Chandler and Kellen Winslow of the 1982 Chargers were the last to do it.\n\n\r\n              ------\n\n\r\n              AP Sports Writer Brett Martel in New Orleans contributed to this report.\n\n\r\n              ------\n\n\r\n              \r\n                <a href=\"https://apnews.com/hub/nfl\">See AP\u2019s full NFL coverage here</a>",
+  "allowContentReactions": false,
+  "allowSearch": true,
+  "isLiveBlog": false,
+  "links": {
+   "api": {
+    "self": {
+     "href": "https://content.core.api.espn.com/v1/sports/news/50599475"
+    }
+   },
+   "app": {
+    "sportscenter": {
+     "href": "sportscenter://x-callback-url/showStory?uid=50599475"
+    }
+   },
+   "mobile": {
+    "href": "http://m.espn.go.com/nfl/story?storyId=50599475"
+   },
+   "web": {
+    "href": "http://www.espn.com/nfl/preview?gameId=401873087"
+   }
+  },
+  "premium": false
+ },
  "wallclockAvailable": false,
+ "meta": {
+  "gp_topic": "gp-football-nfl-401873087",
+  "gameSwitcherEnabled": true,
+  "picker_topic": "picker-football-nfl",
+  "gameState": "pre"
+ },
  "ticketsInfo": {
   "tickets": [
    {
@@ -6671,17 +6677,17 @@
     "type": "team"
    },
    {
-    "ticketName": "11/29 vs Saints 2391 tickets left",
+    "ticketName": "11/29 vs Saints 2264 tickets left",
     "ticketLink": "https://www.vividseats.com/cincinnati-bengals-tickets-cincinnati-paycor-stadium-3-6-2026/production/6489044?wsUser=717",
     "type": "event"
    },
    {
-    "ticketName": "12/6 @ Browns 5947 tickets left",
+    "ticketName": "12/6 @ Browns 5933 tickets left",
     "ticketLink": "https://www.vividseats.com/cleveland-browns-tickets-cleveland-huntington-bank-field-3-2-2026/production/6489423?wsUser=717",
     "type": "event"
    },
    {
-    "ticketName": "12/13 vs Chiefs 3329 tickets left",
+    "ticketName": "12/13 vs Chiefs 3315 tickets left",
     "ticketLink": "https://www.vividseats.com/cincinnati-bengals-tickets-cincinnati-paycor-stadium-3-8-2026/production/6489069?wsUser=717",
     "type": "event"
    },
@@ -6691,17 +6697,17 @@
     "type": "event"
    },
    {
-    "ticketName": "12/27 @ Colts 2876 tickets left",
+    "ticketName": "12/27 @ Colts 2875 tickets left",
     "ticketLink": "https://www.vividseats.com/indianapolis-colts-tickets-indianapolis-lucas-oil-stadium-3-5-2026/production/6490117?wsUser=717",
     "type": "event"
    },
    {
-    "ticketName": "12/31 vs Ravens 4227 tickets left",
+    "ticketName": "12/31 vs Ravens 4156 tickets left",
     "ticketLink": "https://www.vividseats.com/cincinnati-bengals-tickets-cincinnati-paycor-stadium-3-1-2026/production/6488960?wsUser=717",
     "type": "event"
    },
    {
-    "ticketName": "1/10 vs Browns 6369 tickets left",
+    "ticketName": "1/10 vs Browns 6327 tickets left",
     "ticketLink": "https://www.vividseats.com/cincinnati-bengals-tickets-cincinnati-paycor-stadium-3-2-2026/production/6488992?wsUser=717",
     "type": "event"
    }
@@ -6710,7 +6716,7 @@
    "opponentTeamName": "Saints",
    "currentTeamName": "Bengals",
    "venueName": "Paycor Stadium",
-   "summary": "Tickets as low as $31",
+   "summary": "Tickets as low as $28",
    "date": "2026-11-29T18:00Z",
    "dateDay": "Sun",
    "homeAway": "home",
@@ -6720,12 +6726,6 @@
    "teamLink": "https://www.vividseats.com/cincinnati-bengals-tickets--sports-nfl-football/performer/172?wsUser=717",
    "timeValid": true
   }
- },
- "meta": {
-  "gp_topic": "gp-football-nfl-401873087",
-  "gameSwitcherEnabled": true,
-  "picker_topic": "picker-football-nfl",
-  "gameState": "pre"
  },
  "standings": {
   "fullViewLink": {
