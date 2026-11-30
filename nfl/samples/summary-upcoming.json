@@ -181,7 +181,7 @@
    "lowTemperature": 70,
    "conditionId": "7",
    "gust": 7,
-   "precipitation": 47,
+   "precipitation": 48,
    "link": {
     "language": "en-US",
     "rel": [
@@ -551,6 +551,8 @@
      "homeShootoutScore": "0",
      "awayShootoutScore": "0",
      "gameResult": "L",
+     "leagueName": "National Football League",
+     "leagueAbbreviation": "NFL",
      "opponent": {
       "id": "3",
       "uid": "s:20~l:28~t:3",
@@ -615,9 +617,7 @@
        }
       ]
      },
-     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
-     "leagueName": "National Football League",
-     "leagueAbbreviation": "NFL"
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png"
     },
     {
      "id": "401873072",
@@ -640,6 +640,8 @@
      "homeShootoutScore": "0",
      "awayShootoutScore": "0",
      "gameResult": "L",
+     "leagueName": "National Football League",
+     "leagueAbbreviation": "NFL",
      "opponent": {
       "id": "8",
       "uid": "s:20~l:28~t:8",
@@ -704,9 +706,7 @@
        }
       ]
      },
-     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
-     "leagueName": "National Football League",
-     "leagueAbbreviation": "NFL"
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png"
     }
    ]
   },
@@ -926,7 +926,7 @@
          "full",
          "dark"
         ],
-        "lastUpdated": "2024-10-30T17:26Z"
+        "lastUpdated": "2024-06-25T18:49Z"
        },
        {
         "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
@@ -976,6 +976,8 @@
      "homeShootoutScore": "0",
      "awayShootoutScore": "0",
      "gameResult": "L",
+     "leagueName": "National Football League",
+     "leagueAbbreviation": "NFL",
      "opponent": {
       "id": "7",
       "uid": "s:20~l:28~t:7",
@@ -1040,9 +1042,7 @@
        }
       ]
      },
-     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
-     "leagueName": "National Football League",
-     "leagueAbbreviation": "NFL"
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png"
     },
     {
      "id": "401873055",
@@ -2608,16 +2608,16 @@
      }
     },
     {
-     "status": "Questionable",
-     "date": "2026-11-26T21:35Z",
+     "status": "Injured Reserve",
+     "date": "2026-11-26T02:55Z",
      "athlete": {
-      "id": "4875592",
-      "uid": "s:20~l:28~a:4875592",
-      "guid": "f8f57fc7-8c8d-3678-a87d-57778a5061a8",
-      "lastName": "Kuwatch",
-      "fullName": "Jackson Kuwatch",
-      "displayName": "Jackson Kuwatch",
-      "shortName": "J. Kuwatch",
+      "id": "4714157",
+      "uid": "s:20~l:28~a:4714157",
+      "guid": "d72380a9-20cd-3ac3-b92e-3730bfaa5ea6",
+      "lastName": "Incoom",
+      "fullName": "Thomas Incoom",
+      "displayName": "Thomas Incoom",
+      "shortName": "T. Incoom",
       "links": [
        {
         "rel": [
@@ -2625,44 +2625,44 @@
          "desktop",
          "athlete"
         ],
-        "href": "https://www.espn.com/nfl/player/_/id/4875592/jackson-kuwatch",
+        "href": "https://www.espn.com/nfl/player/_/id/4714157/thomas-incoom",
         "text": "Player Card"
        }
       ],
       "headshot": {
-       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4875592.png",
-       "alt": "Jackson Kuwatch"
+       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4714157.png",
+       "alt": "Thomas Incoom"
       },
-      "jersey": "46",
+      "jersey": "48",
       "position": {
        "name": "Linebacker",
        "displayName": "Linebacker",
        "abbreviation": "LB"
       },
       "collegeAthlete": {
-       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/4875592?lang=en&region=us"
+       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/4714157?lang=en&region=us"
       },
       "status": {
-       "id": "1",
-       "name": "Active",
-       "type": "active",
-       "abbreviation": "Active"
+       "id": "13",
+       "name": "Day-To-Day",
+       "type": "day-to-day",
+       "abbreviation": "Day-To-Day"
       }
      },
      "type": {
-      "id": "2",
-      "name": "INJURY_STATUS_QUESTIONABLE",
-      "description": "questionable",
-      "abbreviation": "Q"
+      "id": "5",
+      "name": "INJURY_STATUS_IR",
+      "description": "Injured Reserve",
+      "abbreviation": "IR"
      },
      "details": {
       "fantasyStatus": {
-       "description": "QUESTIONABLE",
-       "abbreviation": "QUESTIONABLE",
-       "displayDescription": "Questionable"
+       "description": "IR-R",
+       "abbreviation": "IR-R",
+       "displayDescription": "IR-R"
       },
-      "type": "Illness",
-      "location": "Other",
+      "type": "Calf",
+      "location": "Leg",
       "detail": "Not Specified",
       "side": "Not Specified",
       "returnDate": "2026-11-30"
@@ -2676,7 +2676,7 @@
   {
    "provider": {
     "id": "100",
-    "name": "Draft Kings",
+    "name": "DraftKings",
     "priority": 1,
     "logos": [
      {
@@ -2712,7 +2712,7 @@
    "homeTeamOdds": {
     "favorite": true,
     "underdog": false,
-    "moneyLine": -188,
+    "moneyLine": -189,
     "spreadOdds": -105.0,
     "team": {
      "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2026/teams/27?lang=en&region=us"
@@ -2727,7 +2727,7 @@
       "home",
       "desktop",
       "bets",
-      "draft-kings"
+      "draftkings"
      ],
      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118136%3Foutcomes%3D0ML84695569_1",
      "text": "Home Bet",
@@ -2751,7 +2751,7 @@
       "away",
       "desktop",
       "bets",
-      "draft-kings"
+      "draftkings"
      ],
      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118136%3Foutcomes%3D0ML84695569_3",
      "text": "Away Bet",
@@ -2884,14 +2884,14 @@
     "shortDisplayName": "ML",
     "home": {
      "close": {
-      "odds": "-188",
+      "odds": "-189",
       "link": {
        "language": "en-US",
        "rel": [
         "home",
         "desktop",
         "bets",
-        "draft-kings"
+        "draftkings"
        ],
        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118136%3Foutcomes%3D0ML84695569_1",
        "text": "Home Bet",
@@ -2923,7 +2923,7 @@
         "away",
         "desktop",
         "bets",
-        "draft-kings"
+        "draftkings"
        ],
        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118136%3Foutcomes%3D0ML84695569_3",
        "text": "Away Bet",
@@ -3255,6 +3255,18 @@
    "records": []
   }
  ],
+ "predictor": {
+  "header": "Matchup Predictor",
+  "homeTeam": {
+   "id": "27",
+   "gameProjection": "67.7"
+  },
+  "awayTeam": {
+   "id": "29",
+   "gameProjection": "32"
+  }
+ },
+ "winprobability": [],
  "news": {
   "header": "NFL News",
   "link": {
@@ -3272,26 +3284,53 @@
   },
   "articles": [
    {
-    "id": 50645064,
-    "nowId": "1-50645064",
-    "contentKey": "50645064-1-293-1",
-    "dataSourceIdentifier": "6132a7fb1772c",
+    "id": 50646972,
+    "nowId": "1-50646972",
+    "contentKey": "50646972-1-293-1",
+    "dataSourceIdentifier": "6352281d4f94d",
     "type": "Media",
-    "headline": "Michael Irvin's Cowboys' loyalty has him seeking help in skit on Stephen A.'s couch",
-    "description": "Michael Irvin's Cowboys' loyalty has him seeking help in skit on Stephen A.'s couch",
-    "lastModified": "2026-11-30T15:48:29Z",
-    "published": "2026-11-30T15:48:29Z",
+    "headline": "Daniel Jones signs with Atlanta Falcons",
+    "description": "Ian Rapoport details Jones move to the Falcons' practice squad ten days after his release from the Colts.",
+    "lastModified": "2026-11-30T19:52:48Z",
+    "published": "2026-11-30T19:52:48Z",
     "images": [
      {
-      "name": "Michael Irvin's Cowboys' loyalty has him seeking help in skit on Stephen A.'s couch",
-      "caption": "Michael Irvin's Cowboys' loyalty has him seeking help in skit on Stephen A.'s couch",
+      "name": "Daniel Jones signs with Atlanta Falcons",
+      "caption": "Ian Rapoport details Jones move to the Falcons' practice squad ten days after his release from the Colts.",
       "alt": "",
       "height": 324,
       "width": 576,
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/ss_20261130_104020951_3769470645/ss_20261130_104020951_3769470645.jpg"
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/dm_261130_Rapoport_Daniel_Jones_Collab/dm_261130_Rapoport_Daniel_Jones_Collab.jpg"
      }
     ],
     "categories": [
+     {
+      "id": 1979,
+      "type": "team",
+      "uid": "s:20~l:28~t:1",
+      "guid": "49fd392a-86fe-4df3-1b77-9bbfa18b2ad5",
+      "description": "Atlanta Falcons",
+      "sportId": 28,
+      "teamId": 1,
+      "team": {
+       "id": 1,
+       "description": "Atlanta Falcons",
+       "abbreviation": "ATL",
+       "shortDisplayName": "Falcons",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/atl/atlanta-falcons"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/atl/atlanta-falcons"
+         }
+        }
+       }
+      }
+     },
      {
       "id": 9572,
       "type": "league",
@@ -3319,82 +3358,36 @@
       }
      },
      {
-      "id": 1298,
-      "type": "team",
-      "uid": "s:20~l:28~t:6",
-      "guid": "b0fc8fb7-9dbe-e574-9008-6f0ee7c6b234",
-      "description": "Dallas Cowboys",
-      "sportId": 28,
-      "teamId": 6,
-      "team": {
-       "id": 6,
-       "description": "Dallas Cowboys",
-       "abbreviation": "DAL",
-       "shortDisplayName": "Cowboys",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/dal/dallas-cowboys"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/dal/dallas-cowboys"
-         }
-        }
-       }
-      }
+      "id": 711824,
+      "type": "editorialindicator",
+      "guid": "d348c764-47d9-3e31-bd75-d39dfde52c26",
+      "description": "SC4U  - Eligible"
      },
      {
-      "id": 756521,
-      "type": "contributor",
-      "guid": "46e60515-dc1c-33ff-b46c-7790f6ac696d",
-      "description": "Stephen A. Smith",
-      "slug": "stephen-a.-smith",
-      "contributor": {
-       "id": 4320,
-       "description": "Stephen A. Smith"
-      }
-     },
-     {
-      "id": 756047,
-      "type": "series",
-      "guid": "59fe7218-3b48-4543-8f24-7bafd3956f03",
-      "description": "First Take",
-      "series": {
-       "description": "First Take"
-      }
-     },
-     {
-      "id": 700749,
-      "type": "contributor",
-      "guid": "f3c7b47f-8fa5-321e-b7f1-bc2c017b160a",
-      "description": "Michael Irvin",
-      "slug": "michael-irvin",
-      "contributor": {
-       "id": 1035,
-       "description": "Michael Irvin"
-      }
+      "id": 718171,
+      "type": "editorialindicator",
+      "guid": "2a4cc294-9e85-38be-b7ed-12d8b3f3c646",
+      "description": "SC4U - InstantAnalysis"
      }
     ],
     "links": {
      "api": {
       "artwork": {
-       "href": "https://artwork.api.espn.com/artwork/collections/media/13d97cfd-95a5-4d6c-9ff0-b726c1ad0b43"
+       "href": "https://artwork.api.espn.com/artwork/collections/media/2b2e220f-cfd4-4297-ab4f-557592930f7a"
       },
       "self": {
-       "href": "https://content.core.api.espn.com/v1/video/clips/50645064"
+       "href": "https://content.core.api.espn.com/v1/video/clips/50646972"
       }
      },
      "sportscenter": {
-      "href": "sportscenter://x-callback-url/showVideo?videoID=50645064&videoDSI=6132a7fb1772c"
+      "href": "sportscenter://x-callback-url/showVideo?videoID=50646972&videoDSI=6352281d4f94d"
      },
      "web": {
-      "href": "https://www.espn.com/video/clip/_/id/50645064/michael-irvin-cowboys-loyalty-seeking-help-skit-stephen-couch",
+      "href": "https://www.espn.com/video/clip/_/id/50646972/daniel-jones-signs-atlanta-falcons",
       "self": {
-       "href": "https://www.espn.com/video/clip/_/id/50645064/michael-irvin-cowboys-loyalty-seeking-help-skit-stephen-couch",
+       "href": "https://www.espn.com/video/clip/_/id/50646972/daniel-jones-signs-atlanta-falcons",
        "dsi": {
-        "href": "https://www.espn.com/video/clip?id=6132a7fb1772c"
+        "href": "https://www.espn.com/video/clip?id=6352281d4f94d"
        }
       }
      }
@@ -3402,178 +3395,23 @@
     "premium": false
    },
    {
-    "id": 50644668,
-    "nowId": "1-50644668",
-    "contentKey": "50644668-1-6-1",
-    "dataSourceIdentifier": "a801e5ef3521c",
-    "type": "Story",
-    "headline": "Early bets for Week 13: Vikings stay in NFC North hunt, Cowboys hang with Seahawks?",
-    "description": "Which Week 13 lines offered immediate value once odds came out? Here are two games we're jumping on now.",
-    "lastModified": "2026-11-30T15:59:16Z",
-    "published": "2026-11-30T15:59:16Z",
-    "images": [
-     {
-      "dataSourceIdentifier": "b4a459ede033d",
-      "id": 50644870,
-      "type": "header",
-      "name": "Dak Prescott [608x342]",
-      "caption": "Dak Prescott and the Cowboys offense will need to be at their best in a tough matchup with Seattle.",
-      "alt": "Dak Prescott",
-      "credit": "Logan Bowles/Getty Images",
-      "height": 342,
-      "width": 608,
-      "url": "https://a.espncdn.com/photo/2026/1130/r1753569_608x342_16-9.jpg"
-     }
-    ],
-    "categories": [
-     {
-      "id": 9572,
-      "type": "league",
-      "uid": "s:20~l:28",
-      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
-      "description": "NFL",
-      "sportId": 28,
-      "leagueId": 28,
-      "league": {
-       "id": 28,
-       "description": "NFL",
-       "abbreviation": "NFL",
-       "links": {
-        "mobile": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        },
-        "web": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 129297,
-      "type": "topic",
-      "guid": "ffd795dd-dc60-d4c3-f868-831dc2ec21b3",
-      "description": "news - nfl",
-      "sportId": 0,
-      "topicId": 121
-     },
-     {
-      "id": 611584,
-      "type": "league",
-      "guid": "550a1e9e-377e-3019-bf5e-19c027d50a49",
-      "description": "Sports Betting",
-      "sportId": 22000,
-      "leagueId": 22000,
-      "league": {
-       "id": 22000,
-       "description": "Sports Betting"
-      }
-     },
-     {
-      "id": 137817,
-      "type": "topic",
-      "guid": "14f579db-79ec-a898-9405-8fec63e16063",
-      "description": "news \u2013 sports betting",
-      "sportId": 0,
-      "topicId": 179
-     },
-     {
-      "id": 1298,
-      "type": "team",
-      "uid": "s:20~l:28~t:6",
-      "guid": "b0fc8fb7-9dbe-e574-9008-6f0ee7c6b234",
-      "description": "Dallas Cowboys",
-      "sportId": 28,
-      "teamId": 6,
-      "team": {
-       "id": 6,
-       "description": "Dallas Cowboys",
-       "abbreviation": "DAL",
-       "shortDisplayName": "Cowboys",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/dal/dallas-cowboys"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/dal/dallas-cowboys"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 1920,
-      "type": "team",
-      "uid": "s:20~l:28~t:16",
-      "guid": "3db556c9-ed76-a7a5-4ccb-a92fc6db4334",
-      "description": "Minnesota Vikings",
-      "sportId": 28,
-      "teamId": 16,
-      "team": {
-       "id": 16,
-       "description": "Minnesota Vikings",
-       "abbreviation": "MIN",
-       "shortDisplayName": "Vikings",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/min/minnesota-vikings"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/min/minnesota-vikings"
-         }
-        }
-       }
-      }
-     }
-    ],
-    "byline": "ESPN",
-    "links": {
-     "api": {
-      "self": {
-       "href": "https://content.core.api.espn.com/v1/sports/news/50644668"
-      }
-     },
-     "app": {
-      "sportscenter": {
-       "href": "sportscenter://x-callback-url/showStory?uid=50644668"
-      }
-     },
-     "mobile": {
-      "href": "http://m.espn.go.com/wireless/story?storyId=50644668"
-     },
-     "web": {
-      "href": "https://www.espn.com/espn/betting/story/_/id/50644668/nfl-week-13-betting-odds-props-early-picks-predictions"
-     }
-    },
-    "premium": false
-   },
-   {
-    "id": 50645005,
-    "nowId": "1-50645005",
-    "contentKey": "50645005-1-293-1",
-    "dataSourceIdentifier": "5e2380f7c24d0",
+    "id": 50646955,
+    "nowId": "1-50646955",
+    "contentKey": "50646955-1-293-1",
+    "dataSourceIdentifier": "c18a38176dcf6",
     "type": "Media",
-    "headline": "Stephen A. and Orlovsky get heated during Sam Darnold debate",
-    "description": "Stephen A. and Orlovsky get heated during Sam Darnold debate",
-    "lastModified": "2026-11-30T15:35:19Z",
-    "published": "2026-11-30T15:35:19Z",
+    "headline": "Why Schefter considers Daniel Jones to Falcons an interesting move",
+    "description": "Why Schefter considers Daniel Jones to Falcons an interesting move",
+    "lastModified": "2026-11-30T19:54:27Z",
+    "published": "2026-11-30T19:54:27Z",
     "images": [
      {
-      "name": "Stephen A. and Orlovsky get heated during Sam Darnold debate",
-      "caption": "Stephen A. and Orlovsky get heated during Sam Darnold debate",
+      "name": "Why Schefter considers Daniel Jones to Falcons an interesting move",
+      "caption": "Why Schefter considers Daniel Jones to Falcons an interesting move",
       "alt": "",
       "height": 324,
       "width": 576,
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/ss_20261130_102829028_3769461/ss_20261130_102829028_3769461.jpg"
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/ss_20261130_144303995_3769650885/ss_20261130_144303995_3769650885.jpg"
      }
     ],
     "categories": [
@@ -3608,6 +3446,194 @@
       "type": "editorialindicator",
       "guid": "122acb1b-7e9e-31cf-88a1-d2dc784385cf",
       "description": "2 Star Rating"
+     },
+     {
+      "id": 177758,
+      "type": "topic",
+      "guid": "17256dc5-749f-706a-efe0-b8d4f205c4f3",
+      "description": "nfl game footage",
+      "sportId": 0,
+      "topicId": 615
+     },
+     {
+      "id": 379778,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:3917792",
+      "guid": "5ad1bcc2-57bc-bb72-bcd0-0cdd0d945444",
+      "description": "Daniel Jones",
+      "sportId": 28,
+      "athleteId": 3917792,
+      "athlete": {
+       "id": 3917792,
+       "description": "Daniel Jones",
+       "links": {
+        "mobile": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/3917792/daniel-jones"
+         }
+        },
+        "web": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/3917792/daniel-jones"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 1979,
+      "type": "team",
+      "uid": "s:20~l:28~t:1",
+      "guid": "49fd392a-86fe-4df3-1b77-9bbfa18b2ad5",
+      "description": "Atlanta Falcons",
+      "sportId": 28,
+      "teamId": 1,
+      "team": {
+       "id": 1,
+       "description": "Atlanta Falcons",
+       "abbreviation": "ATL",
+       "shortDisplayName": "Falcons",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/atl/atlanta-falcons"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/atl/atlanta-falcons"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 730035,
+      "type": "editorialindicator",
+      "guid": "765b3968-7a2d-3d80-bded-8ba8b1e1cc03",
+      "description": "Verts - Exclude Content"
+     },
+     {
+      "id": 847094,
+      "type": "series",
+      "guid": "01aea468-4f39-44f3-9467-6b92c429450d",
+      "description": "Big Day with Peter Schrager",
+      "series": {
+       "description": "Big Day with Peter Schrager"
+      }
+     },
+     {
+      "id": 647276,
+      "type": "contributor",
+      "guid": "9d87b78b-7e77-379a-93b0-fabb318139f1",
+      "description": "Adam Schefter",
+      "slug": "adam-schefter",
+      "contributor": {
+       "id": 1344,
+       "description": "Adam Schefter",
+       "links": {
+        "mobile": {
+         "contributors": {
+          "href": "https://www.espn.com/contributor/adam-schefter"
+         }
+        },
+        "web": {
+         "contributors": {
+          "href": "https://www.espn.com/contributor/adam-schefter"
+         }
+        }
+       }
+      }
+     }
+    ],
+    "links": {
+     "api": {
+      "artwork": {
+       "href": "https://artwork.api.espn.com/artwork/collections/media/4b8a8a88-f34c-4327-a104-ee25b7abbfa6"
+      },
+      "self": {
+       "href": "https://content.core.api.espn.com/v1/video/clips/50646955"
+      }
+     },
+     "sportscenter": {
+      "href": "sportscenter://x-callback-url/showVideo?videoID=50646955&videoDSI=c18a38176dcf6"
+     },
+     "web": {
+      "href": "https://www.espn.com/video/clip/_/id/50646955/why-schefter-considers-daniel-jones-falcons-interesting-move",
+      "self": {
+       "href": "https://www.espn.com/video/clip/_/id/50646955/why-schefter-considers-daniel-jones-falcons-interesting-move",
+       "dsi": {
+        "href": "https://www.espn.com/video/clip?id=c18a38176dcf6"
+       }
+      }
+     }
+    },
+    "premium": false
+   },
+   {
+    "id": 50646900,
+    "nowId": "1-50646900",
+    "contentKey": "50646900-1-5-1",
+    "dataSourceIdentifier": "153fdf96799fd",
+    "type": "HeadlineNews",
+    "headline": "Seahawks' Macdonald not ready to make call on QB but says OC Fleury's job safe",
+    "description": "Seahawks coach Mike Macdonald says he's not ready to make a decision about whether to stick with QB Sam Darnold but he's sure he's not firing OC Brian Fleury.",
+    "lastModified": "2026-11-30T20:29:13Z",
+    "published": "2026-11-30T20:29:13Z",
+    "images": [
+     {
+      "dataSourceIdentifier": "1285edb3ae94f",
+      "id": 50646847,
+      "type": "header",
+      "name": "Sam Darnold, Brian Fleury [1296x729]",
+      "credit": "Steven Bisig-Imagn Images",
+      "height": 729,
+      "width": 1296,
+      "url": "https://a.espncdn.com/photo/2026/1130/r1753686_1296x729_16-9.jpg"
+     },
+     {
+      "type": "Media",
+      "name": "Stephen A. and Orlovsky get heated during Sam Darnold debate",
+      "caption": "Stephen A. and Orlovsky get heated during Sam Darnold debate",
+      "height": 324,
+      "width": 576,
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/ss_20261130_102829028_3769461/ss_20261130_102829028_3769461.jpg"
+     }
+    ],
+    "categories": [
+     {
+      "id": 409224,
+      "type": "topic",
+      "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
+      "description": "news",
+      "sportId": 0,
+      "topicId": 781
+     },
+     {
+      "id": 9572,
+      "type": "league",
+      "uid": "s:20~l:28",
+      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
+      "description": "NFL",
+      "sportId": 28,
+      "leagueId": 28,
+      "league": {
+       "id": 28,
+       "description": "NFL",
+       "abbreviation": "NFL",
+       "links": {
+        "mobile": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        },
+        "web": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        }
+       }
+      }
      },
      {
       "id": 1693,
@@ -3662,733 +3688,101 @@
       }
      },
      {
-      "id": 756521,
-      "type": "contributor",
-      "guid": "46e60515-dc1c-33ff-b46c-7790f6ac696d",
-      "description": "Stephen A. Smith",
-      "slug": "stephen-a.-smith",
-      "contributor": {
-       "id": 4320,
-       "description": "Stephen A. Smith"
+      "id": 379932,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:3924327",
+      "guid": "0b8ae860-a909-6cdb-db2d-8e3fe1b28d83",
+      "description": "Drew Lock",
+      "sportId": 28,
+      "athleteId": 3924327,
+      "athlete": {
+       "id": 3924327,
+       "description": "Drew Lock",
+       "links": {
+        "mobile": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/3924327/drew-lock"
+         }
+        },
+        "web": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/3924327/drew-lock"
+         }
+        }
+       }
       }
      },
      {
-      "id": 756047,
-      "type": "series",
-      "guid": "59fe7218-3b48-4543-8f24-7bafd3956f03",
-      "description": "First Take",
-      "series": {
-       "description": "First Take"
-      }
-     },
-     {
-      "id": 696234,
+      "id": 696377,
       "type": "contributor",
-      "guid": "959b9f14-40dc-331c-80ef-e0e227c13b42",
-      "description": "Dan Orlovsky",
-      "slug": "dan-orlovsky",
+      "guid": "30f83980-4ee4-338b-a7dc-3d67220efd61",
+      "description": "Brady Henderson",
+      "slug": "brady-henderson",
       "contributor": {
-       "id": 3936,
-       "description": "Dan Orlovsky"
+       "id": 3118,
+       "description": "Brady Henderson"
       }
      }
     ],
-    "links": {
-     "api": {
-      "artwork": {
-       "href": "https://artwork.api.espn.com/artwork/collections/media/fc75329b-91cf-42d7-8b46-b0a38fdeb805"
-      },
-      "self": {
-       "href": "https://content.core.api.espn.com/v1/video/clips/50645005"
-      }
-     },
-     "sportscenter": {
-      "href": "sportscenter://x-callback-url/showVideo?videoID=50645005&videoDSI=5e2380f7c24d0"
-     },
-     "web": {
-      "href": "https://www.espn.com/video/clip/_/id/50645005/stephen-orlovsky-get-heated-sam-darnold-debate",
-      "self": {
-       "href": "https://www.espn.com/video/clip/_/id/50645005/stephen-orlovsky-get-heated-sam-darnold-debate",
-       "dsi": {
-        "href": "https://www.espn.com/video/clip?id=5e2380f7c24d0"
-       }
-      }
-     }
-    },
-    "premium": false
-   },
-   {
-    "id": 50643841,
-    "nowId": "1-50643841",
-    "contentKey": "50643841-1-6-1",
-    "dataSourceIdentifier": "2d9c437af4747",
-    "type": "Story",
-    "headline": "Fantasy football free agent pickups: Can Joe Milton repeat Week 12's success?",
-    "description": "Eric Karabell lists the top available players worth adding for the week ahead.",
-    "lastModified": "2026-11-30T15:49:27Z",
-    "published": "2026-11-30T15:49:27Z",
-    "images": [
-     {
-      "dataSourceIdentifier": "cd2cc6140f11c",
-      "id": 50644621,
-      "type": "header",
-      "name": "Joe Milton [576x324]",
-      "caption": "Joe Milton may not shine quite as bright going forward as he did against a sad Dallas defense on Thanksgiving.",
-      "alt": "Joe Milton #14 of the Philadelphia Eagles throws a pass during the fourth quarter of an NFL football game against the Dallas Cowboys at AT&T Stadium.",
-      "credit": "Brooke Sutton/Getty Images",
-      "height": 324,
-      "width": 576,
-      "url": "https://a.espncdn.com/photo/2026/1130/r1753546_576x324_16-9.jpg"
-     },
-     {
-      "dataSourceIdentifier": "771edd7a4cdcf",
-      "id": 50644760,
-      "type": "header",
-      "name": "Cam Ward [576x324]",
-      "caption": "Don't look now, but Cam Ward is suddenly giving you top-10 QB value.",
-      "alt": "Cam Ward #1 of the Tennessee Titans runs the ball during the first half of an NFL football game against the Jacksonville Jaguars at Everbank Stadium.",
-      "credit": "Logan Bowles/Getty Images",
-      "height": 324,
-      "width": 576,
-      "url": "https://a.espncdn.com/photo/2026/1130/r1753559_576x324_16-9.jpg"
-     },
-     {
-      "dataSourceIdentifier": "d8cae218b2dfd",
-      "id": 50644733,
-      "type": "header",
-      "name": "Chris Rodriguez Jr. [576x324]",
-      "caption": "Chris Rodriguez Jr. stepped up for an injured Bhayshul Tuten in a huge way in Week 12.",
-      "alt": "Jacksonville Jaguars running back Chris Rodriguez Jr. (24) rushes as Tennessee Titans linebacker Cedric Gray (33) tackles during the first half at EverBank Stadium.",
-      "credit": "Melina Myers-Imagn Images",
-      "height": 324,
-      "width": 576,
-      "url": "https://a.espncdn.com/photo/2026/1130/r1753558_576x324_16-9.jpg"
-     },
-     {
-      "dataSourceIdentifier": "9d533b1b2772c",
-      "id": 50644704,
-      "type": "header",
-      "name": "Josh Cameron [576x324]",
-      "caption": "Josh Cameron filled in rather nicely in Week 12 for the injured Parker Washington.",
-      "alt": "Josh Cameron #19 of the Jacksonville Jaguars celebrates during the first half of an NFL football game against the Tennessee Titans at Everbank Stadium.",
-      "credit": "Logan Bowles/Getty Images",
-      "height": 324,
-      "width": 576,
-      "url": "https://a.espncdn.com/photo/2026/1130/r1753557_576x324_16-9.jpg"
-     }
-    ],
-    "categories": [
-     {
-      "id": 12024,
-      "type": "league",
-      "uid": "s:20~l:3080",
-      "guid": "a472a0eb-d630-3568-bf2a-59572429de6c",
-      "description": "Fantasy NFL",
-      "sportId": 3080,
-      "leagueId": 3080,
-      "league": {
-       "id": 3080,
-       "description": "Fantasy NFL",
-       "abbreviation": "NFLFD"
-      }
-     },
-     {
-      "id": 129297,
-      "type": "topic",
-      "guid": "ffd795dd-dc60-d4c3-f868-831dc2ec21b3",
-      "description": "news - nfl",
-      "sportId": 0,
-      "topicId": 121
-     },
-     {
-      "id": 152381,
-      "type": "topic",
-      "guid": "dfe97910-82fd-48e0-fe79-12aaa66fd4f2",
-      "description": "news - fantasy football",
-      "sportId": 0,
-      "topicId": 401
-     },
-     {
-      "id": 141870,
-      "type": "topic",
-      "guid": "ca127063-3a37-f49a-a3fc-0eeb89492361",
-      "description": "news - fantasy",
-      "sportId": 0,
-      "topicId": 240
-     },
-     {
-      "id": 409228,
-      "type": "topic",
-      "guid": "3d170ccb-7b75-54f1-78c4-cfbf3ee3322d",
-      "description": "fantasy",
-      "sportId": 0,
-      "topicId": 785
-     },
-     {
-      "id": 9572,
-      "type": "league",
-      "uid": "s:20~l:28",
-      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
-      "description": "NFL",
-      "sportId": 28,
-      "leagueId": 28,
-      "league": {
-       "id": 28,
-       "description": "NFL",
-       "abbreviation": "NFL",
-       "links": {
-        "mobile": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        },
-        "web": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 209441,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:4360698",
-      "guid": "874bf8b4-e29a-45ac-3deb-a36404104c8a",
-      "description": "Joe Milton",
-      "sportId": 28,
-      "athleteId": 4360698,
-      "athlete": {
-       "id": 4360698,
-       "description": "Joe Milton",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4360698/joe-milton"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4360698/joe-milton"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 184497,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:3912547",
-      "guid": "938f19a1-ef9b-618c-2365-d55291e0fcc6",
-      "description": "Sam Darnold",
-      "sportId": 28,
-      "athleteId": 3912547,
-      "athlete": {
-       "id": 3912547,
-       "description": "Sam Darnold",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/3912547/sam-darnold"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/3912547/sam-darnold"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 441891,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:4688380",
-      "guid": "9f4e87b5-5da8-38c0-9951-e3496b55b3c8",
-      "description": "Cam Ward",
-      "sportId": 28,
-      "athleteId": 4688380,
-      "athlete": {
-       "id": 4688380,
-       "description": "Cam Ward",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4688380/cam-ward"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4688380/cam-ward"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 447022,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:4429084",
-      "guid": "bfee0387-e51a-3429-baa1-8f8f84c37769",
-      "description": "Anthony Richardson Sr",
-      "sportId": 28,
-      "athleteId": 4429084,
-      "athlete": {
-       "id": 4429084,
-       "description": "Anthony Richardson Sr",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4429084/anthony-richardson-sr"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4429084/anthony-richardson-sr"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 470101,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:4241464",
-      "guid": "1b10c3ae-12ed-7035-5b1e-4512832b6efc",
-      "description": "Mac Jones",
-      "sportId": 28,
-      "athleteId": 4241464,
-      "athlete": {
-       "id": 4241464,
-       "description": "Mac Jones",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4241464/mac-jones"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4241464/mac-jones"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 542097,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:4837248",
-      "guid": "2d69f2b3-fc07-332b-bd84-8793a3a1b74a",
-      "description": "Fernando Mendoza",
-      "sportId": 28,
-      "athleteId": 4837248,
-      "athlete": {
-       "id": 4837248,
-       "description": "Fernando Mendoza",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4837248/fernando-mendoza"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4837248/fernando-mendoza"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 466378,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:4432762",
-      "guid": "fecbc03c-f8bf-342e-82be-991901cf6449",
-      "description": "Shedeur Sanders",
-      "sportId": 28,
-      "athleteId": 4432762,
-      "athlete": {
-       "id": 4432762,
-       "description": "Shedeur Sanders",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4432762/shedeur-sanders"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4432762/shedeur-sanders"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 227010,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:4362619",
-      "guid": "6e206853-654e-64b6-48fb-544f0353705e",
-      "description": "Chris Rodriguez Jr",
-      "sportId": 28,
-      "athleteId": 4362619,
-      "athlete": {
-       "id": 4362619,
-       "description": "Chris Rodriguez Jr",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4362619/chris-rodriguez-jr"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4362619/chris-rodriguez-jr"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 380492,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:4038441",
-      "guid": "b3759d1b-7a76-e1d6-9c66-9b27bf59dcb0",
-      "description": "Justice Hill",
-      "sportId": 28,
-      "athleteId": 4038441,
-      "athlete": {
-       "id": 4038441,
-       "description": "Justice Hill",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4038441/justice-hill"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4038441/justice-hill"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 529855,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:4373626",
-      "guid": "e2899a55-b6d2-e844-df8f-f9b928ed3c53",
-      "description": "Tyler Allgeier",
-      "sportId": 28,
-      "athleteId": 4373626,
-      "athlete": {
-       "id": 4373626,
-       "description": "Tyler Allgeier",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4373626/tyler-allgeier"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4373626/tyler-allgeier"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 167268,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:3116389",
-      "guid": "41728606-98bf-ee0d-fcb7-539c733041fb",
-      "description": "Samaje Perine",
-      "sportId": 28,
-      "athleteId": 3116389,
-      "athlete": {
-       "id": 3116389,
-       "description": "Samaje Perine",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/3116389/samaje-perine"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/3116389/samaje-perine"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 537503,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:5081397",
-      "guid": "a4e5aba0-47c3-3698-ba26-87310d8d1d30",
-      "description": "Dylan Sampson",
-      "sportId": 28,
-      "athleteId": 5081397,
-      "athlete": {
-       "id": 5081397,
-       "description": "Dylan Sampson",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/5081397/dylan-sampson"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/5081397/dylan-sampson"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 496214,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:4879194",
-      "guid": "a5aacdd7-7efb-3132-8972-3f3677368741",
-      "description": "Josh Cameron",
-      "sportId": 28,
-      "athleteId": 4879194,
-      "athlete": {
-       "id": 4879194,
-       "description": "Josh Cameron",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4879194/josh-cameron"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4879194/josh-cameron"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 491517,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:4710855",
-      "guid": "966d8149-53bf-31ca-a44d-b154073ede80",
-      "description": "Konata Mumpfield",
-      "sportId": 28,
-      "athleteId": 4710855,
-      "athlete": {
-       "id": 4710855,
-       "description": "Konata Mumpfield",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4710855/konata-mumpfield"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4710855/konata-mumpfield"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 609159,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:4870795",
-      "guid": "d7e2315a-4185-3bb5-846b-9e6acda6fa19",
-      "description": "Makai Lemon",
-      "sportId": 28,
-      "athleteId": 4870795,
-      "athlete": {
-       "id": 4870795,
-       "description": "Makai Lemon",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4870795/makai-lemon"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4870795/makai-lemon"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 496469,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:4682648",
-      "guid": "0a32e637-4904-39b2-a1d0-c0de55bc12a2",
-      "description": "Malachi Fields",
-      "sportId": 28,
-      "athleteId": 4682648,
-      "athlete": {
-       "id": 4682648,
-       "description": "Malachi Fields",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4682648/malachi-fields"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4682648/malachi-fields"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 529467,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:4367209",
-      "guid": "d05acdf6-28d5-9e9e-3783-e51705161bcb",
-      "description": "Greg Dulcich",
-      "sportId": 28,
-      "athleteId": 4367209,
-      "athlete": {
-       "id": 4367209,
-       "description": "Greg Dulcich",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4367209/greg-dulcich"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4367209/greg-dulcich"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 184773,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:3117256",
-      "guid": "6713c2d0-5594-f7b2-a1bc-f2a53b907fc0",
-      "description": "Dalton Schultz",
-      "sportId": 28,
-      "athleteId": 3117256,
-      "athlete": {
-       "id": 3117256,
-       "description": "Dalton Schultz",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/3117256/dalton-schultz"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/3117256/dalton-schultz"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 696457,
-      "type": "contributor",
-      "guid": "81fb2165-06b4-383f-a557-f86bffde1ba8",
-      "description": "Eric Karabell",
-      "slug": "eric-karabell",
-      "contributor": {
-       "id": 907,
-       "description": "Eric Karabell"
-      }
-     }
-    ],
-    "byline": "Eric Karabell",
+    "byline": "Brady Henderson",
     "links": {
      "api": {
       "self": {
-       "href": "https://content.core.api.espn.com/v1/sports/news/50643841"
+       "href": "https://content.core.api.espn.com/v1/sports/news/50646900"
       }
      },
      "app": {
       "sportscenter": {
-       "href": "sportscenter://x-callback-url/showStory?uid=50643841"
+       "href": "sportscenter://x-callback-url/showStory?uid=50646900"
       }
      },
      "mobile": {
-      "href": "http://m.espn.go.com/wireless/story?storyId=50643841"
+      "href": "http://m.espn.go.com/nfl/story?storyId=50646900"
      },
      "web": {
-      "href": "https://www.espn.com/fantasy/football/story/_/page/FFWaiverWirePickUp-50643841/fantasy-football-waivers-free-agent-pickups-nfl-week-13"
+      "href": "https://www.espn.com/nfl/story/_/id/50646900/macdonald-not-ready-make-qb-call-says-oc-fleury-safe"
      }
     },
     "premium": false
    },
    {
-    "id": 47879613,
-    "nowId": "1-47879613",
-    "contentKey": "47879613-1-6-1",
-    "dataSourceIdentifier": "57e29d5c40121",
-    "type": "Story",
-    "headline": "Fantasy football 2026 offensive depth charts",
-    "description": "Your guide to each NFL team's most valuable offensive players from a fantasy standpoint for the 2026 season.",
-    "lastModified": "2026-11-30T15:14:01Z",
-    "published": "2026-11-30T15:14:01Z",
+    "id": 50646751,
+    "nowId": "1-50646751",
+    "contentKey": "50646751-1-5-1",
+    "dataSourceIdentifier": "0a292c0e710df",
+    "type": "HeadlineNews",
+    "headline": "Browns QB Deshaun Watson has tibial fracture, ligament damage, team says",
+    "description": "Browns quarterback Deshaun Watson suffered a fractured left tibial plateau and ligament damage to his knee during Sunday night's loss.",
+    "lastModified": "2026-11-30T20:19:53Z",
+    "published": "2026-11-30T20:19:53Z",
     "images": [
      {
-      "dataSourceIdentifier": "524322ed999e6",
-      "id": 47880228,
+      "dataSourceIdentifier": "9fd8fe4f621f7",
+      "id": 50645109,
       "type": "header",
-      "name": "Kyren Williams [1296x729]",
-      "alt": "Kyren Williams, Los Angeles Rams running back",
-      "credit": "Kara Durrette/Getty Images",
+      "name": "Deshaun Watson [1296x729]",
+      "credit": "AP Photo/Sue Ogrocki",
       "height": 729,
       "width": 1296,
-      "url": "https://a.espncdn.com/photo/2026/0121/r1603677_1296x729_16-9.jpg"
+      "url": "https://a.espncdn.com/photo/2026/1130/r1753586_1296x729_16-9.jpg"
+     },
+     {
+      "type": "Media",
+      "name": "Why Rex Ryan isn't ruling out the Browns after Deshaun Watson's injury",
+      "caption": "Why Rex Ryan isn't ruling out the Browns after Deshaun Watson's injury ",
+      "height": 324,
+      "width": 576,
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/ss_20261130_084948021_3769424/ss_20261130_084948021_3769424.jpg"
      }
     ],
     "categories": [
      {
-      "id": 12024,
-      "type": "league",
-      "uid": "s:20~l:3080",
-      "guid": "a472a0eb-d630-3568-bf2a-59572429de6c",
-      "description": "Fantasy NFL",
-      "sportId": 3080,
-      "leagueId": 3080,
-      "league": {
-       "id": 3080,
-       "description": "Fantasy NFL",
-       "abbreviation": "NFLFD"
-      }
-     },
-     {
-      "id": 141870,
+      "id": 409224,
       "type": "topic",
-      "guid": "ca127063-3a37-f49a-a3fc-0eeb89492361",
-      "description": "news - fantasy",
+      "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
+      "description": "news",
       "sportId": 0,
-      "topicId": 240
-     },
-     {
-      "id": 696414,
-      "type": "contributor",
-      "guid": "a9526b3a-e70d-366c-8a8d-d84a4864a455",
-      "description": "Mike Clay",
-      "slug": "mike-clay",
-      "contributor": {
-       "id": 2377,
-       "description": "Mike Clay"
-      }
+      "topicId": 781
      },
      {
       "id": 9572,
@@ -4415,85 +3809,237 @@
         }
        }
       }
+     },
+     {
+      "id": 2719,
+      "type": "team",
+      "uid": "s:20~l:28~t:5",
+      "guid": "539babc5-e5fb-753b-8ae1-c15032a91ef4",
+      "description": "Cleveland Browns",
+      "sportId": 28,
+      "teamId": 5,
+      "team": {
+       "id": 5,
+       "description": "Cleveland Browns",
+       "abbreviation": "CLE",
+       "shortDisplayName": "Browns",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/cle/cleveland-browns"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/cle/cleveland-browns"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 166843,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:3122840",
+      "guid": "b6ec8e9e-3d85-a1de-9d0a-5a51621a9c20",
+      "description": "Deshaun Watson",
+      "sportId": 28,
+      "athleteId": 3122840,
+      "athlete": {
+       "id": 3122840,
+       "description": "Deshaun Watson",
+       "links": {
+        "mobile": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/3122840/deshaun-watson"
+         }
+        },
+        "web": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/3122840/deshaun-watson"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 696247,
+      "type": "contributor",
+      "guid": "48ff5193-afea-319f-914b-89b575869d5a",
+      "description": "Daniel Oyefusi",
+      "slug": "daniel-oyefusi",
+      "contributor": {
+       "id": 4053,
+       "description": "Daniel Oyefusi"
+      }
      }
     ],
-    "byline": "Mike Clay",
+    "byline": "Daniel Oyefusi",
     "links": {
      "api": {
       "self": {
-       "href": "https://content.core.api.espn.com/v1/sports/news/47879613"
+       "href": "https://content.core.api.espn.com/v1/sports/news/50646751"
       }
      },
      "app": {
       "sportscenter": {
-       "href": "sportscenter://x-callback-url/showStory?uid=47879613"
+       "href": "sportscenter://x-callback-url/showStory?uid=50646751"
       }
      },
      "mobile": {
-      "href": "http://m.espn.go.com/wireless/story?storyId=47879613"
+      "href": "http://m.espn.go.com/nfl/story?storyId=50646751"
      },
      "web": {
-      "href": "https://www.espn.com/fantasy/football/story/_/id/47879613/fantasy-football-2026-offensive-depth-charts"
+      "href": "https://www.espn.com/nfl/story/_/id/50646751/browns-qb-deshaun-watson-tibial-fracture-ligament-damage"
      }
     },
     "premium": false
    },
    {
-    "id": 50453286,
-    "nowId": "1-50453286",
-    "contentKey": "50453286-1-6-1",
-    "dataSourceIdentifier": "9e6c448b1f563",
-    "type": "Story",
-    "headline": "Panthers-Buccaneers betting: Give edge to Tampa Bay defense in NFC South tilt?",
-    "description": "Odds, analysis and recommended plays to help you bet the Panthers-Buccaneers matchup Monday night.",
-    "lastModified": "2026-11-30T15:19:28Z",
-    "published": "2026-11-30T15:19:28Z",
+    "id": 50646697,
+    "nowId": "1-50646697",
+    "contentKey": "50646697-1-5-1",
+    "dataSourceIdentifier": "c302d0a326038",
+    "type": "HeadlineNews",
+    "headline": "Broncos defensive line coach Jamar Cain dies at 46",
+    "description": "Denver Broncos defensive line coach Jamar Cain has died, the team announced Monday. He was 46 years old.",
+    "lastModified": "2026-11-30T20:20:53Z",
+    "published": "2026-11-30T20:20:53Z",
     "images": [
      {
-      "dataSourceIdentifier": "774b1939e56b8",
-      "id": 50644523,
+      "dataSourceIdentifier": "e81b0741be0ae",
+      "id": 50646710,
       "type": "header",
-      "name": "Bryce Young [608x342]",
-      "caption": "Bryce Young gets a tough assignment Monday night against a stout Buccaneers defense.",
-      "alt": "Bryce Young",
-      "credit": "Bob Donnan/Imagn Images",
-      "height": 342,
-      "width": 608,
-      "url": "https://a.espncdn.com/photo/2026/1130/r1753538_608x342_16-9.jpg"
-     },
-     {
-      "dataSourceIdentifier": "ca7109be99c4a",
-      "id": 50644487,
-      "type": "header",
-      "name": "Bucky Irving and Baker Mayfield [608x342]",
-      "caption": "The Buccaneers are in dire need of a win against Carolina to close the gap in the NFC South race.",
-      "alt": "Bucky Irving and Baker Mayfield",
-      "credit": "Scott W. Grau/Icon Sportswire",
-      "height": 342,
-      "width": 608,
-      "url": "https://a.espncdn.com/photo/2026/1130/r1753534_608x342_16-9.jpg"
+      "name": "Jamar Cain [1296x729]",
+      "alt": "Jamar Cain",
+      "credit": "Michael Allio/Icon Sportswire/Getty Images",
+      "height": 729,
+      "width": 1296,
+      "url": "https://a.espncdn.com/photo/2026/1130/r1753679_1296x729_16-9.jpg"
      }
     ],
     "categories": [
      {
-      "id": 611584,
+      "id": 9572,
       "type": "league",
-      "guid": "550a1e9e-377e-3019-bf5e-19c027d50a49",
-      "description": "Sports Betting",
-      "sportId": 22000,
-      "leagueId": 22000,
+      "uid": "s:20~l:28",
+      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
+      "description": "NFL",
+      "sportId": 28,
+      "leagueId": 28,
       "league": {
-       "id": 22000,
-       "description": "Sports Betting"
+       "id": 28,
+       "description": "NFL",
+       "abbreviation": "NFL",
+       "links": {
+        "mobile": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        },
+        "web": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        }
+       }
       }
      },
      {
-      "id": 137817,
+      "id": 2432,
+      "type": "team",
+      "uid": "s:20~l:28~t:7",
+      "guid": "51042145-e3c1-0694-ae0d-f720342ff8fc",
+      "description": "Denver Broncos",
+      "sportId": 28,
+      "teamId": 7,
+      "team": {
+       "id": 7,
+       "description": "Denver Broncos",
+       "abbreviation": "DEN",
+       "shortDisplayName": "Broncos",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/den/denver-broncos"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/den/denver-broncos"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 409224,
       "type": "topic",
-      "guid": "14f579db-79ec-a898-9405-8fec63e16063",
-      "description": "news \u2013 sports betting",
+      "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
+      "description": "news",
       "sportId": 0,
-      "topicId": 179
+      "topicId": 781
+     }
+    ],
+    "byline": "Jeff Legwold",
+    "links": {
+     "api": {
+      "self": {
+       "href": "https://content.core.api.espn.com/v1/sports/news/50646697"
+      }
+     },
+     "app": {
+      "sportscenter": {
+       "href": "sportscenter://x-callback-url/showStory?uid=50646697"
+      }
+     },
+     "mobile": {
+      "href": "http://m.espn.go.com/nfl/story?storyId=50646697"
+     },
+     "web": {
+      "href": "https://www.espn.com/nfl/story/_/id/50646697/broncos-defensive-line-coach-jamar-cain-dies-46"
+     }
+    },
+    "premium": false
+   },
+   {
+    "id": 50646626,
+    "nowId": "1-50646626",
+    "contentKey": "50646626-1-5-1",
+    "dataSourceIdentifier": "6de62be03227f",
+    "type": "HeadlineNews",
+    "headline": "Texans 'optimistic' DE Anderson will play vs. Steelers",
+    "description": "Texans coach DeMeco Ryans is \"optimistic\" that All-Pro defensive end Will Anderson Jr. will be available to play against the Steelers.",
+    "lastModified": "2026-11-30T19:01:12Z",
+    "published": "2026-11-30T19:01:12Z",
+    "images": [
+     {
+      "dataSourceIdentifier": "fc565c1144360",
+      "id": 50636144,
+      "type": "header",
+      "name": "Will Anderson Jr.  [600x400]",
+      "credit": "Alex Slitz/Getty Images",
+      "height": 400,
+      "width": 600,
+      "url": "https://a.espncdn.com/photo/2026/1129/r1753158_600x400_3-2.jpg"
+     },
+     {
+      "type": "Media",
+      "name": "Are the Texans' playoff hopes still alive?",
+      "caption": "DJ Bien-Aime breaks down where the Texans stand in the playoff race ahead of their matchup against the Steelers.",
+      "height": 324,
+      "width": 576,
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/dm_261130_Are_the_Texans_playoff_hopes_still_alive/dm_261130_Are_the_Texans_playoff_hopes_still_alive.jpg"
+     }
+    ],
+    "categories": [
+     {
+      "id": 409224,
+      "type": "topic",
+      "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
+      "description": "news",
+      "sportId": 0,
+      "topicId": 781
      },
      {
       "id": 9572,
@@ -4522,334 +4068,91 @@
       }
      },
      {
-      "id": 129297,
-      "type": "topic",
-      "guid": "ffd795dd-dc60-d4c3-f868-831dc2ec21b3",
-      "description": "news - nfl",
-      "sportId": 0,
-      "topicId": 121
-     },
-     {
-      "id": 2146,
+      "id": 3053,
       "type": "team",
-      "uid": "s:20~l:28~t:29",
-      "guid": "647c27bf-ab86-550e-5b83-91c29e73e4a9",
-      "description": "Carolina Panthers",
+      "uid": "s:20~l:28~t:34",
+      "guid": "595690b3-2161-4913-a7a7-814af2fd2621",
+      "description": "Houston Texans",
       "sportId": 28,
-      "teamId": 29,
+      "teamId": 34,
       "team": {
-       "id": 29,
-       "description": "Carolina Panthers",
-       "abbreviation": "CAR",
-       "shortDisplayName": "Panthers",
+       "id": 34,
+       "description": "Houston Texans",
+       "abbreviation": "HOU",
+       "shortDisplayName": "Texans",
        "links": {
         "mobile": {
          "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/car/carolina-panthers"
+          "href": "https://www.espn.com/nfl/team/_/name/hou/houston-texans"
          }
         },
         "web": {
          "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/car/carolina-panthers"
+          "href": "https://www.espn.com/nfl/team/_/name/hou/houston-texans"
          }
         }
        }
       }
      },
      {
-      "id": 2091,
-      "type": "team",
-      "uid": "s:20~l:28~t:27",
-      "guid": "13e8b157-a75a-ff24-ae91-fa3d52ddf204",
-      "description": "Tampa Bay Buccaneers",
-      "sportId": 28,
-      "teamId": 27,
-      "team": {
-       "id": 27,
-       "description": "Tampa Bay Buccaneers",
-       "abbreviation": "TB",
-       "shortDisplayName": "Buccaneers",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 184532,
+      "id": 439413,
       "type": "athlete",
-      "uid": "s:20~l:28~a:3052587",
-      "guid": "5bb4376a-d089-e3e4-e49a-44f1d709a012",
-      "description": "Baker Mayfield",
+      "uid": "s:20~l:28~a:4685724",
+      "guid": "d08ac2e7-518c-3ca3-b3b8-9262906e6a27",
+      "description": "Will Anderson Jr",
       "sportId": 28,
-      "athleteId": 3052587,
+      "athleteId": 4685724,
       "athlete": {
-       "id": 3052587,
-       "description": "Baker Mayfield",
+       "id": 4685724,
+       "description": "Will Anderson Jr",
        "links": {
         "mobile": {
          "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/3052587/baker-mayfield"
+          "href": "https://www.espn.com/nfl/player/_/id/4685724/will-anderson-jr"
          }
         },
         "web": {
          "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/3052587/baker-mayfield"
+          "href": "https://www.espn.com/nfl/player/_/id/4685724/will-anderson-jr"
          }
         }
        }
       }
      },
      {
-      "id": 139026,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:2576925",
-      "guid": "d8843331-59d8-249e-7862-3b75104db19b",
-      "description": "Darren Waller",
-      "sportId": 28,
-      "athleteId": 2576925,
-      "athlete": {
-       "id": 2576925,
-       "description": "Darren Waller",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/2576925/darren-waller"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/2576925/darren-waller"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 492021,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:4596448",
-      "guid": "238a73f9-bf33-3ca3-8a87-a8660792d463",
-      "description": "Bucky Irving",
-      "sportId": 28,
-      "athleteId": 4596448,
-      "athlete": {
-       "id": 4596448,
-       "description": "Bucky Irving",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4596448/bucky-irving"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4596448/bucky-irving"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 696258,
+      "id": 698737,
       "type": "contributor",
-      "guid": "40255db1-147f-3f7d-bfd9-ec3fb616c9c7",
-      "description": "Liz Loza",
-      "slug": "liz-loza",
+      "guid": "ff38a289-37df-35fc-b04d-1b75c41e73d9",
+      "description": "DJ Bien-Aime",
+      "slug": "dj-bien-aime",
       "contributor": {
-       "id": 3926,
-       "description": "Liz Loza"
+       "id": 3921,
+       "description": "DJ Bien-Aime"
       }
      }
     ],
-    "byline": "Liz Loza",
+    "byline": "DJ Bien-Aime",
     "links": {
      "api": {
       "self": {
-       "href": "https://content.core.api.espn.com/v1/sports/news/50453286"
+       "href": "https://content.core.api.espn.com/v1/sports/news/50646626"
       }
      },
      "app": {
       "sportscenter": {
-       "href": "sportscenter://x-callback-url/showStory?uid=50453286"
+       "href": "sportscenter://x-callback-url/showStory?uid=50646626"
       }
      },
      "mobile": {
-      "href": "http://m.espn.go.com/wireless/story?storyId=50453286"
+      "href": "http://m.espn.go.com/nfl/story?storyId=50646626"
      },
      "web": {
-      "href": "https://www.espn.com/espn/betting/story/_/id/50453286/nfl-week-12-odds-panthers-buccaneers-betting-preview-props"
+      "href": "https://www.espn.com/nfl/story/_/id/50646626/texans-optimistic-de-anderson-plays-vs-steelers"
      }
     },
     "premium": false
    }
   ]
- },
- "article": {
-  "id": 50600479,
-  "nowId": "1-50600479",
-  "contentKey": "50600479-1-22-1",
-  "dataSourceIdentifier": "816b761024efc",
-  "publishedkey": "nfl401873094",
-  "type": "Preview",
-  "gameId": "401873094",
-  "headline": "Buccaneers will need more from Baker Mayfield and struggling passing attack to beat the Panthers",
-  "description": "\u2014 The Tampa Bay Buccaneers didn't need much from Baker Mayfield to rout the Carolina Panthers last month.",
-  "title": "Buccaneers will need more from Baker Mayfield and struggling passing attack to beat the Panthers",
-  "linkText": "Buccaneers will need more from Baker Mayfield and struggling passing attack to beat the Panthers",
-  "categorized": "2026-11-26T02:24:54Z",
-  "originallyPosted": "2026-11-26T02:24:53Z",
-  "lastModified": "2026-11-26T02:24:54Z",
-  "published": "2026-11-26T02:24:53Z",
-  "root": "nfl",
-  "section": "NFL",
-  "source": "AP",
-  "images": [],
-  "video": [],
-  "categories": [
-   {
-    "id": 9572,
-    "type": "league",
-    "uid": "s:20~l:28",
-    "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
-    "description": "NFL",
-    "sportId": 28,
-    "leagueId": 28,
-    "league": {
-     "id": 28,
-     "description": "NFL",
-     "abbreviation": "NFL",
-     "links": {
-      "mobile": {
-       "leagues": {
-        "href": "https://www.espn.com/nfl/"
-       }
-      },
-      "web": {
-       "leagues": {
-        "href": "https://www.espn.com/nfl/"
-       }
-      }
-     }
-    }
-   },
-   {
-    "id": 2091,
-    "type": "team",
-    "uid": "s:20~l:28~t:27",
-    "guid": "13e8b157-a75a-ff24-ae91-fa3d52ddf204",
-    "description": "Tampa Bay Buccaneers",
-    "sportId": 28,
-    "teamId": 27,
-    "team": {
-     "id": 27,
-     "description": "Tampa Bay Buccaneers",
-     "abbreviation": "TB",
-     "shortDisplayName": "Buccaneers",
-     "links": {
-      "mobile": {
-       "teams": {
-        "href": "https://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers"
-       }
-      },
-      "web": {
-       "teams": {
-        "href": "https://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers"
-       }
-      }
-     }
-    }
-   },
-   {
-    "id": 2146,
-    "type": "team",
-    "uid": "s:20~l:28~t:29",
-    "guid": "647c27bf-ab86-550e-5b83-91c29e73e4a9",
-    "description": "Carolina Panthers",
-    "sportId": 28,
-    "teamId": 29,
-    "team": {
-     "id": 29,
-     "description": "Carolina Panthers",
-     "abbreviation": "CAR",
-     "shortDisplayName": "Panthers",
-     "links": {
-      "mobile": {
-       "teams": {
-        "href": "https://www.espn.com/nfl/team/_/name/car/carolina-panthers"
-       }
-      },
-      "web": {
-       "teams": {
-        "href": "https://www.espn.com/nfl/team/_/name/car/carolina-panthers"
-       }
-      }
-     }
-    }
-   },
-   {
-    "type": "event",
-    "uid": "s:20~l:28~e:401873094",
-    "guid": "0b580ab2-eb7e-345b-90e6-3f196423f3fe",
-    "description": "Carolina Panthers @ Tampa Bay Buccaneers",
-    "eventId": 401873094,
-    "event": {
-     "id": 401873094,
-     "sport": "football",
-     "league": "nfl",
-     "description": "Carolina Panthers @ Tampa Bay Buccaneers"
-    }
-   }
-  ],
-  "keywords": [
-   "NFL",
-   "Tampa Bay Buccaneers",
-   "Carolina Panthers",
-   "Carolina Panthers @ Tampa Bay Buccaneers"
-  ],
-  "story": "TAMPA, Fla. -- \u2014 The <a href=\"http://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers\">Tampa Bay Buccaneers</a> didn't need much from <a href=\"http://www.espn.com/nfl/player/_/id/3052587/baker-mayfield\">Baker Mayfield</a> to rout the <a href=\"http://www.espn.com/nfl/team/_/name/car/carolina-panthers\">Carolina Panthers</a> last month. \n\n\r\n              Winning without a viable passing attack wasn't sustainable, however.\n\n\r\n              Mayfield threw just 11 passes in a 43-13 victory at Carolina on Oct. 25. He didn't even complete a pass in a 16-0 win over Atlanta the following week. But the run game could only get them so far.\n\n\r\n              Tampa Bay has lost two in a row heading into a key matchup Monday night against the Panthers. Mayfield threw a critical pick-6 in a loss to Chicago and had 187 yards passing and two TDs in a loss at Detroit.\n\n\r\n              The NFC South standings will be clear after this one. The Panthers (5-5) would move closer to a second straight division title with a victory. A win would put the Buccaneers (3-7) within one game of first place with a tiebreaker advantage over Carolina.\n\n\r\n              \u201cIt\u2019s been a frustrating year, but on the other side of it, everything we want is still in front of us,\u201d Mayfield said. \"So, it\u2019s (about) how can you handle it and get better, not waste any reps, the preparation, how can you do that the best as possible and prepare to take it one game at a time.\u201d\n\n\r\n              Mayfield is 6-1 against the Panthers since they cut him during the 2022 season. He revived his career in Tampa Bay in 2023 with <a href=\"http://www.espn.com/nfl/player/_/id/17762/dave-canales\">Dave Canales</a>, who spent one season as the offensive coordinator before going to Carolina.\n\n\r\n              \u201cWhen you look at the last game they didn't ask him to throw it a bunch. But the ones that he did, they were impactful,\" Canales said. \u201cThere was a scramble red zone play where he found a touchdown. ... Baker finds ways to get out of that arm tackle. That has to be an emphasis for our guys to lower their target.\u201d\n\n\r\n              Carolina's loss to Tampa Bay sparked a three-game losing streak. But the Panthers have responded with back-to-back wins against New Orleans and Baltimore to take control of the NFL's weakest division. The Falcons and Saints are also 3-7.\n\n\r\n              <a href=\"http://www.espn.com/nfl/player/_/id/4685720/bryce-young\">Bryce Young</a> led the go-ahead score in the fourth quarter last week to <a href=\"https://apnews.com/article/ravens-panthers-score-fdcd1ba9932c83dc7249956007786a88\">beat the Ravens 35-33.</a>\n\n\r\n              \u201cGame on the line, there\u2019s nobody else I want with the ball,\u201d Canales said. \u201cBryce Young is going to go there. He\u2019s going to be in control. He\u2019s going to be focused and locked into the moment, and that\u2019s what he looked like on that drive.\u201d\n\n\r\n              The Panthers have a two-game lead over the rest of the division for the first time since the end of the 2015 season \u2014 the year they last went to the Super Bowl.\n\n\r\n              A win over the Bucs would give Carolina at least one win over all three teams in the NFC South.\n\n\r\n              Panthers linebacker <a href=\"http://www.espn.com/nfl/player/_/id/4243256/devin-lloyd\">Devin Lloyd</a> acknowledged this is a golden opportunity to put some distance between them and the Bucs and even the head-to-head tiebreaker, but added \u201cultimately it\u2019s about going 1-0 this week.\u201d\n\n\r\n              <hl2>Need to know</hl2>\r\n              Carolina (5-5) at Tampa Bay (3-7).\n\n\r\n              When/where to watch: Monday, 8:15 p.m., EST, ESPN.\n\n\r\n              Latest odds: Buccaneers by 3\n\n\r\n              Against the spread: Buccaneers 4-6, Panthers 4-6.\n\n\r\n              Last week: Buccaneers lost to the Lions 31-21; Panthers beat Ravens 35-33.\n\n\r\n              Last meeting: Buccaneers beat Panthers 43-13 on Oct. 25 in Charlotte, North Carolina.\n\n\r\n              Series tied 26-26.\n\n\r\n              <hl2>Matchup to watch</hl2>\r\n              Buccaneers RB <a href=\"http://www.espn.com/nfl/player/_/id/4596448/bucky-irving\">Bucky Irving</a> and Kenneth Gainwell vs. Panthers front seven. Irving carried 24 times for 106 yards and two touchdowns and Gainwell added 14 rushes for 88 yards as the Bucs piled up 258 yards on the ground in a 43-13 blowout win over the Panthers last month. Less than two weeks later, the Panthers fired defensive coordinator <a href=\"http://www.espn.com/nfl/player/_/id/2116089/ejiro-evero\">Ejiro Evero</a> and promoted defensive line coach Todd Wash on an interim basis. Carolina has been better in the past three games against the run, although the did allow <a href=\"http://www.espn.com/nfl/player/_/id/3043078/derrick-henry\">Derrick Henry</a> and <a href=\"http://www.espn.com/nfl/player/_/id/4038441/justice-hill\">Justice Hill</a> to combine for 163 yards and two touchdowns on 19 carries last Sunday. \n\n\r\n              \u201cThe big message this week for us to be gap sound and tackle better,\u201d Panthers defensive lineman <a href=\"http://www.espn.com/nfl/player/_/id/4035495/derrick-brown\">Derrick Brown</a> said. \u201cGainwell and Bucky, they are still rolling. Last week they had a few long runs called back (because of penalties). Those guys can go east and west and fast as they can go north and south.\u201d\n\n\r\n              <hl2>Stats and stuff</hl2>\r\n              \u2014 The Panthers have not won at Raymond James Stadium since 2017.\n\n\r\n              \u2014 RB <a href=\"http://www.espn.com/nfl/player/_/id/4241416/chuba-hubbard\">Chuba Hubbard</a> has carried 54 times for 212 yards and four touchdowns in the past two weeks. He ranks fourth among all running backs in scrimmage yards (1,078) and is tied for fifth in scrimmage touchdowns (11).\n\n\r\n              \u2014 Young has 14 career game-winning drives, the second most among all quarterbacks since 2023 and tied with <a href=\"http://www.espn.com/nfl/player/_/id/4038941/justin-herbert\">Justin Herbert</a> and <a href=\"http://www.espn.com/nfl/player/_/id/2577417/dak-prescott\">Dak Prescott</a> for the most by a quarterback under the age of 26 in the Super Bowl era.\n\n\r\n              \u2014 Carolina\u2019s tight ends combined are tied for third in the league in receptions per game (7.1) and touchdowns receiving per game (0.8) and rank fourth in yards receiving per game (80.1).\n\n\r\n              \u2014 The Panthers have committed 93 penalties that have been accepted by their opponent, the most in the league.\n\n\r\n              \u2014 The Bucs have won 11 of the past 13 meetings.\n\n\r\n              \u2014 Mayfield has thrown a TD pass in 18 of his past 19 primetime games.\n\n\r\n              \u2014 Irving has 1,031 scrimmage yards (893 rush, 138 receiving) this season. \n\n\r\n              \u2014 WR <a href=\"http://www.espn.com/nfl/player/_/id/4567750/emeka-egbuka\">Emeka Egbuka</a> needs four catches to reach 100 career receptions.\n\n\r\n              \u2014 LB <a href=\"http://www.espn.com/nfl/player/_/id/4870998/josiah-trotter\">Josiah Trotter</a> ranks fifth among rookies with 84 tackles. \n\n\r\n              \u2014 Bucs are 2-10 in primetime games with Mayfield. \n\n\r\n              ------\n\n\r\n              Reed reported from Charlotte, North Carolina.\n\n\r\n              ------\n\n\r\n              \r\n                <a href=\"https://apnews.com/hub/nfl\">See AP\u2019s full NFL coverage here</a>",
-  "allowContentReactions": false,
-  "allowSearch": true,
-  "isLiveBlog": false,
-  "links": {
-   "api": {
-    "self": {
-     "href": "https://content.core.api.espn.com/v1/sports/news/50600479"
-    }
-   },
-   "app": {
-    "sportscenter": {
-     "href": "sportscenter://x-callback-url/showStory?uid=50600479"
-    }
-   },
-   "mobile": {
-    "href": "http://m.espn.go.com/nfl/story?storyId=50600479"
-   },
-   "web": {
-    "href": "http://www.espn.com/nfl/preview?gameId=401873094"
-   }
-  },
-  "premium": false
- },
- "winprobability": [],
- "predictor": {
-  "header": "Matchup Predictor",
-  "homeTeam": {
-   "id": "27",
-   "gameProjection": "67.7"
-  },
-  "awayTeam": {
-   "id": "29",
-   "gameProjection": "32"
-  }
  },
  "header": {
   "id": "401873094",
@@ -4871,7 +4174,7 @@
     "commentaryAvailable": false,
     "liveAvailable": false,
     "onWatchESPN": true,
-    "recent": false,
+    "recent": true,
     "wallclockAvailable": false,
     "boxscoreSource": "none",
     "playByPlaySource": "none",
@@ -5422,7 +4725,7 @@
       "homeTeamOdds": {
        "favorite": true,
        "underdog": false,
-       "moneyLine": -188,
+       "moneyLine": -189,
        "spreadOdds": -105.0,
        "open": {
         "favorite": true,
@@ -5461,12 +4764,12 @@
          "american": "-105"
         },
         "moneyLine": {
-         "value": 1.53,
-         "displayValue": "25/47",
-         "alternateDisplayValue": "-188",
-         "decimal": 1.53,
-         "fraction": "25/47",
-         "american": "-188"
+         "value": 1.52,
+         "displayValue": "100/189",
+         "alternateDisplayValue": "-189",
+         "decimal": 1.52,
+         "fraction": "100/189",
+         "american": "-189"
         }
        },
        "team": {
@@ -5926,13 +5229,153 @@
    ]
   }
  },
- "wallclockAvailable": false,
- "meta": {
-  "gp_topic": "gp-football-nfl-401873094",
-  "gameSwitcherEnabled": true,
-  "picker_topic": "picker-football-nfl",
-  "gameState": "pre"
+ "article": {
+  "id": 50600479,
+  "nowId": "1-50600479",
+  "contentKey": "50600479-1-22-1",
+  "dataSourceIdentifier": "816b761024efc",
+  "publishedkey": "nfl401873094",
+  "type": "Preview",
+  "gameId": "401873094",
+  "headline": "Buccaneers will need more from Baker Mayfield and struggling passing attack to beat the Panthers",
+  "description": "\u2014 The Tampa Bay Buccaneers didn't need much from Baker Mayfield to rout the Carolina Panthers last month.",
+  "title": "Buccaneers will need more from Baker Mayfield and struggling passing attack to beat the Panthers",
+  "linkText": "Buccaneers will need more from Baker Mayfield and struggling passing attack to beat the Panthers",
+  "categorized": "2026-11-26T02:24:54Z",
+  "originallyPosted": "2026-11-26T02:24:53Z",
+  "lastModified": "2026-11-26T02:24:54Z",
+  "published": "2026-11-26T02:24:53Z",
+  "root": "nfl",
+  "section": "NFL",
+  "source": "AP",
+  "images": [],
+  "video": [],
+  "categories": [
+   {
+    "id": 9572,
+    "type": "league",
+    "uid": "s:20~l:28",
+    "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
+    "description": "NFL",
+    "sportId": 28,
+    "leagueId": 28,
+    "league": {
+     "id": 28,
+     "description": "NFL",
+     "abbreviation": "NFL",
+     "links": {
+      "mobile": {
+       "leagues": {
+        "href": "https://www.espn.com/nfl/"
+       }
+      },
+      "web": {
+       "leagues": {
+        "href": "https://www.espn.com/nfl/"
+       }
+      }
+     }
+    }
+   },
+   {
+    "id": 2091,
+    "type": "team",
+    "uid": "s:20~l:28~t:27",
+    "guid": "13e8b157-a75a-ff24-ae91-fa3d52ddf204",
+    "description": "Tampa Bay Buccaneers",
+    "sportId": 28,
+    "teamId": 27,
+    "team": {
+     "id": 27,
+     "description": "Tampa Bay Buccaneers",
+     "abbreviation": "TB",
+     "shortDisplayName": "Buccaneers",
+     "links": {
+      "mobile": {
+       "teams": {
+        "href": "https://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers"
+       }
+      },
+      "web": {
+       "teams": {
+        "href": "https://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers"
+       }
+      }
+     }
+    }
+   },
+   {
+    "id": 2146,
+    "type": "team",
+    "uid": "s:20~l:28~t:29",
+    "guid": "647c27bf-ab86-550e-5b83-91c29e73e4a9",
+    "description": "Carolina Panthers",
+    "sportId": 28,
+    "teamId": 29,
+    "team": {
+     "id": 29,
+     "description": "Carolina Panthers",
+     "abbreviation": "CAR",
+     "shortDisplayName": "Panthers",
+     "links": {
+      "mobile": {
+       "teams": {
+        "href": "https://www.espn.com/nfl/team/_/name/car/carolina-panthers"
+       }
+      },
+      "web": {
+       "teams": {
+        "href": "https://www.espn.com/nfl/team/_/name/car/carolina-panthers"
+       }
+      }
+     }
+    }
+   },
+   {
+    "type": "event",
+    "uid": "s:20~l:28~e:401873094",
+    "guid": "0b580ab2-eb7e-345b-90e6-3f196423f3fe",
+    "description": "Carolina Panthers @ Tampa Bay Buccaneers",
+    "eventId": 401873094,
+    "event": {
+     "id": 401873094,
+     "sport": "football",
+     "league": "nfl",
+     "description": "Carolina Panthers @ Tampa Bay Buccaneers"
+    }
+   }
+  ],
+  "keywords": [
+   "NFL",
+   "Tampa Bay Buccaneers",
+   "Carolina Panthers",
+   "Carolina Panthers @ Tampa Bay Buccaneers"
+  ],
+  "story": "TAMPA, Fla. -- \u2014 The <a href=\"http://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers\">Tampa Bay Buccaneers</a> didn't need much from <a href=\"http://www.espn.com/nfl/player/_/id/3052587/baker-mayfield\">Baker Mayfield</a> to rout the <a href=\"http://www.espn.com/nfl/team/_/name/car/carolina-panthers\">Carolina Panthers</a> last month. \n\n\r\n              Winning without a viable passing attack wasn't sustainable, however.\n\n\r\n              Mayfield threw just 11 passes in a 43-13 victory at Carolina on Oct. 25. He didn't even complete a pass in a 16-0 win over Atlanta the following week. But the run game could only get them so far.\n\n\r\n              Tampa Bay has lost two in a row heading into a key matchup Monday night against the Panthers. Mayfield threw a critical pick-6 in a loss to Chicago and had 187 yards passing and two TDs in a loss at Detroit.\n\n\r\n              The NFC South standings will be clear after this one. The Panthers (5-5) would move closer to a second straight division title with a victory. A win would put the Buccaneers (3-7) within one game of first place with a tiebreaker advantage over Carolina.\n\n\r\n              \u201cIt\u2019s been a frustrating year, but on the other side of it, everything we want is still in front of us,\u201d Mayfield said. \"So, it\u2019s (about) how can you handle it and get better, not waste any reps, the preparation, how can you do that the best as possible and prepare to take it one game at a time.\u201d\n\n\r\n              Mayfield is 6-1 against the Panthers since they cut him during the 2022 season. He revived his career in Tampa Bay in 2023 with <a href=\"http://www.espn.com/nfl/player/_/id/17762/dave-canales\">Dave Canales</a>, who spent one season as the offensive coordinator before going to Carolina.\n\n\r\n              \u201cWhen you look at the last game they didn't ask him to throw it a bunch. But the ones that he did, they were impactful,\" Canales said. \u201cThere was a scramble red zone play where he found a touchdown. ... Baker finds ways to get out of that arm tackle. That has to be an emphasis for our guys to lower their target.\u201d\n\n\r\n              Carolina's loss to Tampa Bay sparked a three-game losing streak. But the Panthers have responded with back-to-back wins against New Orleans and Baltimore to take control of the NFL's weakest division. The Falcons and Saints are also 3-7.\n\n\r\n              <a href=\"http://www.espn.com/nfl/player/_/id/4685720/bryce-young\">Bryce Young</a> led the go-ahead score in the fourth quarter last week to <a href=\"https://apnews.com/article/ravens-panthers-score-fdcd1ba9932c83dc7249956007786a88\">beat the Ravens 35-33.</a>\n\n\r\n              \u201cGame on the line, there\u2019s nobody else I want with the ball,\u201d Canales said. \u201cBryce Young is going to go there. He\u2019s going to be in control. He\u2019s going to be focused and locked into the moment, and that\u2019s what he looked like on that drive.\u201d\n\n\r\n              The Panthers have a two-game lead over the rest of the division for the first time since the end of the 2015 season \u2014 the year they last went to the Super Bowl.\n\n\r\n              A win over the Bucs would give Carolina at least one win over all three teams in the NFC South.\n\n\r\n              Panthers linebacker <a href=\"http://www.espn.com/nfl/player/_/id/4243256/devin-lloyd\">Devin Lloyd</a> acknowledged this is a golden opportunity to put some distance between them and the Bucs and even the head-to-head tiebreaker, but added \u201cultimately it\u2019s about going 1-0 this week.\u201d\n\n\r\n              <hl2>Need to know</hl2>\r\n              Carolina (5-5) at Tampa Bay (3-7).\n\n\r\n              When/where to watch: Monday, 8:15 p.m., EST, ESPN.\n\n\r\n              Latest odds: Buccaneers by 3\n\n\r\n              Against the spread: Buccaneers 4-6, Panthers 4-6.\n\n\r\n              Last week: Buccaneers lost to the Lions 31-21; Panthers beat Ravens 35-33.\n\n\r\n              Last meeting: Buccaneers beat Panthers 43-13 on Oct. 25 in Charlotte, North Carolina.\n\n\r\n              Series tied 26-26.\n\n\r\n              <hl2>Matchup to watch</hl2>\r\n              Buccaneers RB <a href=\"http://www.espn.com/nfl/player/_/id/4596448/bucky-irving\">Bucky Irving</a> and Kenneth Gainwell vs. Panthers front seven. Irving carried 24 times for 106 yards and two touchdowns and Gainwell added 14 rushes for 88 yards as the Bucs piled up 258 yards on the ground in a 43-13 blowout win over the Panthers last month. Less than two weeks later, the Panthers fired defensive coordinator <a href=\"http://www.espn.com/nfl/player/_/id/2116089/ejiro-evero\">Ejiro Evero</a> and promoted defensive line coach Todd Wash on an interim basis. Carolina has been better in the past three games against the run, although the did allow <a href=\"http://www.espn.com/nfl/player/_/id/3043078/derrick-henry\">Derrick Henry</a> and <a href=\"http://www.espn.com/nfl/player/_/id/4038441/justice-hill\">Justice Hill</a> to combine for 163 yards and two touchdowns on 19 carries last Sunday. \n\n\r\n              \u201cThe big message this week for us to be gap sound and tackle better,\u201d Panthers defensive lineman <a href=\"http://www.espn.com/nfl/player/_/id/4035495/derrick-brown\">Derrick Brown</a> said. \u201cGainwell and Bucky, they are still rolling. Last week they had a few long runs called back (because of penalties). Those guys can go east and west and fast as they can go north and south.\u201d\n\n\r\n              <hl2>Stats and stuff</hl2>\r\n              \u2014 The Panthers have not won at Raymond James Stadium since 2017.\n\n\r\n              \u2014 RB <a href=\"http://www.espn.com/nfl/player/_/id/4241416/chuba-hubbard\">Chuba Hubbard</a> has carried 54 times for 212 yards and four touchdowns in the past two weeks. He ranks fourth among all running backs in scrimmage yards (1,078) and is tied for fifth in scrimmage touchdowns (11).\n\n\r\n              \u2014 Young has 14 career game-winning drives, the second most among all quarterbacks since 2023 and tied with <a href=\"http://www.espn.com/nfl/player/_/id/4038941/justin-herbert\">Justin Herbert</a> and <a href=\"http://www.espn.com/nfl/player/_/id/2577417/dak-prescott\">Dak Prescott</a> for the most by a quarterback under the age of 26 in the Super Bowl era.\n\n\r\n              \u2014 Carolina\u2019s tight ends combined are tied for third in the league in receptions per game (7.1) and touchdowns receiving per game (0.8) and rank fourth in yards receiving per game (80.1).\n\n\r\n              \u2014 The Panthers have committed 93 penalties that have been accepted by their opponent, the most in the league.\n\n\r\n              \u2014 The Bucs have won 11 of the past 13 meetings.\n\n\r\n              \u2014 Mayfield has thrown a TD pass in 18 of his past 19 primetime games.\n\n\r\n              \u2014 Irving has 1,031 scrimmage yards (893 rush, 138 receiving) this season. \n\n\r\n              \u2014 WR <a href=\"http://www.espn.com/nfl/player/_/id/4567750/emeka-egbuka\">Emeka Egbuka</a> needs four catches to reach 100 career receptions.\n\n\r\n              \u2014 LB <a href=\"http://www.espn.com/nfl/player/_/id/4870998/josiah-trotter\">Josiah Trotter</a> ranks fifth among rookies with 84 tackles. \n\n\r\n              \u2014 Bucs are 2-10 in primetime games with Mayfield. \n\n\r\n              ------\n\n\r\n              Reed reported from Charlotte, North Carolina.\n\n\r\n              ------\n\n\r\n              \r\n                <a href=\"https://apnews.com/hub/nfl\">See AP\u2019s full NFL coverage here</a>",
+  "allowContentReactions": false,
+  "allowSearch": true,
+  "isLiveBlog": false,
+  "links": {
+   "api": {
+    "self": {
+     "href": "https://content.core.api.espn.com/v1/sports/news/50600479"
+    }
+   },
+   "app": {
+    "sportscenter": {
+     "href": "sportscenter://x-callback-url/showStory?uid=50600479"
+    }
+   },
+   "mobile": {
+    "href": "http://m.espn.go.com/nfl/story?storyId=50600479"
+   },
+   "web": {
+    "href": "http://www.espn.com/nfl/preview?gameId=401873094"
+   }
+  },
+  "premium": false
  },
+ "wallclockAvailable": false,
  "ticketsInfo": {
   "tickets": [
    {
@@ -5946,27 +5389,27 @@
     "type": "team"
    },
    {
-    "ticketName": "11/30 vs Panthers 3155 tickets left",
+    "ticketName": "11/30 vs Panthers 2591 tickets left",
     "ticketLink": "https://www.vividseats.com/tampa-bay-buccaneers-tickets-tampa-raymond-james-stadium-3-2-2027/production/6496258?wsUser=717",
     "type": "event"
    },
    {
-    "ticketName": "12/6 vs Chargers 5957 tickets left",
+    "ticketName": "12/6 vs Chargers 5894 tickets left",
     "ticketLink": "https://www.vividseats.com/tampa-bay-buccaneers-tickets-tampa-raymond-james-stadium-3-5-2027/production/6496272?wsUser=717",
     "type": "event"
    },
    {
-    "ticketName": "12/13 @ Ravens 7185 tickets left",
+    "ticketName": "12/13 @ Ravens 7208 tickets left",
     "ticketLink": "https://www.vividseats.com/baltimore-ravens-tickets-baltimore-mt-bank-stadium-3-6-2026/production/6487492?wsUser=717",
     "type": "event"
    },
    {
-    "ticketName": "12/20 vs Saints 6030 tickets left",
+    "ticketName": "12/20 vs Saints 6006 tickets left",
     "ticketLink": "https://www.vividseats.com/tampa-bay-buccaneers-tickets-tampa-raymond-james-stadium-3-8-2027/production/6496283?wsUser=717",
     "type": "event"
    },
    {
-    "ticketName": "12/27 @ Falcons 7070 tickets left",
+    "ticketName": "12/27 @ Falcons 7088 tickets left",
     "ticketLink": "https://www.vividseats.com/atlanta-falcons-tickets-atlanta-mercedes-benz-stadium-3-3-2026/production/6487139?wsUser=717",
     "type": "event"
    },
@@ -5985,7 +5428,7 @@
    "opponentTeamName": "Panthers",
    "currentTeamName": "Buccaneers",
    "venueName": "Raymond James Stadium",
-   "summary": "Tickets as low as $42",
+   "summary": "Tickets as low as $43",
    "date": "2026-12-01T01:15Z",
    "dateDay": "Mon",
    "homeAway": "home",
@@ -5995,6 +5438,12 @@
    "teamLink": "https://www.vividseats.com/tampa-bay-buccaneers-tickets--sports-nfl-football/performer/839?wsUser=717",
    "timeValid": true
   }
+ },
+ "meta": {
+  "gp_topic": "gp-football-nfl-401873094",
+  "gameSwitcherEnabled": true,
+  "picker_topic": "picker-football-nfl",
+  "gameState": "pre"
  },
  "standings": {
   "fullViewLink": {
