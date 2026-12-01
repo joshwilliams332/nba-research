@@ -21397,7 +21397,7 @@
         "status": "Active",
         "injuries": {
          "status": "Active",
-         "date": "2026-11-20T05:16Z",
+         "date": "2026-12-01T02:23Z",
          "type": {
           "id": "0",
           "name": "INJURY_STATUS_ACTIVE",
@@ -21603,6 +21603,189 @@
    },
    "injuries": [
     {
+     "status": "Injured Reserve",
+     "date": "2026-12-01T00:22Z",
+     "athlete": {
+      "id": "3919117",
+      "uid": "s:20~l:28~a:3919117",
+      "guid": "3ce75e87-2c6d-5a79-e349-2caa21b3cb07",
+      "lastName": "Al-Shaair",
+      "fullName": "Azeez Al-Shaair",
+      "displayName": "Azeez Al-Shaair",
+      "shortName": "A. Al-Shaair",
+      "links": [
+       {
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/3919117/azeez-al-shaair",
+        "text": "Player Card"
+       }
+      ],
+      "headshot": {
+       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/3919117.png",
+       "alt": "Azeez Al-Shaair"
+      },
+      "jersey": "0",
+      "position": {
+       "name": "Linebacker",
+       "displayName": "Linebacker",
+       "abbreviation": "LB"
+      },
+      "collegeAthlete": {
+       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/3919117?lang=en&region=us"
+      },
+      "status": {
+       "id": "13",
+       "name": "Day-To-Day",
+       "type": "day-to-day",
+       "abbreviation": "Day-To-Day"
+      }
+     },
+     "type": {
+      "id": "5",
+      "name": "INJURY_STATUS_IR",
+      "description": "Injured Reserve",
+      "abbreviation": "IR"
+     },
+     "details": {
+      "fantasyStatus": {
+       "description": "IR",
+       "abbreviation": "IR",
+       "displayDescription": "IR"
+      },
+      "type": "Groin",
+      "location": "Groin",
+      "detail": "Surgery",
+      "side": "Not Specified",
+      "returnDate": "2027-01-16"
+     }
+    },
+    {
+     "status": "Out",
+     "date": "2026-11-30T22:20Z",
+     "athlete": {
+      "id": "2976560",
+      "uid": "s:20~l:28~a:2976560",
+      "guid": "258aad67-a3d9-14d7-ae74-1eafcb1069dc",
+      "lastName": "Hunter",
+      "fullName": "Danielle Hunter",
+      "displayName": "Danielle Hunter",
+      "shortName": "D. Hunter",
+      "links": [
+       {
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/2976560/danielle-hunter",
+        "text": "Player Card"
+       }
+      ],
+      "headshot": {
+       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/2976560.png",
+       "alt": "Danielle Hunter"
+      },
+      "jersey": "55",
+      "position": {
+       "name": "Defensive End",
+       "displayName": "Defensive End",
+       "abbreviation": "DE"
+      },
+      "collegeAthlete": {
+       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/534447?lang=en&region=us"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "type": {
+      "id": "4",
+      "name": "INJURY_STATUS_OUT",
+      "description": "out",
+      "abbreviation": "O"
+     },
+     "details": {
+      "fantasyStatus": {
+       "description": "QUESTIONABLE",
+       "abbreviation": "QUESTIONABLE",
+       "displayDescription": "Questionable"
+      },
+      "type": "Hamstring",
+      "location": "Leg",
+      "detail": "Strain",
+      "side": "Not Specified",
+      "returnDate": "2026-12-06"
+     }
+    },
+    {
+     "status": "Questionable",
+     "date": "2026-11-30T22:11Z",
+     "athlete": {
+      "id": "4685724",
+      "uid": "s:20~l:28~a:4685724",
+      "guid": "d08ac2e7-518c-3ca3-b3b8-9262906e6a27",
+      "lastName": "Anderson Jr.",
+      "fullName": "Will Anderson Jr.",
+      "displayName": "Will Anderson Jr.",
+      "shortName": "W. Anderson Jr.",
+      "links": [
+       {
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4685724/will-anderson-jr",
+        "text": "Player Card"
+       }
+      ],
+      "headshot": {
+       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4685724.png",
+       "alt": "Will Anderson Jr."
+      },
+      "jersey": "51",
+      "position": {
+       "name": "Defensive End",
+       "displayName": "Defensive End",
+       "abbreviation": "DE"
+      },
+      "collegeAthlete": {
+       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/4685724?lang=en&region=us"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "type": {
+      "id": "2",
+      "name": "INJURY_STATUS_QUESTIONABLE",
+      "description": "questionable",
+      "abbreviation": "Q"
+     },
+     "details": {
+      "fantasyStatus": {
+       "description": "QUESTIONABLE",
+       "abbreviation": "QUESTIONABLE",
+       "displayDescription": "Questionable"
+      },
+      "type": "Eye",
+      "location": "Head",
+      "detail": "Not Specified",
+      "side": "Not Specified",
+      "returnDate": "2026-12-06"
+     }
+    },
+    {
      "status": "Out",
      "date": "2026-11-30T16:19Z",
      "athlete": {
@@ -21667,67 +21850,6 @@
      "status": "Out",
      "date": "2026-11-30T16:19Z",
      "athlete": {
-      "id": "2976560",
-      "uid": "s:20~l:28~a:2976560",
-      "guid": "258aad67-a3d9-14d7-ae74-1eafcb1069dc",
-      "lastName": "Hunter",
-      "fullName": "Danielle Hunter",
-      "displayName": "Danielle Hunter",
-      "shortName": "D. Hunter",
-      "links": [
-       {
-        "rel": [
-         "playercard",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/_/id/2976560/danielle-hunter",
-        "text": "Player Card"
-       }
-      ],
-      "headshot": {
-       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/2976560.png",
-       "alt": "Danielle Hunter"
-      },
-      "jersey": "55",
-      "position": {
-       "name": "Defensive End",
-       "displayName": "Defensive End",
-       "abbreviation": "DE"
-      },
-      "collegeAthlete": {
-       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/534447?lang=en&region=us"
-      },
-      "status": {
-       "id": "1",
-       "name": "Active",
-       "type": "active",
-       "abbreviation": "Active"
-      }
-     },
-     "type": {
-      "id": "4",
-      "name": "INJURY_STATUS_OUT",
-      "description": "out",
-      "abbreviation": "O"
-     },
-     "details": {
-      "fantasyStatus": {
-       "description": "QUESTIONABLE",
-       "abbreviation": "QUESTIONABLE",
-       "displayDescription": "Questionable"
-      },
-      "type": "Hamstring",
-      "location": "Leg",
-      "detail": "Strain",
-      "side": "Not Specified",
-      "returnDate": "2026-12-06"
-     }
-    },
-    {
-     "status": "Out",
-     "date": "2026-11-30T16:19Z",
-     "athlete": {
       "id": "4362504",
       "uid": "s:20~l:28~a:4362504",
       "guid": "1f1316c2-69bc-83a0-ec78-fe5c15c04546",
@@ -21782,128 +21904,6 @@
       "location": "Arm",
       "detail": "Not Specified",
       "side": "Not Specified",
-      "returnDate": "2026-12-06"
-     }
-    },
-    {
-     "status": "Out",
-     "date": "2026-11-30T16:19Z",
-     "athlete": {
-      "id": "4429022",
-      "uid": "s:20~l:28~a:4429022",
-      "guid": "399d0ebb-43a6-3c68-a978-cb744c759208",
-      "lastName": "Boutte",
-      "fullName": "Kayshon Boutte",
-      "displayName": "Kayshon Boutte",
-      "shortName": "K. Boutte",
-      "links": [
-       {
-        "rel": [
-         "playercard",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/_/id/4429022/kayshon-boutte",
-        "text": "Player Card"
-       }
-      ],
-      "headshot": {
-       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4429022.png",
-       "alt": "Kayshon Boutte"
-      },
-      "jersey": "14",
-      "position": {
-       "name": "Wide Receiver",
-       "displayName": "Wide Receiver",
-       "abbreviation": "WR"
-      },
-      "collegeAthlete": {
-       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/4429022?lang=en&region=us"
-      },
-      "status": {
-       "id": "1",
-       "name": "Active",
-       "type": "active",
-       "abbreviation": "Active"
-      }
-     },
-     "type": {
-      "id": "4",
-      "name": "INJURY_STATUS_OUT",
-      "description": "out",
-      "abbreviation": "O"
-     },
-     "details": {
-      "fantasyStatus": {
-       "description": "QUESTIONABLE",
-       "abbreviation": "QUESTIONABLE",
-       "displayDescription": "Questionable"
-      },
-      "type": "Hip",
-      "location": "Leg",
-      "detail": "Not Specified",
-      "side": "Not Specified",
-      "returnDate": "2026-12-06"
-     }
-    },
-    {
-     "status": "Questionable",
-     "date": "2026-11-29T22:42Z",
-     "athlete": {
-      "id": "4242227",
-      "uid": "s:20~l:28~a:4242227",
-      "guid": "bb11bb29-1804-0692-f781-f071a4a09389",
-      "lastName": "Ingram",
-      "fullName": "Ed Ingram",
-      "displayName": "Ed Ingram",
-      "shortName": "E. Ingram",
-      "links": [
-       {
-        "rel": [
-         "playercard",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/_/id/4242227/ed-ingram",
-        "text": "Player Card"
-       }
-      ],
-      "headshot": {
-       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4242227.png",
-       "alt": "Ed Ingram"
-      },
-      "jersey": "69",
-      "position": {
-       "name": "Guard",
-       "displayName": "Guard",
-       "abbreviation": "G"
-      },
-      "collegeAthlete": {
-       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/4242227?lang=en&region=us"
-      },
-      "status": {
-       "id": "1",
-       "name": "Active",
-       "type": "active",
-       "abbreviation": "Active"
-      }
-     },
-     "type": {
-      "id": "2",
-      "name": "INJURY_STATUS_QUESTIONABLE",
-      "description": "questionable",
-      "abbreviation": "Q"
-     },
-     "details": {
-      "fantasyStatus": {
-       "description": "QUESTIONABLE",
-       "abbreviation": "QUESTIONABLE",
-       "displayDescription": "Questionable"
-      },
-      "type": "Shoulder",
-      "location": "Arm",
-      "detail": "Stinger",
-      "side": "Right",
       "returnDate": "2026-12-06"
      }
     }
@@ -23221,320 +23221,25 @@
   },
   "articles": [
    {
-    "id": 50646972,
-    "nowId": "1-50646972",
-    "contentKey": "50646972-1-293-1",
-    "dataSourceIdentifier": "6352281d4f94d",
-    "type": "Media",
-    "headline": "Daniel Jones signs with Atlanta Falcons",
-    "description": "Ian Rapoport details Jones move to the Falcons' practice squad ten days after his release from the Colts.",
-    "lastModified": "2026-11-30T19:52:48Z",
-    "published": "2026-11-30T19:52:48Z",
-    "images": [
-     {
-      "name": "Daniel Jones signs with Atlanta Falcons",
-      "caption": "Ian Rapoport details Jones move to the Falcons' practice squad ten days after his release from the Colts.",
-      "alt": "",
-      "height": 324,
-      "width": 576,
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/dm_261130_Rapoport_Daniel_Jones_Collab/dm_261130_Rapoport_Daniel_Jones_Collab.jpg"
-     }
-    ],
-    "categories": [
-     {
-      "id": 1979,
-      "type": "team",
-      "uid": "s:20~l:28~t:1",
-      "guid": "49fd392a-86fe-4df3-1b77-9bbfa18b2ad5",
-      "description": "Atlanta Falcons",
-      "sportId": 28,
-      "teamId": 1,
-      "team": {
-       "id": 1,
-       "description": "Atlanta Falcons",
-       "abbreviation": "ATL",
-       "shortDisplayName": "Falcons",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/atl/atlanta-falcons"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/atl/atlanta-falcons"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 9572,
-      "type": "league",
-      "uid": "s:20~l:28",
-      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
-      "description": "NFL",
-      "sportId": 28,
-      "leagueId": 28,
-      "league": {
-       "id": 28,
-       "description": "NFL",
-       "abbreviation": "NFL",
-       "links": {
-        "mobile": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        },
-        "web": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 711824,
-      "type": "editorialindicator",
-      "guid": "d348c764-47d9-3e31-bd75-d39dfde52c26",
-      "description": "SC4U  - Eligible"
-     },
-     {
-      "id": 718171,
-      "type": "editorialindicator",
-      "guid": "2a4cc294-9e85-38be-b7ed-12d8b3f3c646",
-      "description": "SC4U - InstantAnalysis"
-     }
-    ],
-    "links": {
-     "api": {
-      "artwork": {
-       "href": "https://artwork.api.espn.com/artwork/collections/media/2b2e220f-cfd4-4297-ab4f-557592930f7a"
-      },
-      "self": {
-       "href": "https://content.core.api.espn.com/v1/video/clips/50646972"
-      }
-     },
-     "sportscenter": {
-      "href": "sportscenter://x-callback-url/showVideo?videoID=50646972&videoDSI=6352281d4f94d"
-     },
-     "web": {
-      "href": "https://www.espn.com/video/clip/_/id/50646972/daniel-jones-signs-atlanta-falcons",
-      "self": {
-       "href": "https://www.espn.com/video/clip/_/id/50646972/daniel-jones-signs-atlanta-falcons",
-       "dsi": {
-        "href": "https://www.espn.com/video/clip?id=6352281d4f94d"
-       }
-      }
-     }
-    },
-    "premium": false
-   },
-   {
-    "id": 50646955,
-    "nowId": "1-50646955",
-    "contentKey": "50646955-1-293-1",
-    "dataSourceIdentifier": "c18a38176dcf6",
-    "type": "Media",
-    "headline": "Why Schefter considers Daniel Jones to Falcons an interesting move",
-    "description": "Why Schefter considers Daniel Jones to Falcons an interesting move",
-    "lastModified": "2026-11-30T19:54:27Z",
-    "published": "2026-11-30T19:54:27Z",
-    "images": [
-     {
-      "name": "Why Schefter considers Daniel Jones to Falcons an interesting move",
-      "caption": "Why Schefter considers Daniel Jones to Falcons an interesting move",
-      "alt": "",
-      "height": 324,
-      "width": 576,
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/ss_20261130_144303995_3769650885/ss_20261130_144303995_3769650885.jpg"
-     }
-    ],
-    "categories": [
-     {
-      "id": 9572,
-      "type": "league",
-      "uid": "s:20~l:28",
-      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
-      "description": "NFL",
-      "sportId": 28,
-      "leagueId": 28,
-      "league": {
-       "id": 28,
-       "description": "NFL",
-       "abbreviation": "NFL",
-       "links": {
-        "mobile": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        },
-        "web": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 711826,
-      "type": "editorialindicator",
-      "guid": "122acb1b-7e9e-31cf-88a1-d2dc784385cf",
-      "description": "2 Star Rating"
-     },
-     {
-      "id": 177758,
-      "type": "topic",
-      "guid": "17256dc5-749f-706a-efe0-b8d4f205c4f3",
-      "description": "nfl game footage",
-      "sportId": 0,
-      "topicId": 615
-     },
-     {
-      "id": 379778,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:3917792",
-      "guid": "5ad1bcc2-57bc-bb72-bcd0-0cdd0d945444",
-      "description": "Daniel Jones",
-      "sportId": 28,
-      "athleteId": 3917792,
-      "athlete": {
-       "id": 3917792,
-       "description": "Daniel Jones",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/3917792/daniel-jones"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/3917792/daniel-jones"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 1979,
-      "type": "team",
-      "uid": "s:20~l:28~t:1",
-      "guid": "49fd392a-86fe-4df3-1b77-9bbfa18b2ad5",
-      "description": "Atlanta Falcons",
-      "sportId": 28,
-      "teamId": 1,
-      "team": {
-       "id": 1,
-       "description": "Atlanta Falcons",
-       "abbreviation": "ATL",
-       "shortDisplayName": "Falcons",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/atl/atlanta-falcons"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/atl/atlanta-falcons"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 730035,
-      "type": "editorialindicator",
-      "guid": "765b3968-7a2d-3d80-bded-8ba8b1e1cc03",
-      "description": "Verts - Exclude Content"
-     },
-     {
-      "id": 847094,
-      "type": "series",
-      "guid": "01aea468-4f39-44f3-9467-6b92c429450d",
-      "description": "Big Day with Peter Schrager",
-      "series": {
-       "description": "Big Day with Peter Schrager"
-      }
-     },
-     {
-      "id": 647276,
-      "type": "contributor",
-      "guid": "9d87b78b-7e77-379a-93b0-fabb318139f1",
-      "description": "Adam Schefter",
-      "slug": "adam-schefter",
-      "contributor": {
-       "id": 1344,
-       "description": "Adam Schefter",
-       "links": {
-        "mobile": {
-         "contributors": {
-          "href": "https://www.espn.com/contributor/adam-schefter"
-         }
-        },
-        "web": {
-         "contributors": {
-          "href": "https://www.espn.com/contributor/adam-schefter"
-         }
-        }
-       }
-      }
-     }
-    ],
-    "links": {
-     "api": {
-      "artwork": {
-       "href": "https://artwork.api.espn.com/artwork/collections/media/4b8a8a88-f34c-4327-a104-ee25b7abbfa6"
-      },
-      "self": {
-       "href": "https://content.core.api.espn.com/v1/video/clips/50646955"
-      }
-     },
-     "sportscenter": {
-      "href": "sportscenter://x-callback-url/showVideo?videoID=50646955&videoDSI=c18a38176dcf6"
-     },
-     "web": {
-      "href": "https://www.espn.com/video/clip/_/id/50646955/why-schefter-considers-daniel-jones-falcons-interesting-move",
-      "self": {
-       "href": "https://www.espn.com/video/clip/_/id/50646955/why-schefter-considers-daniel-jones-falcons-interesting-move",
-       "dsi": {
-        "href": "https://www.espn.com/video/clip?id=c18a38176dcf6"
-       }
-      }
-     }
-    },
-    "premium": false
-   },
-   {
-    "id": 50646900,
-    "nowId": "1-50646900",
-    "contentKey": "50646900-1-5-1",
-    "dataSourceIdentifier": "153fdf96799fd",
+    "id": 50650999,
+    "nowId": "1-50650999",
+    "contentKey": "50650999-1-5-1",
+    "dataSourceIdentifier": "3c4065701b46b",
     "type": "HeadlineNews",
-    "headline": "Seahawks' Macdonald not ready to make call on QB but says OC Fleury's job safe",
-    "description": "Seahawks coach Mike Macdonald says he's not ready to make a decision about whether to stick with QB Sam Darnold but he's sure he's not firing OC Brian Fleury.",
-    "lastModified": "2026-11-30T20:29:13Z",
-    "published": "2026-11-30T20:29:13Z",
+    "headline": "Buccaneers lose again, but Mayfield's struggles 'not injury-related at all'",
+    "description": "Tampa Bay quarterback Baker Mayfield had another uneven performance in the Buccaneers' 38-20 loss to the Carolina Panthers on Monday, but the veteran was adamant that missing throws had nothing to do with the right thumb dislocation he suffered in Week 3.",
+    "lastModified": "2026-12-01T06:02:21Z",
+    "published": "2026-12-01T06:02:21Z",
     "images": [
      {
-      "dataSourceIdentifier": "1285edb3ae94f",
-      "id": 50646847,
+      "dataSourceIdentifier": "ff766df1731fe",
+      "id": 50650946,
       "type": "header",
-      "name": "Sam Darnold, Brian Fleury [1296x729]",
-      "credit": "Steven Bisig-Imagn Images",
-      "height": 729,
-      "width": 1296,
-      "url": "https://a.espncdn.com/photo/2026/1130/r1753686_1296x729_16-9.jpg"
-     },
-     {
-      "type": "Media",
-      "name": "Stephen A. and Orlovsky get heated during Sam Darnold debate",
-      "caption": "Stephen A. and Orlovsky get heated during Sam Darnold debate",
-      "height": 324,
-      "width": 576,
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/ss_20261130_102829028_3769461/ss_20261130_102829028_3769461.jpg"
+      "name": "Baker Mayfield [600x600]",
+      "credit": "Getty Images",
+      "height": 600,
+      "width": 600,
+      "url": "https://a.espncdn.com/photo/2026/1201/r1753878_600x600_1-1.jpg"
      }
     ],
     "categories": [
@@ -23573,154 +23278,158 @@
       }
      },
      {
-      "id": 1693,
+      "id": 2091,
       "type": "team",
-      "uid": "s:20~l:28~t:26",
-      "guid": "3767a23c-a17d-294f-288a-9086ad1f0680",
-      "description": "Seattle Seahawks",
+      "uid": "s:20~l:28~t:27",
+      "guid": "13e8b157-a75a-ff24-ae91-fa3d52ddf204",
+      "description": "Tampa Bay Buccaneers",
       "sportId": 28,
-      "teamId": 26,
+      "teamId": 27,
       "team": {
-       "id": 26,
-       "description": "Seattle Seahawks",
-       "abbreviation": "SEA",
-       "shortDisplayName": "Seahawks",
+       "id": 27,
+       "description": "Tampa Bay Buccaneers",
+       "abbreviation": "TB",
+       "shortDisplayName": "Buccaneers",
        "links": {
         "mobile": {
          "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/sea/seattle-seahawks"
+          "href": "https://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers"
          }
         },
         "web": {
          "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/sea/seattle-seahawks"
+          "href": "https://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers"
          }
         }
        }
       }
      },
      {
-      "id": 184497,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:3912547",
-      "guid": "938f19a1-ef9b-618c-2365-d55291e0fcc6",
-      "description": "Sam Darnold",
+      "id": 2146,
+      "type": "team",
+      "uid": "s:20~l:28~t:29",
+      "guid": "647c27bf-ab86-550e-5b83-91c29e73e4a9",
+      "description": "Carolina Panthers",
       "sportId": 28,
-      "athleteId": 3912547,
+      "teamId": 29,
+      "team": {
+       "id": 29,
+       "description": "Carolina Panthers",
+       "abbreviation": "CAR",
+       "shortDisplayName": "Panthers",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/car/carolina-panthers"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/car/carolina-panthers"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 184532,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:3052587",
+      "guid": "5bb4376a-d089-e3e4-e49a-44f1d709a012",
+      "description": "Baker Mayfield",
+      "sportId": 28,
+      "athleteId": 3052587,
       "athlete": {
-       "id": 3912547,
-       "description": "Sam Darnold",
+       "id": 3052587,
+       "description": "Baker Mayfield",
        "links": {
         "mobile": {
          "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/3912547/sam-darnold"
+          "href": "https://www.espn.com/nfl/player/_/id/3052587/baker-mayfield"
          }
         },
         "web": {
          "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/3912547/sam-darnold"
+          "href": "https://www.espn.com/nfl/player/_/id/3052587/baker-mayfield"
          }
         }
        }
       }
      },
      {
-      "id": 379932,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:3924327",
-      "guid": "0b8ae860-a909-6cdb-db2d-8e3fe1b28d83",
-      "description": "Drew Lock",
-      "sportId": 28,
-      "athleteId": 3924327,
-      "athlete": {
-       "id": 3924327,
-       "description": "Drew Lock",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/3924327/drew-lock"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/3924327/drew-lock"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 696377,
+      "id": 696353,
       "type": "contributor",
-      "guid": "30f83980-4ee4-338b-a7dc-3d67220efd61",
-      "description": "Brady Henderson",
-      "slug": "brady-henderson",
+      "guid": "99dc8264-cb24-3d5b-b2bf-1a5e36dfeca0",
+      "description": "Marc Raimondi",
+      "slug": "marc-raimondi",
       "contributor": {
-       "id": 3118,
-       "description": "Brady Henderson"
+       "id": 3788,
+       "description": "Marc Raimondi"
       }
      }
     ],
-    "byline": "Brady Henderson",
+    "byline": "Marc Raimondi",
     "links": {
      "api": {
       "self": {
-       "href": "https://content.core.api.espn.com/v1/sports/news/50646900"
+       "href": "https://content.core.api.espn.com/v1/sports/news/50650999"
       }
      },
      "app": {
       "sportscenter": {
-       "href": "sportscenter://x-callback-url/showStory?uid=50646900"
+       "href": "sportscenter://x-callback-url/showStory?uid=50650999"
       }
      },
      "mobile": {
-      "href": "http://m.espn.go.com/nfl/story?storyId=50646900"
+      "href": "http://m.espn.go.com/nfl/story?storyId=50650999"
      },
      "web": {
-      "href": "https://www.espn.com/nfl/story/_/id/50646900/macdonald-not-ready-make-qb-call-says-oc-fleury-safe"
+      "href": "https://www.espn.com/nfl/story/_/id/50650999/mayfield-refuses-blame-injuries-buccaneers-loss"
      }
     },
     "premium": false
    },
    {
-    "id": 50646751,
-    "nowId": "1-50646751",
-    "contentKey": "50646751-1-5-1",
-    "dataSourceIdentifier": "0a292c0e710df",
-    "type": "HeadlineNews",
-    "headline": "Browns QB Deshaun Watson has tibial fracture, ligament damage, team says",
-    "description": "Browns quarterback Deshaun Watson suffered a fractured left tibial plateau and ligament damage to his knee during Sunday night's loss.",
-    "lastModified": "2026-11-30T20:19:53Z",
-    "published": "2026-11-30T20:19:53Z",
+    "id": 50638586,
+    "nowId": "1-50638586",
+    "contentKey": "50638586-1-6-1",
+    "dataSourceIdentifier": "a67289f616826",
+    "type": "Story",
+    "headline": "Panthers poke fun at Buccaneers multiple times after MNF to lead NFL trolls",
+    "description": "NFL teams around the league stayed petty during the holiday week, led by the Carolina Panthers.",
+    "lastModified": "2026-12-01T04:57:09Z",
+    "published": "2026-12-01T04:57:09Z",
     "images": [
      {
-      "dataSourceIdentifier": "9fd8fe4f621f7",
-      "id": 50645109,
+      "dataSourceIdentifier": "95619d1397a36",
+      "id": 50650309,
       "type": "header",
-      "name": "Deshaun Watson [1296x729]",
-      "credit": "AP Photo/Sue Ogrocki",
-      "height": 729,
-      "width": 1296,
-      "url": "https://a.espncdn.com/photo/2026/1130/r1753586_1296x729_16-9.jpg"
+      "name": "panthers for trolls [608x342]",
+      "credit": "(Photo by Mike Carlson/Getty Images)",
+      "height": 342,
+      "width": 608,
+      "url": "https://a.espncdn.com/photo/2026/1201/r1753858_608x342_16-9.jpg"
+     },
+     {
+      "dataSourceIdentifier": "6c6ba9467d751",
+      "id": 50638204,
+      "type": "header",
+      "name": "giants for trolls [608x342]",
+      "credit": "(Photo by Justin Casterline/Getty Images)",
+      "height": 342,
+      "width": 608,
+      "url": "https://a.espncdn.com/photo/2026/1129/r1753276_608x342_16-9.jpg"
      },
      {
       "type": "Media",
-      "name": "Why Rex Ryan isn't ruling out the Browns after Deshaun Watson's injury",
-      "caption": "Why Rex Ryan isn't ruling out the Browns after Deshaun Watson's injury ",
+      "name": "Chuba Hubbard rushes for 3 scores as Panthers take down Bucs",
+      "caption": "Chuba Hubbard rushes for 3 scores as Panthers take down Bucs ",
       "height": 324,
       "width": 576,
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/ss_20261130_084948021_3769424/ss_20261130_084948021_3769424.jpg"
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1201/28aea26f-3ac8-4b02-b243-d5cd30966b0e/28aea26f-3ac8-4b02-b243-d5cd30966b0e.jpg"
      }
     ],
     "categories": [
-     {
-      "id": 409224,
-      "type": "topic",
-      "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
-      "description": "news",
-      "sportId": 0,
-      "topicId": 781
-     },
      {
       "id": 9572,
       "type": "league",
@@ -23748,135 +23457,162 @@
       }
      },
      {
-      "id": 2719,
+      "id": 2146,
       "type": "team",
-      "uid": "s:20~l:28~t:5",
-      "guid": "539babc5-e5fb-753b-8ae1-c15032a91ef4",
-      "description": "Cleveland Browns",
+      "uid": "s:20~l:28~t:29",
+      "guid": "647c27bf-ab86-550e-5b83-91c29e73e4a9",
+      "description": "Carolina Panthers",
       "sportId": 28,
-      "teamId": 5,
+      "teamId": 29,
       "team": {
-       "id": 5,
-       "description": "Cleveland Browns",
-       "abbreviation": "CLE",
-       "shortDisplayName": "Browns",
+       "id": 29,
+       "description": "Carolina Panthers",
+       "abbreviation": "CAR",
+       "shortDisplayName": "Panthers",
        "links": {
         "mobile": {
          "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/cle/cleveland-browns"
+          "href": "https://www.espn.com/nfl/team/_/name/car/carolina-panthers"
          }
         },
         "web": {
          "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/cle/cleveland-browns"
+          "href": "https://www.espn.com/nfl/team/_/name/car/carolina-panthers"
          }
         }
        }
       }
      },
      {
-      "id": 166843,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:3122840",
-      "guid": "b6ec8e9e-3d85-a1de-9d0a-5a51621a9c20",
-      "description": "Deshaun Watson",
+      "id": 1352,
+      "type": "team",
+      "uid": "s:20~l:28~t:19",
+      "guid": "378600ea-2397-8364-8399-b7c1606a49a7",
+      "description": "New York Giants",
       "sportId": 28,
-      "athleteId": 3122840,
-      "athlete": {
-       "id": 3122840,
-       "description": "Deshaun Watson",
+      "teamId": 19,
+      "team": {
+       "id": 19,
+       "description": "New York Giants",
+       "abbreviation": "NYG",
+       "shortDisplayName": "Giants",
        "links": {
         "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/3122840/deshaun-watson"
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/nyg/new-york-giants"
          }
         },
         "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/3122840/deshaun-watson"
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/nyg/new-york-giants"
          }
         }
        }
       }
      },
      {
-      "id": 696247,
-      "type": "contributor",
-      "guid": "48ff5193-afea-319f-914b-89b575869d5a",
-      "description": "Daniel Oyefusi",
-      "slug": "daniel-oyefusi",
-      "contributor": {
-       "id": 4053,
-       "description": "Daniel Oyefusi"
-      }
-     }
-    ],
-    "byline": "Daniel Oyefusi",
-    "links": {
-     "api": {
-      "self": {
-       "href": "https://content.core.api.espn.com/v1/sports/news/50646751"
-      }
-     },
-     "app": {
-      "sportscenter": {
-       "href": "sportscenter://x-callback-url/showStory?uid=50646751"
-      }
-     },
-     "mobile": {
-      "href": "http://m.espn.go.com/nfl/story?storyId=50646751"
-     },
-     "web": {
-      "href": "https://www.espn.com/nfl/story/_/id/50646751/browns-qb-deshaun-watson-tibial-fracture-ligament-damage"
-     }
-    },
-    "premium": false
-   },
-   {
-    "id": 50646697,
-    "nowId": "1-50646697",
-    "contentKey": "50646697-1-5-1",
-    "dataSourceIdentifier": "c302d0a326038",
-    "type": "HeadlineNews",
-    "headline": "Broncos defensive line coach Jamar Cain dies at 46",
-    "description": "Denver Broncos defensive line coach Jamar Cain has died, the team announced Monday. He was 46 years old.",
-    "lastModified": "2026-11-30T20:20:53Z",
-    "published": "2026-11-30T20:20:53Z",
-    "images": [
-     {
-      "dataSourceIdentifier": "e81b0741be0ae",
-      "id": 50646710,
-      "type": "header",
-      "name": "Jamar Cain [1296x729]",
-      "alt": "Jamar Cain",
-      "credit": "Michael Allio/Icon Sportswire/Getty Images",
-      "height": 729,
-      "width": 1296,
-      "url": "https://a.espncdn.com/photo/2026/1130/r1753679_1296x729_16-9.jpg"
-     }
-    ],
-    "categories": [
-     {
-      "id": 9572,
-      "type": "league",
-      "uid": "s:20~l:28",
-      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
-      "description": "NFL",
+      "id": 2942,
+      "type": "team",
+      "uid": "s:20~l:28~t:11",
+      "guid": "582d14eb-da61-e505-cc40-d972a1b60ed1",
+      "description": "Indianapolis Colts",
       "sportId": 28,
-      "leagueId": 28,
-      "league": {
-       "id": 28,
-       "description": "NFL",
-       "abbreviation": "NFL",
+      "teamId": 11,
+      "team": {
+       "id": 11,
+       "description": "Indianapolis Colts",
+       "abbreviation": "IND",
+       "shortDisplayName": "Colts",
        "links": {
         "mobile": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/ind/indianapolis-colts"
          }
         },
         "web": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/ind/indianapolis-colts"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 1407,
+      "type": "team",
+      "uid": "s:20~l:28~t:21",
+      "guid": "d1a9b001-1df7-fbd7-ae4c-6ca7065286ec",
+      "description": "Philadelphia Eagles",
+      "sportId": 28,
+      "teamId": 21,
+      "team": {
+       "id": 21,
+       "description": "Philadelphia Eagles",
+       "abbreviation": "PHI",
+       "shortDisplayName": "Eagles",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/phi/philadelphia-eagles"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/phi/philadelphia-eagles"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 1298,
+      "type": "team",
+      "uid": "s:20~l:28~t:6",
+      "guid": "b0fc8fb7-9dbe-e574-9008-6f0ee7c6b234",
+      "description": "Dallas Cowboys",
+      "sportId": 28,
+      "teamId": 6,
+      "team": {
+       "id": 6,
+       "description": "Dallas Cowboys",
+       "abbreviation": "DAL",
+       "shortDisplayName": "Cowboys",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/dal/dallas-cowboys"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/dal/dallas-cowboys"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 2776,
+      "type": "team",
+      "uid": "s:20~l:28~t:23",
+      "guid": "debcd592-8d53-71f1-fc15-5c8b8ef9df6e",
+      "description": "Pittsburgh Steelers",
+      "sportId": 28,
+      "teamId": 23,
+      "team": {
+       "id": 23,
+       "description": "Pittsburgh Steelers",
+       "abbreviation": "PIT",
+       "shortDisplayName": "Steelers",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/pit/pittsburgh-steelers"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/pit/pittsburgh-steelers"
          }
         }
        }
@@ -23910,73 +23646,453 @@
       }
      },
      {
-      "id": 409224,
-      "type": "topic",
-      "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
-      "description": "news",
-      "sportId": 0,
-      "topicId": 781
+      "id": 1519,
+      "type": "team",
+      "uid": "s:20~l:28~t:14",
+      "guid": "2e1473b2-e269-fd7a-1137-c1edacb85986",
+      "description": "Los Angeles Rams",
+      "sportId": 28,
+      "teamId": 14,
+      "team": {
+       "id": 14,
+       "description": "Los Angeles Rams",
+       "abbreviation": "LAR",
+       "shortDisplayName": "Rams",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 1861,
+      "type": "team",
+      "uid": "s:20~l:28~t:9",
+      "guid": "06cd3bcf-7a86-53d4-28e7-aa049dd36261",
+      "description": "Green Bay Packers",
+      "sportId": 28,
+      "teamId": 9,
+      "team": {
+       "id": 9,
+       "description": "Green Bay Packers",
+       "abbreviation": "GB",
+       "shortDisplayName": "Packers",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/gb/green-bay-packers"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/gb/green-bay-packers"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 1462,
+      "type": "team",
+      "uid": "s:20~l:28~t:28",
+      "guid": "fbeaf73e-6d6c-cca4-0809-713d9d741f90",
+      "description": "Washington Commanders",
+      "sportId": 28,
+      "teamId": 28,
+      "team": {
+       "id": 28,
+       "description": "Washington Commanders",
+       "abbreviation": "WSH",
+       "shortDisplayName": "Commanders",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/wsh/washington-commanders"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/wsh/washington-commanders"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 1583,
+      "type": "team",
+      "uid": "s:20~l:28~t:22",
+      "guid": "8fc7b962-95e1-3cb8-6a7d-b499de9ad546",
+      "description": "Arizona Cardinals",
+      "sportId": 28,
+      "teamId": 22,
+      "team": {
+       "id": 22,
+       "description": "Arizona Cardinals",
+       "abbreviation": "ARI",
+       "shortDisplayName": "Cardinals",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/ari/arizona-cardinals"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/ari/arizona-cardinals"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 2091,
+      "type": "team",
+      "uid": "s:20~l:28~t:27",
+      "guid": "13e8b157-a75a-ff24-ae91-fa3d52ddf204",
+      "description": "Tampa Bay Buccaneers",
+      "sportId": 28,
+      "teamId": 27,
+      "team": {
+       "id": 27,
+       "description": "Tampa Bay Buccaneers",
+       "abbreviation": "TB",
+       "shortDisplayName": "Buccaneers",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 696224,
+      "type": "contributor",
+      "guid": "a64fe5e2-0d9e-3aa3-8dd1-89b39e7d3d95",
+      "description": "Anthony Gharib",
+      "slug": "anthony-gharib",
+      "contributor": {
+       "id": 3959,
+       "description": "Anthony Gharib"
+      }
      }
     ],
-    "byline": "Jeff Legwold",
+    "byline": "Anthony Gharib",
     "links": {
      "api": {
       "self": {
-       "href": "https://content.core.api.espn.com/v1/sports/news/50646697"
+       "href": "https://content.core.api.espn.com/v1/sports/news/50638586"
       }
      },
      "app": {
       "sportscenter": {
-       "href": "sportscenter://x-callback-url/showStory?uid=50646697"
+       "href": "sportscenter://x-callback-url/showStory?uid=50638586"
       }
      },
      "mobile": {
-      "href": "http://m.espn.go.com/nfl/story?storyId=50646697"
+      "href": "http://m.espn.go.com/nfl/story?storyId=50638586"
      },
      "web": {
-      "href": "https://www.espn.com/nfl/story/_/id/50646697/broncos-defensive-line-coach-jamar-cain-dies-46"
+      "href": "https://www.espn.com/nfl/story/_/id/50638586/nfl-week-12-trolls"
      }
     },
     "premium": false
    },
    {
-    "id": 50646626,
-    "nowId": "1-50646626",
-    "contentKey": "50646626-1-5-1",
-    "dataSourceIdentifier": "6de62be03227f",
-    "type": "HeadlineNews",
-    "headline": "Texans 'optimistic' DE Anderson will play vs. Steelers",
-    "description": "Texans coach DeMeco Ryans is \"optimistic\" that All-Pro defensive end Will Anderson Jr. will be available to play against the Steelers.",
-    "lastModified": "2026-11-30T19:01:12Z",
-    "published": "2026-11-30T19:01:12Z",
+    "id": 50649382,
+    "nowId": "1-50649382",
+    "contentKey": "50649382-1-6-1",
+    "dataSourceIdentifier": "f7ee1cdf6bdd7",
+    "type": "Story",
+    "headline": "Panthers, Chuba Hubbard run over Bucs in NFC South showdown",
+    "description": "The 27-year-old running back helped guide Carolina's first win in Tampa since Oct. 29, 2017, and he did it in style.",
+    "lastModified": "2026-12-01T06:03:24Z",
+    "published": "2026-12-01T06:03:24Z",
     "images": [
      {
-      "dataSourceIdentifier": "fc565c1144360",
-      "id": 50636144,
+      "dataSourceIdentifier": "4d4980cdb6021",
+      "id": 50649991,
       "type": "header",
-      "name": "Will Anderson Jr.  [600x400]",
-      "credit": "Alex Slitz/Getty Images",
-      "height": 400,
-      "width": 600,
-      "url": "https://a.espncdn.com/photo/2026/1129/r1753158_600x400_3-2.jpg"
+      "name": "Chuba Hubbard [608x342]",
+      "caption": "Running back Chuba Hubbard on Monday notched his fourth game with 100 scrimmage yards and multiple TDs, which is the most in a season by a Panthers player since Christian McCaffrey did it in five games in 2019.",
+      "alt": "Chuba Hubbard",
+      "credit": "Logan Bowles/Getty Images",
+      "height": 342,
+      "width": 608,
+      "url": "https://a.espncdn.com/photo/2026/1201/r1753848_608x342_16-9.jpg"
+     },
+     {
+      "dataSourceIdentifier": "d127204d43f9e",
+      "id": 50650107,
+      "type": "header",
+      "name": "Baker Mayfield [608x342]",
+      "caption": "Baker Mayfield and the Bucs failed to mount a comeback against the Panthers as Carolina led the entire game.",
+      "alt": "Baker Mayfield",
+      "credit": "Chris O'Meara/AP Photo",
+      "height": 342,
+      "width": 608,
+      "url": "https://a.espncdn.com/photo/2026/1201/r1753852_608x342_16-9.jpg"
      },
      {
       "type": "Media",
-      "name": "Are the Texans' playoff hopes still alive?",
-      "caption": "DJ Bien-Aime breaks down where the Texans stand in the playoff race ahead of their matchup against the Steelers.",
+      "name": "Chuba Hubbard rushes for 3 scores as Panthers take down Bucs",
+      "caption": "Chuba Hubbard rushes for 3 scores as Panthers take down Bucs ",
       "height": 324,
       "width": 576,
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/dm_261130_Are_the_Texans_playoff_hopes_still_alive/dm_261130_Are_the_Texans_playoff_hopes_still_alive.jpg"
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1201/28aea26f-3ac8-4b02-b243-d5cd30966b0e/28aea26f-3ac8-4b02-b243-d5cd30966b0e.jpg"
      }
     ],
     "categories": [
      {
-      "id": 409224,
-      "type": "topic",
-      "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
-      "description": "news",
-      "sportId": 0,
-      "topicId": 781
+      "id": 9572,
+      "type": "league",
+      "uid": "s:20~l:28",
+      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
+      "description": "NFL",
+      "sportId": 28,
+      "leagueId": 28,
+      "league": {
+       "id": 28,
+       "description": "NFL",
+       "abbreviation": "NFL",
+       "links": {
+        "mobile": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        },
+        "web": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 2146,
+      "type": "team",
+      "uid": "s:20~l:28~t:29",
+      "guid": "647c27bf-ab86-550e-5b83-91c29e73e4a9",
+      "description": "Carolina Panthers",
+      "sportId": 28,
+      "teamId": 29,
+      "team": {
+       "id": 29,
+       "description": "Carolina Panthers",
+       "abbreviation": "CAR",
+       "shortDisplayName": "Panthers",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/car/carolina-panthers"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/car/carolina-panthers"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 2091,
+      "type": "team",
+      "uid": "s:20~l:28~t:27",
+      "guid": "13e8b157-a75a-ff24-ae91-fa3d52ddf204",
+      "description": "Tampa Bay Buccaneers",
+      "sportId": 28,
+      "teamId": 27,
+      "team": {
+       "id": 27,
+       "description": "Tampa Bay Buccaneers",
+       "abbreviation": "TB",
+       "shortDisplayName": "Buccaneers",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 470498,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:4241416",
+      "guid": "7c6b0551-49b5-aa13-9e26-7db2f9dad46f",
+      "description": "Chuba Hubbard",
+      "sportId": 28,
+      "athleteId": 4241416,
+      "athlete": {
+       "id": 4241416,
+       "description": "Chuba Hubbard",
+       "links": {
+        "mobile": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4241416/chuba-hubbard"
+         }
+        },
+        "web": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4241416/chuba-hubbard"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 492021,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:4596448",
+      "guid": "238a73f9-bf33-3ca3-8a87-a8660792d463",
+      "description": "Bucky Irving",
+      "sportId": 28,
+      "athleteId": 4596448,
+      "athlete": {
+       "id": 4596448,
+       "description": "Bucky Irving",
+       "links": {
+        "mobile": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4596448/bucky-irving"
+         }
+        },
+        "web": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4596448/bucky-irving"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 449123,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:4695883",
+      "guid": "1461459b-e133-3455-af3e-896df9dbca39",
+      "description": "Jalen Coker",
+      "sportId": 28,
+      "athleteId": 4695883,
+      "athlete": {
+       "id": 4695883,
+       "description": "Jalen Coker",
+       "links": {
+        "mobile": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4695883/jalen-coker"
+         }
+        },
+        "web": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4695883/jalen-coker"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 696353,
+      "type": "contributor",
+      "guid": "99dc8264-cb24-3d5b-b2bf-1a5e36dfeca0",
+      "description": "Marc Raimondi",
+      "slug": "marc-raimondi",
+      "contributor": {
+       "id": 3788,
+       "description": "Marc Raimondi"
+      }
+     }
+    ],
+    "byline": "Mike Kaye and Marc Raimondi",
+    "links": {
+     "api": {
+      "self": {
+       "href": "https://content.core.api.espn.com/v1/sports/news/50649382"
+      }
+     },
+     "app": {
+      "sportscenter": {
+       "href": "sportscenter://x-callback-url/showStory?uid=50649382"
+      }
+     },
+     "mobile": {
+      "href": "http://m.espn.go.com/nfl/story?storyId=50649382"
+     },
+     "web": {
+      "href": "https://www.espn.com/nfl/story/_/id/50649382/carolina-panthers-tampa-bay-buccaneers-mnf-week-12"
+     }
+    },
+    "premium": false
+   },
+   {
+    "id": 50650455,
+    "nowId": "1-50650455",
+    "contentKey": "50650455-1-293-1",
+    "dataSourceIdentifier": "a93791f3b7fbf",
+    "type": "Media",
+    "headline": "Bryce Young brags on Chuba Hubbard after wild performance on MNF",
+    "description": "Bryce Young brags on Chuba Hubbard after wild performance on MNF",
+    "lastModified": "2026-12-01T04:32:06Z",
+    "published": "2026-12-01T04:32:06Z",
+    "images": [
+     {
+      "name": "Bryce Young brags on Chuba Hubbard after wild performance on MNF",
+      "caption": "Bryce Young brags on Chuba Hubbard after wild performance on MNF",
+      "alt": "",
+      "height": 324,
+      "width": 576,
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/ss_20261130_232747827_3770324/ss_20261130_232747827_3770324.jpg"
+     }
+    ],
+    "categories": [
+     {
+      "id": 2146,
+      "type": "team",
+      "uid": "s:20~l:28~t:29",
+      "guid": "647c27bf-ab86-550e-5b83-91c29e73e4a9",
+      "description": "Carolina Panthers",
+      "sportId": 28,
+      "teamId": 29,
+      "team": {
+       "id": 29,
+       "description": "Carolina Panthers",
+       "abbreviation": "CAR",
+       "shortDisplayName": "Panthers",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/car/carolina-panthers"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/car/carolina-panthers"
+         }
+        }
+       }
+      }
      },
      {
       "id": 9572,
@@ -24005,92 +24121,1584 @@
       }
      },
      {
-      "id": 3053,
+      "id": 711826,
+      "type": "editorialindicator",
+      "guid": "122acb1b-7e9e-31cf-88a1-d2dc784385cf",
+      "description": "2 Star Rating"
+     },
+     {
+      "id": 2091,
       "type": "team",
-      "uid": "s:20~l:28~t:34",
-      "guid": "595690b3-2161-4913-a7a7-814af2fd2621",
-      "description": "Houston Texans",
+      "uid": "s:20~l:28~t:27",
+      "guid": "13e8b157-a75a-ff24-ae91-fa3d52ddf204",
+      "description": "Tampa Bay Buccaneers",
       "sportId": 28,
-      "teamId": 34,
+      "teamId": 27,
       "team": {
-       "id": 34,
-       "description": "Houston Texans",
-       "abbreviation": "HOU",
-       "shortDisplayName": "Texans",
+       "id": 27,
+       "description": "Tampa Bay Buccaneers",
+       "abbreviation": "TB",
+       "shortDisplayName": "Buccaneers",
        "links": {
         "mobile": {
          "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/hou/houston-texans"
+          "href": "https://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers"
          }
         },
         "web": {
          "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/hou/houston-texans"
+          "href": "https://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers"
          }
         }
        }
       }
      },
      {
-      "id": 439413,
+      "id": 439296,
       "type": "athlete",
-      "uid": "s:20~l:28~a:4685724",
-      "guid": "d08ac2e7-518c-3ca3-b3b8-9262906e6a27",
-      "description": "Will Anderson Jr",
+      "uid": "s:20~l:28~a:4685720",
+      "guid": "975cc6da-01e5-3dcc-8a1a-1c9ecdb27d58",
+      "description": "Bryce Young",
       "sportId": 28,
-      "athleteId": 4685724,
+      "athleteId": 4685720,
       "athlete": {
-       "id": 4685724,
-       "description": "Will Anderson Jr",
+       "id": 4685720,
+       "description": "Bryce Young",
        "links": {
         "mobile": {
          "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4685724/will-anderson-jr"
+          "href": "https://www.espn.com/nfl/player/_/id/4685720/bryce-young"
          }
         },
         "web": {
          "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4685724/will-anderson-jr"
+          "href": "https://www.espn.com/nfl/player/_/id/4685720/bryce-young"
          }
         }
        }
       }
      },
      {
-      "id": 698737,
-      "type": "contributor",
-      "guid": "ff38a289-37df-35fc-b04d-1b75c41e73d9",
-      "description": "DJ Bien-Aime",
-      "slug": "dj-bien-aime",
-      "contributor": {
-       "id": 3921,
-       "description": "DJ Bien-Aime"
+      "id": 470498,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:4241416",
+      "guid": "7c6b0551-49b5-aa13-9e26-7db2f9dad46f",
+      "description": "Chuba Hubbard",
+      "sportId": 28,
+      "athleteId": 4241416,
+      "athlete": {
+       "id": 4241416,
+       "description": "Chuba Hubbard",
+       "links": {
+        "mobile": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4241416/chuba-hubbard"
+         }
+        },
+        "web": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4241416/chuba-hubbard"
+         }
+        }
+       }
+      }
+     },
+     {
+      "type": "event",
+      "uid": "s:20~l:28~e:401873094",
+      "guid": "0b580ab2-eb7e-345b-90e6-3f196423f3fe",
+      "description": "Carolina Panthers @ Tampa Bay Buccaneers",
+      "eventId": 401873094,
+      "event": {
+       "id": 401873094,
+       "sport": "football",
+       "league": "nfl",
+       "description": "Carolina Panthers @ Tampa Bay Buccaneers",
+       "links": {
+        "mobile": {
+         "event": {
+          "href": "https://www.espn.com/nfl/game/_/gameId/401873094"
+         }
+        },
+        "web": {
+         "event": {
+          "href": "https://www.espn.com/nfl/game/_/gameId/401873094"
+         }
+        }
+       }
       }
      }
     ],
-    "byline": "DJ Bien-Aime",
+    "links": {
+     "api": {
+      "artwork": {
+       "href": "https://artwork.api.espn.com/artwork/collections/media/97d9d49e-44b0-4765-b25b-6200e2e8c348"
+      },
+      "self": {
+       "href": "https://content.core.api.espn.com/v1/video/clips/50650455"
+      }
+     },
+     "sportscenter": {
+      "href": "sportscenter://x-callback-url/showVideo?videoID=50650455&videoDSI=a93791f3b7fbf"
+     },
+     "web": {
+      "href": "https://www.espn.com/video/clip/_/id/50650455/bryce-young-brags-chuba-hubbard-wild-performance-mnf",
+      "self": {
+       "href": "https://www.espn.com/video/clip/_/id/50650455/bryce-young-brags-chuba-hubbard-wild-performance-mnf",
+       "dsi": {
+        "href": "https://www.espn.com/video/clip?id=a93791f3b7fbf"
+       }
+      }
+     }
+    },
+    "premium": false
+   },
+   {
+    "id": 50650453,
+    "nowId": "1-50650453",
+    "contentKey": "50650453-1-21-1",
+    "dataSourceIdentifier": "cca41da335f86",
+    "type": "Recap",
+    "headline": "Chuba Hubbard runs for 198 yards and 3 touchdowns, leading the Panthers to a 38-20 rout of the Bucs",
+    "description": "\u2014 Chuba Hubbard, Bryce Young and Jalen Coker had their way against a top defense to give the Carolina Panthers a stranglehold in the NFC South.",
+    "lastModified": "2026-12-01T05:37:32Z",
+    "published": "2026-12-01T05:37:32Z",
+    "images": [
+     {
+      "type": "stitcher",
+      "name": "espn.applewatch.awayhome.1",
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873094.png?templateId=espn.applewatch.awayhome.1"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.applewatch.homeaway.1",
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873094.png?templateId=espn.applewatch.homeaway.1"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.awayhome.16x9.1",
+      "ratio": "16x9",
+      "height": 173,
+      "width": 308,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873094.png?templateId=espn.all.awayhome.16x9.1"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.homeaway.16x9.1",
+      "ratio": "16x9",
+      "height": 173,
+      "width": 308,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873094.png?templateId=espn.all.homeaway.16x9.1"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.awayhome.1x1.1",
+      "ratio": "1x1",
+      "height": 308,
+      "width": 308,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873094.png?templateId=espn.all.awayhome.1x1.1"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.homeaway.1x1.1",
+      "ratio": "1x1",
+      "height": 308,
+      "width": 308,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873094.png?templateId=espn.all.homeaway.1x1.1"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.awayhome.5x2.1",
+      "ratio": "5x2",
+      "height": 124,
+      "width": 308,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873094.png?templateId=espn.all.awayhome.5x2.1"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.homeaway.5x2.1",
+      "ratio": "5x2",
+      "height": 124,
+      "width": 308,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873094.png?templateId=espn.all.homeaway.5x2.1"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.awayhome.16x9.2",
+      "ratio": "16x9",
+      "height": 353,
+      "width": 628,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873094.png?templateId=espn.all.awayhome.16x9.2"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.homeaway.16x9.2",
+      "ratio": "16x9",
+      "height": 353,
+      "width": 628,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873094.png?templateId=espn.all.homeaway.16x9.2"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.awayhome.5x2.2",
+      "ratio": "5x2",
+      "height": 251,
+      "width": 628,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873094.png?templateId=espn.all.awayhome.5x2.2"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.homeaway.5x2.2",
+      "ratio": "5x2",
+      "height": 251,
+      "width": 628,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873094.png?templateId=espn.all.homeaway.5x2.2"
+     },
+     {
+      "type": "Media",
+      "name": "Panthers nearly score as time expires to end 1st half",
+      "caption": "Panthers nearly score as time expires to end 1st half ",
+      "height": 324,
+      "width": 576,
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/c97400d6ba044cb4b9be392c5370b8c81422/c97400d6ba044cb4b9be392c5370b8c81422.jpg"
+     }
+    ],
+    "categories": [
+     {
+      "id": 9572,
+      "type": "league",
+      "uid": "s:20~l:28",
+      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
+      "description": "NFL",
+      "sportId": 28,
+      "leagueId": 28,
+      "league": {
+       "id": 28,
+       "description": "NFL",
+       "abbreviation": "NFL",
+       "links": {
+        "mobile": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        },
+        "web": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 2091,
+      "type": "team",
+      "uid": "s:20~l:28~t:27",
+      "guid": "13e8b157-a75a-ff24-ae91-fa3d52ddf204",
+      "description": "Tampa Bay Buccaneers",
+      "sportId": 28,
+      "teamId": 27,
+      "team": {
+       "id": 27,
+       "description": "Tampa Bay Buccaneers",
+       "abbreviation": "TB",
+       "shortDisplayName": "Buccaneers",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 2146,
+      "type": "team",
+      "uid": "s:20~l:28~t:29",
+      "guid": "647c27bf-ab86-550e-5b83-91c29e73e4a9",
+      "description": "Carolina Panthers",
+      "sportId": 28,
+      "teamId": 29,
+      "team": {
+       "id": 29,
+       "description": "Carolina Panthers",
+       "abbreviation": "CAR",
+       "shortDisplayName": "Panthers",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/car/carolina-panthers"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/car/carolina-panthers"
+         }
+        }
+       }
+      }
+     },
+     {
+      "type": "event",
+      "uid": "s:20~l:28~e:401873094",
+      "guid": "0b580ab2-eb7e-345b-90e6-3f196423f3fe",
+      "description": "Carolina Panthers @ Tampa Bay Buccaneers",
+      "eventId": 401873094,
+      "event": {
+       "id": 401873094,
+       "sport": "football",
+       "league": "nfl",
+       "description": "Carolina Panthers @ Tampa Bay Buccaneers",
+       "links": {
+        "mobile": {
+         "event": {
+          "href": "https://www.espn.com/nfl/game/_/gameId/401873094"
+         }
+        },
+        "web": {
+         "event": {
+          "href": "https://www.espn.com/nfl/game/_/gameId/401873094"
+         }
+        }
+       }
+      }
+     }
+    ],
     "links": {
      "api": {
       "self": {
-       "href": "https://content.core.api.espn.com/v1/sports/news/50646626"
+       "href": "https://content.core.api.espn.com/v1/sports/news/50650453"
       }
      },
      "app": {
       "sportscenter": {
-       "href": "sportscenter://x-callback-url/showStory?uid=50646626"
+       "href": "sportscenter://x-callback-url/showStory?uid=50650453"
       }
      },
      "mobile": {
-      "href": "http://m.espn.go.com/nfl/story?storyId=50646626"
+      "href": "http://m.espn.go.com/nfl/story?storyId=50650453"
      },
      "web": {
-      "href": "https://www.espn.com/nfl/story/_/id/50646626/texans-optimistic-de-anderson-plays-vs-steelers"
+      "href": "http://www.espn.com/nfl/recap?gameId=401873094"
+     }
+    },
+    "premium": false
+   },
+   {
+    "id": 50650380,
+    "nowId": "1-50650380",
+    "contentKey": "50650380-1-293-1",
+    "dataSourceIdentifier": "c521e2e63491d",
+    "type": "Media",
+    "headline": "Chuba Hubbard rushes for 3 scores as Panthers take down Bucs",
+    "description": "Chuba Hubbard rushes for 3 scores as Panthers take down Bucs ",
+    "lastModified": "2026-12-01T04:16:06Z",
+    "published": "2026-12-01T04:16:06Z",
+    "images": [
+     {
+      "name": "Chuba Hubbard rushes for 3 scores as Panthers take down Bucs",
+      "caption": "Chuba Hubbard rushes for 3 scores as Panthers take down Bucs",
+      "alt": "",
+      "height": 324,
+      "width": 576,
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1201/28aea26f-3ac8-4b02-b243-d5cd30966b0e/28aea26f-3ac8-4b02-b243-d5cd30966b0e.jpg"
+     }
+    ],
+    "categories": [
+     {
+      "id": 2146,
+      "type": "team",
+      "uid": "s:20~l:28~t:29",
+      "guid": "647c27bf-ab86-550e-5b83-91c29e73e4a9",
+      "description": "Carolina Panthers",
+      "sportId": 28,
+      "teamId": 29,
+      "team": {
+       "id": 29,
+       "description": "Carolina Panthers",
+       "abbreviation": "CAR",
+       "shortDisplayName": "Panthers",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/car/carolina-panthers"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/car/carolina-panthers"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 492021,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:4596448",
+      "guid": "238a73f9-bf33-3ca3-8a87-a8660792d463",
+      "description": "Bucky Irving",
+      "sportId": 28,
+      "athleteId": 4596448,
+      "athlete": {
+       "id": 4596448,
+       "description": "Bucky Irving",
+       "links": {
+        "mobile": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4596448/bucky-irving"
+         }
+        },
+        "web": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4596448/bucky-irving"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 9572,
+      "type": "league",
+      "uid": "s:20~l:28",
+      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
+      "description": "NFL",
+      "sportId": 28,
+      "leagueId": 28,
+      "league": {
+       "id": 28,
+       "description": "NFL",
+       "abbreviation": "NFL",
+       "links": {
+        "mobile": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        },
+        "web": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 470498,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:4241416",
+      "guid": "7c6b0551-49b5-aa13-9e26-7db2f9dad46f",
+      "description": "Chuba Hubbard",
+      "sportId": 28,
+      "athleteId": 4241416,
+      "athlete": {
+       "id": 4241416,
+       "description": "Chuba Hubbard",
+       "links": {
+        "mobile": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4241416/chuba-hubbard"
+         }
+        },
+        "web": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4241416/chuba-hubbard"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 439296,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:4685720",
+      "guid": "975cc6da-01e5-3dcc-8a1a-1c9ecdb27d58",
+      "description": "Bryce Young",
+      "sportId": 28,
+      "athleteId": 4685720,
+      "athlete": {
+       "id": 4685720,
+       "description": "Bryce Young",
+       "links": {
+        "mobile": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4685720/bryce-young"
+         }
+        },
+        "web": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4685720/bryce-young"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 2091,
+      "type": "team",
+      "uid": "s:20~l:28~t:27",
+      "guid": "13e8b157-a75a-ff24-ae91-fa3d52ddf204",
+      "description": "Tampa Bay Buccaneers",
+      "sportId": 28,
+      "teamId": 27,
+      "team": {
+       "id": 27,
+       "description": "Tampa Bay Buccaneers",
+       "abbreviation": "TB",
+       "shortDisplayName": "Buccaneers",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 711821,
+      "type": "editorialindicator",
+      "guid": "f3e05446-8d07-3064-a239-c10c32884ea2",
+      "description": "SC4U - Full Highlight"
+     },
+     {
+      "id": 711824,
+      "type": "editorialindicator",
+      "guid": "d348c764-47d9-3e31-bd75-d39dfde52c26",
+      "description": "SC4U  - Eligible"
+     },
+     {
+      "type": "event",
+      "uid": "s:20~l:28~e:401873094",
+      "guid": "0b580ab2-eb7e-345b-90e6-3f196423f3fe",
+      "description": "Carolina Panthers @ Tampa Bay Buccaneers",
+      "eventId": 401873094,
+      "event": {
+       "id": 401873094,
+       "sport": "football",
+       "league": "nfl",
+       "description": "Carolina Panthers @ Tampa Bay Buccaneers",
+       "links": {
+        "mobile": {
+         "event": {
+          "href": "https://www.espn.com/nfl/game/_/gameId/401873094"
+         }
+        },
+        "web": {
+         "event": {
+          "href": "https://www.espn.com/nfl/game/_/gameId/401873094"
+         }
+        }
+       }
+      }
+     }
+    ],
+    "links": {
+     "api": {
+      "artwork": {
+       "href": "https://artwork.api.espn.com/artwork/collections/media/0205d1cb-664b-4d73-a279-3a5825df32d2"
+      },
+      "self": {
+       "href": "https://content.core.api.espn.com/v1/video/clips/50650380"
+      }
+     },
+     "sportscenter": {
+      "href": "sportscenter://x-callback-url/showVideo?videoID=50650380&videoDSI=c521e2e63491d"
+     },
+     "web": {
+      "href": "https://www.espn.com/video/clip/_/id/50650380/chuba-hubbard-rushes-3-scores-panthers-take-bucs",
+      "self": {
+       "href": "https://www.espn.com/video/clip/_/id/50650380/chuba-hubbard-rushes-3-scores-panthers-take-bucs",
+       "dsi": {
+        "href": "https://www.espn.com/video/clip?id=c521e2e63491d"
+       }
+      }
      }
     },
     "premium": false
    }
   ]
  },
+ "winprobability": [
+  {
+   "homeWinPercentage": 0.7478,
+   "tiePercentage": 0.0,
+   "playId": "4018730661"
+  },
+  {
+   "homeWinPercentage": 0.7187,
+   "tiePercentage": 0.0,
+   "playId": "40187306640"
+  },
+  {
+   "homeWinPercentage": 0.7185,
+   "tiePercentage": 0.0,
+   "playId": "40187306658"
+  },
+  {
+   "homeWinPercentage": 0.7132,
+   "tiePercentage": 0.0,
+   "playId": "40187306676"
+  },
+  {
+   "homeWinPercentage": 0.7245,
+   "tiePercentage": 0.0,
+   "playId": "401873066110"
+  },
+  {
+   "homeWinPercentage": 0.674,
+   "tiePercentage": 0.0,
+   "playId": "401873066133"
+  },
+  {
+   "homeWinPercentage": 0.6457,
+   "tiePercentage": 0.0,
+   "playId": "401873066163"
+  },
+  {
+   "homeWinPercentage": 0.6501,
+   "tiePercentage": 0.0,
+   "playId": "401873066185"
+  },
+  {
+   "homeWinPercentage": 0.6446,
+   "tiePercentage": 0.0,
+   "playId": "401873066207"
+  },
+  {
+   "homeWinPercentage": 0.6777,
+   "tiePercentage": 0.0,
+   "playId": "401873066232"
+  },
+  {
+   "homeWinPercentage": 0.7014,
+   "tiePercentage": 0.0,
+   "playId": "401873066254"
+  },
+  {
+   "homeWinPercentage": 0.6891,
+   "tiePercentage": 0.0,
+   "playId": "401873066277"
+  },
+  {
+   "homeWinPercentage": 0.6891,
+   "tiePercentage": 0.0,
+   "playId": "401873066287"
+  },
+  {
+   "homeWinPercentage": 0.701,
+   "tiePercentage": 0.0,
+   "playId": "401873066297"
+  },
+  {
+   "homeWinPercentage": 0.6943,
+   "tiePercentage": 0.0,
+   "playId": "401873066332"
+  },
+  {
+   "homeWinPercentage": 0.7158,
+   "tiePercentage": 0.0,
+   "playId": "401873066362"
+  },
+  {
+   "homeWinPercentage": 0.6807,
+   "tiePercentage": 0.0,
+   "playId": "401873066390"
+  },
+  {
+   "homeWinPercentage": 0.6688,
+   "tiePercentage": 0.0,
+   "playId": "401873066412"
+  },
+  {
+   "homeWinPercentage": 0.7076,
+   "tiePercentage": 0.0,
+   "playId": "401873066439"
+  },
+  {
+   "homeWinPercentage": 0.6998,
+   "tiePercentage": 0.0,
+   "playId": "401873066480"
+  },
+  {
+   "homeWinPercentage": 0.7026,
+   "tiePercentage": 0.0,
+   "playId": "401873066504"
+  },
+  {
+   "homeWinPercentage": 0.6463,
+   "tiePercentage": 0.0,
+   "playId": "401873066526"
+  },
+  {
+   "homeWinPercentage": 0.6458,
+   "tiePercentage": 0.0,
+   "playId": "401873066540"
+  },
+  {
+   "homeWinPercentage": 0.6618,
+   "tiePercentage": 0.0,
+   "playId": "401873066553"
+  },
+  {
+   "homeWinPercentage": 0.6094,
+   "tiePercentage": 0.0,
+   "playId": "401873066582"
+  },
+  {
+   "homeWinPercentage": 0.6121,
+   "tiePercentage": 0.0,
+   "playId": "401873066607"
+  },
+  {
+   "homeWinPercentage": 0.6316,
+   "tiePercentage": 0.0,
+   "playId": "401873066629"
+  },
+  {
+   "homeWinPercentage": 0.5893,
+   "tiePercentage": 0.0,
+   "playId": "401873066654"
+  },
+  {
+   "homeWinPercentage": 0.6194,
+   "tiePercentage": 0.0,
+   "playId": "401873066690"
+  },
+  {
+   "homeWinPercentage": 0.635,
+   "tiePercentage": 0.0,
+   "playId": "401873066713"
+  },
+  {
+   "homeWinPercentage": 0.6616,
+   "tiePercentage": 0.0,
+   "playId": "401873066736"
+  },
+  {
+   "homeWinPercentage": 0.691,
+   "tiePercentage": 0.0,
+   "playId": "401873066759"
+  },
+  {
+   "homeWinPercentage": 0.7002,
+   "tiePercentage": 0.0,
+   "playId": "401873066770"
+  },
+  {
+   "homeWinPercentage": 0.6878,
+   "tiePercentage": 0.0,
+   "playId": "401873066780"
+  },
+  {
+   "homeWinPercentage": 0.7143,
+   "tiePercentage": 0.0,
+   "playId": "401873066812"
+  },
+  {
+   "homeWinPercentage": 0.7934,
+   "tiePercentage": 0.0,
+   "playId": "401873066834"
+  },
+  {
+   "homeWinPercentage": 0.797,
+   "tiePercentage": 0.0,
+   "playId": "401873066877"
+  },
+  {
+   "homeWinPercentage": 0.8074,
+   "tiePercentage": 0.0,
+   "playId": "401873066894"
+  },
+  {
+   "homeWinPercentage": 0.764,
+   "tiePercentage": 0.0,
+   "playId": "401873066916"
+  },
+  {
+   "homeWinPercentage": 0.7806,
+   "tiePercentage": 0.0,
+   "playId": "401873066946"
+  },
+  {
+   "homeWinPercentage": 0.8024,
+   "tiePercentage": 0.0,
+   "playId": "401873066969"
+  },
+  {
+   "homeWinPercentage": 0.8066,
+   "tiePercentage": 0.0,
+   "playId": "4018730661010"
+  },
+  {
+   "homeWinPercentage": 0.8063,
+   "tiePercentage": 0.0,
+   "playId": "4018730661035"
+  },
+  {
+   "homeWinPercentage": 0.8049,
+   "tiePercentage": 0.0,
+   "playId": "4018730661055"
+  },
+  {
+   "homeWinPercentage": 0.8155,
+   "tiePercentage": 0.0,
+   "playId": "4018730661092"
+  },
+  {
+   "homeWinPercentage": 0.8138,
+   "tiePercentage": 0.0,
+   "playId": "4018730661114"
+  },
+  {
+   "homeWinPercentage": 0.8001,
+   "tiePercentage": 0.0,
+   "playId": "4018730661138"
+  },
+  {
+   "homeWinPercentage": 0.8016,
+   "tiePercentage": 0.0,
+   "playId": "4018730661161"
+  },
+  {
+   "homeWinPercentage": 0.8207,
+   "tiePercentage": 0.0,
+   "playId": "4018730661186"
+  },
+  {
+   "homeWinPercentage": 0.8293,
+   "tiePercentage": 0.0,
+   "playId": "4018730661211"
+  },
+  {
+   "homeWinPercentage": 0.8378,
+   "tiePercentage": 0.0,
+   "playId": "4018730661236"
+  },
+  {
+   "homeWinPercentage": 0.851,
+   "tiePercentage": 0.0,
+   "playId": "4018730661260"
+  },
+  {
+   "homeWinPercentage": 0.8475,
+   "tiePercentage": 0.0,
+   "playId": "4018730661285"
+  },
+  {
+   "homeWinPercentage": 0.8492,
+   "tiePercentage": 0.0,
+   "playId": "4018730661310"
+  },
+  {
+   "homeWinPercentage": 0.8579,
+   "tiePercentage": 0.0,
+   "playId": "4018730661332"
+  },
+  {
+   "homeWinPercentage": 0.8967,
+   "tiePercentage": 0.0,
+   "playId": "4018730661357"
+  },
+  {
+   "homeWinPercentage": 0.8978,
+   "tiePercentage": 0.0,
+   "playId": "4018730661391"
+  },
+  {
+   "homeWinPercentage": 0.8809,
+   "tiePercentage": 0.0,
+   "playId": "4018730661398"
+  },
+  {
+   "homeWinPercentage": 0.8923,
+   "tiePercentage": 0.0,
+   "playId": "4018730661438"
+  },
+  {
+   "homeWinPercentage": 0.8981,
+   "tiePercentage": 0.0,
+   "playId": "4018730661460"
+  },
+  {
+   "homeWinPercentage": 0.9066,
+   "tiePercentage": 0.0,
+   "playId": "4018730661483"
+  },
+  {
+   "homeWinPercentage": 0.9077,
+   "tiePercentage": 0.0,
+   "playId": "4018730661511"
+  },
+  {
+   "homeWinPercentage": 0.9077,
+   "tiePercentage": 0.0,
+   "playId": "4018730661524"
+  },
+  {
+   "homeWinPercentage": 0.9046,
+   "tiePercentage": 0.0,
+   "playId": "4018730661537"
+  },
+  {
+   "homeWinPercentage": 0.8998,
+   "tiePercentage": 0.0,
+   "playId": "4018730661566"
+  },
+  {
+   "homeWinPercentage": 0.8898,
+   "tiePercentage": 0.0,
+   "playId": "4018730661634"
+  },
+  {
+   "homeWinPercentage": 0.8937,
+   "tiePercentage": 0.0,
+   "playId": "4018730661657"
+  },
+  {
+   "homeWinPercentage": 0.8977,
+   "tiePercentage": 0.0,
+   "playId": "4018730661677"
+  },
+  {
+   "homeWinPercentage": 0.8765,
+   "tiePercentage": 0.0,
+   "playId": "4018730661699"
+  },
+  {
+   "homeWinPercentage": 0.8914,
+   "tiePercentage": 0.0,
+   "playId": "4018730661727"
+  },
+  {
+   "homeWinPercentage": 0.8889,
+   "tiePercentage": 0.0,
+   "playId": "4018730661738"
+  },
+  {
+   "homeWinPercentage": 0.8855,
+   "tiePercentage": 0.0,
+   "playId": "4018730661749"
+  },
+  {
+   "homeWinPercentage": 0.903,
+   "tiePercentage": 0.0,
+   "playId": "4018730661778"
+  },
+  {
+   "homeWinPercentage": 0.9219,
+   "tiePercentage": 0.0,
+   "playId": "4018730661807"
+  },
+  {
+   "homeWinPercentage": 0.9181,
+   "tiePercentage": 0.0,
+   "playId": "4018730661835"
+  },
+  {
+   "homeWinPercentage": 0.9186,
+   "tiePercentage": 0.0,
+   "playId": "4018730661848"
+  },
+  {
+   "homeWinPercentage": 0.9366,
+   "tiePercentage": 0.0,
+   "playId": "4018730661860"
+  },
+  {
+   "homeWinPercentage": 0.9382,
+   "tiePercentage": 0.0,
+   "playId": "4018730661889"
+  },
+  {
+   "homeWinPercentage": 0.9508,
+   "tiePercentage": 0.0,
+   "playId": "4018730661911"
+  },
+  {
+   "homeWinPercentage": 0.9511,
+   "tiePercentage": 0.0,
+   "playId": "4018730661949"
+  },
+  {
+   "homeWinPercentage": 0.9401,
+   "tiePercentage": 0.0,
+   "playId": "4018730661987"
+  },
+  {
+   "homeWinPercentage": 0.9422,
+   "tiePercentage": 0.0,
+   "playId": "4018730662020"
+  },
+  {
+   "homeWinPercentage": 0.9429,
+   "tiePercentage": 0.0,
+   "playId": "4018730662031"
+  },
+  {
+   "homeWinPercentage": 0.9458,
+   "tiePercentage": 0.0,
+   "playId": "4018730662042"
+  },
+  {
+   "homeWinPercentage": 0.9439,
+   "tiePercentage": 0.0,
+   "playId": "4018730662057"
+  },
+  {
+   "homeWinPercentage": 0.939,
+   "tiePercentage": 0.0,
+   "playId": "4018730662071"
+  },
+  {
+   "homeWinPercentage": 0.9445,
+   "tiePercentage": 0.0,
+   "playId": "4018730662101"
+  },
+  {
+   "homeWinPercentage": 0.9445,
+   "tiePercentage": 0.0,
+   "playId": "4018730662111"
+  },
+  {
+   "homeWinPercentage": 0.9434,
+   "tiePercentage": 0.0,
+   "playId": "4018730662121"
+  },
+  {
+   "homeWinPercentage": 0.9445,
+   "tiePercentage": 0.0,
+   "playId": "4018730662159"
+  },
+  {
+   "homeWinPercentage": 0.943,
+   "tiePercentage": 0.0,
+   "playId": "4018730662182"
+  },
+  {
+   "homeWinPercentage": 0.9527,
+   "tiePercentage": 0.0,
+   "playId": "4018730662202"
+  },
+  {
+   "homeWinPercentage": 0.9548,
+   "tiePercentage": 0.0,
+   "playId": "4018730662230"
+  },
+  {
+   "homeWinPercentage": 0.9501,
+   "tiePercentage": 0.0,
+   "playId": "4018730662252"
+  },
+  {
+   "homeWinPercentage": 0.9405,
+   "tiePercentage": 0.0,
+   "playId": "4018730662274"
+  },
+  {
+   "homeWinPercentage": 0.9398,
+   "tiePercentage": 0.0,
+   "playId": "4018730662294"
+  },
+  {
+   "homeWinPercentage": 0.9504,
+   "tiePercentage": 0.0,
+   "playId": "4018730662319"
+  },
+  {
+   "homeWinPercentage": 0.9505,
+   "tiePercentage": 0.0,
+   "playId": "4018730662329"
+  },
+  {
+   "homeWinPercentage": 0.9554,
+   "tiePercentage": 0.0,
+   "playId": "4018730662338"
+  },
+  {
+   "homeWinPercentage": 0.9566,
+   "tiePercentage": 0.0,
+   "playId": "4018730662367"
+  },
+  {
+   "homeWinPercentage": 0.9754,
+   "tiePercentage": 0.0,
+   "playId": "4018730662392"
+  },
+  {
+   "homeWinPercentage": 0.9724,
+   "tiePercentage": 0.0,
+   "playId": "4018730662415"
+  },
+  {
+   "homeWinPercentage": 0.9717,
+   "tiePercentage": 0.0,
+   "playId": "4018730662443"
+  },
+  {
+   "homeWinPercentage": 0.9753,
+   "tiePercentage": 0.0,
+   "playId": "4018730662465"
+  },
+  {
+   "homeWinPercentage": 0.9748,
+   "tiePercentage": 0.0,
+   "playId": "4018730662487"
+  },
+  {
+   "homeWinPercentage": 0.975,
+   "tiePercentage": 0.0,
+   "playId": "4018730662509"
+  },
+  {
+   "homeWinPercentage": 0.9814,
+   "tiePercentage": 0.0,
+   "playId": "4018730662531"
+  },
+  {
+   "homeWinPercentage": 0.9788,
+   "tiePercentage": 0.0,
+   "playId": "4018730662556"
+  },
+  {
+   "homeWinPercentage": 0.9844,
+   "tiePercentage": 0.0,
+   "playId": "4018730662578"
+  },
+  {
+   "homeWinPercentage": 0.9877,
+   "tiePercentage": 0.0,
+   "playId": "4018730662608"
+  },
+  {
+   "homeWinPercentage": 0.9879,
+   "tiePercentage": 0.0,
+   "playId": "4018730662627"
+  },
+  {
+   "homeWinPercentage": 0.984,
+   "tiePercentage": 0.0,
+   "playId": "4018730662646"
+  },
+  {
+   "homeWinPercentage": 0.9944,
+   "tiePercentage": 0.0,
+   "playId": "4018730662675"
+  },
+  {
+   "homeWinPercentage": 0.9945,
+   "tiePercentage": 0.0,
+   "playId": "4018730662710"
+  },
+  {
+   "homeWinPercentage": 0.9951,
+   "tiePercentage": 0.0,
+   "playId": "4018730662719"
+  },
+  {
+   "homeWinPercentage": 0.9957,
+   "tiePercentage": 0.0,
+   "playId": "4018730662753"
+  },
+  {
+   "homeWinPercentage": 0.9953,
+   "tiePercentage": 0.0,
+   "playId": "4018730662776"
+  },
+  {
+   "homeWinPercentage": 0.9967,
+   "tiePercentage": 0.0,
+   "playId": "4018730662801"
+  },
+  {
+   "homeWinPercentage": 0.9966,
+   "tiePercentage": 0.0,
+   "playId": "4018730662824"
+  },
+  {
+   "homeWinPercentage": 0.9967,
+   "tiePercentage": 0.0,
+   "playId": "4018730662840"
+  },
+  {
+   "homeWinPercentage": 0.9968,
+   "tiePercentage": 0.0,
+   "playId": "4018730662855"
+  },
+  {
+   "homeWinPercentage": 0.9963,
+   "tiePercentage": 0.0,
+   "playId": "4018730662884"
+  },
+  {
+   "homeWinPercentage": 0.9964,
+   "tiePercentage": 0.0,
+   "playId": "4018730662909"
+  },
+  {
+   "homeWinPercentage": 0.9968,
+   "tiePercentage": 0.0,
+   "playId": "4018730662932"
+  },
+  {
+   "homeWinPercentage": 0.997,
+   "tiePercentage": 0.0,
+   "playId": "4018730662950"
+  },
+  {
+   "homeWinPercentage": 0.9963,
+   "tiePercentage": 0.0,
+   "playId": "4018730662972"
+  },
+  {
+   "homeWinPercentage": 0.9962,
+   "tiePercentage": 0.0,
+   "playId": "4018730662997"
+  },
+  {
+   "homeWinPercentage": 0.9964,
+   "tiePercentage": 0.0,
+   "playId": "4018730663019"
+  },
+  {
+   "homeWinPercentage": 0.996,
+   "tiePercentage": 0.0,
+   "playId": "4018730663039"
+  },
+  {
+   "homeWinPercentage": 0.9981,
+   "tiePercentage": 0.0,
+   "playId": "4018730663061"
+  },
+  {
+   "homeWinPercentage": 0.9959,
+   "tiePercentage": 0.0,
+   "playId": "4018730663086"
+  },
+  {
+   "homeWinPercentage": 0.9971,
+   "tiePercentage": 0.0,
+   "playId": "4018730663111"
+  },
+  {
+   "homeWinPercentage": 0.9971,
+   "tiePercentage": 0.0,
+   "playId": "4018730663134"
+  },
+  {
+   "homeWinPercentage": 0.9988,
+   "tiePercentage": 0.0,
+   "playId": "4018730663161"
+  },
+  {
+   "homeWinPercentage": 0.999,
+   "tiePercentage": 0.0,
+   "playId": "4018730663184"
+  },
+  {
+   "homeWinPercentage": 0.999,
+   "tiePercentage": 0.0,
+   "playId": "4018730663196"
+  },
+  {
+   "homeWinPercentage": 0.999,
+   "tiePercentage": 0.0,
+   "playId": "4018730663207"
+  },
+  {
+   "homeWinPercentage": 0.999,
+   "tiePercentage": 0.0,
+   "playId": "4018730663236"
+  },
+  {
+   "homeWinPercentage": 0.999,
+   "tiePercentage": 0.0,
+   "playId": "4018730663258"
+  },
+  {
+   "homeWinPercentage": 0.999,
+   "tiePercentage": 0.0,
+   "playId": "4018730663283"
+  },
+  {
+   "homeWinPercentage": 0.999,
+   "tiePercentage": 0.0,
+   "playId": "4018730663305"
+  },
+  {
+   "homeWinPercentage": 0.999,
+   "tiePercentage": 0.0,
+   "playId": "4018730663327"
+  },
+  {
+   "homeWinPercentage": 0.999,
+   "tiePercentage": 0.0,
+   "playId": "4018730663351"
+  },
+  {
+   "homeWinPercentage": 0.999,
+   "tiePercentage": 0.0,
+   "playId": "4018730663363"
+  },
+  {
+   "homeWinPercentage": 0.999,
+   "tiePercentage": 0.0,
+   "playId": "4018730663375"
+  },
+  {
+   "homeWinPercentage": 0.999,
+   "tiePercentage": 0.0,
+   "playId": "4018730663404"
+  },
+  {
+   "homeWinPercentage": 0.999,
+   "tiePercentage": 0.0,
+   "playId": "4018730663427"
+  },
+  {
+   "homeWinPercentage": 0.999,
+   "tiePercentage": 0.0,
+   "playId": "4018730663450"
+  },
+  {
+   "homeWinPercentage": 0.999,
+   "tiePercentage": 0.0,
+   "playId": "4018730663490"
+  },
+  {
+   "homeWinPercentage": 0.999,
+   "tiePercentage": 0.0,
+   "playId": "4018730663512"
+  },
+  {
+   "homeWinPercentage": 0.999,
+   "tiePercentage": 0.0,
+   "playId": "4018730663534"
+  },
+  {
+   "homeWinPercentage": 0.999,
+   "tiePercentage": 0.0,
+   "playId": "4018730663556"
+  },
+  {
+   "homeWinPercentage": 0.999,
+   "tiePercentage": 0.0,
+   "playId": "4018730663580"
+  },
+  {
+   "homeWinPercentage": 0.999,
+   "tiePercentage": 0.0,
+   "playId": "4018730663602"
+  },
+  {
+   "homeWinPercentage": 0.999,
+   "tiePercentage": 0.0,
+   "playId": "4018730663627"
+  },
+  {
+   "homeWinPercentage": 0.999,
+   "tiePercentage": 0.0,
+   "playId": "4018730663638"
+  },
+  {
+   "homeWinPercentage": 0.999,
+   "tiePercentage": 0.0,
+   "playId": "4018730663649"
+  },
+  {
+   "homeWinPercentage": 0.999,
+   "tiePercentage": 0.0,
+   "playId": "4018730663687"
+  },
+  {
+   "homeWinPercentage": 0.999,
+   "tiePercentage": 0.0,
+   "playId": "4018730663709"
+  },
+  {
+   "homeWinPercentage": 1.0,
+   "tiePercentage": 0.0,
+   "playId": "4018730663734"
+  }
+ ],
+ "article": {
+  "id": 50537725,
+  "nowId": "1-50537725",
+  "contentKey": "50537725-1-21-1",
+  "dataSourceIdentifier": "8009380056ffb",
+  "publishedkey": "nfl401873066",
+  "type": "Recap",
+  "gameId": "401873066",
+  "headline": "C.J. Stroud throws for 3 TDs as the Texans roll past the Colts 26-3",
+  "description": "\u2014 C.J. Stroud had another big game to help the Houston Texans finally get a victory at home.",
+  "linkText": "C.J. Stroud throws for 3 TDs as the Texans roll past the Colts 26-3",
+  "categorized": "2026-11-20T05:35:32Z",
+  "originallyPosted": "2026-11-20T04:19:32Z",
+  "lastModified": "2026-11-20T05:35:32Z",
+  "published": "2026-11-20T04:19:32Z",
+  "section": "NFL",
+  "source": "AP",
+  "images": [
+   {
+    "type": "Media",
+    "name": "Texans improve to 4-6 with easy win over the Colts",
+    "caption": "Texans improve to 4-6 with easy win over the Colts",
+    "height": 324,
+    "width": 576,
+    "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1120/f17721f8-3303-4991-b1fe-d1d3f9a71220/f17721f8-3303-4991-b1fe-d1d3f9a71220.jpg"
+   }
+  ],
+  "video": [],
+  "categories": [
+   {
+    "id": 9572,
+    "type": "league",
+    "uid": "s:20~l:28",
+    "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
+    "description": "NFL",
+    "sportId": 28,
+    "leagueId": 28,
+    "league": {
+     "id": 28,
+     "description": "NFL",
+     "abbreviation": "NFL",
+     "links": {
+      "mobile": {
+       "leagues": {
+        "href": "https://www.espn.com/nfl/"
+       }
+      },
+      "web": {
+       "leagues": {
+        "href": "https://www.espn.com/nfl/"
+       }
+      }
+     }
+    }
+   },
+   {
+    "id": 3053,
+    "type": "team",
+    "uid": "s:20~l:28~t:34",
+    "guid": "595690b3-2161-4913-a7a7-814af2fd2621",
+    "description": "Houston Texans",
+    "sportId": 28,
+    "teamId": 34,
+    "team": {
+     "id": 34,
+     "description": "Houston Texans",
+     "abbreviation": "HOU",
+     "shortDisplayName": "Texans",
+     "links": {
+      "mobile": {
+       "teams": {
+        "href": "https://www.espn.com/nfl/team/_/name/hou/houston-texans"
+       }
+      },
+      "web": {
+       "teams": {
+        "href": "https://www.espn.com/nfl/team/_/name/hou/houston-texans"
+       }
+      }
+     }
+    }
+   },
+   {
+    "id": 2942,
+    "type": "team",
+    "uid": "s:20~l:28~t:11",
+    "guid": "582d14eb-da61-e505-cc40-d972a1b60ed1",
+    "description": "Indianapolis Colts",
+    "sportId": 28,
+    "teamId": 11,
+    "team": {
+     "id": 11,
+     "description": "Indianapolis Colts",
+     "abbreviation": "IND",
+     "shortDisplayName": "Colts",
+     "links": {
+      "mobile": {
+       "teams": {
+        "href": "https://www.espn.com/nfl/team/_/name/ind/indianapolis-colts"
+       }
+      },
+      "web": {
+       "teams": {
+        "href": "https://www.espn.com/nfl/team/_/name/ind/indianapolis-colts"
+       }
+      }
+     }
+    }
+   },
+   {
+    "type": "event",
+    "uid": "s:20~l:28~e:401873066",
+    "guid": "2432805d-0ce5-3be8-b579-5103f6965006",
+    "description": "Indianapolis Colts @ Houston Texans",
+    "eventId": 401873066,
+    "event": {
+     "id": 401873066,
+     "sport": "football",
+     "league": "nfl",
+     "description": "Indianapolis Colts @ Houston Texans",
+     "links": {
+      "mobile": {
+       "event": {
+        "href": "https://www.espn.com/nfl/game/_/gameId/401873066"
+       }
+      },
+      "web": {
+       "event": {
+        "href": "https://www.espn.com/nfl/game/_/gameId/401873066"
+       }
+      }
+     }
+    }
+   }
+  ],
+  "keywords": [
+   "NFL",
+   "Houston Texans",
+   "Indianapolis Colts",
+   "Indianapolis Colts @ Houston Texans"
+  ],
+  "story": "HOUSTON -- \u2014 <a href=\"http://www.espn.com/nfl/player/_/id/4432577/cj-stroud\">C.J. Stroud</a> had another big game to help the <a href=\"http://www.espn.com/nfl/team/_/name/hou/houston-texans\">Houston Texans</a> finally get a victory at home. \n\n\r\n              Stroud threw for 194 yards and three touchdowns and the Texans used a strong defensive performance to coast to a 26-3 win over the <a href=\"http://www.espn.com/nfl/team/_/name/ind/indianapolis-colts\">Indianapolis Colts</a> on Thursday night.\n\n\r\n              With the roof at Reliant Stadium open for the first time since 2024, the Texans won a home game for the first time this season after losing their first four.\n\n\r\n              \u201cTo have a home game win is very good for us and exciting,\u201d Stroud said. \u201cI think this is a start to something that we need to go on a run with.\u201d\n\n\r\n              Stroud picked apart a Colts secondary that was missing injured starting cornerbacks <a href=\"http://www.espn.com/nfl/player/_/id/4427250/sauce-gardner\">Sauce Gardner</a> and <a href=\"http://www.espn.com/nfl/player/_/id/4037361/charvarius-ward\">Charvarius Ward</a> to help the Texans bounce back from <a href=\"https://apnews.com/article/texans-stroud-ryans-76eebb832b0e9e6744d574f3dbf0f448\">a 27-24 loss to Cleveland</a> last weekend.\n\n\r\n              It was the third straight game in which Stroud had at least three touchdown passes and the fourth in his last five.\n\n\r\n              \u201cC.J. is producing the way he is producing because of the work he put in throughout the offseason,\u201d coach DeMeco Ryans said. \u201cAll of that is paying dividends now. He\u2019s been ready for these moments and he\u2019s been executing at a high level in these moments.\u201d \n\n\r\n              Stroud gave the Texans a 7-3 lead when he connected with <a href=\"http://www.espn.com/nfl/player/_/id/4258173/nico-collins\">Nico Collins</a> <a href=\"https://x.com/HoustonTexans/status/2123595114840736201\">for a 42-yard touchdown</a> late in the first quarter.\n\n\r\n              <a href=\"http://www.espn.com/nfl/player/_/id/4602699/kamari-lassiter\">Kamari Lassiter</a> intercepted <a href=\"http://www.espn.com/nfl/player/_/id/3917792/daniel-jones\">Daniel Jones</a> on the first play of the second quarter. The Texans (4-6) then capped a 12-play, 85-yard drive with a 24-yard TD reception by <a href=\"http://www.espn.com/nfl/player/_/id/4429022/kayshon-boutte\">Kayshon Boutte</a> to extend their lead to 14-3.\n\n\r\n              The Texans were up by 14 early in the third when <a href=\"http://www.espn.com/nfl/player/_/id/4685724/will-anderson-jr\">Will Anderson Jr</a>. sacked Jones in the end zone for a safety that made it 19-3. Anderson leads the NFL with 11\u00bd sacks and had two tackles for loss Thursday to move into first place with 17.\n\n\r\n              \u201cObviously, 51 (Anderson) is a problem,\u201d Indianapolis coach Shane Steichen said. \u201cWe were trying to have a game plan for wherever he was. We were trying to see if he was going right or left. When he was playing right, he was going left. We were trying to keep it away from him as much as we possibly could.\u201d\n\n\r\n              Stroud found rookie <a href=\"http://www.espn.com/nfl/player/_/id/4695705/marlin-klein\">Marlin Klein</a> for a 13-yard TD on the next possession.\n\n\r\n              Ryans was proud of his team for playing a complete game after the Texans fell apart last Sunday against the Browns, blowing a 17-0 lead.\n\n\r\n              \u201cIt\u2019s fulfilling to finally see that happen,\u201d he said. \u201cWe\u2019ve been in these games a ton where we were up at halftime and come out in the second half and for whatever reason not finish. So for them to actually see it and go do it, I think it will bode well for them to gain confidence for showing that they can do it.\u201d \n\n\r\n              Jones was 12 of 27 for 144 yards with the interception as the Colts (3-8) lost for the sixth time in seven games. Anthony Richardson took over with about seven minutes left and didn't complete either of his passes.\n\n\r\n              Steichen was asked if Jones will remain the starter.\n\n\r\n              \u201cWe\u2019ll evaluate everything,\u201d he said. \n\n\r\n              The Colts had their worst offensive performance of the season, finishing with a season-low 167 yards and just 38 yards rushing, which was also their fewest this season. They failed to score a touchdown for the first time since a 24-6 loss to Detroit on Nov. 24, 2024.\n\n\r\n              \u201cI understand where we are as a team,\u201d Jones said. \u201cI understand it\u2019s an issue to score three points. We have to be better offensively. I am the quarterback, and so, I am responsible. I have to play better. I know that. That\u2019s the job.\u201d\n\n\r\n              Houston\u2019s <a href=\"http://www.espn.com/nfl/player/_/id/4035538/david-montgomery\">David Montgomery</a> had 26 carries for a season-high 107 yards in his return after missing four games with a groin injury.\n\n\r\n              The Colts led early after Spencer Shrader\u2019s 34-yard field goal on the game\u2019s first drive. \n\n\r\n              Stroud\u2019s pass was tipped four times by three players before <a href=\"http://www.espn.com/nfl/player/_/id/4905664/aj-haulcy\">A.J. Haulcy</a> intercepted it on Houston\u2019s first possession. But the Colts couldn\u2019t cash in when Shrader\u2019s field goal attempt from 56 yards was wide left.\n\n\r\n              A 62-yard field goal attempt by Shrader was blocked by <a href=\"http://www.espn.com/nfl/player/_/id/4360189/logan-hall\">Logan Hall</a> with about 2\u00bd minutes left in the first half.\n\n\r\n              <hl2>Injuries</hl2>\r\n              Houston DE <a href=\"http://www.espn.com/nfl/player/_/id/4428989/chris-braswell\">Chris Braswell</a> <a href=\"https://apnews.com/article/texans-chris-braswell-injury-3519dc8290cc88b4373c8eee9a5d786d\">was carted off</a> with a right knee injury after the opening kickoff. \u2026 Indianapolis RB <a href=\"http://www.espn.com/nfl/player/_/id/4686468/seth-mcgowan\">Seth McGowan</a> injured his hamstring in the second quarter and didn\u2019t return.\n\n\r\n              <hl2>Up next</hl2>\r\n              Colts: Host the <a href=\"http://www.espn.com/nfl/team/_/name/nyg/new-york-giants\">New York Giants</a> on Nov. 29.\n\n\r\n              Texans: Host Baltimore on Nov. 29.\n\n\r\n              ------\n\n\r\n              \r\n                <a href=\"https://apnews.com/hub/nfl\">See AP\u2019s full NFL coverage here</a>",
+  "allowComments": true,
+  "allowContentReactions": false,
+  "allowSearch": true,
+  "isLiveBlog": false,
+  "links": {
+   "api": {
+    "self": {
+     "href": "https://content.core.api.espn.com/v1/sports/news/50537725"
+    }
+   },
+   "app": {
+    "sportscenter": {
+     "href": "sportscenter://x-callback-url/showStory?uid=50537725"
+    }
+   },
+   "mobile": {
+    "href": "http://m.espn.go.com/nfl/story?storyId=50537725"
+   },
+   "web": {
+    "href": "http://www.espn.com/nfl/recap?gameId=401873066"
+   }
+  },
+  "premium": false
+ },
+ "videos": [],
  "header": {
   "id": "401873066",
   "uid": "s:20~l:28~e:401873066",
@@ -24915,976 +26523,7 @@
    ]
   }
  },
- "article": {
-  "id": 50537725,
-  "nowId": "1-50537725",
-  "contentKey": "50537725-1-21-1",
-  "dataSourceIdentifier": "8009380056ffb",
-  "publishedkey": "nfl401873066",
-  "type": "Recap",
-  "gameId": "401873066",
-  "headline": "C.J. Stroud throws for 3 TDs as the Texans roll past the Colts 26-3",
-  "description": "\u2014 C.J. Stroud had another big game to help the Houston Texans finally get a victory at home.",
-  "linkText": "C.J. Stroud throws for 3 TDs as the Texans roll past the Colts 26-3",
-  "categorized": "2026-11-20T05:35:32Z",
-  "originallyPosted": "2026-11-20T04:19:32Z",
-  "lastModified": "2026-11-20T05:35:32Z",
-  "published": "2026-11-20T04:19:32Z",
-  "section": "NFL",
-  "source": "AP",
-  "images": [
-   {
-    "type": "Media",
-    "name": "Texans improve to 4-6 with easy win over the Colts",
-    "caption": "Texans improve to 4-6 with easy win over the Colts",
-    "height": 324,
-    "width": 576,
-    "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1120/f17721f8-3303-4991-b1fe-d1d3f9a71220/f17721f8-3303-4991-b1fe-d1d3f9a71220.jpg"
-   }
-  ],
-  "video": [],
-  "categories": [
-   {
-    "id": 9572,
-    "type": "league",
-    "uid": "s:20~l:28",
-    "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
-    "description": "NFL",
-    "sportId": 28,
-    "leagueId": 28,
-    "league": {
-     "id": 28,
-     "description": "NFL",
-     "abbreviation": "NFL",
-     "links": {
-      "mobile": {
-       "leagues": {
-        "href": "https://www.espn.com/nfl/"
-       }
-      },
-      "web": {
-       "leagues": {
-        "href": "https://www.espn.com/nfl/"
-       }
-      }
-     }
-    }
-   },
-   {
-    "id": 3053,
-    "type": "team",
-    "uid": "s:20~l:28~t:34",
-    "guid": "595690b3-2161-4913-a7a7-814af2fd2621",
-    "description": "Houston Texans",
-    "sportId": 28,
-    "teamId": 34,
-    "team": {
-     "id": 34,
-     "description": "Houston Texans",
-     "abbreviation": "HOU",
-     "shortDisplayName": "Texans",
-     "links": {
-      "mobile": {
-       "teams": {
-        "href": "https://www.espn.com/nfl/team/_/name/hou/houston-texans"
-       }
-      },
-      "web": {
-       "teams": {
-        "href": "https://www.espn.com/nfl/team/_/name/hou/houston-texans"
-       }
-      }
-     }
-    }
-   },
-   {
-    "id": 2942,
-    "type": "team",
-    "uid": "s:20~l:28~t:11",
-    "guid": "582d14eb-da61-e505-cc40-d972a1b60ed1",
-    "description": "Indianapolis Colts",
-    "sportId": 28,
-    "teamId": 11,
-    "team": {
-     "id": 11,
-     "description": "Indianapolis Colts",
-     "abbreviation": "IND",
-     "shortDisplayName": "Colts",
-     "links": {
-      "mobile": {
-       "teams": {
-        "href": "https://www.espn.com/nfl/team/_/name/ind/indianapolis-colts"
-       }
-      },
-      "web": {
-       "teams": {
-        "href": "https://www.espn.com/nfl/team/_/name/ind/indianapolis-colts"
-       }
-      }
-     }
-    }
-   },
-   {
-    "type": "event",
-    "uid": "s:20~l:28~e:401873066",
-    "guid": "2432805d-0ce5-3be8-b579-5103f6965006",
-    "description": "Indianapolis Colts @ Houston Texans",
-    "eventId": 401873066,
-    "event": {
-     "id": 401873066,
-     "sport": "football",
-     "league": "nfl",
-     "description": "Indianapolis Colts @ Houston Texans",
-     "links": {
-      "mobile": {
-       "event": {
-        "href": "https://www.espn.com/nfl/game/_/gameId/401873066"
-       }
-      },
-      "web": {
-       "event": {
-        "href": "https://www.espn.com/nfl/game/_/gameId/401873066"
-       }
-      }
-     }
-    }
-   }
-  ],
-  "keywords": [
-   "NFL",
-   "Houston Texans",
-   "Indianapolis Colts",
-   "Indianapolis Colts @ Houston Texans"
-  ],
-  "story": "HOUSTON -- \u2014 <a href=\"http://www.espn.com/nfl/player/_/id/4432577/cj-stroud\">C.J. Stroud</a> had another big game to help the <a href=\"http://www.espn.com/nfl/team/_/name/hou/houston-texans\">Houston Texans</a> finally get a victory at home. \n\n\r\n              Stroud threw for 194 yards and three touchdowns and the Texans used a strong defensive performance to coast to a 26-3 win over the <a href=\"http://www.espn.com/nfl/team/_/name/ind/indianapolis-colts\">Indianapolis Colts</a> on Thursday night.\n\n\r\n              With the roof at Reliant Stadium open for the first time since 2024, the Texans won a home game for the first time this season after losing their first four.\n\n\r\n              \u201cTo have a home game win is very good for us and exciting,\u201d Stroud said. \u201cI think this is a start to something that we need to go on a run with.\u201d\n\n\r\n              Stroud picked apart a Colts secondary that was missing injured starting cornerbacks <a href=\"http://www.espn.com/nfl/player/_/id/4427250/sauce-gardner\">Sauce Gardner</a> and <a href=\"http://www.espn.com/nfl/player/_/id/4037361/charvarius-ward\">Charvarius Ward</a> to help the Texans bounce back from <a href=\"https://apnews.com/article/texans-stroud-ryans-76eebb832b0e9e6744d574f3dbf0f448\">a 27-24 loss to Cleveland</a> last weekend.\n\n\r\n              It was the third straight game in which Stroud had at least three touchdown passes and the fourth in his last five.\n\n\r\n              \u201cC.J. is producing the way he is producing because of the work he put in throughout the offseason,\u201d coach DeMeco Ryans said. \u201cAll of that is paying dividends now. He\u2019s been ready for these moments and he\u2019s been executing at a high level in these moments.\u201d \n\n\r\n              Stroud gave the Texans a 7-3 lead when he connected with <a href=\"http://www.espn.com/nfl/player/_/id/4258173/nico-collins\">Nico Collins</a> <a href=\"https://x.com/HoustonTexans/status/2123595114840736201\">for a 42-yard touchdown</a> late in the first quarter.\n\n\r\n              <a href=\"http://www.espn.com/nfl/player/_/id/4602699/kamari-lassiter\">Kamari Lassiter</a> intercepted <a href=\"http://www.espn.com/nfl/player/_/id/3917792/daniel-jones\">Daniel Jones</a> on the first play of the second quarter. The Texans (4-6) then capped a 12-play, 85-yard drive with a 24-yard TD reception by <a href=\"http://www.espn.com/nfl/player/_/id/4429022/kayshon-boutte\">Kayshon Boutte</a> to extend their lead to 14-3.\n\n\r\n              The Texans were up by 14 early in the third when <a href=\"http://www.espn.com/nfl/player/_/id/4685724/will-anderson-jr\">Will Anderson Jr</a>. sacked Jones in the end zone for a safety that made it 19-3. Anderson leads the NFL with 11\u00bd sacks and had two tackles for loss Thursday to move into first place with 17.\n\n\r\n              \u201cObviously, 51 (Anderson) is a problem,\u201d Indianapolis coach Shane Steichen said. \u201cWe were trying to have a game plan for wherever he was. We were trying to see if he was going right or left. When he was playing right, he was going left. We were trying to keep it away from him as much as we possibly could.\u201d\n\n\r\n              Stroud found rookie <a href=\"http://www.espn.com/nfl/player/_/id/4695705/marlin-klein\">Marlin Klein</a> for a 13-yard TD on the next possession.\n\n\r\n              Ryans was proud of his team for playing a complete game after the Texans fell apart last Sunday against the Browns, blowing a 17-0 lead.\n\n\r\n              \u201cIt\u2019s fulfilling to finally see that happen,\u201d he said. \u201cWe\u2019ve been in these games a ton where we were up at halftime and come out in the second half and for whatever reason not finish. So for them to actually see it and go do it, I think it will bode well for them to gain confidence for showing that they can do it.\u201d \n\n\r\n              Jones was 12 of 27 for 144 yards with the interception as the Colts (3-8) lost for the sixth time in seven games. Anthony Richardson took over with about seven minutes left and didn't complete either of his passes.\n\n\r\n              Steichen was asked if Jones will remain the starter.\n\n\r\n              \u201cWe\u2019ll evaluate everything,\u201d he said. \n\n\r\n              The Colts had their worst offensive performance of the season, finishing with a season-low 167 yards and just 38 yards rushing, which was also their fewest this season. They failed to score a touchdown for the first time since a 24-6 loss to Detroit on Nov. 24, 2024.\n\n\r\n              \u201cI understand where we are as a team,\u201d Jones said. \u201cI understand it\u2019s an issue to score three points. We have to be better offensively. I am the quarterback, and so, I am responsible. I have to play better. I know that. That\u2019s the job.\u201d\n\n\r\n              Houston\u2019s <a href=\"http://www.espn.com/nfl/player/_/id/4035538/david-montgomery\">David Montgomery</a> had 26 carries for a season-high 107 yards in his return after missing four games with a groin injury.\n\n\r\n              The Colts led early after Spencer Shrader\u2019s 34-yard field goal on the game\u2019s first drive. \n\n\r\n              Stroud\u2019s pass was tipped four times by three players before <a href=\"http://www.espn.com/nfl/player/_/id/4905664/aj-haulcy\">A.J. Haulcy</a> intercepted it on Houston\u2019s first possession. But the Colts couldn\u2019t cash in when Shrader\u2019s field goal attempt from 56 yards was wide left.\n\n\r\n              A 62-yard field goal attempt by Shrader was blocked by <a href=\"http://www.espn.com/nfl/player/_/id/4360189/logan-hall\">Logan Hall</a> with about 2\u00bd minutes left in the first half.\n\n\r\n              <hl2>Injuries</hl2>\r\n              Houston DE <a href=\"http://www.espn.com/nfl/player/_/id/4428989/chris-braswell\">Chris Braswell</a> <a href=\"https://apnews.com/article/texans-chris-braswell-injury-3519dc8290cc88b4373c8eee9a5d786d\">was carted off</a> with a right knee injury after the opening kickoff. \u2026 Indianapolis RB <a href=\"http://www.espn.com/nfl/player/_/id/4686468/seth-mcgowan\">Seth McGowan</a> injured his hamstring in the second quarter and didn\u2019t return.\n\n\r\n              <hl2>Up next</hl2>\r\n              Colts: Host the <a href=\"http://www.espn.com/nfl/team/_/name/nyg/new-york-giants\">New York Giants</a> on Nov. 29.\n\n\r\n              Texans: Host Baltimore on Nov. 29.\n\n\r\n              ------\n\n\r\n              \r\n                <a href=\"https://apnews.com/hub/nfl\">See AP\u2019s full NFL coverage here</a>",
-  "allowComments": true,
-  "allowContentReactions": false,
-  "allowSearch": true,
-  "isLiveBlog": false,
-  "links": {
-   "api": {
-    "self": {
-     "href": "https://content.core.api.espn.com/v1/sports/news/50537725"
-    }
-   },
-   "app": {
-    "sportscenter": {
-     "href": "sportscenter://x-callback-url/showStory?uid=50537725"
-    }
-   },
-   "mobile": {
-    "href": "http://m.espn.go.com/nfl/story?storyId=50537725"
-   },
-   "web": {
-    "href": "http://www.espn.com/nfl/recap?gameId=401873066"
-   }
-  },
-  "premium": false
- },
- "videos": [],
  "wallclockAvailable": true,
- "winprobability": [
-  {
-   "homeWinPercentage": 0.7478,
-   "tiePercentage": 0.0,
-   "playId": "4018730661"
-  },
-  {
-   "homeWinPercentage": 0.7187,
-   "tiePercentage": 0.0,
-   "playId": "40187306640"
-  },
-  {
-   "homeWinPercentage": 0.7185,
-   "tiePercentage": 0.0,
-   "playId": "40187306658"
-  },
-  {
-   "homeWinPercentage": 0.7132,
-   "tiePercentage": 0.0,
-   "playId": "40187306676"
-  },
-  {
-   "homeWinPercentage": 0.7245,
-   "tiePercentage": 0.0,
-   "playId": "401873066110"
-  },
-  {
-   "homeWinPercentage": 0.674,
-   "tiePercentage": 0.0,
-   "playId": "401873066133"
-  },
-  {
-   "homeWinPercentage": 0.6457,
-   "tiePercentage": 0.0,
-   "playId": "401873066163"
-  },
-  {
-   "homeWinPercentage": 0.6501,
-   "tiePercentage": 0.0,
-   "playId": "401873066185"
-  },
-  {
-   "homeWinPercentage": 0.6446,
-   "tiePercentage": 0.0,
-   "playId": "401873066207"
-  },
-  {
-   "homeWinPercentage": 0.6777,
-   "tiePercentage": 0.0,
-   "playId": "401873066232"
-  },
-  {
-   "homeWinPercentage": 0.7014,
-   "tiePercentage": 0.0,
-   "playId": "401873066254"
-  },
-  {
-   "homeWinPercentage": 0.6891,
-   "tiePercentage": 0.0,
-   "playId": "401873066277"
-  },
-  {
-   "homeWinPercentage": 0.6891,
-   "tiePercentage": 0.0,
-   "playId": "401873066287"
-  },
-  {
-   "homeWinPercentage": 0.701,
-   "tiePercentage": 0.0,
-   "playId": "401873066297"
-  },
-  {
-   "homeWinPercentage": 0.6943,
-   "tiePercentage": 0.0,
-   "playId": "401873066332"
-  },
-  {
-   "homeWinPercentage": 0.7158,
-   "tiePercentage": 0.0,
-   "playId": "401873066362"
-  },
-  {
-   "homeWinPercentage": 0.6807,
-   "tiePercentage": 0.0,
-   "playId": "401873066390"
-  },
-  {
-   "homeWinPercentage": 0.6688,
-   "tiePercentage": 0.0,
-   "playId": "401873066412"
-  },
-  {
-   "homeWinPercentage": 0.7076,
-   "tiePercentage": 0.0,
-   "playId": "401873066439"
-  },
-  {
-   "homeWinPercentage": 0.6998,
-   "tiePercentage": 0.0,
-   "playId": "401873066480"
-  },
-  {
-   "homeWinPercentage": 0.7026,
-   "tiePercentage": 0.0,
-   "playId": "401873066504"
-  },
-  {
-   "homeWinPercentage": 0.6463,
-   "tiePercentage": 0.0,
-   "playId": "401873066526"
-  },
-  {
-   "homeWinPercentage": 0.6458,
-   "tiePercentage": 0.0,
-   "playId": "401873066540"
-  },
-  {
-   "homeWinPercentage": 0.6618,
-   "tiePercentage": 0.0,
-   "playId": "401873066553"
-  },
-  {
-   "homeWinPercentage": 0.6094,
-   "tiePercentage": 0.0,
-   "playId": "401873066582"
-  },
-  {
-   "homeWinPercentage": 0.6121,
-   "tiePercentage": 0.0,
-   "playId": "401873066607"
-  },
-  {
-   "homeWinPercentage": 0.6316,
-   "tiePercentage": 0.0,
-   "playId": "401873066629"
-  },
-  {
-   "homeWinPercentage": 0.5893,
-   "tiePercentage": 0.0,
-   "playId": "401873066654"
-  },
-  {
-   "homeWinPercentage": 0.6194,
-   "tiePercentage": 0.0,
-   "playId": "401873066690"
-  },
-  {
-   "homeWinPercentage": 0.635,
-   "tiePercentage": 0.0,
-   "playId": "401873066713"
-  },
-  {
-   "homeWinPercentage": 0.6616,
-   "tiePercentage": 0.0,
-   "playId": "401873066736"
-  },
-  {
-   "homeWinPercentage": 0.691,
-   "tiePercentage": 0.0,
-   "playId": "401873066759"
-  },
-  {
-   "homeWinPercentage": 0.7002,
-   "tiePercentage": 0.0,
-   "playId": "401873066770"
-  },
-  {
-   "homeWinPercentage": 0.6878,
-   "tiePercentage": 0.0,
-   "playId": "401873066780"
-  },
-  {
-   "homeWinPercentage": 0.7143,
-   "tiePercentage": 0.0,
-   "playId": "401873066812"
-  },
-  {
-   "homeWinPercentage": 0.7934,
-   "tiePercentage": 0.0,
-   "playId": "401873066834"
-  },
-  {
-   "homeWinPercentage": 0.797,
-   "tiePercentage": 0.0,
-   "playId": "401873066877"
-  },
-  {
-   "homeWinPercentage": 0.8074,
-   "tiePercentage": 0.0,
-   "playId": "401873066894"
-  },
-  {
-   "homeWinPercentage": 0.764,
-   "tiePercentage": 0.0,
-   "playId": "401873066916"
-  },
-  {
-   "homeWinPercentage": 0.7806,
-   "tiePercentage": 0.0,
-   "playId": "401873066946"
-  },
-  {
-   "homeWinPercentage": 0.8024,
-   "tiePercentage": 0.0,
-   "playId": "401873066969"
-  },
-  {
-   "homeWinPercentage": 0.8066,
-   "tiePercentage": 0.0,
-   "playId": "4018730661010"
-  },
-  {
-   "homeWinPercentage": 0.8063,
-   "tiePercentage": 0.0,
-   "playId": "4018730661035"
-  },
-  {
-   "homeWinPercentage": 0.8049,
-   "tiePercentage": 0.0,
-   "playId": "4018730661055"
-  },
-  {
-   "homeWinPercentage": 0.8155,
-   "tiePercentage": 0.0,
-   "playId": "4018730661092"
-  },
-  {
-   "homeWinPercentage": 0.8138,
-   "tiePercentage": 0.0,
-   "playId": "4018730661114"
-  },
-  {
-   "homeWinPercentage": 0.8001,
-   "tiePercentage": 0.0,
-   "playId": "4018730661138"
-  },
-  {
-   "homeWinPercentage": 0.8016,
-   "tiePercentage": 0.0,
-   "playId": "4018730661161"
-  },
-  {
-   "homeWinPercentage": 0.8207,
-   "tiePercentage": 0.0,
-   "playId": "4018730661186"
-  },
-  {
-   "homeWinPercentage": 0.8293,
-   "tiePercentage": 0.0,
-   "playId": "4018730661211"
-  },
-  {
-   "homeWinPercentage": 0.8378,
-   "tiePercentage": 0.0,
-   "playId": "4018730661236"
-  },
-  {
-   "homeWinPercentage": 0.851,
-   "tiePercentage": 0.0,
-   "playId": "4018730661260"
-  },
-  {
-   "homeWinPercentage": 0.8475,
-   "tiePercentage": 0.0,
-   "playId": "4018730661285"
-  },
-  {
-   "homeWinPercentage": 0.8492,
-   "tiePercentage": 0.0,
-   "playId": "4018730661310"
-  },
-  {
-   "homeWinPercentage": 0.8579,
-   "tiePercentage": 0.0,
-   "playId": "4018730661332"
-  },
-  {
-   "homeWinPercentage": 0.8967,
-   "tiePercentage": 0.0,
-   "playId": "4018730661357"
-  },
-  {
-   "homeWinPercentage": 0.8978,
-   "tiePercentage": 0.0,
-   "playId": "4018730661391"
-  },
-  {
-   "homeWinPercentage": 0.8809,
-   "tiePercentage": 0.0,
-   "playId": "4018730661398"
-  },
-  {
-   "homeWinPercentage": 0.8923,
-   "tiePercentage": 0.0,
-   "playId": "4018730661438"
-  },
-  {
-   "homeWinPercentage": 0.8981,
-   "tiePercentage": 0.0,
-   "playId": "4018730661460"
-  },
-  {
-   "homeWinPercentage": 0.9066,
-   "tiePercentage": 0.0,
-   "playId": "4018730661483"
-  },
-  {
-   "homeWinPercentage": 0.9077,
-   "tiePercentage": 0.0,
-   "playId": "4018730661511"
-  },
-  {
-   "homeWinPercentage": 0.9077,
-   "tiePercentage": 0.0,
-   "playId": "4018730661524"
-  },
-  {
-   "homeWinPercentage": 0.9046,
-   "tiePercentage": 0.0,
-   "playId": "4018730661537"
-  },
-  {
-   "homeWinPercentage": 0.8998,
-   "tiePercentage": 0.0,
-   "playId": "4018730661566"
-  },
-  {
-   "homeWinPercentage": 0.8898,
-   "tiePercentage": 0.0,
-   "playId": "4018730661634"
-  },
-  {
-   "homeWinPercentage": 0.8937,
-   "tiePercentage": 0.0,
-   "playId": "4018730661657"
-  },
-  {
-   "homeWinPercentage": 0.8977,
-   "tiePercentage": 0.0,
-   "playId": "4018730661677"
-  },
-  {
-   "homeWinPercentage": 0.8765,
-   "tiePercentage": 0.0,
-   "playId": "4018730661699"
-  },
-  {
-   "homeWinPercentage": 0.8914,
-   "tiePercentage": 0.0,
-   "playId": "4018730661727"
-  },
-  {
-   "homeWinPercentage": 0.8889,
-   "tiePercentage": 0.0,
-   "playId": "4018730661738"
-  },
-  {
-   "homeWinPercentage": 0.8855,
-   "tiePercentage": 0.0,
-   "playId": "4018730661749"
-  },
-  {
-   "homeWinPercentage": 0.903,
-   "tiePercentage": 0.0,
-   "playId": "4018730661778"
-  },
-  {
-   "homeWinPercentage": 0.9219,
-   "tiePercentage": 0.0,
-   "playId": "4018730661807"
-  },
-  {
-   "homeWinPercentage": 0.9181,
-   "tiePercentage": 0.0,
-   "playId": "4018730661835"
-  },
-  {
-   "homeWinPercentage": 0.9186,
-   "tiePercentage": 0.0,
-   "playId": "4018730661848"
-  },
-  {
-   "homeWinPercentage": 0.9366,
-   "tiePercentage": 0.0,
-   "playId": "4018730661860"
-  },
-  {
-   "homeWinPercentage": 0.9382,
-   "tiePercentage": 0.0,
-   "playId": "4018730661889"
-  },
-  {
-   "homeWinPercentage": 0.9508,
-   "tiePercentage": 0.0,
-   "playId": "4018730661911"
-  },
-  {
-   "homeWinPercentage": 0.9511,
-   "tiePercentage": 0.0,
-   "playId": "4018730661949"
-  },
-  {
-   "homeWinPercentage": 0.9401,
-   "tiePercentage": 0.0,
-   "playId": "4018730661987"
-  },
-  {
-   "homeWinPercentage": 0.9422,
-   "tiePercentage": 0.0,
-   "playId": "4018730662020"
-  },
-  {
-   "homeWinPercentage": 0.9429,
-   "tiePercentage": 0.0,
-   "playId": "4018730662031"
-  },
-  {
-   "homeWinPercentage": 0.9458,
-   "tiePercentage": 0.0,
-   "playId": "4018730662042"
-  },
-  {
-   "homeWinPercentage": 0.9439,
-   "tiePercentage": 0.0,
-   "playId": "4018730662057"
-  },
-  {
-   "homeWinPercentage": 0.939,
-   "tiePercentage": 0.0,
-   "playId": "4018730662071"
-  },
-  {
-   "homeWinPercentage": 0.9445,
-   "tiePercentage": 0.0,
-   "playId": "4018730662101"
-  },
-  {
-   "homeWinPercentage": 0.9445,
-   "tiePercentage": 0.0,
-   "playId": "4018730662111"
-  },
-  {
-   "homeWinPercentage": 0.9434,
-   "tiePercentage": 0.0,
-   "playId": "4018730662121"
-  },
-  {
-   "homeWinPercentage": 0.9445,
-   "tiePercentage": 0.0,
-   "playId": "4018730662159"
-  },
-  {
-   "homeWinPercentage": 0.943,
-   "tiePercentage": 0.0,
-   "playId": "4018730662182"
-  },
-  {
-   "homeWinPercentage": 0.9527,
-   "tiePercentage": 0.0,
-   "playId": "4018730662202"
-  },
-  {
-   "homeWinPercentage": 0.9548,
-   "tiePercentage": 0.0,
-   "playId": "4018730662230"
-  },
-  {
-   "homeWinPercentage": 0.9501,
-   "tiePercentage": 0.0,
-   "playId": "4018730662252"
-  },
-  {
-   "homeWinPercentage": 0.9405,
-   "tiePercentage": 0.0,
-   "playId": "4018730662274"
-  },
-  {
-   "homeWinPercentage": 0.9398,
-   "tiePercentage": 0.0,
-   "playId": "4018730662294"
-  },
-  {
-   "homeWinPercentage": 0.9504,
-   "tiePercentage": 0.0,
-   "playId": "4018730662319"
-  },
-  {
-   "homeWinPercentage": 0.9505,
-   "tiePercentage": 0.0,
-   "playId": "4018730662329"
-  },
-  {
-   "homeWinPercentage": 0.9554,
-   "tiePercentage": 0.0,
-   "playId": "4018730662338"
-  },
-  {
-   "homeWinPercentage": 0.9566,
-   "tiePercentage": 0.0,
-   "playId": "4018730662367"
-  },
-  {
-   "homeWinPercentage": 0.9754,
-   "tiePercentage": 0.0,
-   "playId": "4018730662392"
-  },
-  {
-   "homeWinPercentage": 0.9724,
-   "tiePercentage": 0.0,
-   "playId": "4018730662415"
-  },
-  {
-   "homeWinPercentage": 0.9717,
-   "tiePercentage": 0.0,
-   "playId": "4018730662443"
-  },
-  {
-   "homeWinPercentage": 0.9753,
-   "tiePercentage": 0.0,
-   "playId": "4018730662465"
-  },
-  {
-   "homeWinPercentage": 0.9748,
-   "tiePercentage": 0.0,
-   "playId": "4018730662487"
-  },
-  {
-   "homeWinPercentage": 0.975,
-   "tiePercentage": 0.0,
-   "playId": "4018730662509"
-  },
-  {
-   "homeWinPercentage": 0.9814,
-   "tiePercentage": 0.0,
-   "playId": "4018730662531"
-  },
-  {
-   "homeWinPercentage": 0.9788,
-   "tiePercentage": 0.0,
-   "playId": "4018730662556"
-  },
-  {
-   "homeWinPercentage": 0.9844,
-   "tiePercentage": 0.0,
-   "playId": "4018730662578"
-  },
-  {
-   "homeWinPercentage": 0.9877,
-   "tiePercentage": 0.0,
-   "playId": "4018730662608"
-  },
-  {
-   "homeWinPercentage": 0.9879,
-   "tiePercentage": 0.0,
-   "playId": "4018730662627"
-  },
-  {
-   "homeWinPercentage": 0.984,
-   "tiePercentage": 0.0,
-   "playId": "4018730662646"
-  },
-  {
-   "homeWinPercentage": 0.9944,
-   "tiePercentage": 0.0,
-   "playId": "4018730662675"
-  },
-  {
-   "homeWinPercentage": 0.9945,
-   "tiePercentage": 0.0,
-   "playId": "4018730662710"
-  },
-  {
-   "homeWinPercentage": 0.9951,
-   "tiePercentage": 0.0,
-   "playId": "4018730662719"
-  },
-  {
-   "homeWinPercentage": 0.9957,
-   "tiePercentage": 0.0,
-   "playId": "4018730662753"
-  },
-  {
-   "homeWinPercentage": 0.9953,
-   "tiePercentage": 0.0,
-   "playId": "4018730662776"
-  },
-  {
-   "homeWinPercentage": 0.9967,
-   "tiePercentage": 0.0,
-   "playId": "4018730662801"
-  },
-  {
-   "homeWinPercentage": 0.9966,
-   "tiePercentage": 0.0,
-   "playId": "4018730662824"
-  },
-  {
-   "homeWinPercentage": 0.9967,
-   "tiePercentage": 0.0,
-   "playId": "4018730662840"
-  },
-  {
-   "homeWinPercentage": 0.9968,
-   "tiePercentage": 0.0,
-   "playId": "4018730662855"
-  },
-  {
-   "homeWinPercentage": 0.9963,
-   "tiePercentage": 0.0,
-   "playId": "4018730662884"
-  },
-  {
-   "homeWinPercentage": 0.9964,
-   "tiePercentage": 0.0,
-   "playId": "4018730662909"
-  },
-  {
-   "homeWinPercentage": 0.9968,
-   "tiePercentage": 0.0,
-   "playId": "4018730662932"
-  },
-  {
-   "homeWinPercentage": 0.997,
-   "tiePercentage": 0.0,
-   "playId": "4018730662950"
-  },
-  {
-   "homeWinPercentage": 0.9963,
-   "tiePercentage": 0.0,
-   "playId": "4018730662972"
-  },
-  {
-   "homeWinPercentage": 0.9962,
-   "tiePercentage": 0.0,
-   "playId": "4018730662997"
-  },
-  {
-   "homeWinPercentage": 0.9964,
-   "tiePercentage": 0.0,
-   "playId": "4018730663019"
-  },
-  {
-   "homeWinPercentage": 0.996,
-   "tiePercentage": 0.0,
-   "playId": "4018730663039"
-  },
-  {
-   "homeWinPercentage": 0.9981,
-   "tiePercentage": 0.0,
-   "playId": "4018730663061"
-  },
-  {
-   "homeWinPercentage": 0.9959,
-   "tiePercentage": 0.0,
-   "playId": "4018730663086"
-  },
-  {
-   "homeWinPercentage": 0.9971,
-   "tiePercentage": 0.0,
-   "playId": "4018730663111"
-  },
-  {
-   "homeWinPercentage": 0.9971,
-   "tiePercentage": 0.0,
-   "playId": "4018730663134"
-  },
-  {
-   "homeWinPercentage": 0.9988,
-   "tiePercentage": 0.0,
-   "playId": "4018730663161"
-  },
-  {
-   "homeWinPercentage": 0.999,
-   "tiePercentage": 0.0,
-   "playId": "4018730663184"
-  },
-  {
-   "homeWinPercentage": 0.999,
-   "tiePercentage": 0.0,
-   "playId": "4018730663196"
-  },
-  {
-   "homeWinPercentage": 0.999,
-   "tiePercentage": 0.0,
-   "playId": "4018730663207"
-  },
-  {
-   "homeWinPercentage": 0.999,
-   "tiePercentage": 0.0,
-   "playId": "4018730663236"
-  },
-  {
-   "homeWinPercentage": 0.999,
-   "tiePercentage": 0.0,
-   "playId": "4018730663258"
-  },
-  {
-   "homeWinPercentage": 0.999,
-   "tiePercentage": 0.0,
-   "playId": "4018730663283"
-  },
-  {
-   "homeWinPercentage": 0.999,
-   "tiePercentage": 0.0,
-   "playId": "4018730663305"
-  },
-  {
-   "homeWinPercentage": 0.999,
-   "tiePercentage": 0.0,
-   "playId": "4018730663327"
-  },
-  {
-   "homeWinPercentage": 0.999,
-   "tiePercentage": 0.0,
-   "playId": "4018730663351"
-  },
-  {
-   "homeWinPercentage": 0.999,
-   "tiePercentage": 0.0,
-   "playId": "4018730663363"
-  },
-  {
-   "homeWinPercentage": 0.999,
-   "tiePercentage": 0.0,
-   "playId": "4018730663375"
-  },
-  {
-   "homeWinPercentage": 0.999,
-   "tiePercentage": 0.0,
-   "playId": "4018730663404"
-  },
-  {
-   "homeWinPercentage": 0.999,
-   "tiePercentage": 0.0,
-   "playId": "4018730663427"
-  },
-  {
-   "homeWinPercentage": 0.999,
-   "tiePercentage": 0.0,
-   "playId": "4018730663450"
-  },
-  {
-   "homeWinPercentage": 0.999,
-   "tiePercentage": 0.0,
-   "playId": "4018730663490"
-  },
-  {
-   "homeWinPercentage": 0.999,
-   "tiePercentage": 0.0,
-   "playId": "4018730663512"
-  },
-  {
-   "homeWinPercentage": 0.999,
-   "tiePercentage": 0.0,
-   "playId": "4018730663534"
-  },
-  {
-   "homeWinPercentage": 0.999,
-   "tiePercentage": 0.0,
-   "playId": "4018730663556"
-  },
-  {
-   "homeWinPercentage": 0.999,
-   "tiePercentage": 0.0,
-   "playId": "4018730663580"
-  },
-  {
-   "homeWinPercentage": 0.999,
-   "tiePercentage": 0.0,
-   "playId": "4018730663602"
-  },
-  {
-   "homeWinPercentage": 0.999,
-   "tiePercentage": 0.0,
-   "playId": "4018730663627"
-  },
-  {
-   "homeWinPercentage": 0.999,
-   "tiePercentage": 0.0,
-   "playId": "4018730663638"
-  },
-  {
-   "homeWinPercentage": 0.999,
-   "tiePercentage": 0.0,
-   "playId": "4018730663649"
-  },
-  {
-   "homeWinPercentage": 0.999,
-   "tiePercentage": 0.0,
-   "playId": "4018730663687"
-  },
-  {
-   "homeWinPercentage": 0.999,
-   "tiePercentage": 0.0,
-   "playId": "4018730663709"
-  },
-  {
-   "homeWinPercentage": 1.0,
-   "tiePercentage": 0.0,
-   "playId": "4018730663734"
-  }
- ],
  "meta": {
   "gp_topic": "gp-football-nfl-401873066",
   "gameSwitcherEnabled": true,
