@@ -23153,7 +23153,7 @@
         "status": "Questionable",
         "injuries": {
          "status": "Questionable",
-         "date": "2026-12-02T17:48Z",
+         "date": "2026-12-02T21:53Z",
          "type": {
           "id": "2",
           "name": "INJURY_STATUS_QUESTIONABLE",
@@ -23221,15 +23221,27 @@
         "team": {
          "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2026/teams/9?lang=en&region=us"
         },
-        "status": "Active",
+        "status": "Questionable",
         "injuries": {
-         "status": "Active",
-         "date": "2026-11-25T23:49Z",
+         "status": "Questionable",
+         "date": "2026-12-02T21:52Z",
          "type": {
-          "id": "0",
-          "name": "INJURY_STATUS_ACTIVE",
-          "description": "active",
-          "abbreviation": "A"
+          "id": "2",
+          "name": "INJURY_STATUS_QUESTIONABLE",
+          "description": "questionable",
+          "abbreviation": "Q"
+         },
+         "details": {
+          "fantasyStatus": {
+           "description": "QUESTIONABLE",
+           "abbreviation": "QUESTIONABLE",
+           "displayDescription": "Questionable"
+          },
+          "type": "Knee",
+          "location": "Leg",
+          "detail": "Not Specified",
+          "side": "Not Specified",
+          "returnDate": "2026-12-06"
          }
         }
        },
@@ -23371,248 +23383,6 @@
    },
    "injuries": [
     {
-     "status": "Questionable",
-     "date": "2026-12-01T20:11Z",
-     "athlete": {
-      "id": "2573401",
-      "uid": "s:20~l:28~a:2573401",
-      "guid": "93f414a4-0330-7851-b0e0-752bbd975157",
-      "lastName": "Higbee",
-      "fullName": "Tyler Higbee",
-      "displayName": "Tyler Higbee",
-      "shortName": "T. Higbee",
-      "links": [
-       {
-        "rel": [
-         "playercard",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/_/id/2573401/tyler-higbee",
-        "text": "Player Card"
-       }
-      ],
-      "headshot": {
-       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/2573401.png",
-       "alt": "Tyler Higbee"
-      },
-      "jersey": "89",
-      "position": {
-       "name": "Tight End",
-       "displayName": "Tight End",
-       "abbreviation": "TE"
-      },
-      "collegeAthlete": {
-       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/515708?lang=en&region=us"
-      },
-      "status": {
-       "id": "1",
-       "name": "Active",
-       "type": "active",
-       "abbreviation": "Active"
-      }
-     },
-     "type": {
-      "id": "2",
-      "name": "INJURY_STATUS_QUESTIONABLE",
-      "description": "questionable",
-      "abbreviation": "Q"
-     },
-     "details": {
-      "fantasyStatus": {
-       "description": "QUESTIONABLE",
-       "abbreviation": "QUESTIONABLE",
-       "displayDescription": "Questionable"
-      },
-      "type": "Chest",
-      "location": "Torso",
-      "detail": "Bruise",
-      "side": "Not Specified",
-      "returnDate": "2026-12-03"
-     }
-    },
-    {
-     "status": "Questionable",
-     "date": "2026-12-01T19:52Z",
-     "athlete": {
-      "id": "4430737",
-      "uid": "s:20~l:28~a:4430737",
-      "guid": "f22d9167-1359-d2cc-4c4d-b31ab83ad48d",
-      "lastName": "Williams",
-      "fullName": "Kyren Williams",
-      "displayName": "Kyren Williams",
-      "shortName": "K. Williams",
-      "links": [
-       {
-        "rel": [
-         "playercard",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/_/id/4430737/kyren-williams",
-        "text": "Player Card"
-       }
-      ],
-      "headshot": {
-       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4430737.png",
-       "alt": "Kyren Williams"
-      },
-      "jersey": "23",
-      "position": {
-       "name": "Running Back",
-       "displayName": "Running Back",
-       "abbreviation": "RB"
-      },
-      "collegeAthlete": {
-       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/4430737?lang=en&region=us"
-      },
-      "status": {
-       "id": "1",
-       "name": "Active",
-       "type": "active",
-       "abbreviation": "Active"
-      }
-     },
-     "type": {
-      "id": "2",
-      "name": "INJURY_STATUS_QUESTIONABLE",
-      "description": "questionable",
-      "abbreviation": "Q"
-     },
-     "details": {
-      "fantasyStatus": {
-       "description": "QUESTIONABLE",
-       "abbreviation": "QUESTIONABLE",
-       "displayDescription": "Questionable"
-      },
-      "type": "Toe",
-      "location": "Leg",
-      "detail": "Not Specified",
-      "side": "Not Specified",
-      "returnDate": "2026-12-03"
-     }
-    },
-    {
-     "status": "Questionable",
-     "date": "2026-12-01T01:11Z",
-     "athlete": {
-      "id": "4242154",
-      "uid": "s:20~l:28~a:4242154",
-      "guid": "36bb95bc-92f5-ab57-9c54-ed72ef292618",
-      "lastName": "Curl",
-      "fullName": "Kam Curl",
-      "displayName": "Kam Curl",
-      "shortName": "K. Curl",
-      "links": [
-       {
-        "rel": [
-         "playercard",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/_/id/4242154/kam-curl",
-        "text": "Player Card"
-       }
-      ],
-      "headshot": {
-       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4242154.png",
-       "alt": "Kam Curl"
-      },
-      "jersey": "3",
-      "position": {
-       "name": "Safety",
-       "displayName": "Safety",
-       "abbreviation": "S"
-      },
-      "collegeAthlete": {
-       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/4242154?lang=en&region=us"
-      },
-      "status": {
-       "id": "1",
-       "name": "Active",
-       "type": "active",
-       "abbreviation": "Active"
-      }
-     },
-     "type": {
-      "id": "2",
-      "name": "INJURY_STATUS_QUESTIONABLE",
-      "description": "questionable",
-      "abbreviation": "Q"
-     },
-     "details": {
-      "fantasyStatus": {
-       "description": "QUESTIONABLE",
-       "abbreviation": "QUESTIONABLE",
-       "displayDescription": "Questionable"
-      },
-      "type": "Toe",
-      "location": "Leg",
-      "detail": "Not Specified",
-      "side": "Not Specified",
-      "returnDate": "2026-12-03"
-     }
-    },
-    {
-     "status": "Questionable",
-     "date": "2026-12-01T01:06Z",
-     "athlete": {
-      "id": "3122132",
-      "uid": "s:20~l:28~a:3122132",
-      "guid": "031d8156-6271-ea30-409f-137309621805",
-      "lastName": "Garrett",
-      "fullName": "Myles Garrett",
-      "displayName": "Myles Garrett",
-      "shortName": "M. Garrett",
-      "links": [
-       {
-        "rel": [
-         "playercard",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/_/id/3122132/myles-garrett",
-        "text": "Player Card"
-       }
-      ],
-      "headshot": {
-       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/3122132.png",
-       "alt": "Myles Garrett"
-      },
-      "jersey": "95",
-      "position": {
-       "name": "Defensive End",
-       "displayName": "Defensive End",
-       "abbreviation": "DE"
-      },
-      "collegeAthlete": {
-       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/3122132?lang=en&region=us"
-      },
-      "status": {
-       "id": "1",
-       "name": "Active",
-       "type": "active",
-       "abbreviation": "Active"
-      }
-     },
-     "type": {
-      "id": "2",
-      "name": "INJURY_STATUS_QUESTIONABLE",
-      "description": "questionable",
-      "abbreviation": "Q"
-     },
-     "details": {
-      "fantasyStatus": {
-       "description": "QUESTIONABLE",
-       "abbreviation": "QUESTIONABLE",
-       "displayDescription": "Questionable"
-      },
-      "type": "Knee",
-      "location": "Leg",
-      "returnDate": "2026-12-03"
-     }
-    },
-    {
      "status": "Out",
      "date": "2026-11-30T16:27Z",
      "athlete": {
@@ -23671,6 +23441,250 @@
       "detail": "Not Specified",
       "side": "Not Specified",
       "returnDate": "2026-12-13"
+     }
+    },
+    {
+     "status": "Injured Reserve",
+     "date": "2026-11-29T01:39Z",
+     "athlete": {
+      "id": "3912189",
+      "uid": "s:20~l:28~a:3912189",
+      "guid": "53404c29-9ad1-511c-f405-eeafd3f46622",
+      "lastName": "Murray",
+      "fullName": "Bill Murray",
+      "displayName": "Bill Murray",
+      "shortName": "B. Murray",
+      "links": [
+       {
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/3912189/bill-murray",
+        "text": "Player Card"
+       }
+      ],
+      "headshot": {
+       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/3912189.png",
+       "alt": "Bill Murray"
+      },
+      "jersey": "66",
+      "position": {
+       "name": "Guard",
+       "displayName": "Guard",
+       "abbreviation": "G"
+      },
+      "collegeAthlete": {
+       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/3912189?lang=en&region=us"
+      },
+      "status": {
+       "id": "13",
+       "name": "Day-To-Day",
+       "type": "day-to-day",
+       "abbreviation": "Day-To-Day"
+      }
+     },
+     "type": {
+      "id": "5",
+      "name": "INJURY_STATUS_IR",
+      "description": "Injured Reserve",
+      "abbreviation": "IR"
+     },
+     "details": {
+      "fantasyStatus": {
+       "description": "IR",
+       "abbreviation": "IR",
+       "displayDescription": "IR"
+      },
+      "type": "Achilles",
+      "location": "Leg",
+      "detail": "Not Specified",
+      "side": "Not Specified",
+      "returnDate": "2027-02-15"
+     }
+    },
+    {
+     "status": "Injured Reserve",
+     "date": "2026-11-28T20:47Z",
+     "athlete": {
+      "id": "4426553",
+      "uid": "s:20~l:28~a:4426553",
+      "guid": "2fda5284-e123-8887-04c5-42972484b8b7",
+      "lastName": "Allen",
+      "fullName": "Davis Allen",
+      "displayName": "Davis Allen",
+      "shortName": "D. Allen",
+      "links": [
+       {
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4426553/davis-allen",
+        "text": "Player Card"
+       }
+      ],
+      "headshot": {
+       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4426553.png",
+       "alt": "Davis Allen"
+      },
+      "jersey": "87",
+      "position": {
+       "name": "Tight End",
+       "displayName": "Tight End",
+       "abbreviation": "TE"
+      },
+      "collegeAthlete": {
+       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/4426553?lang=en&region=us"
+      },
+      "status": {
+       "id": "13",
+       "name": "Day-To-Day",
+       "type": "day-to-day",
+       "abbreviation": "Day-To-Day"
+      }
+     },
+     "type": {
+      "id": "5",
+      "name": "INJURY_STATUS_IR",
+      "description": "Injured Reserve",
+      "abbreviation": "IR"
+     },
+     "details": {
+      "fantasyStatus": {
+       "description": "IR",
+       "abbreviation": "IR",
+       "displayDescription": "IR"
+      },
+      "type": "Ankle",
+      "location": "Leg",
+      "detail": "Sprain",
+      "side": "Not Specified",
+      "returnDate": "2027-01-03"
+     }
+    },
+    {
+     "status": "Injured Reserve",
+     "date": "2026-11-28T16:40Z",
+     "athlete": {
+      "id": "16800",
+      "uid": "s:20~l:28~a:16800",
+      "guid": "d287bc03-47c2-c7f6-6160-e4280c80d2e2",
+      "lastName": "Adams",
+      "fullName": "Davante Adams",
+      "displayName": "Davante Adams",
+      "shortName": "D. Adams",
+      "links": [
+       {
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/16800/davante-adams",
+        "text": "Player Card"
+       }
+      ],
+      "headshot": {
+       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/16800.png",
+       "alt": "Davante Adams"
+      },
+      "jersey": "17",
+      "position": {
+       "name": "Wide Receiver",
+       "displayName": "Wide Receiver",
+       "abbreviation": "WR"
+      },
+      "collegeAthlete": {
+       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/520581?lang=en&region=us"
+      },
+      "status": {
+       "id": "13",
+       "name": "Day-To-Day",
+       "type": "day-to-day",
+       "abbreviation": "Day-To-Day"
+      }
+     },
+     "type": {
+      "id": "5",
+      "name": "INJURY_STATUS_IR",
+      "description": "Injured Reserve",
+      "abbreviation": "IR"
+     },
+     "details": {
+      "fantasyStatus": {
+       "description": "IR",
+       "abbreviation": "IR",
+       "displayDescription": "IR"
+      },
+      "type": "Hamstring",
+      "location": "Leg",
+      "detail": "Surgery",
+      "side": "Left",
+      "returnDate": "2026-12-13"
+     }
+    },
+    {
+     "status": "Injured Reserve",
+     "date": "2026-11-23T19:35Z",
+     "athlete": {
+      "id": "4570037",
+      "uid": "s:20~l:28~a:4570037",
+      "guid": "897a7b37-1f13-3f52-b2ed-a45faef85eb1",
+      "lastName": "Ferguson",
+      "fullName": "Terrance Ferguson",
+      "displayName": "Terrance Ferguson",
+      "shortName": "T. Ferguson",
+      "links": [
+       {
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4570037/terrance-ferguson",
+        "text": "Player Card"
+       }
+      ],
+      "headshot": {
+       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4570037.png",
+       "alt": "Terrance Ferguson"
+      },
+      "jersey": "18",
+      "position": {
+       "name": "Tight End",
+       "displayName": "Tight End",
+       "abbreviation": "TE"
+      },
+      "collegeAthlete": {
+       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/4570037?lang=en&region=us"
+      },
+      "status": {
+       "id": "13",
+       "name": "Day-To-Day",
+       "type": "day-to-day",
+       "abbreviation": "Day-To-Day"
+      }
+     },
+     "type": {
+      "id": "5",
+      "name": "INJURY_STATUS_IR",
+      "description": "Injured Reserve",
+      "abbreviation": "IR"
+     },
+     "details": {
+      "fantasyStatus": {
+       "description": "IR",
+       "abbreviation": "IR",
+       "displayDescription": "IR"
+      },
+      "type": "Ankle",
+      "location": "Leg",
+      "detail": "Surgery",
+      "side": "Not Specified",
+      "returnDate": "2027-02-15"
      }
     }
    ]
@@ -23743,15 +23757,15 @@
    "injuries": [
     {
      "status": "Questionable",
-     "date": "2026-12-02T17:48Z",
+     "date": "2026-12-02T22:01Z",
      "athlete": {
-      "id": "4248528",
-      "uid": "s:20~l:28~a:4248528",
-      "guid": "8f25b6b0-99c7-1923-dc47-13b3135ba608",
-      "lastName": "Watson",
-      "fullName": "Christian Watson",
-      "displayName": "Christian Watson",
-      "shortName": "C. Watson",
+      "id": "4701936",
+      "uid": "s:20~l:28~a:4701936",
+      "guid": "c5e38ead-375e-3df1-8989-1d7b334915a7",
+      "lastName": "Golden",
+      "fullName": "Matthew Golden",
+      "displayName": "Matthew Golden",
+      "shortName": "M. Golden",
       "links": [
        {
         "rel": [
@@ -23759,22 +23773,22 @@
          "desktop",
          "athlete"
         ],
-        "href": "https://www.espn.com/nfl/player/_/id/4248528/christian-watson",
+        "href": "https://www.espn.com/nfl/player/_/id/4701936/matthew-golden",
         "text": "Player Card"
        }
       ],
       "headshot": {
-       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4248528.png",
-       "alt": "Christian Watson"
+       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4701936.png",
+       "alt": "Matthew Golden"
       },
-      "jersey": "9",
+      "jersey": "0",
       "position": {
        "name": "Wide Receiver",
        "displayName": "Wide Receiver",
        "abbreviation": "WR"
       },
       "collegeAthlete": {
-       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/4248528?lang=en&region=us"
+       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/4701936?lang=en&region=us"
       },
       "status": {
        "id": "1",
@@ -23795,16 +23809,16 @@
        "abbreviation": "QUESTIONABLE",
        "displayDescription": "Questionable"
       },
-      "type": "Concussion",
-      "location": "Head",
-      "detail": "Concussion",
+      "type": "Ankle",
+      "location": "Leg",
+      "detail": "Not Specified",
       "side": "Not Specified",
       "returnDate": "2026-12-06"
      }
     },
     {
      "status": "Questionable",
-     "date": "2026-12-02T17:32Z",
+     "date": "2026-12-02T21:55Z",
      "athlete": {
       "id": "4047365",
       "uid": "s:20~l:28~a:4047365",
@@ -23865,15 +23879,15 @@
     },
     {
      "status": "Questionable",
-     "date": "2026-12-01T12:33Z",
+     "date": "2026-12-02T21:53Z",
      "athlete": {
-      "id": "3124005",
-      "uid": "s:20~l:28~a:3124005",
-      "guid": "f24ad202-b39e-fcce-dcd2-4b5e8765c418",
-      "lastName": "Franklin",
-      "fullName": "Zaire Franklin",
-      "displayName": "Zaire Franklin",
-      "shortName": "Z. Franklin",
+      "id": "4248528",
+      "uid": "s:20~l:28~a:4248528",
+      "guid": "8f25b6b0-99c7-1923-dc47-13b3135ba608",
+      "lastName": "Watson",
+      "fullName": "Christian Watson",
+      "displayName": "Christian Watson",
+      "shortName": "C. Watson",
       "links": [
        {
         "rel": [
@@ -23881,22 +23895,22 @@
          "desktop",
          "athlete"
         ],
-        "href": "https://www.espn.com/nfl/player/_/id/3124005/zaire-franklin",
+        "href": "https://www.espn.com/nfl/player/_/id/4248528/christian-watson",
         "text": "Player Card"
        }
       ],
       "headshot": {
-       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/3124005.png",
-       "alt": "Zaire Franklin"
+       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4248528.png",
+       "alt": "Christian Watson"
       },
-      "jersey": "44",
+      "jersey": "9",
       "position": {
-       "name": "Linebacker",
-       "displayName": "Linebacker",
-       "abbreviation": "LB"
+       "name": "Wide Receiver",
+       "displayName": "Wide Receiver",
+       "abbreviation": "WR"
       },
       "collegeAthlete": {
-       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/3124005?lang=en&region=us"
+       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/4248528?lang=en&region=us"
       },
       "status": {
        "id": "1",
@@ -23917,24 +23931,24 @@
        "abbreviation": "QUESTIONABLE",
        "displayDescription": "Questionable"
       },
-      "type": "Shin",
-      "location": "Leg",
-      "detail": "Fracture",
+      "type": "Concussion",
+      "location": "Head",
+      "detail": "Concussion",
       "side": "Not Specified",
       "returnDate": "2026-12-06"
      }
     },
     {
      "status": "Questionable",
-     "date": "2026-11-26T03:45Z",
+     "date": "2026-12-02T21:52Z",
      "athlete": {
-      "id": "4683643",
-      "uid": "s:20~l:28~a:4683643",
-      "guid": "5303f69e-5a91-3323-afc7-0476f31da44a",
-      "lastName": "Sorrell",
-      "fullName": "Barryn Sorrell",
-      "displayName": "Barryn Sorrell",
-      "shortName": "B. Sorrell",
+      "id": "4361423",
+      "uid": "s:20~l:28~a:4361423",
+      "guid": "19e0d5a6-9c4e-83d1-c9c2-5cfa322727f5",
+      "lastName": "Parsons",
+      "fullName": "Micah Parsons",
+      "displayName": "Micah Parsons",
+      "shortName": "M. Parsons",
       "links": [
        {
         "rel": [
@@ -23942,22 +23956,22 @@
          "desktop",
          "athlete"
         ],
-        "href": "https://www.espn.com/nfl/player/_/id/4683643/barryn-sorrell",
+        "href": "https://www.espn.com/nfl/player/_/id/4361423/micah-parsons",
         "text": "Player Card"
        }
       ],
       "headshot": {
-       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4683643.png",
-       "alt": "Barryn Sorrell"
+       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4361423.png",
+       "alt": "Micah Parsons"
       },
-      "jersey": "99",
+      "jersey": "1",
       "position": {
        "name": "Defensive End",
        "displayName": "Defensive End",
        "abbreviation": "DE"
       },
       "collegeAthlete": {
-       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/4683643?lang=en&region=us"
+       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/4361423?lang=en&region=us"
       },
       "status": {
        "id": "1",
@@ -23978,24 +23992,24 @@
        "abbreviation": "QUESTIONABLE",
        "displayDescription": "Questionable"
       },
-      "type": "Thumb",
-      "location": "Arm",
+      "type": "Knee",
+      "location": "Leg",
       "detail": "Not Specified",
       "side": "Not Specified",
       "returnDate": "2026-12-06"
      }
     },
     {
-     "status": "Out",
-     "date": "2026-11-22T14:06Z",
+     "status": "Questionable",
+     "date": "2026-12-02T21:52Z",
      "athlete": {
-      "id": "4428085",
-      "uid": "s:20~l:28~a:4428085",
-      "guid": "bf6276c6-a204-a38c-d2cb-3551352e6a78",
-      "lastName": "Musgrave",
-      "fullName": "Luke Musgrave",
-      "displayName": "Luke Musgrave",
-      "shortName": "L. Musgrave",
+      "id": "4820574",
+      "uid": "s:20~l:28~a:4820574",
+      "guid": "e922359a-aa09-3454-820f-7ecf71de4f87",
+      "lastName": "McClellan",
+      "fullName": "Chris McClellan",
+      "displayName": "Chris McClellan",
+      "shortName": "C. McClellan",
       "links": [
        {
         "rel": [
@@ -24003,47 +24017,47 @@
          "desktop",
          "athlete"
         ],
-        "href": "https://www.espn.com/nfl/player/_/id/4428085/luke-musgrave",
+        "href": "https://www.espn.com/nfl/player/_/id/4820574/chris-mcclellan",
         "text": "Player Card"
        }
       ],
       "headshot": {
-       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4428085.png",
-       "alt": "Luke Musgrave"
+       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4820574.png",
+       "alt": "Chris McClellan"
       },
-      "jersey": "88",
+      "jersey": "55",
       "position": {
-       "name": "Tight End",
-       "displayName": "Tight End",
-       "abbreviation": "TE"
+       "name": "Defensive Tackle",
+       "displayName": "Defensive Tackle",
+       "abbreviation": "DT"
       },
       "collegeAthlete": {
-       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/4428085?lang=en&region=us"
+       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/4820574?lang=en&region=us"
       },
       "status": {
-       "id": "13",
-       "name": "Day-To-Day",
-       "type": "day-to-day",
-       "abbreviation": "Day-To-Day"
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
       }
      },
      "type": {
-      "id": "4",
-      "name": "INJURY_STATUS_OUT",
-      "description": "out",
-      "abbreviation": "O"
+      "id": "2",
+      "name": "INJURY_STATUS_QUESTIONABLE",
+      "description": "questionable",
+      "abbreviation": "Q"
      },
      "details": {
       "fantasyStatus": {
-       "description": "PUP-R",
-       "abbreviation": "PUP-R",
-       "displayDescription": "PUP-R"
+       "description": "QUESTIONABLE",
+       "abbreviation": "QUESTIONABLE",
+       "displayDescription": "Questionable"
       },
-      "type": "Neck",
-      "location": "Head",
+      "type": "Ankle",
+      "location": "Leg",
       "detail": "Not Specified",
       "side": "Not Specified",
-      "returnDate": "2027-02-15"
+      "returnDate": "2026-12-06"
      }
     }
    ]
@@ -24076,7 +24090,7 @@
   {
    "provider": {
     "id": "100",
-    "name": "DraftKings",
+    "name": "Draft Kings",
     "priority": 1,
     "logos": [
      {
@@ -24127,7 +24141,7 @@
       "home",
       "desktop",
       "bets",
-      "draftkings"
+      "draft-kings"
      ],
      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118092%3Foutcomes%3D0ML84695525_1",
      "text": "Home Bet",
@@ -24141,7 +24155,7 @@
       "away",
       "desktop",
       "bets",
-      "draftkings"
+      "draft-kings"
      ],
      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118092%3Foutcomes%3D0ML84695525_3",
      "text": "Away Bet",
@@ -24446,821 +24460,6 @@
    "records": []
   }
  ],
- "news": {
-  "header": "NFL News",
-  "link": {
-   "language": "en",
-   "rel": [
-    "index",
-    "desktop",
-    "league"
-   ],
-   "href": "https://www.espn.com/nfl/",
-   "text": "All NFL News",
-   "shortText": "All News",
-   "isExternal": false,
-   "isPremium": false
-  },
-  "articles": [
-   {
-    "id": 50665830,
-    "nowId": "1-50665830",
-    "contentKey": "50665830-1-5-1",
-    "dataSourceIdentifier": "2fe5f744a1dc5",
-    "type": "HeadlineNews",
-    "headline": "Sources: Eagles TE Dallas Goedert out vs. Cardinals with shoulder injury",
-    "description": "Eagles tight end Dallas Goedert suffered will miss Sunday's game against the Cardinals because of the shoulder injury, sources told NFL Network's Ian Rapoport.",
-    "lastModified": "2026-12-02T18:35:12Z",
-    "published": "2026-12-02T18:35:12Z",
-    "images": [
-     {
-      "dataSourceIdentifier": "8dc3c5fbd6549",
-      "id": 50665805,
-      "type": "header",
-      "name": "Dallas Goedert  [1296x729]",
-      "credit": "Terence Lewis/Icon Sportswire",
-      "height": 729,
-      "width": 1296,
-      "url": "https://a.espncdn.com/photo/2026/1202/r1754573_1296x729_16-9.jpg"
-     }
-    ],
-    "categories": [
-     {
-      "id": 409224,
-      "type": "topic",
-      "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
-      "description": "news",
-      "sportId": 0,
-      "topicId": 781
-     },
-     {
-      "id": 9572,
-      "type": "league",
-      "uid": "s:20~l:28",
-      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
-      "description": "NFL",
-      "sportId": 28,
-      "leagueId": 28,
-      "league": {
-       "id": 28,
-       "description": "NFL",
-       "abbreviation": "NFL",
-       "links": {
-        "mobile": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        },
-        "web": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 1407,
-      "type": "team",
-      "uid": "s:20~l:28~t:21",
-      "guid": "d1a9b001-1df7-fbd7-ae4c-6ca7065286ec",
-      "description": "Philadelphia Eagles",
-      "sportId": 28,
-      "teamId": 21,
-      "team": {
-       "id": 21,
-       "description": "Philadelphia Eagles",
-       "abbreviation": "PHI",
-       "shortDisplayName": "Eagles",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/phi/philadelphia-eagles"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/phi/philadelphia-eagles"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 184692,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:3121023",
-      "guid": "de06715d-5216-76ee-f063-dabb342c4225",
-      "description": "Dallas Goedert",
-      "sportId": 28,
-      "athleteId": 3121023,
-      "athlete": {
-       "id": 3121023,
-       "description": "Dallas Goedert",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/3121023/dallas-goedert"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/3121023/dallas-goedert"
-         }
-        }
-       }
-      }
-     }
-    ],
-    "links": {
-     "api": {
-      "self": {
-       "href": "https://content.core.api.espn.com/v1/sports/news/50665830"
-      }
-     },
-     "app": {
-      "sportscenter": {
-       "href": "sportscenter://x-callback-url/showStory?uid=50665830"
-      }
-     },
-     "mobile": {
-      "href": "http://m.espn.go.com/nfl/story?storyId=50665830"
-     },
-     "web": {
-      "href": "https://www.espn.com/nfl/story/_/id/50665830/eagles-te-dallas-goedert-shoulder-vs-cardinals"
-     }
-    },
-    "premium": false
-   },
-   {
-    "id": 50665769,
-    "nowId": "1-50665769",
-    "contentKey": "50665769-1-293-1",
-    "dataSourceIdentifier": "097f3b99fb564",
-    "type": "Media",
-    "headline": "Why Daniel Dopp considers Cam Ward a top-12 QB in Week 13",
-    "description": "Why Daniel Dopp considers Cam Ward a top-12 QB in Week 13",
-    "lastModified": "2026-12-02T18:29:41Z",
-    "published": "2026-12-02T18:29:41Z",
-    "images": [
-     {
-      "name": "Why Daniel Dopp considers Cam Ward a top-12 QB in Week 13",
-      "caption": "Why Daniel Dopp considers Cam Ward a top-12 QB in Week 13",
-      "alt": "",
-      "height": 324,
-      "width": 576,
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1202/dm_261202_Daniel_Dopp_Cam_Ward/dm_261202_Daniel_Dopp_Cam_Ward.jpg"
-     }
-    ],
-    "categories": [
-     {
-      "id": 441891,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:4688380",
-      "guid": "9f4e87b5-5da8-38c0-9951-e3496b55b3c8",
-      "description": "Cam Ward",
-      "sportId": 28,
-      "athleteId": 4688380,
-      "athlete": {
-       "id": 4688380,
-       "description": "Cam Ward",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4688380/cam-ward"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4688380/cam-ward"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 409228,
-      "type": "topic",
-      "guid": "3d170ccb-7b75-54f1-78c4-cfbf3ee3322d",
-      "description": "fantasy",
-      "sportId": 0,
-      "topicId": 785
-     },
-     {
-      "id": 12024,
-      "type": "league",
-      "uid": "s:20~l:3080",
-      "guid": "a472a0eb-d630-3568-bf2a-59572429de6c",
-      "description": "Fantasy NFL",
-      "sportId": 3080,
-      "leagueId": 3080,
-      "league": {
-       "id": 3080,
-       "description": "Fantasy NFL",
-       "abbreviation": "NFLFD"
-      }
-     },
-     {
-      "id": 730035,
-      "type": "editorialindicator",
-      "guid": "765b3968-7a2d-3d80-bded-8ba8b1e1cc03",
-      "description": "Verts - Exclude Content"
-     },
-     {
-      "id": 9572,
-      "type": "league",
-      "uid": "s:20~l:28",
-      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
-      "description": "NFL",
-      "sportId": 28,
-      "leagueId": 28,
-      "league": {
-       "id": 28,
-       "description": "NFL",
-       "abbreviation": "NFL",
-       "links": {
-        "mobile": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        },
-        "web": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        }
-       }
-      }
-     }
-    ],
-    "links": {
-     "api": {
-      "artwork": {
-       "href": "https://artwork.api.espn.com/artwork/collections/media/4f854c6e-ffbd-4c7a-b9c0-eaaf4d6ec811"
-      },
-      "self": {
-       "href": "https://content.core.api.espn.com/v1/video/clips/50665769"
-      }
-     },
-     "sportscenter": {
-      "href": "sportscenter://x-callback-url/showVideo?videoID=50665769&videoDSI=097f3b99fb564"
-     },
-     "web": {
-      "href": "https://www.espn.com/video/clip/_/id/50665769/why-daniel-dopp-considers-cam-ward-top-12-qb-week-13",
-      "self": {
-       "href": "https://www.espn.com/video/clip/_/id/50665769/why-daniel-dopp-considers-cam-ward-top-12-qb-week-13",
-       "dsi": {
-        "href": "https://www.espn.com/video/clip?id=097f3b99fb564"
-       }
-      }
-     }
-    },
-    "premium": false
-   },
-   {
-    "id": 50664915,
-    "nowId": "1-50664915",
-    "contentKey": "50664915-1-6-1",
-    "dataSourceIdentifier": "f2aa749aa8719",
-    "type": "Story",
-    "headline": "Steelers HC Mike McCarthy's ice cream sandwich assistant rumors debunked",
-    "description": "The allegation against the Pittsburgh Steelers coach was a significant exaggeration, according to multiple sources.",
-    "lastModified": "2026-12-02T18:28:07Z",
-    "published": "2026-12-02T18:28:07Z",
-    "images": [
-     {
-      "dataSourceIdentifier": "aab55b1a67de7",
-      "id": 49932988,
-      "type": "header",
-      "name": "McCarthy [1296x729]",
-      "credit": "Joe Sargent/Getty Images",
-      "height": 729,
-      "width": 1296,
-      "url": "https://a.espncdn.com/photo/2026/0913/r1716205_1296x729_16-9.jpg"
-     },
-     {
-      "type": "Media",
-      "name": "What's next for Steelers after Rodgers and McCarthy saga?",
-      "caption": "What's next for Steelers after Rodgers and McCarthy saga?",
-      "height": 324,
-      "width": 576,
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1202/ss_20261202_100546480_3772064/ss_20261202_100546480_3772064.jpg"
-     }
-    ],
-    "categories": [
-     {
-      "id": 9572,
-      "type": "league",
-      "uid": "s:20~l:28",
-      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
-      "description": "NFL",
-      "sportId": 28,
-      "leagueId": 28,
-      "league": {
-       "id": 28,
-       "description": "NFL",
-       "abbreviation": "NFL",
-       "links": {
-        "mobile": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        },
-        "web": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 2776,
-      "type": "team",
-      "uid": "s:20~l:28~t:23",
-      "guid": "debcd592-8d53-71f1-fc15-5c8b8ef9df6e",
-      "description": "Pittsburgh Steelers",
-      "sportId": 28,
-      "teamId": 23,
-      "team": {
-       "id": 23,
-       "description": "Pittsburgh Steelers",
-       "abbreviation": "PIT",
-       "shortDisplayName": "Steelers",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/pit/pittsburgh-steelers"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/pit/pittsburgh-steelers"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 17303,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:8439",
-      "guid": "5fbab03e-2816-55ab-ae10-83b132803d9e",
-      "description": "Aaron Rodgers",
-      "sportId": 28,
-      "athleteId": 8439,
-      "athlete": {
-       "id": 8439,
-       "description": "Aaron Rodgers",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/8439/aaron-rodgers"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/8439/aaron-rodgers"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 696252,
-      "type": "contributor",
-      "guid": "dbb0fd73-550f-375b-8618-5de6a836f3c4",
-      "description": "Kalan Hooks",
-      "slug": "kalan-hooks",
-      "contributor": {
-       "id": 4058,
-       "description": "Kalan Hooks"
-      }
-     }
-    ],
-    "byline": "Kalan Hooks",
-    "links": {
-     "api": {
-      "self": {
-       "href": "https://content.core.api.espn.com/v1/sports/news/50664915"
-      }
-     },
-     "app": {
-      "sportscenter": {
-       "href": "sportscenter://x-callback-url/showStory?uid=50664915"
-      }
-     },
-     "mobile": {
-      "href": "http://m.espn.go.com/nfl/story?storyId=50664915"
-     },
-     "web": {
-      "href": "https://www.espn.com/nfl/story/_/id/50664915/mike-mccarthy-steelers-no-ice-cream-sandwich-assistant"
-     }
-    },
-    "premium": false
-   },
-   {
-    "id": 50665688,
-    "nowId": "1-50665688",
-    "contentKey": "50665688-1-293-1",
-    "dataSourceIdentifier": "0d302fe03d663",
-    "type": "Media",
-    "headline": "Where Daniel Dopp is ranking Ollie Gordon in Week 13",
-    "description": "Where Daniel Dopp is ranking Ollie Gordon in Week 13",
-    "lastModified": "2026-12-02T18:16:25Z",
-    "published": "2026-12-02T18:16:25Z",
-    "images": [
-     {
-      "name": "Where Daniel Dopp is ranking Ollie Gordon in Week 13",
-      "caption": "Where Daniel Dopp is ranking Ollie Gordon in Week 13",
-      "alt": "",
-      "height": 324,
-      "width": 576,
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1202/dm_261202_dopp_on_gordon/dm_261202_dopp_on_gordon.jpg"
-     }
-    ],
-    "categories": [
-     {
-      "id": 409228,
-      "type": "topic",
-      "guid": "3d170ccb-7b75-54f1-78c4-cfbf3ee3322d",
-      "description": "fantasy",
-      "sportId": 0,
-      "topicId": 785
-     },
-     {
-      "id": 12024,
-      "type": "league",
-      "uid": "s:20~l:3080",
-      "guid": "a472a0eb-d630-3568-bf2a-59572429de6c",
-      "description": "Fantasy NFL",
-      "sportId": 3080,
-      "leagueId": 3080,
-      "league": {
-       "id": 3080,
-       "description": "Fantasy NFL",
-       "abbreviation": "NFLFD"
-      }
-     },
-     {
-      "id": 538418,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:4711533",
-      "guid": "47d181c5-f3aa-37fb-8f46-5305d4977f12",
-      "description": "Ollie Gordon II",
-      "sportId": 28,
-      "athleteId": 4711533,
-      "athlete": {
-       "id": 4711533,
-       "description": "Ollie Gordon II",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4711533/ollie-gordon-ii"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4711533/ollie-gordon-ii"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 730035,
-      "type": "editorialindicator",
-      "guid": "765b3968-7a2d-3d80-bded-8ba8b1e1cc03",
-      "description": "Verts - Exclude Content"
-     },
-     {
-      "id": 9572,
-      "type": "league",
-      "uid": "s:20~l:28",
-      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
-      "description": "NFL",
-      "sportId": 28,
-      "leagueId": 28,
-      "league": {
-       "id": 28,
-       "description": "NFL",
-       "abbreviation": "NFL",
-       "links": {
-        "mobile": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        },
-        "web": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        }
-       }
-      }
-     }
-    ],
-    "links": {
-     "api": {
-      "artwork": {
-       "href": "https://artwork.api.espn.com/artwork/collections/media/628882d2-5036-4c9a-8317-87d87bf307c2"
-      },
-      "self": {
-       "href": "https://content.core.api.espn.com/v1/video/clips/50665688"
-      }
-     },
-     "sportscenter": {
-      "href": "sportscenter://x-callback-url/showVideo?videoID=50665688&videoDSI=0d302fe03d663"
-     },
-     "web": {
-      "href": "https://www.espn.com/video/clip/_/id/50665688/where-daniel-dopp-ranking-ollie-gordon-week-13",
-      "self": {
-       "href": "https://www.espn.com/video/clip/_/id/50665688/where-daniel-dopp-ranking-ollie-gordon-week-13",
-       "dsi": {
-        "href": "https://www.espn.com/video/clip?id=0d302fe03d663"
-       }
-      }
-     }
-    },
-    "premium": false
-   },
-   {
-    "id": 50665686,
-    "nowId": "1-50665686",
-    "contentKey": "50665686-1-293-1",
-    "dataSourceIdentifier": "fb08d198c72d9",
-    "type": "Media",
-    "headline": "Why Rome Odunze is in a great spot for fantasy in Week 13",
-    "description": "Why Rome Odunze is in a great spot for fantasy in Week 13",
-    "lastModified": "2026-12-02T18:28:52Z",
-    "published": "2026-12-02T18:28:52Z",
-    "images": [
-     {
-      "name": "Why Rome Odunze is in a great spot for fantasy in Week 13",
-      "caption": "Why Rome Odunze is in a great spot for fantasy in Week 13",
-      "alt": "",
-      "height": 324,
-      "width": 576,
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1202/dm_261202_Rome_Odunze/dm_261202_Rome_Odunze.jpg"
-     }
-    ],
-    "categories": [
-     {
-      "id": 409228,
-      "type": "topic",
-      "guid": "3d170ccb-7b75-54f1-78c4-cfbf3ee3322d",
-      "description": "fantasy",
-      "sportId": 0,
-      "topicId": 785
-     },
-     {
-      "id": 12024,
-      "type": "league",
-      "uid": "s:20~l:3080",
-      "guid": "a472a0eb-d630-3568-bf2a-59572429de6c",
-      "description": "Fantasy NFL",
-      "sportId": 3080,
-      "leagueId": 3080,
-      "league": {
-       "id": 3080,
-       "description": "Fantasy NFL",
-       "abbreviation": "NFLFD"
-      }
-     },
-     {
-      "id": 439920,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:4431299",
-      "guid": "774cc71b-e83e-340d-bcda-4a8558265bb5",
-      "description": "Rome Odunze",
-      "sportId": 28,
-      "athleteId": 4431299,
-      "athlete": {
-       "id": 4431299,
-       "description": "Rome Odunze",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4431299/rome-odunze"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4431299/rome-odunze"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 730035,
-      "type": "editorialindicator",
-      "guid": "765b3968-7a2d-3d80-bded-8ba8b1e1cc03",
-      "description": "Verts - Exclude Content"
-     },
-     {
-      "id": 9572,
-      "type": "league",
-      "uid": "s:20~l:28",
-      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
-      "description": "NFL",
-      "sportId": 28,
-      "leagueId": 28,
-      "league": {
-       "id": 28,
-       "description": "NFL",
-       "abbreviation": "NFL",
-       "links": {
-        "mobile": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        },
-        "web": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        }
-       }
-      }
-     }
-    ],
-    "links": {
-     "api": {
-      "artwork": {
-       "href": "https://artwork.api.espn.com/artwork/collections/media/0c5df3b7-48cf-46a5-bab3-c6669d5721a7"
-      },
-      "self": {
-       "href": "https://content.core.api.espn.com/v1/video/clips/50665686"
-      }
-     },
-     "sportscenter": {
-      "href": "sportscenter://x-callback-url/showVideo?videoID=50665686&videoDSI=fb08d198c72d9"
-     },
-     "web": {
-      "href": "https://www.espn.com/video/clip/_/id/50665686/why-rome-odunze-great-spot-fantasy-week-13",
-      "self": {
-       "href": "https://www.espn.com/video/clip/_/id/50665686/why-rome-odunze-great-spot-fantasy-week-13",
-       "dsi": {
-        "href": "https://www.espn.com/video/clip?id=fb08d198c72d9"
-       }
-      }
-     }
-    },
-    "premium": false
-   },
-   {
-    "id": 50665450,
-    "nowId": "1-50665450",
-    "contentKey": "50665450-1-5-1",
-    "dataSourceIdentifier": "56b5bb6c93bbf",
-    "type": "HeadlineNews",
-    "headline": "Sanders: 'Important for me to be myself' as Browns' QB1 with Watson out",
-    "description": "Shedeur Sanders said Wednesday that it is \"important for me to be myself\" as he steps in as the Browns' starting quarterback.",
-    "lastModified": "2026-12-02T17:58:32Z",
-    "published": "2026-12-02T17:58:32Z",
-    "images": [
-     {
-      "dataSourceIdentifier": "2d6b85ea10ad8",
-      "id": 50665432,
-      "type": "header",
-      "name": "Shedeur Sanders [1296x729]",
-      "credit": "Frank Jansky/Icon Sportswire",
-      "height": 729,
-      "width": 1296,
-      "url": "https://a.espncdn.com/photo/2026/1202/r1754548_1296x729_16-9.jpg"
-     },
-     {
-      "type": "Media",
-      "name": "Stephen A. doubts Shedeur Sanders can carry the Browns to the postseason",
-      "caption": "Stephen A. doubts Shedeur Sanders can carry the Browns to the postseason",
-      "height": 324,
-      "width": 576,
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/ss_20261130_112140084_3769497684/ss_20261130_112140084_3769497684.jpg"
-     }
-    ],
-    "categories": [
-     {
-      "id": 409224,
-      "type": "topic",
-      "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
-      "description": "news",
-      "sportId": 0,
-      "topicId": 781
-     },
-     {
-      "id": 9572,
-      "type": "league",
-      "uid": "s:20~l:28",
-      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
-      "description": "NFL",
-      "sportId": 28,
-      "leagueId": 28,
-      "league": {
-       "id": 28,
-       "description": "NFL",
-       "abbreviation": "NFL",
-       "links": {
-        "mobile": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        },
-        "web": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 2719,
-      "type": "team",
-      "uid": "s:20~l:28~t:5",
-      "guid": "539babc5-e5fb-753b-8ae1-c15032a91ef4",
-      "description": "Cleveland Browns",
-      "sportId": 28,
-      "teamId": 5,
-      "team": {
-       "id": 5,
-       "description": "Cleveland Browns",
-       "abbreviation": "CLE",
-       "shortDisplayName": "Browns",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/cle/cleveland-browns"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/cle/cleveland-browns"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 466378,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:4432762",
-      "guid": "fecbc03c-f8bf-342e-82be-991901cf6449",
-      "description": "Shedeur Sanders",
-      "sportId": 28,
-      "athleteId": 4432762,
-      "athlete": {
-       "id": 4432762,
-       "description": "Shedeur Sanders",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4432762/shedeur-sanders"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4432762/shedeur-sanders"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 696247,
-      "type": "contributor",
-      "guid": "48ff5193-afea-319f-914b-89b575869d5a",
-      "description": "Daniel Oyefusi",
-      "slug": "daniel-oyefusi",
-      "contributor": {
-       "id": 4053,
-       "description": "Daniel Oyefusi"
-      }
-     }
-    ],
-    "byline": "Daniel Oyefusi",
-    "links": {
-     "api": {
-      "self": {
-       "href": "https://content.core.api.espn.com/v1/sports/news/50665450"
-      }
-     },
-     "app": {
-      "sportscenter": {
-       "href": "sportscenter://x-callback-url/showStory?uid=50665450"
-      }
-     },
-     "mobile": {
-      "href": "http://m.espn.go.com/nfl/story?storyId=50665450"
-     },
-     "web": {
-      "href": "https://www.espn.com/nfl/story/_/id/50665450/shedeur-sanders-important-browns-qb1"
-     }
-    },
-    "premium": false
-   }
-  ]
- },
  "scoringPlays": [
   {
    "id": "401873079344",
@@ -26046,171 +25245,940 @@
    }
   }
  ],
- "article": {
-  "id": 50601719,
-  "nowId": "1-50601719",
-  "contentKey": "50601719-1-21-1",
-  "dataSourceIdentifier": "97ff826d67fb5",
-  "publishedkey": "nfl401873079",
-  "type": "Recap",
-  "gameId": "401873079",
-  "headline": "Blake Corum leads Rams' dominant rushing attack in their 5th straight win, 26-13 over Packers",
-  "description": "\u2014 At some point, Blake Corum realized he should be getting weary while he ran the ball more times than anybody ever had during Sean McVay's 10 seasons in charge of the Los Angeles Rams.",
-  "linkText": "Blake Corum leads Rams' dominant rushing attack in their 5th straight win, 26-13 over Packers",
-  "categorized": "2026-11-26T06:56:28Z",
-  "originallyPosted": "2026-11-26T04:41:32Z",
-  "lastModified": "2026-11-26T05:49:32Z",
-  "published": "2026-11-26T04:41:32Z",
-  "section": "NFL",
-  "source": "AP",
-  "images": [
-   {
-    "type": "Media",
-    "name": "Rams pick up important home win over the Packers",
-    "caption": "Rams pick up important home win over the Packers",
-    "height": 324,
-    "width": 576,
-    "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1126/125366bf-f501-4d3d-9ed7-13ce1273d9e7/125366bf-f501-4d3d-9ed7-13ce1273d9e7.jpg"
-   }
-  ],
-  "video": [],
-  "categories": [
-   {
-    "id": 9572,
-    "type": "league",
-    "uid": "s:20~l:28",
-    "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
-    "description": "NFL",
-    "sportId": 28,
-    "leagueId": 28,
-    "league": {
-     "id": 28,
-     "description": "NFL",
-     "abbreviation": "NFL",
-     "links": {
-      "mobile": {
-       "leagues": {
-        "href": "https://www.espn.com/nfl/"
-       }
-      },
-      "web": {
-       "leagues": {
-        "href": "https://www.espn.com/nfl/"
-       }
-      }
-     }
-    }
-   },
-   {
-    "id": 1519,
-    "type": "team",
-    "uid": "s:20~l:28~t:14",
-    "guid": "2e1473b2-e269-fd7a-1137-c1edacb85986",
-    "description": "Los Angeles Rams",
-    "sportId": 28,
-    "teamId": 14,
-    "team": {
-     "id": 14,
-     "description": "Los Angeles Rams",
-     "abbreviation": "LAR",
-     "shortDisplayName": "Rams",
-     "links": {
-      "mobile": {
-       "teams": {
-        "href": "https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams"
-       }
-      },
-      "web": {
-       "teams": {
-        "href": "https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams"
-       }
-      }
-     }
-    }
-   },
-   {
-    "id": 1861,
-    "type": "team",
-    "uid": "s:20~l:28~t:9",
-    "guid": "06cd3bcf-7a86-53d4-28e7-aa049dd36261",
-    "description": "Green Bay Packers",
-    "sportId": 28,
-    "teamId": 9,
-    "team": {
-     "id": 9,
-     "description": "Green Bay Packers",
-     "abbreviation": "GB",
-     "shortDisplayName": "Packers",
-     "links": {
-      "mobile": {
-       "teams": {
-        "href": "https://www.espn.com/nfl/team/_/name/gb/green-bay-packers"
-       }
-      },
-      "web": {
-       "teams": {
-        "href": "https://www.espn.com/nfl/team/_/name/gb/green-bay-packers"
-       }
-      }
-     }
-    }
-   },
-   {
-    "type": "event",
-    "uid": "s:20~l:28~e:401873079",
-    "guid": "5c35fc65-7d8e-3c8b-9fb0-136d1186958d",
-    "description": "Green Bay Packers @ Los Angeles Rams",
-    "eventId": 401873079,
-    "event": {
-     "id": 401873079,
-     "sport": "football",
-     "league": "nfl",
-     "description": "Green Bay Packers @ Los Angeles Rams",
-     "links": {
-      "mobile": {
-       "event": {
-        "href": "https://www.espn.com/nfl/game/_/gameId/401873079"
-       }
-      },
-      "web": {
-       "event": {
-        "href": "https://www.espn.com/nfl/game/_/gameId/401873079"
-       }
-      }
-     }
-    }
-   }
-  ],
-  "keywords": [
-   "NFL",
-   "Los Angeles Rams",
-   "Green Bay Packers",
-   "Green Bay Packers @ Los Angeles Rams"
-  ],
-  "story": "INGLEWOOD, Calif. -- \u2014 At some point, <a href=\"http://www.espn.com/nfl/player/_/id/4429096/blake-corum\">Blake Corum</a> realized he should be getting weary while he ran the ball more times than anybody ever had during Sean McVay's 10 seasons in charge of the <a href=\"http://www.espn.com/nfl/team/_/name/lar/los-angeles-rams\">Los Angeles Rams</a>.\n\n\r\n              \u201cI just told myself I wasn't tired, even though I probably was,\u201d Corum said. \u201cAnd our offensive line, it doesn't get tired.\u201d\n\n\r\n              Corum simply refused to slow down during the best game of his career \u2014 on his 26th birthday, no less.\n\n\r\n              And while Corum carried the ball a whopping 32 times, he also carried the Rams right back into the thick of the NFC playoff race.\n\n\r\n              Corum rushed for a career-high 184 yards and a touchdown, <a href=\"http://www.espn.com/nfl/player/_/id/4430737/kyren-williams\">Kyren Williams</a> ran for another score and <a href=\"https://apnews.com/hub/los-angeles-rams\">the Rams</a> used a relentless ground game to pound out their fifth consecutive victory, 26-13 over the <a href=\"http://www.espn.com/nfl/team/_/name/gb/green-bay-packers\">Green Bay Packers</a> on Wednesday night.\n\n\r\n              Corum punctuated his breakout season by making the most carries by anybody in the NFL this season and <a href=\"https://x.com/NFL/status/2125791770990575971\">scoring a TD</a> in his seventh consecutive game. The Rams (7-4) extended their unbeaten streak into December with 241 total yards rushing combined with another stout defensive performance, holding the Packers to 244 total yards.\n\n\r\n              \u201cWhat you learn is, every single week you\u2019ve got to adjust and adapt,\u201d McVay said. \u201cThe game honors toughness, and I think we\u2019re playing tougher. We\u2019re learning how to establish possession.\u201d\n\n\r\n              Indeed, Los Angeles controlled the ball for 23:45 in the second half, squeezing the life from <a href=\"https://apnews.com/hub/green-bay-packers\">the Packers</a> inside a lively SoFi Stadium for this Thanksgiving Eve matchup.\n\n\r\n              The Rams did it behind Corum, whose 32 carries were the most by a Rams running back since <a href=\"http://www.espn.com/nfl/player/_/id/2977644/todd-gurley\">Todd Gurley</a> in 2015. He had 25 carries for 161 yards in the second half alone while Los Angeles stayed in control.\n\n\r\n              \u201cWe knew coming in that we would have to be a physical team, and I think we were the more physical team tonight,\u201d Corum said.\n\n\r\n              <a href=\"http://www.espn.com/nfl/player/_/id/4036378/jordan-love\">Jordan Love</a> passed for 198 yards with two interceptions for the Packers (6-5), who have lost two straight for the first time since losing their final five games last season.\n\n\r\n              Green Bay only had the ball for 19:20 \u2014 just 6:15 in the second half \u2014 in a loss that pushed it farther from playoff contention.\n\n\r\n              \u201cLosing the turnover battle, and then on top of that, our inability to stop the run \u2014 which is exactly what we knew they were going to do \u2014 that was a recipe for disaster, and tonight it was,\u201d Packers coach Matt LaFleur said.\n\n\r\n              <a href=\"http://www.espn.com/nfl/player/_/id/4248528/christian-watson\">Christian Watson</a> had four catches for 65 yards and an early touchdown, but the star receiver was ruled out just before halftime with a concussion on a hard hit from Rams safety Kam Kinchens, <a href=\"https://apnews.com/article/rams-packers-christian-watson-kinchens-94923d66731662a7cc213764b4e9cd91\">who was ejected</a>. The combination of Watson's absence and the NFL's worst rushing offense led to the Packers running only 16 plays in the second half.\n\n\r\n              \u201cRight now we\u2019re leaning on the passing game, and when the passing game is not working and I\u2019m not at my best, we\u2019re not going to be able to stay on the field and keep drives going, and that\u2019s what happened,\u201d Love said.\n\n\r\n              <a href=\"http://www.espn.com/nfl/player/_/id/4361423/micah-parsons\">Micah Parsons</a> had a sack in his season debut, but Green Bay's defense couldn't thwart the Rams' methodical ground attack.\n\n\r\n              McVay has changed his offense's focus with star receivers <a href=\"https://apnews.com/article/rams-puka-nacua-211615ea4a1f37e3c76cf07dfd93bf2b\"><a href=\"http://www.espn.com/nfl/player/_/id/4426515/puka-nacua\">Puka Nacua</a></a> and <a href=\"https://apnews.com/article/rams-davante-adams-poona-ford-injuries-b8140c5993e799a0c5a44dab5e8b87b2\"><a href=\"http://www.espn.com/nfl/player/_/id/16800/davante-adams\">Davante Adams</a></a> both injured for the past two games. <a href=\"http://www.espn.com/nfl/player/_/id/12483/matthew-stafford\">Matthew Stafford</a> passed for just 140 yards against the Packers while LA ran the ball 47 times despite losing two starters from in the second half from an offensive line that was already down two previous starters.\n\n\r\n              <a href=\"http://www.espn.com/nfl/player/_/id/16339/brandon-mcmanus\">Brandon McManus</a> also kicked four field goals against his former team for the Rams, who snapped their five-game skid in their rivalry with the Packers. McVay finally earned his first victory over LaFleur, his offensive coordinator in Los Angeles in his debut season in 2017.\n\n\r\n              Rams linebacker <a href=\"http://www.espn.com/nfl/player/_/id/4243181/nate-landman\">Nate Landman</a> produced his fourth forced fumble of the season on the Packers' second drive, leading to Los Angeles' second field goal. Williams scored from 7 yards out early in the second quarter, giving the Rams points on their first three drives for the first time all season.\n\n\r\n              Green Bay responded with a confident 80-yard drive for Watson's short TD catch, but Watson was injured on Kinchens' hit shortly before halftime.\n\n\r\n              After the Rams made a 14-play drive out of halftime ending with Corum's TD plunge, they were rolling downfield again until <a href=\"http://www.espn.com/nfl/player/_/id/4567406/ty'ron-hopper\">Ty'Ron Hopper</a> picked off Stafford's underthrown pass \u2014 but two plays later, <a href=\"http://www.espn.com/nfl/player/_/id/4427120/jaylen-mccollough\">Jaylen McCollough</a> intercepted Love's inaccurate throw to the goal line.\n\n\r\n              <hl2>Rosey recognized by Rams</hl2>\r\n              The Rams debuted their Fearsome White uniforms created in tribute to the 1960s teams led by the Fearsome Foursome defensive line. Rosey Grier, the 94-year-old member of that famed group, wore the jersey to the game and got a huge ovation when he was honored during a timeout. \n\n\r\n              <hl2>Injuries</hl2>\r\n              Packers: LaFleur said Watson is \u201cin a good place,\u201d but had no concrete postgame update. ... RB <a href=\"http://www.espn.com/nfl/player/_/id/4047365/josh-jacobs\">Josh Jacobs</a> missed his second straight game with a finger injury. ... RG <a href=\"http://www.espn.com/nfl/player/_/id/14931/kevin-zeitler\">Kevin Zeitler</a> got his first start, but left in the second quarter with an ankle injury.\n\n\r\n              Rams: TE <a href=\"http://www.espn.com/nfl/player/_/id/4426553/davis-allen\">Davis Allen</a> injured his ankle in the second quarter and didn't return. ... TE <a href=\"http://www.espn.com/nfl/player/_/id/2573401/tyler-higbee\">Tyler Higbee</a> then left in the second half with a chest injury. ... RT <a href=\"http://www.espn.com/nfl/player/_/id/4426512/warren-mcclendon-jr\">Warren McClendon Jr</a>. limped off in the fourth quarter, and on the next play, LG <a href=\"http://www.espn.com/nfl/player/_/id/3912189/bill-murray\">Bill Murray</a> left with an injury. McClendon eventually returned.\n\n\r\n              <hl2>Up next</hl2>\r\n              Packers: At New Orleans on Sunday, Dec. 6.\n\n\r\n              Rams: Host Kansas City on Thursday, Dec. 3.\n\n\r\n              ------\n\n\r\n              \r\n                <a href=\"https://apnews.com/hub/nfl\">See AP\u2019s full NFL coverage here</a>",
-  "allowComments": true,
-  "allowContentReactions": false,
-  "allowSearch": true,
-  "isLiveBlog": false,
-  "links": {
-   "api": {
-    "self": {
-     "href": "https://content.core.api.espn.com/v1/sports/news/50601719"
-    }
-   },
-   "app": {
-    "sportscenter": {
-     "href": "sportscenter://x-callback-url/showStory?uid=50601719"
-    }
-   },
-   "mobile": {
-    "href": "http://m.espn.go.com/nfl/story?storyId=50601719"
-   },
-   "web": {
-    "href": "http://www.espn.com/nfl/recap?gameId=401873079"
-   }
+ "news": {
+  "header": "NFL News",
+  "link": {
+   "language": "en",
+   "rel": [
+    "index",
+    "desktop",
+    "league"
+   ],
+   "href": "https://www.espn.com/nfl/",
+   "text": "All NFL News",
+   "shortText": "All News",
+   "isExternal": false,
+   "isPremium": false
   },
-  "premium": false
+  "articles": [
+   {
+    "id": 50668089,
+    "nowId": "1-50668089",
+    "contentKey": "50668089-1-5-1",
+    "dataSourceIdentifier": "a647ecec0f411",
+    "type": "HeadlineNews",
+    "headline": "Bengals' Joe Burrow tapes up ankle, limited in practice",
+    "description": "Joe Burrow's left ankle was noticeably covered in black tape as he was a limited participant at Wednesday's practice, but the Bengals QB said he \"felt great.\"",
+    "lastModified": "2026-12-02T22:36:55Z",
+    "published": "2026-12-02T22:36:55Z",
+    "images": [
+     {
+      "dataSourceIdentifier": "f88dc61803932",
+      "id": 50637698,
+      "type": "header",
+      "name": "Joe Burrow [1296x729]",
+      "credit": "Joseph Maiorana-Imagn Images",
+      "height": 729,
+      "width": 1296,
+      "url": "https://a.espncdn.com/photo/2026/1129/r1753244_1296x729_16-9.jpg"
+     }
+    ],
+    "categories": [
+     {
+      "id": 435000,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:3915511",
+      "guid": "e6957db5-5b2e-a82d-c788-d889115d9772",
+      "description": "Joe Burrow",
+      "sportId": 28,
+      "athleteId": 3915511,
+      "athlete": {
+       "id": 3915511,
+       "description": "Joe Burrow",
+       "links": {
+        "mobile": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/3915511/joe-burrow"
+         }
+        },
+        "web": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/3915511/joe-burrow"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 2664,
+      "type": "team",
+      "uid": "s:20~l:28~t:4",
+      "guid": "75b8623b-8926-b411-0476-3d3602b78523",
+      "description": "Cincinnati Bengals",
+      "sportId": 28,
+      "teamId": 4,
+      "team": {
+       "id": 4,
+       "description": "Cincinnati Bengals",
+       "abbreviation": "CIN",
+       "shortDisplayName": "Bengals",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 9572,
+      "type": "league",
+      "uid": "s:20~l:28",
+      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
+      "description": "NFL",
+      "sportId": 28,
+      "leagueId": 28,
+      "league": {
+       "id": 28,
+       "description": "NFL",
+       "abbreviation": "NFL",
+       "links": {
+        "mobile": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        },
+        "web": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 409224,
+      "type": "topic",
+      "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
+      "description": "news",
+      "sportId": 0,
+      "topicId": 781
+     },
+     {
+      "id": 698667,
+      "type": "contributor",
+      "guid": "5ba7177a-701a-3abe-bdcd-f4d70f8c4cb0",
+      "description": "Ben Baby",
+      "slug": "ben-baby",
+      "contributor": {
+       "id": 3821,
+       "description": "Ben Baby"
+      }
+     }
+    ],
+    "byline": "Ben Baby",
+    "links": {
+     "api": {
+      "self": {
+       "href": "https://content.core.api.espn.com/v1/sports/news/50668089"
+      }
+     },
+     "app": {
+      "sportscenter": {
+       "href": "sportscenter://x-callback-url/showStory?uid=50668089"
+      }
+     },
+     "mobile": {
+      "href": "http://m.espn.go.com/nfl/story?storyId=50668089"
+     },
+     "web": {
+      "href": "https://www.espn.com/nfl/story/_/id/50668089/bengals-joe-burrow-tapes-ankle-limited-practice"
+     }
+    },
+    "premium": false
+   },
+   {
+    "id": 50667780,
+    "nowId": "1-50667780",
+    "contentKey": "50667780-1-5-1",
+    "dataSourceIdentifier": "ef61d6ccbda3b",
+    "type": "HeadlineNews",
+    "headline": "Pass rusher Von Miller staying in NFC East after Giants claim him off waivers",
+    "description": "Pass rusher Von Miller was claimed off waivers by the Giants on Wednesday a day after he was waived by the Cowboys.",
+    "lastModified": "2026-12-02T22:26:39Z",
+    "published": "2026-12-02T22:26:39Z",
+    "images": [
+     {
+      "dataSourceIdentifier": "b76d132df6c5f",
+      "id": 49703297,
+      "type": "header",
+      "name": "Von Miller [1296x729]",
+      "caption": "Outside linebacker Von Miller signed a one-year deal to play for the Dallas Cowboys in 2026.",
+      "credit": "AP Photo/Mark J. Terrill",
+      "height": 729,
+      "width": 1296,
+      "url": "https://a.espncdn.com/photo/2026/0823/r1705841_1296x729_16-9.jpg"
+     }
+    ],
+    "categories": [
+     {
+      "id": 409224,
+      "type": "topic",
+      "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
+      "description": "news",
+      "sportId": 0,
+      "topicId": 781
+     },
+     {
+      "id": 9572,
+      "type": "league",
+      "uid": "s:20~l:28",
+      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
+      "description": "NFL",
+      "sportId": 28,
+      "leagueId": 28,
+      "league": {
+       "id": 28,
+       "description": "NFL",
+       "abbreviation": "NFL",
+       "links": {
+        "mobile": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        },
+        "web": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 1352,
+      "type": "team",
+      "uid": "s:20~l:28~t:19",
+      "guid": "378600ea-2397-8364-8399-b7c1606a49a7",
+      "description": "New York Giants",
+      "sportId": 28,
+      "teamId": 19,
+      "team": {
+       "id": 19,
+       "description": "New York Giants",
+       "abbreviation": "NYG",
+       "shortDisplayName": "Giants",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/nyg/new-york-giants"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/nyg/new-york-giants"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 92489,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:13976",
+      "guid": "cb2f0b03-ac0e-cf36-34c0-e590898cab6c",
+      "description": "Von Miller",
+      "sportId": 28,
+      "athleteId": 13976,
+      "athlete": {
+       "id": 13976,
+       "description": "Von Miller",
+       "links": {
+        "mobile": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/13976/von-miller"
+         }
+        },
+        "web": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/13976/von-miller"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 1298,
+      "type": "team",
+      "uid": "s:20~l:28~t:6",
+      "guid": "b0fc8fb7-9dbe-e574-9008-6f0ee7c6b234",
+      "description": "Dallas Cowboys",
+      "sportId": 28,
+      "teamId": 6,
+      "team": {
+       "id": 6,
+       "description": "Dallas Cowboys",
+       "abbreviation": "DAL",
+       "shortDisplayName": "Cowboys",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/dal/dallas-cowboys"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/dal/dallas-cowboys"
+         }
+        }
+       }
+      }
+     }
+    ],
+    "links": {
+     "api": {
+      "self": {
+       "href": "https://content.core.api.espn.com/v1/sports/news/50667780"
+      }
+     },
+     "app": {
+      "sportscenter": {
+       "href": "sportscenter://x-callback-url/showStory?uid=50667780"
+      }
+     },
+     "mobile": {
+      "href": "http://m.espn.go.com/nfl/story?storyId=50667780"
+     },
+     "web": {
+      "href": "https://www.espn.com/nfl/story/_/id/50667780/giants-claim-pass-rusher-von-miller-waivers"
+     }
+    },
+    "premium": false
+   },
+   {
+    "id": 50667708,
+    "nowId": "1-50667708",
+    "contentKey": "50667708-1-5-1",
+    "dataSourceIdentifier": "7a31f210192a5",
+    "type": "HeadlineNews",
+    "headline": "Falcons' Kevin Stefanski maps out QB plan for Michael Penix Jr., Daniel Jones",
+    "description": "Kevin Stefanski said Michael Penix Jr. will remain Atlanta's QB1, and for now, newly signed Daniel Jones will not see many practice reps.",
+    "lastModified": "2026-12-02T22:32:23Z",
+    "published": "2026-12-02T22:32:23Z",
+    "images": [
+     {
+      "dataSourceIdentifier": "98384f5479f15",
+      "id": 50372647,
+      "type": "header",
+      "name": "Kevin Stefanski [600x600]",
+      "alt": "Kevin Stefanski",
+      "credit": "AP Photo/Chris O'Meara",
+      "height": 600,
+      "width": 600,
+      "url": "https://a.espncdn.com/photo/2026/1103/r1740746_600x600_1-1.jpg"
+     }
+    ],
+    "categories": [
+     {
+      "id": 9572,
+      "type": "league",
+      "uid": "s:20~l:28",
+      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
+      "description": "NFL",
+      "sportId": 28,
+      "leagueId": 28,
+      "league": {
+       "id": 28,
+       "description": "NFL",
+       "abbreviation": "NFL",
+       "links": {
+        "mobile": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        },
+        "web": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 1979,
+      "type": "team",
+      "uid": "s:20~l:28~t:1",
+      "guid": "49fd392a-86fe-4df3-1b77-9bbfa18b2ad5",
+      "description": "Atlanta Falcons",
+      "sportId": 28,
+      "teamId": 1,
+      "team": {
+       "id": 1,
+       "description": "Atlanta Falcons",
+       "abbreviation": "ATL",
+       "shortDisplayName": "Falcons",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/atl/atlanta-falcons"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/atl/atlanta-falcons"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 379778,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:3917792",
+      "guid": "5ad1bcc2-57bc-bb72-bcd0-0cdd0d945444",
+      "description": "Daniel Jones",
+      "sportId": 28,
+      "athleteId": 3917792,
+      "athlete": {
+       "id": 3917792,
+       "description": "Daniel Jones",
+       "links": {
+        "mobile": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/3917792/daniel-jones"
+         }
+        },
+        "web": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/3917792/daniel-jones"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 208615,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:4360423",
+      "guid": "28022fa1-9050-eee1-5160-c77a6a379ec2",
+      "description": "Michael Penix Jr",
+      "sportId": 28,
+      "athleteId": 4360423,
+      "athlete": {
+       "id": 4360423,
+       "description": "Michael Penix Jr",
+       "links": {
+        "mobile": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4360423/michael-penix-jr"
+         }
+        },
+        "web": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4360423/michael-penix-jr"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 409224,
+      "type": "topic",
+      "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
+      "description": "news",
+      "sportId": 0,
+      "topicId": 781
+     },
+     {
+      "id": 696353,
+      "type": "contributor",
+      "guid": "99dc8264-cb24-3d5b-b2bf-1a5e36dfeca0",
+      "description": "Marc Raimondi",
+      "slug": "marc-raimondi",
+      "contributor": {
+       "id": 3788,
+       "description": "Marc Raimondi"
+      }
+     }
+    ],
+    "byline": "Marc Raimondi",
+    "links": {
+     "api": {
+      "self": {
+       "href": "https://content.core.api.espn.com/v1/sports/news/50667708"
+      }
+     },
+     "app": {
+      "sportscenter": {
+       "href": "sportscenter://x-callback-url/showStory?uid=50667708"
+      }
+     },
+     "mobile": {
+      "href": "http://m.espn.go.com/nfl/story?storyId=50667708"
+     },
+     "web": {
+      "href": "https://www.espn.com/nfl/story/_/id/50667708/falcons-map-michael-penix-jr-daniel-jones-qb-plan"
+     }
+    },
+    "premium": false
+   },
+   {
+    "id": 50667512,
+    "nowId": "1-50667512",
+    "contentKey": "50667512-1-5-1",
+    "dataSourceIdentifier": "3894b6ae71532",
+    "type": "HeadlineNews",
+    "headline": "Texans star DE Will Anderson Jr. to play vs. Steelers after serious eye injury",
+    "description": "Houston's Will Anderson will play on Sunday night against Pittsburgh after recovering from an eye injury that caused double vision.",
+    "lastModified": "2026-12-02T21:57:57Z",
+    "published": "2026-12-02T21:57:57Z",
+    "images": [
+     {
+      "dataSourceIdentifier": "fc565c1144360",
+      "id": 50636144,
+      "type": "header",
+      "name": "Will Anderson Jr.  [600x400]",
+      "credit": "Alex Slitz/Getty Images",
+      "height": 400,
+      "width": 600,
+      "url": "https://a.espncdn.com/photo/2026/1129/r1753158_600x400_3-2.jpg"
+     }
+    ],
+    "categories": [
+     {
+      "id": 9572,
+      "type": "league",
+      "uid": "s:20~l:28",
+      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
+      "description": "NFL",
+      "sportId": 28,
+      "leagueId": 28,
+      "league": {
+       "id": 28,
+       "description": "NFL",
+       "abbreviation": "NFL",
+       "links": {
+        "mobile": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        },
+        "web": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 409224,
+      "type": "topic",
+      "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
+      "description": "news",
+      "sportId": 0,
+      "topicId": 781
+     },
+     {
+      "id": 3053,
+      "type": "team",
+      "uid": "s:20~l:28~t:34",
+      "guid": "595690b3-2161-4913-a7a7-814af2fd2621",
+      "description": "Houston Texans",
+      "sportId": 28,
+      "teamId": 34,
+      "team": {
+       "id": 34,
+       "description": "Houston Texans",
+       "abbreviation": "HOU",
+       "shortDisplayName": "Texans",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/hou/houston-texans"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/hou/houston-texans"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 439413,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:4685724",
+      "guid": "d08ac2e7-518c-3ca3-b3b8-9262906e6a27",
+      "description": "Will Anderson Jr",
+      "sportId": 28,
+      "athleteId": 4685724,
+      "athlete": {
+       "id": 4685724,
+       "description": "Will Anderson Jr",
+       "links": {
+        "mobile": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4685724/will-anderson-jr"
+         }
+        },
+        "web": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4685724/will-anderson-jr"
+         }
+        }
+       }
+      }
+     }
+    ],
+    "links": {
+     "api": {
+      "self": {
+       "href": "https://content.core.api.espn.com/v1/sports/news/50667512"
+      }
+     },
+     "app": {
+      "sportscenter": {
+       "href": "sportscenter://x-callback-url/showStory?uid=50667512"
+      }
+     },
+     "mobile": {
+      "href": "http://m.espn.go.com/nfl/story?storyId=50667512"
+     },
+     "web": {
+      "href": "https://www.espn.com/nfl/story/_/id/50667512/texans-anderson-jr-back-vs-steelers-eye-injury"
+     }
+    },
+    "premium": false
+   },
+   {
+    "id": 50666703,
+    "nowId": "1-50666703",
+    "contentKey": "50666703-1-5-1",
+    "dataSourceIdentifier": "bee66cc59bea8",
+    "type": "HeadlineNews",
+    "headline": "FBI investigating alleged scam that snared former NFL players",
+    "description": "Athletes, others lost fortunes to alleged mastermind, who was found dead in a swimming pool",
+    "lastModified": "2026-12-02T21:23:30Z",
+    "published": "2026-12-02T21:23:30Z",
+    "images": [
+     {
+      "dataSourceIdentifier": "a589654781774",
+      "id": 49576528,
+      "type": "header",
+      "name": "Rothstein Tae Crowder photo",
+      "caption": "Former New York Giants linebacker Tae Crowder is among the players who say they were victims of an investment scheme allegedly run by a man who was found dead in a New Jersey swimming pool in July.",
+      "credit": "Robert Deutsch/USA Today Sports",
+      "height": 729,
+      "width": 1296,
+      "url": "https://a.espncdn.com/photo/2021/0422/r844212_1296x729_16-9.jpg"
+     }
+    ],
+    "categories": [
+     {
+      "id": 9572,
+      "type": "league",
+      "uid": "s:20~l:28",
+      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
+      "description": "NFL",
+      "sportId": 28,
+      "leagueId": 28,
+      "league": {
+       "id": 28,
+       "description": "NFL",
+       "abbreviation": "NFL",
+       "links": {
+        "mobile": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        },
+        "web": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 696430,
+      "type": "contributor",
+      "guid": "6036236c-c4bc-377d-9769-e06efaf32459",
+      "description": "Michael Rothstein",
+      "slug": "michael-rothstein",
+      "contributor": {
+       "id": 2139,
+       "description": "Michael Rothstein"
+      }
+     },
+     {
+      "id": 705652,
+      "type": "contributor",
+      "guid": "72d774c4-1ec2-30f0-b0f7-b7b2a99189fc",
+      "description": "William Weinbaum",
+      "slug": "william-weinbaum",
+      "contributor": {
+       "id": 2607,
+       "description": "William Weinbaum"
+      }
+     }
+    ],
+    "byline": "Michael Rothstein and William Weinbaum",
+    "links": {
+     "api": {
+      "self": {
+       "href": "https://content.core.api.espn.com/v1/sports/news/50666703"
+      }
+     },
+     "app": {
+      "sportscenter": {
+       "href": "sportscenter://x-callback-url/showStory?uid=50666703"
+      }
+     },
+     "mobile": {
+      "href": "http://m.espn.go.com/nfl/story?storyId=50666703"
+     },
+     "web": {
+      "href": "https://www.espn.com/nfl/story/_/id/50666703/fbi-investigation-fraud-former-nfl-players"
+     }
+    },
+    "premium": false
+   },
+   {
+    "id": 50666777,
+    "nowId": "1-50666777",
+    "contentKey": "50666777-1-22-1",
+    "dataSourceIdentifier": "259176f17bdbd",
+    "type": "Preview",
+    "headline": "Rams host Chiefs on Thursday night for the first time since their epic 54-51 showdown in 2018",
+    "description": "\u2014 When the Kansas City Chiefs last visited the Los Angeles Rams eight years ago, two rising NFL contenders put on a spectacular show featuring 1,001 total yards, 14 touchdowns and a whirlwind of drama that ended in ",
+    "lastModified": "2026-12-02T20:26:33Z",
+    "published": "2026-12-02T20:26:33Z",
+    "images": [
+     {
+      "type": "stitcher",
+      "name": "espn.applewatch.awayhome.1",
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873096.png?templateId=espn.applewatch.awayhome.1"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.applewatch.homeaway.1",
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873096.png?templateId=espn.applewatch.homeaway.1"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.awayhome.16x9.1",
+      "ratio": "16x9",
+      "height": 173,
+      "width": 308,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873096.png?templateId=espn.all.awayhome.16x9.1"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.homeaway.16x9.1",
+      "ratio": "16x9",
+      "height": 173,
+      "width": 308,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873096.png?templateId=espn.all.homeaway.16x9.1"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.awayhome.1x1.1",
+      "ratio": "1x1",
+      "height": 308,
+      "width": 308,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873096.png?templateId=espn.all.awayhome.1x1.1"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.homeaway.1x1.1",
+      "ratio": "1x1",
+      "height": 308,
+      "width": 308,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873096.png?templateId=espn.all.homeaway.1x1.1"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.awayhome.5x2.1",
+      "ratio": "5x2",
+      "height": 124,
+      "width": 308,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873096.png?templateId=espn.all.awayhome.5x2.1"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.homeaway.5x2.1",
+      "ratio": "5x2",
+      "height": 124,
+      "width": 308,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873096.png?templateId=espn.all.homeaway.5x2.1"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.awayhome.16x9.2",
+      "ratio": "16x9",
+      "height": 353,
+      "width": 628,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873096.png?templateId=espn.all.awayhome.16x9.2"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.homeaway.16x9.2",
+      "ratio": "16x9",
+      "height": 353,
+      "width": 628,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873096.png?templateId=espn.all.homeaway.16x9.2"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.awayhome.5x2.2",
+      "ratio": "5x2",
+      "height": 251,
+      "width": 628,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873096.png?templateId=espn.all.awayhome.5x2.2"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.homeaway.5x2.2",
+      "ratio": "5x2",
+      "height": 251,
+      "width": 628,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873096.png?templateId=espn.all.homeaway.5x2.2"
+     },
+     {
+      "type": "Media",
+      "name": "Are the Chiefs as good as their record suggests?",
+      "caption": "Are the Chiefs as good as their record suggests?",
+      "height": 324,
+      "width": 576,
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1202/ss_20261202_145806250_3772332/ss_20261202_145806250_3772332.jpg"
+     }
+    ],
+    "categories": [
+     {
+      "id": 9572,
+      "type": "league",
+      "uid": "s:20~l:28",
+      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
+      "description": "NFL",
+      "sportId": 28,
+      "leagueId": 28,
+      "league": {
+       "id": 28,
+       "description": "NFL",
+       "abbreviation": "NFL",
+       "links": {
+        "mobile": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        },
+        "web": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 1519,
+      "type": "team",
+      "uid": "s:20~l:28~t:14",
+      "guid": "2e1473b2-e269-fd7a-1137-c1edacb85986",
+      "description": "Los Angeles Rams",
+      "sportId": 28,
+      "teamId": 14,
+      "team": {
+       "id": 14,
+       "description": "Los Angeles Rams",
+       "abbreviation": "LAR",
+       "shortDisplayName": "Rams",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 2496,
+      "type": "team",
+      "uid": "s:20~l:28~t:12",
+      "guid": "f68f2343-8ceb-7a02-740d-af6338be21d2",
+      "description": "Kansas City Chiefs",
+      "sportId": 28,
+      "teamId": 12,
+      "team": {
+       "id": 12,
+       "description": "Kansas City Chiefs",
+       "abbreviation": "KC",
+       "shortDisplayName": "Chiefs",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/kc/kansas-city-chiefs"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/kc/kansas-city-chiefs"
+         }
+        }
+       }
+      }
+     },
+     {
+      "type": "event",
+      "uid": "s:20~l:28~e:401873096",
+      "guid": "ecaf86f7-a08f-38df-8b73-198862289355",
+      "description": "Kansas City Chiefs @ Los Angeles Rams",
+      "eventId": 401873096,
+      "event": {
+       "id": 401873096,
+       "sport": "football",
+       "league": "nfl",
+       "description": "Kansas City Chiefs @ Los Angeles Rams"
+      }
+     }
+    ],
+    "links": {
+     "api": {
+      "self": {
+       "href": "https://content.core.api.espn.com/v1/sports/news/50666777"
+      }
+     },
+     "app": {
+      "sportscenter": {
+       "href": "sportscenter://x-callback-url/showStory?uid=50666777"
+      }
+     },
+     "mobile": {
+      "href": "http://m.espn.go.com/nfl/story?storyId=50666777"
+     },
+     "web": {
+      "href": "http://www.espn.com/nfl/preview?gameId=401873096"
+     }
+    },
+    "premium": false
+   }
+  ]
  },
  "winprobability": [
   {
@@ -27937,6 +27905,172 @@
     }
    ]
   }
+ },
+ "article": {
+  "id": 50601719,
+  "nowId": "1-50601719",
+  "contentKey": "50601719-1-21-1",
+  "dataSourceIdentifier": "97ff826d67fb5",
+  "publishedkey": "nfl401873079",
+  "type": "Recap",
+  "gameId": "401873079",
+  "headline": "Blake Corum leads Rams' dominant rushing attack in their 5th straight win, 26-13 over Packers",
+  "description": "\u2014 At some point, Blake Corum realized he should be getting weary while he ran the ball more times than anybody ever had during Sean McVay's 10 seasons in charge of the Los Angeles Rams.",
+  "linkText": "Blake Corum leads Rams' dominant rushing attack in their 5th straight win, 26-13 over Packers",
+  "categorized": "2026-11-26T06:56:28Z",
+  "originallyPosted": "2026-11-26T04:41:32Z",
+  "lastModified": "2026-11-26T05:49:32Z",
+  "published": "2026-11-26T04:41:32Z",
+  "section": "NFL",
+  "source": "AP",
+  "images": [
+   {
+    "type": "Media",
+    "name": "Rams pick up important home win over the Packers",
+    "caption": "Rams pick up important home win over the Packers",
+    "height": 324,
+    "width": 576,
+    "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1126/125366bf-f501-4d3d-9ed7-13ce1273d9e7/125366bf-f501-4d3d-9ed7-13ce1273d9e7.jpg"
+   }
+  ],
+  "video": [],
+  "categories": [
+   {
+    "id": 9572,
+    "type": "league",
+    "uid": "s:20~l:28",
+    "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
+    "description": "NFL",
+    "sportId": 28,
+    "leagueId": 28,
+    "league": {
+     "id": 28,
+     "description": "NFL",
+     "abbreviation": "NFL",
+     "links": {
+      "mobile": {
+       "leagues": {
+        "href": "https://www.espn.com/nfl/"
+       }
+      },
+      "web": {
+       "leagues": {
+        "href": "https://www.espn.com/nfl/"
+       }
+      }
+     }
+    }
+   },
+   {
+    "id": 1519,
+    "type": "team",
+    "uid": "s:20~l:28~t:14",
+    "guid": "2e1473b2-e269-fd7a-1137-c1edacb85986",
+    "description": "Los Angeles Rams",
+    "sportId": 28,
+    "teamId": 14,
+    "team": {
+     "id": 14,
+     "description": "Los Angeles Rams",
+     "abbreviation": "LAR",
+     "shortDisplayName": "Rams",
+     "links": {
+      "mobile": {
+       "teams": {
+        "href": "https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams"
+       }
+      },
+      "web": {
+       "teams": {
+        "href": "https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams"
+       }
+      }
+     }
+    }
+   },
+   {
+    "id": 1861,
+    "type": "team",
+    "uid": "s:20~l:28~t:9",
+    "guid": "06cd3bcf-7a86-53d4-28e7-aa049dd36261",
+    "description": "Green Bay Packers",
+    "sportId": 28,
+    "teamId": 9,
+    "team": {
+     "id": 9,
+     "description": "Green Bay Packers",
+     "abbreviation": "GB",
+     "shortDisplayName": "Packers",
+     "links": {
+      "mobile": {
+       "teams": {
+        "href": "https://www.espn.com/nfl/team/_/name/gb/green-bay-packers"
+       }
+      },
+      "web": {
+       "teams": {
+        "href": "https://www.espn.com/nfl/team/_/name/gb/green-bay-packers"
+       }
+      }
+     }
+    }
+   },
+   {
+    "type": "event",
+    "uid": "s:20~l:28~e:401873079",
+    "guid": "5c35fc65-7d8e-3c8b-9fb0-136d1186958d",
+    "description": "Green Bay Packers @ Los Angeles Rams",
+    "eventId": 401873079,
+    "event": {
+     "id": 401873079,
+     "sport": "football",
+     "league": "nfl",
+     "description": "Green Bay Packers @ Los Angeles Rams",
+     "links": {
+      "mobile": {
+       "event": {
+        "href": "https://www.espn.com/nfl/game/_/gameId/401873079"
+       }
+      },
+      "web": {
+       "event": {
+        "href": "https://www.espn.com/nfl/game/_/gameId/401873079"
+       }
+      }
+     }
+    }
+   }
+  ],
+  "keywords": [
+   "NFL",
+   "Los Angeles Rams",
+   "Green Bay Packers",
+   "Green Bay Packers @ Los Angeles Rams"
+  ],
+  "story": "INGLEWOOD, Calif. -- \u2014 At some point, <a href=\"http://www.espn.com/nfl/player/_/id/4429096/blake-corum\">Blake Corum</a> realized he should be getting weary while he ran the ball more times than anybody ever had during Sean McVay's 10 seasons in charge of the <a href=\"http://www.espn.com/nfl/team/_/name/lar/los-angeles-rams\">Los Angeles Rams</a>.\n\n\r\n              \u201cI just told myself I wasn't tired, even though I probably was,\u201d Corum said. \u201cAnd our offensive line, it doesn't get tired.\u201d\n\n\r\n              Corum simply refused to slow down during the best game of his career \u2014 on his 26th birthday, no less.\n\n\r\n              And while Corum carried the ball a whopping 32 times, he also carried the Rams right back into the thick of the NFC playoff race.\n\n\r\n              Corum rushed for a career-high 184 yards and a touchdown, <a href=\"http://www.espn.com/nfl/player/_/id/4430737/kyren-williams\">Kyren Williams</a> ran for another score and <a href=\"https://apnews.com/hub/los-angeles-rams\">the Rams</a> used a relentless ground game to pound out their fifth consecutive victory, 26-13 over the <a href=\"http://www.espn.com/nfl/team/_/name/gb/green-bay-packers\">Green Bay Packers</a> on Wednesday night.\n\n\r\n              Corum punctuated his breakout season by making the most carries by anybody in the NFL this season and <a href=\"https://x.com/NFL/status/2125791770990575971\">scoring a TD</a> in his seventh consecutive game. The Rams (7-4) extended their unbeaten streak into December with 241 total yards rushing combined with another stout defensive performance, holding the Packers to 244 total yards.\n\n\r\n              \u201cWhat you learn is, every single week you\u2019ve got to adjust and adapt,\u201d McVay said. \u201cThe game honors toughness, and I think we\u2019re playing tougher. We\u2019re learning how to establish possession.\u201d\n\n\r\n              Indeed, Los Angeles controlled the ball for 23:45 in the second half, squeezing the life from <a href=\"https://apnews.com/hub/green-bay-packers\">the Packers</a> inside a lively SoFi Stadium for this Thanksgiving Eve matchup.\n\n\r\n              The Rams did it behind Corum, whose 32 carries were the most by a Rams running back since <a href=\"http://www.espn.com/nfl/player/_/id/2977644/todd-gurley\">Todd Gurley</a> in 2015. He had 25 carries for 161 yards in the second half alone while Los Angeles stayed in control.\n\n\r\n              \u201cWe knew coming in that we would have to be a physical team, and I think we were the more physical team tonight,\u201d Corum said.\n\n\r\n              <a href=\"http://www.espn.com/nfl/player/_/id/4036378/jordan-love\">Jordan Love</a> passed for 198 yards with two interceptions for the Packers (6-5), who have lost two straight for the first time since losing their final five games last season.\n\n\r\n              Green Bay only had the ball for 19:20 \u2014 just 6:15 in the second half \u2014 in a loss that pushed it farther from playoff contention.\n\n\r\n              \u201cLosing the turnover battle, and then on top of that, our inability to stop the run \u2014 which is exactly what we knew they were going to do \u2014 that was a recipe for disaster, and tonight it was,\u201d Packers coach Matt LaFleur said.\n\n\r\n              <a href=\"http://www.espn.com/nfl/player/_/id/4248528/christian-watson\">Christian Watson</a> had four catches for 65 yards and an early touchdown, but the star receiver was ruled out just before halftime with a concussion on a hard hit from Rams safety Kam Kinchens, <a href=\"https://apnews.com/article/rams-packers-christian-watson-kinchens-94923d66731662a7cc213764b4e9cd91\">who was ejected</a>. The combination of Watson's absence and the NFL's worst rushing offense led to the Packers running only 16 plays in the second half.\n\n\r\n              \u201cRight now we\u2019re leaning on the passing game, and when the passing game is not working and I\u2019m not at my best, we\u2019re not going to be able to stay on the field and keep drives going, and that\u2019s what happened,\u201d Love said.\n\n\r\n              <a href=\"http://www.espn.com/nfl/player/_/id/4361423/micah-parsons\">Micah Parsons</a> had a sack in his season debut, but Green Bay's defense couldn't thwart the Rams' methodical ground attack.\n\n\r\n              McVay has changed his offense's focus with star receivers <a href=\"https://apnews.com/article/rams-puka-nacua-211615ea4a1f37e3c76cf07dfd93bf2b\"><a href=\"http://www.espn.com/nfl/player/_/id/4426515/puka-nacua\">Puka Nacua</a></a> and <a href=\"https://apnews.com/article/rams-davante-adams-poona-ford-injuries-b8140c5993e799a0c5a44dab5e8b87b2\"><a href=\"http://www.espn.com/nfl/player/_/id/16800/davante-adams\">Davante Adams</a></a> both injured for the past two games. <a href=\"http://www.espn.com/nfl/player/_/id/12483/matthew-stafford\">Matthew Stafford</a> passed for just 140 yards against the Packers while LA ran the ball 47 times despite losing two starters from in the second half from an offensive line that was already down two previous starters.\n\n\r\n              <a href=\"http://www.espn.com/nfl/player/_/id/16339/brandon-mcmanus\">Brandon McManus</a> also kicked four field goals against his former team for the Rams, who snapped their five-game skid in their rivalry with the Packers. McVay finally earned his first victory over LaFleur, his offensive coordinator in Los Angeles in his debut season in 2017.\n\n\r\n              Rams linebacker <a href=\"http://www.espn.com/nfl/player/_/id/4243181/nate-landman\">Nate Landman</a> produced his fourth forced fumble of the season on the Packers' second drive, leading to Los Angeles' second field goal. Williams scored from 7 yards out early in the second quarter, giving the Rams points on their first three drives for the first time all season.\n\n\r\n              Green Bay responded with a confident 80-yard drive for Watson's short TD catch, but Watson was injured on Kinchens' hit shortly before halftime.\n\n\r\n              After the Rams made a 14-play drive out of halftime ending with Corum's TD plunge, they were rolling downfield again until <a href=\"http://www.espn.com/nfl/player/_/id/4567406/ty'ron-hopper\">Ty'Ron Hopper</a> picked off Stafford's underthrown pass \u2014 but two plays later, <a href=\"http://www.espn.com/nfl/player/_/id/4427120/jaylen-mccollough\">Jaylen McCollough</a> intercepted Love's inaccurate throw to the goal line.\n\n\r\n              <hl2>Rosey recognized by Rams</hl2>\r\n              The Rams debuted their Fearsome White uniforms created in tribute to the 1960s teams led by the Fearsome Foursome defensive line. Rosey Grier, the 94-year-old member of that famed group, wore the jersey to the game and got a huge ovation when he was honored during a timeout. \n\n\r\n              <hl2>Injuries</hl2>\r\n              Packers: LaFleur said Watson is \u201cin a good place,\u201d but had no concrete postgame update. ... RB <a href=\"http://www.espn.com/nfl/player/_/id/4047365/josh-jacobs\">Josh Jacobs</a> missed his second straight game with a finger injury. ... RG <a href=\"http://www.espn.com/nfl/player/_/id/14931/kevin-zeitler\">Kevin Zeitler</a> got his first start, but left in the second quarter with an ankle injury.\n\n\r\n              Rams: TE <a href=\"http://www.espn.com/nfl/player/_/id/4426553/davis-allen\">Davis Allen</a> injured his ankle in the second quarter and didn't return. ... TE <a href=\"http://www.espn.com/nfl/player/_/id/2573401/tyler-higbee\">Tyler Higbee</a> then left in the second half with a chest injury. ... RT <a href=\"http://www.espn.com/nfl/player/_/id/4426512/warren-mcclendon-jr\">Warren McClendon Jr</a>. limped off in the fourth quarter, and on the next play, LG <a href=\"http://www.espn.com/nfl/player/_/id/3912189/bill-murray\">Bill Murray</a> left with an injury. McClendon eventually returned.\n\n\r\n              <hl2>Up next</hl2>\r\n              Packers: At New Orleans on Sunday, Dec. 6.\n\n\r\n              Rams: Host Kansas City on Thursday, Dec. 3.\n\n\r\n              ------\n\n\r\n              \r\n                <a href=\"https://apnews.com/hub/nfl\">See AP\u2019s full NFL coverage here</a>",
+  "allowComments": true,
+  "allowContentReactions": false,
+  "allowSearch": true,
+  "isLiveBlog": false,
+  "links": {
+   "api": {
+    "self": {
+     "href": "https://content.core.api.espn.com/v1/sports/news/50601719"
+    }
+   },
+   "app": {
+    "sportscenter": {
+     "href": "sportscenter://x-callback-url/showStory?uid=50601719"
+    }
+   },
+   "mobile": {
+    "href": "http://m.espn.go.com/nfl/story?storyId=50601719"
+   },
+   "web": {
+    "href": "http://www.espn.com/nfl/recap?gameId=401873079"
+   }
+  },
+  "premium": false
  },
  "videos": [],
  "wallclockAvailable": true,
