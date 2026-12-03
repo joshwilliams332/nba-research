@@ -23384,7 +23384,7 @@
    "injuries": [
     {
      "status": "Out",
-     "date": "2026-11-30T16:27Z",
+     "date": "2026-12-03T02:50Z",
      "athlete": {
       "id": "3052180",
       "uid": "s:20~l:28~a:3052180",
@@ -23756,6 +23756,67 @@
    },
    "injuries": [
     {
+     "status": "Injured Reserve",
+     "date": "2026-12-03T01:12Z",
+     "athlete": {
+      "id": "4259762",
+      "uid": "s:20~l:28~a:4259762",
+      "guid": "537004a0-e73f-2edb-8150-dd4096a89e13",
+      "lastName": "Ford",
+      "fullName": "Jonathan Ford",
+      "displayName": "Jonathan Ford",
+      "shortName": "J. Ford",
+      "links": [
+       {
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4259762/jonathan-ford",
+        "text": "Player Card"
+       }
+      ],
+      "headshot": {
+       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4259762.png",
+       "alt": "Jonathan Ford"
+      },
+      "jersey": "96",
+      "position": {
+       "name": "Defensive Tackle",
+       "displayName": "Defensive Tackle",
+       "abbreviation": "DT"
+      },
+      "collegeAthlete": {
+       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/4259762?lang=en&region=us"
+      },
+      "status": {
+       "id": "13",
+       "name": "Day-To-Day",
+       "type": "day-to-day",
+       "abbreviation": "Day-To-Day"
+      }
+     },
+     "type": {
+      "id": "5",
+      "name": "INJURY_STATUS_IR",
+      "description": "Injured Reserve",
+      "abbreviation": "IR"
+     },
+     "details": {
+      "fantasyStatus": {
+       "description": "IR-R",
+       "abbreviation": "IR-R",
+       "displayDescription": "IR-R"
+      },
+      "type": "Calf",
+      "location": "Leg",
+      "detail": "Not Specified",
+      "side": "Not Specified",
+      "returnDate": "2026-12-06"
+     }
+    },
+    {
      "status": "Questionable",
      "date": "2026-12-02T22:01Z",
      "athlete": {
@@ -23993,67 +24054,6 @@
        "displayDescription": "Questionable"
       },
       "type": "Knee",
-      "location": "Leg",
-      "detail": "Not Specified",
-      "side": "Not Specified",
-      "returnDate": "2026-12-06"
-     }
-    },
-    {
-     "status": "Questionable",
-     "date": "2026-12-02T21:52Z",
-     "athlete": {
-      "id": "4820574",
-      "uid": "s:20~l:28~a:4820574",
-      "guid": "e922359a-aa09-3454-820f-7ecf71de4f87",
-      "lastName": "McClellan",
-      "fullName": "Chris McClellan",
-      "displayName": "Chris McClellan",
-      "shortName": "C. McClellan",
-      "links": [
-       {
-        "rel": [
-         "playercard",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/_/id/4820574/chris-mcclellan",
-        "text": "Player Card"
-       }
-      ],
-      "headshot": {
-       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4820574.png",
-       "alt": "Chris McClellan"
-      },
-      "jersey": "55",
-      "position": {
-       "name": "Defensive Tackle",
-       "displayName": "Defensive Tackle",
-       "abbreviation": "DT"
-      },
-      "collegeAthlete": {
-       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/4820574?lang=en&region=us"
-      },
-      "status": {
-       "id": "1",
-       "name": "Active",
-       "type": "active",
-       "abbreviation": "Active"
-      }
-     },
-     "type": {
-      "id": "2",
-      "name": "INJURY_STATUS_QUESTIONABLE",
-      "description": "questionable",
-      "abbreviation": "Q"
-     },
-     "details": {
-      "fantasyStatus": {
-       "description": "QUESTIONABLE",
-       "abbreviation": "QUESTIONABLE",
-       "displayDescription": "Questionable"
-      },
-      "type": "Ankle",
       "location": "Leg",
       "detail": "Not Specified",
       "side": "Not Specified",
@@ -24460,791 +24460,6 @@
    "records": []
   }
  ],
- "scoringPlays": [
-  {
-   "id": "401873079344",
-   "type": {
-    "id": "59",
-    "text": "Field Goal Good",
-    "abbreviation": "FG"
-   },
-   "text": "Brandon McManus 43 Yd Field Goal",
-   "awayScore": 0,
-   "homeScore": 3,
-   "period": {
-    "number": 1
-   },
-   "clock": {
-    "value": 595.0,
-    "displayValue": "9:55"
-   },
-   "team": {
-    "id": "14",
-    "uid": "s:20~l:28~t:14",
-    "displayName": "Los Angeles Rams",
-    "abbreviation": "LAR",
-    "links": [
-     {
-      "href": "https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams",
-      "text": "Clubhouse"
-     },
-     {
-      "href": "https://www.espn.com/nfl/team/schedule/_/name/lar",
-      "text": "Schedule"
-     }
-    ],
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
-    "logos": [
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "default"
-      ],
-      "lastUpdated": "2026-04-24T14:36Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/lar.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "dark"
-      ],
-      "lastUpdated": "2026-04-24T14:27Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "scoreboard"
-      ],
-      "lastUpdated": "2026-04-24T14:36Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/lar.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "scoreboard",
-       "dark"
-      ],
-      "lastUpdated": "2026-04-24T14:27Z"
-     }
-    ]
-   },
-   "scoringType": {
-    "name": "field-goal",
-    "displayName": "Field Goal",
-    "abbreviation": "FG"
-   }
-  },
-  {
-   "id": "401873079764",
-   "type": {
-    "id": "59",
-    "text": "Field Goal Good",
-    "abbreviation": "FG"
-   },
-   "text": "Brandon McManus 41 Yd Field Goal",
-   "awayScore": 0,
-   "homeScore": 6,
-   "period": {
-    "number": 1
-   },
-   "clock": {
-    "value": 192.0,
-    "displayValue": "3:12"
-   },
-   "team": {
-    "id": "14",
-    "uid": "s:20~l:28~t:14",
-    "displayName": "Los Angeles Rams",
-    "abbreviation": "LAR",
-    "links": [
-     {
-      "href": "https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams",
-      "text": "Clubhouse"
-     },
-     {
-      "href": "https://www.espn.com/nfl/team/schedule/_/name/lar",
-      "text": "Schedule"
-     }
-    ],
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
-    "logos": [
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "default"
-      ],
-      "lastUpdated": "2026-04-24T14:36Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/lar.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "dark"
-      ],
-      "lastUpdated": "2026-04-24T14:27Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "scoreboard"
-      ],
-      "lastUpdated": "2026-04-24T14:36Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/lar.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "scoreboard",
-       "dark"
-      ],
-      "lastUpdated": "2026-04-24T14:27Z"
-     }
-    ]
-   },
-   "scoringType": {
-    "name": "field-goal",
-    "displayName": "Field Goal",
-    "abbreviation": "FG"
-   }
-  },
-  {
-   "id": "401873079947",
-   "type": {
-    "id": "59",
-    "text": "Field Goal Good",
-    "abbreviation": "FG"
-   },
-   "text": "Trey Smack 54 Yd Field Goal",
-   "awayScore": 3,
-   "homeScore": 6,
-   "period": {
-    "number": 1
-   },
-   "clock": {
-    "value": 88.0,
-    "displayValue": "1:28"
-   },
-   "team": {
-    "id": "9",
-    "uid": "s:20~l:28~t:9",
-    "displayName": "Green Bay Packers",
-    "abbreviation": "GB",
-    "links": [
-     {
-      "href": "https://www.espn.com/nfl/team/_/name/gb/green-bay-packers",
-      "text": "Clubhouse"
-     },
-     {
-      "href": "https://www.espn.com/nfl/team/schedule/_/name/gb",
-      "text": "Schedule"
-     }
-    ],
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
-    "logos": [
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "default"
-      ],
-      "lastUpdated": "2024-10-28T18:22Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/gb.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "dark"
-      ],
-      "lastUpdated": "2024-06-25T18:49Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "scoreboard"
-      ],
-      "lastUpdated": "2024-06-25T18:49Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/gb.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "scoreboard",
-       "dark"
-      ],
-      "lastUpdated": "2024-06-25T18:49Z"
-     }
-    ]
-   },
-   "scoringType": {
-    "name": "field-goal",
-    "displayName": "Field Goal",
-    "abbreviation": "FG"
-   }
-  },
-  {
-   "id": "4018730791209",
-   "type": {
-    "id": "68",
-    "text": "Rushing Touchdown",
-    "abbreviation": "TD"
-   },
-   "text": "Kyren Williams 7 Yd Rush (Brandon McManus Kick)",
-   "awayScore": 3,
-   "homeScore": 13,
-   "period": {
-    "number": 2
-   },
-   "clock": {
-    "value": 689.0,
-    "displayValue": "11:29"
-   },
-   "team": {
-    "id": "14",
-    "uid": "s:20~l:28~t:14",
-    "displayName": "Los Angeles Rams",
-    "abbreviation": "LAR",
-    "links": [
-     {
-      "href": "https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams",
-      "text": "Clubhouse"
-     },
-     {
-      "href": "https://www.espn.com/nfl/team/schedule/_/name/lar",
-      "text": "Schedule"
-     }
-    ],
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
-    "logos": [
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "default"
-      ],
-      "lastUpdated": "2026-04-24T14:36Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/lar.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "dark"
-      ],
-      "lastUpdated": "2026-04-24T14:27Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "scoreboard"
-      ],
-      "lastUpdated": "2026-04-24T14:36Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/lar.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "scoreboard",
-       "dark"
-      ],
-      "lastUpdated": "2026-04-24T14:27Z"
-     }
-    ]
-   },
-   "scoringType": {
-    "name": "touchdown",
-    "displayName": "Touchdown",
-    "abbreviation": "TD"
-   }
-  },
-  {
-   "id": "4018730791424",
-   "type": {
-    "id": "67",
-    "text": "Passing Touchdown",
-    "abbreviation": "TD"
-   },
-   "text": "Christian Watson 6 Yd pass from Jordan Love (Trey Smack Kick)",
-   "awayScore": 10,
-   "homeScore": 13,
-   "period": {
-    "number": 2
-   },
-   "clock": {
-    "value": 486.0,
-    "displayValue": "8:06"
-   },
-   "team": {
-    "id": "9",
-    "uid": "s:20~l:28~t:9",
-    "displayName": "Green Bay Packers",
-    "abbreviation": "GB",
-    "links": [
-     {
-      "href": "https://www.espn.com/nfl/team/_/name/gb/green-bay-packers",
-      "text": "Clubhouse"
-     },
-     {
-      "href": "https://www.espn.com/nfl/team/schedule/_/name/gb",
-      "text": "Schedule"
-     }
-    ],
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
-    "logos": [
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "default"
-      ],
-      "lastUpdated": "2024-10-28T18:22Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/gb.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "dark"
-      ],
-      "lastUpdated": "2024-06-25T18:49Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "scoreboard"
-      ],
-      "lastUpdated": "2024-06-25T18:49Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/gb.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "scoreboard",
-       "dark"
-      ],
-      "lastUpdated": "2024-06-25T18:49Z"
-     }
-    ]
-   },
-   "scoringType": {
-    "name": "touchdown",
-    "displayName": "Touchdown",
-    "abbreviation": "TD"
-   }
-  },
-  {
-   "id": "4018730791916",
-   "type": {
-    "id": "59",
-    "text": "Field Goal Good",
-    "abbreviation": "FG"
-   },
-   "text": "Trey Smack 48 Yd Field Goal",
-   "awayScore": 13,
-   "homeScore": 13,
-   "period": {
-    "number": 2
-   },
-   "clock": {
-    "value": 110.0,
-    "displayValue": "1:50"
-   },
-   "team": {
-    "id": "9",
-    "uid": "s:20~l:28~t:9",
-    "displayName": "Green Bay Packers",
-    "abbreviation": "GB",
-    "links": [
-     {
-      "href": "https://www.espn.com/nfl/team/_/name/gb/green-bay-packers",
-      "text": "Clubhouse"
-     },
-     {
-      "href": "https://www.espn.com/nfl/team/schedule/_/name/gb",
-      "text": "Schedule"
-     }
-    ],
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
-    "logos": [
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "default"
-      ],
-      "lastUpdated": "2024-10-28T18:22Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/gb.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "dark"
-      ],
-      "lastUpdated": "2024-06-25T18:49Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "scoreboard"
-      ],
-      "lastUpdated": "2024-06-25T18:49Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/gb.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "scoreboard",
-       "dark"
-      ],
-      "lastUpdated": "2024-06-25T18:49Z"
-     }
-    ]
-   },
-   "scoringType": {
-    "name": "field-goal",
-    "displayName": "Field Goal",
-    "abbreviation": "FG"
-   }
-  },
-  {
-   "id": "4018730792509",
-   "type": {
-    "id": "68",
-    "text": "Rushing Touchdown",
-    "abbreviation": "TD"
-   },
-   "text": "Blake Corum 1 Yd Rush (Brandon McManus Kick)",
-   "awayScore": 13,
-   "homeScore": 20,
-   "period": {
-    "number": 3
-   },
-   "clock": {
-    "value": 418.0,
-    "displayValue": "6:58"
-   },
-   "team": {
-    "id": "14",
-    "uid": "s:20~l:28~t:14",
-    "displayName": "Los Angeles Rams",
-    "abbreviation": "LAR",
-    "links": [
-     {
-      "href": "https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams",
-      "text": "Clubhouse"
-     },
-     {
-      "href": "https://www.espn.com/nfl/team/schedule/_/name/lar",
-      "text": "Schedule"
-     }
-    ],
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
-    "logos": [
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "default"
-      ],
-      "lastUpdated": "2026-04-24T14:36Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/lar.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "dark"
-      ],
-      "lastUpdated": "2026-04-24T14:27Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "scoreboard"
-      ],
-      "lastUpdated": "2026-04-24T14:36Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/lar.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "scoreboard",
-       "dark"
-      ],
-      "lastUpdated": "2026-04-24T14:27Z"
-     }
-    ]
-   },
-   "scoringType": {
-    "name": "touchdown",
-    "displayName": "Touchdown",
-    "abbreviation": "TD"
-   }
-  },
-  {
-   "id": "4018730793560",
-   "type": {
-    "id": "59",
-    "text": "Field Goal Good",
-    "abbreviation": "FG"
-   },
-   "text": "Brandon McManus 40 Yd Field Goal",
-   "awayScore": 13,
-   "homeScore": 23,
-   "period": {
-    "number": 4
-   },
-   "clock": {
-    "value": 373.0,
-    "displayValue": "6:13"
-   },
-   "team": {
-    "id": "14",
-    "uid": "s:20~l:28~t:14",
-    "displayName": "Los Angeles Rams",
-    "abbreviation": "LAR",
-    "links": [
-     {
-      "href": "https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams",
-      "text": "Clubhouse"
-     },
-     {
-      "href": "https://www.espn.com/nfl/team/schedule/_/name/lar",
-      "text": "Schedule"
-     }
-    ],
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
-    "logos": [
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "default"
-      ],
-      "lastUpdated": "2026-04-24T14:36Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/lar.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "dark"
-      ],
-      "lastUpdated": "2026-04-24T14:27Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "scoreboard"
-      ],
-      "lastUpdated": "2026-04-24T14:36Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/lar.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "scoreboard",
-       "dark"
-      ],
-      "lastUpdated": "2026-04-24T14:27Z"
-     }
-    ]
-   },
-   "scoringType": {
-    "name": "field-goal",
-    "displayName": "Field Goal",
-    "abbreviation": "FG"
-   }
-  },
-  {
-   "id": "4018730794163",
-   "type": {
-    "id": "59",
-    "text": "Field Goal Good",
-    "abbreviation": "FG"
-   },
-   "text": "Brandon McManus 30 Yd Field Goal ",
-   "awayScore": 13,
-   "homeScore": 26,
-   "period": {
-    "number": 4
-   },
-   "clock": {
-    "value": 27.0,
-    "displayValue": "0:27"
-   },
-   "team": {
-    "id": "14",
-    "uid": "s:20~l:28~t:14",
-    "displayName": "Los Angeles Rams",
-    "abbreviation": "LAR",
-    "links": [
-     {
-      "href": "https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams",
-      "text": "Clubhouse"
-     },
-     {
-      "href": "https://www.espn.com/nfl/team/schedule/_/name/lar",
-      "text": "Schedule"
-     }
-    ],
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
-    "logos": [
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "default"
-      ],
-      "lastUpdated": "2026-04-24T14:36Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/lar.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "dark"
-      ],
-      "lastUpdated": "2026-04-24T14:27Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "scoreboard"
-      ],
-      "lastUpdated": "2026-04-24T14:36Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/lar.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "scoreboard",
-       "dark"
-      ],
-      "lastUpdated": "2026-04-24T14:27Z"
-     }
-    ]
-   },
-   "scoringType": {
-    "name": "field-goal",
-    "displayName": "Field Goal",
-    "abbreviation": "FG"
-   }
-  }
- ],
  "news": {
   "header": "NFL News",
   "link": {
@@ -25262,6 +24477,374 @@
   },
   "articles": [
    {
+    "id": 50670317,
+    "nowId": "1-50670317",
+    "contentKey": "50670317-1-5-1",
+    "dataSourceIdentifier": "ab364187a50f8",
+    "type": "HeadlineNews",
+    "headline": "Chargers QB Justin Herbert returns to practice on limited basis",
+    "description": "Chargers quarterback Justin Herbert returned to practice on a limited basis on Wednesday but still hasn't cleared concussion protocol.",
+    "lastModified": "2026-12-03T02:27:46Z",
+    "published": "2026-12-03T02:27:46Z",
+    "images": [
+     {
+      "dataSourceIdentifier": "5f28282cbc349",
+      "id": 50670356,
+      "type": "header",
+      "name": "Justin Herbert [600x400]",
+      "credit": "AP Photo/Jayne Kamin-Oncea",
+      "height": 400,
+      "width": 600,
+      "url": "https://a.espncdn.com/photo/2026/1203/r1754853_600x400_3-2.jpg"
+     }
+    ],
+    "categories": [
+     {
+      "id": 9572,
+      "type": "league",
+      "uid": "s:20~l:28",
+      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
+      "description": "NFL",
+      "sportId": 28,
+      "leagueId": 28,
+      "league": {
+       "id": 28,
+       "description": "NFL",
+       "abbreviation": "NFL",
+       "links": {
+        "mobile": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        },
+        "web": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 2610,
+      "type": "team",
+      "uid": "s:20~l:28~t:24",
+      "guid": "84caf62b-c753-71ea-a787-44fd224a4294",
+      "description": "Los Angeles Chargers",
+      "sportId": 28,
+      "teamId": 24,
+      "team": {
+       "id": 24,
+       "description": "Los Angeles Chargers",
+       "abbreviation": "LAC",
+       "shortDisplayName": "Chargers",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/lac/los-angeles-chargers"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/lac/los-angeles-chargers"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 435043,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:4038941",
+      "guid": "ec880cbc-1490-cdae-548f-f844104974ae",
+      "description": "Justin Herbert",
+      "sportId": 28,
+      "athleteId": 4038941,
+      "athlete": {
+       "id": 4038941,
+       "description": "Justin Herbert",
+       "links": {
+        "mobile": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4038941/justin-herbert"
+         }
+        },
+        "web": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4038941/justin-herbert"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 409224,
+      "type": "topic",
+      "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
+      "description": "news",
+      "sportId": 0,
+      "topicId": 781
+     }
+    ],
+    "links": {
+     "api": {
+      "self": {
+       "href": "https://content.core.api.espn.com/v1/sports/news/50670317"
+      }
+     },
+     "app": {
+      "sportscenter": {
+       "href": "sportscenter://x-callback-url/showStory?uid=50670317"
+      }
+     },
+     "mobile": {
+      "href": "http://m.espn.go.com/nfl/story?storyId=50670317"
+     },
+     "web": {
+      "href": "https://www.espn.com/nfl/story/_/id/50670317/chargers-qb-justin-herbert-returns-practice-limited-basis"
+     }
+    },
+    "premium": false
+   },
+   {
+    "id": 50669454,
+    "nowId": "1-50669454",
+    "contentKey": "50669454-1-5-1",
+    "dataSourceIdentifier": "622d9747ba316",
+    "type": "HeadlineNews",
+    "headline": "Back at work, Broncos lean on one another as they mourn, honor Jamar Cain",
+    "description": "Tributes to defensive line coach Jamar Cain could be seen throughout the Broncos' team complex Wednesday, when players spoke openly about how much he meant to them.",
+    "lastModified": "2026-12-03T01:48:01Z",
+    "published": "2026-12-03T01:48:01Z",
+    "images": [
+     {
+      "dataSourceIdentifier": "fb2bf9f23f75b",
+      "id": 50646721,
+      "type": "header",
+      "name": "Jamar Cain [600x400]",
+      "alt": "Jamar Cain",
+      "credit": "Michael Allio/Icon Sportswire/Getty Images",
+      "height": 400,
+      "width": 600,
+      "url": "https://a.espncdn.com/photo/2026/1130/r1753679_600x400_3-2.jpg"
+     }
+    ],
+    "categories": [
+     {
+      "id": 9572,
+      "type": "league",
+      "uid": "s:20~l:28",
+      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
+      "description": "NFL",
+      "sportId": 28,
+      "leagueId": 28,
+      "league": {
+       "id": 28,
+       "description": "NFL",
+       "abbreviation": "NFL",
+       "links": {
+        "mobile": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        },
+        "web": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 2432,
+      "type": "team",
+      "uid": "s:20~l:28~t:7",
+      "guid": "51042145-e3c1-0694-ae0d-f720342ff8fc",
+      "description": "Denver Broncos",
+      "sportId": 28,
+      "teamId": 7,
+      "team": {
+       "id": 7,
+       "description": "Denver Broncos",
+       "abbreviation": "DEN",
+       "shortDisplayName": "Broncos",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/den/denver-broncos"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/den/denver-broncos"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 409224,
+      "type": "topic",
+      "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
+      "description": "news",
+      "sportId": 0,
+      "topicId": 781
+     }
+    ],
+    "byline": "Jeff Legwold",
+    "links": {
+     "api": {
+      "self": {
+       "href": "https://content.core.api.espn.com/v1/sports/news/50669454"
+      }
+     },
+     "app": {
+      "sportscenter": {
+       "href": "sportscenter://x-callback-url/showStory?uid=50669454"
+      }
+     },
+     "mobile": {
+      "href": "http://m.espn.go.com/nfl/story?storyId=50669454"
+     },
+     "web": {
+      "href": "https://www.espn.com/nfl/story/_/id/50669454/broncos-lean-one-another-mourn-honor-jamar-cain"
+     }
+    },
+    "premium": false
+   },
+   {
+    "id": 50667513,
+    "nowId": "1-50667513",
+    "contentKey": "50667513-1-6-1",
+    "dataSourceIdentifier": "046ef98c518a4",
+    "type": "Story",
+    "headline": "Taylor Swift talks Travis Kelce, wedding photos, first date in new interview",
+    "description": "Swift dished on a number of topics, including an amusing question she asked of Kelce on the newlywed couple's first date.",
+    "lastModified": "2026-12-03T02:01:16Z",
+    "published": "2026-12-03T02:01:16Z",
+    "images": [
+     {
+      "dataSourceIdentifier": "3b1ce1c5b9c76",
+      "id": 49596016,
+      "type": "header",
+      "name": "kelce swift [608x342]",
+      "credit": "(Photo by David L. Nemec/NBAE via Getty Images)",
+      "height": 342,
+      "width": 608,
+      "url": "https://a.espncdn.com/photo/2026/0813/r1701114_608x342_16-9.jpg"
+     },
+     {
+      "type": "Media",
+      "name": "Why Taylor Swift and Travis Kelce picked MSG for their wedding",
+      "caption": "Why Taylor Swift and Travis Kelce picked MSG for their wedding",
+      "height": 324,
+      "width": 576,
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/0703/ss_20260703_152705107_3583348/ss_20260703_152705107_3583348.jpg"
+     }
+    ],
+    "categories": [
+     {
+      "id": 9572,
+      "type": "league",
+      "uid": "s:20~l:28",
+      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
+      "description": "NFL",
+      "sportId": 28,
+      "leagueId": 28,
+      "league": {
+       "id": 28,
+       "description": "NFL",
+       "abbreviation": "NFL",
+       "links": {
+        "mobile": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        },
+        "web": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 2496,
+      "type": "team",
+      "uid": "s:20~l:28~t:12",
+      "guid": "f68f2343-8ceb-7a02-740d-af6338be21d2",
+      "description": "Kansas City Chiefs",
+      "sportId": 28,
+      "teamId": 12,
+      "team": {
+       "id": 12,
+       "description": "Kansas City Chiefs",
+       "abbreviation": "KC",
+       "shortDisplayName": "Chiefs",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/kc/kansas-city-chiefs"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/kc/kansas-city-chiefs"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 115523,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:15847",
+      "guid": "8af09abf-ebb7-2b77-eda0-f0dfead48cd6",
+      "description": "Travis Kelce",
+      "sportId": 28,
+      "athleteId": 15847,
+      "athlete": {
+       "id": 15847,
+       "description": "Travis Kelce",
+       "links": {
+        "mobile": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/15847/travis-kelce"
+         }
+        },
+        "web": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/15847/travis-kelce"
+         }
+        }
+       }
+      }
+     }
+    ],
+    "byline": "ESPN",
+    "links": {
+     "api": {
+      "self": {
+       "href": "https://content.core.api.espn.com/v1/sports/news/50667513"
+      }
+     },
+     "app": {
+      "sportscenter": {
+       "href": "sportscenter://x-callback-url/showStory?uid=50667513"
+      }
+     },
+     "mobile": {
+      "href": "http://m.espn.go.com/nfl/story?storyId=50667513"
+     },
+     "web": {
+      "href": "https://www.espn.com/nfl/story/_/id/50667513/taylor-swift-travis-kelce-wedding-photos-first-date"
+     }
+    },
+    "premium": false
+   },
+   {
     "id": 50068479,
     "nowId": "1-50068479",
     "contentKey": "50068479-1-6-1",
@@ -25269,8 +24852,8 @@
     "type": "Story",
     "headline": "2027 NFL draft rankings: Jordan Reid's top 50 prospects, scouting reports",
     "description": "With the regular season over, Jordan Reid added 25 more prospect reports to his top-50 list. How does the class look less than six months out?",
-    "lastModified": "2026-12-03T00:06:45Z",
-    "published": "2026-12-03T00:06:45Z",
+    "lastModified": "2026-12-03T01:24:52Z",
+    "published": "2026-12-03T01:24:52Z",
     "images": [
      {
       "dataSourceIdentifier": "5fffb13a03a64",
@@ -26176,486 +25759,959 @@
      }
     },
     "premium": false
-   },
-   {
-    "id": 50667988,
-    "nowId": "1-50667988",
-    "contentKey": "50667988-1-6-1",
-    "dataSourceIdentifier": "ea8f23c92ec15",
-    "type": "Story",
-    "headline": "Lions RB Jahmyr Gibbs making case to become NFL's first non-QB MVP since 2012",
-    "description": "Gibbs leads the NFL in rushing, scrimmage yards and touchdowns. He is making his case to be the first RB since 2012 to win MVP.",
-    "lastModified": "2026-12-02T23:53:15Z",
-    "published": "2026-12-02T23:53:15Z",
-    "images": [
-     {
-      "dataSourceIdentifier": "014b7d0302c38",
-      "id": 50668687,
-      "type": "header",
-      "name": "Bears vs. Lions - (Jahmyr Gibbs) [608x342] - Copy",
-      "caption": "Entering Week 13, Gibbs has the fourth-best odds for MVP.",
-      "alt": "Jahmyr Gibbs",
-      "credit": "Rey Del Rio/AP Photo",
-      "height": 342,
-      "width": 608,
-      "url": "https://a.espncdn.com/photo/2026/1126/r1751642_608x342_16-9.jpg"
-     },
-     {
-      "type": "Media",
-      "name": "Barry Sanders praises star RBs Jahmyr Gibbs and Bijan Robinson",
-      "caption": "Lions legend RB Barry Sanders praises the rivalry between Jahmyr Gibbs and Bijan Robinson.",
-      "height": 324,
-      "width": 576,
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1201/dm_261201_Barry_Sanders_praises_star_RBs_Jahmyr_Gibbs_and_Bijan_Robinson/dm_261201_Barry_Sanders_praises_star_RBs_Jahmyr_Gibbs_and_Bijan_Robinson.jpg"
-     }
-    ],
-    "categories": [
-     {
-      "id": 9572,
-      "type": "league",
-      "uid": "s:20~l:28",
-      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
-      "description": "NFL",
-      "sportId": 28,
-      "leagueId": 28,
-      "league": {
-       "id": 28,
-       "description": "NFL",
-       "abbreviation": "NFL",
-       "links": {
-        "mobile": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        },
-        "web": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 1805,
-      "type": "team",
-      "uid": "s:20~l:28~t:8",
-      "guid": "56caffee-178d-f6f2-a076-b277486b8c32",
-      "description": "Detroit Lions",
-      "sportId": 28,
-      "teamId": 8,
-      "team": {
-       "id": 8,
-       "description": "Detroit Lions",
-       "abbreviation": "DET",
-       "shortDisplayName": "Lions",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/det/detroit-lions"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/det/detroit-lions"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 438406,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:4429795",
-      "guid": "d85aed19-e3b8-3788-935e-55f636ad86e9",
-      "description": "Jahmyr Gibbs",
-      "sportId": 28,
-      "athleteId": 4429795,
-      "athlete": {
-       "id": 4429795,
-       "description": "Jahmyr Gibbs",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4429795/jahmyr-gibbs"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4429795/jahmyr-gibbs"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 12024,
-      "type": "league",
-      "uid": "s:20~l:3080",
-      "guid": "a472a0eb-d630-3568-bf2a-59572429de6c",
-      "description": "Fantasy NFL",
-      "sportId": 3080,
-      "leagueId": 3080,
-      "league": {
-       "id": 3080,
-       "description": "Fantasy NFL",
-       "abbreviation": "NFLFD"
-      }
-     },
-     {
-      "id": 699227,
-      "type": "contributor",
-      "guid": "e65f9cfa-e76d-3d88-aebb-5008ce7f54ae",
-      "description": "Eric Woodyard",
-      "slug": "eric-woodyard",
-      "contributor": {
-       "id": 3833,
-       "description": "Eric Woodyard"
-      }
-     }
-    ],
-    "byline": "Eric Woodyard",
-    "links": {
-     "api": {
-      "self": {
-       "href": "https://content.core.api.espn.com/v1/sports/news/50667988"
-      }
-     },
-     "app": {
-      "sportscenter": {
-       "href": "sportscenter://x-callback-url/showStory?uid=50667988"
-      }
-     },
-     "mobile": {
-      "href": "http://m.espn.go.com/nfl/story?storyId=50667988"
-     },
-     "web": {
-      "href": "https://www.espn.com/nfl/story/_/id/50667988/lions-rb-jahmyr-gibbs-nfl-mvp-case"
-     }
-    },
-    "premium": false
-   },
-   {
-    "id": 50668089,
-    "nowId": "1-50668089",
-    "contentKey": "50668089-1-5-1",
-    "dataSourceIdentifier": "a647ecec0f411",
-    "type": "HeadlineNews",
-    "headline": "Bengals' Joe Burrow tapes up ankle, limited in practice",
-    "description": "Joe Burrow's left ankle was noticeably covered in black tape as he was a limited participant at Wednesday's practice, but the Bengals QB said he \"felt great.\"",
-    "lastModified": "2026-12-02T22:58:02Z",
-    "published": "2026-12-02T22:58:02Z",
-    "images": [
-     {
-      "dataSourceIdentifier": "f88dc61803932",
-      "id": 50637698,
-      "type": "header",
-      "name": "Joe Burrow [1296x729]",
-      "credit": "Joseph Maiorana-Imagn Images",
-      "height": 729,
-      "width": 1296,
-      "url": "https://a.espncdn.com/photo/2026/1129/r1753244_1296x729_16-9.jpg"
-     }
-    ],
-    "categories": [
-     {
-      "id": 435000,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:3915511",
-      "guid": "e6957db5-5b2e-a82d-c788-d889115d9772",
-      "description": "Joe Burrow",
-      "sportId": 28,
-      "athleteId": 3915511,
-      "athlete": {
-       "id": 3915511,
-       "description": "Joe Burrow",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/3915511/joe-burrow"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/3915511/joe-burrow"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 2664,
-      "type": "team",
-      "uid": "s:20~l:28~t:4",
-      "guid": "75b8623b-8926-b411-0476-3d3602b78523",
-      "description": "Cincinnati Bengals",
-      "sportId": 28,
-      "teamId": 4,
-      "team": {
-       "id": 4,
-       "description": "Cincinnati Bengals",
-       "abbreviation": "CIN",
-       "shortDisplayName": "Bengals",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 9572,
-      "type": "league",
-      "uid": "s:20~l:28",
-      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
-      "description": "NFL",
-      "sportId": 28,
-      "leagueId": 28,
-      "league": {
-       "id": 28,
-       "description": "NFL",
-       "abbreviation": "NFL",
-       "links": {
-        "mobile": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        },
-        "web": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 409224,
-      "type": "topic",
-      "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
-      "description": "news",
-      "sportId": 0,
-      "topicId": 781
-     },
-     {
-      "id": 698667,
-      "type": "contributor",
-      "guid": "5ba7177a-701a-3abe-bdcd-f4d70f8c4cb0",
-      "description": "Ben Baby",
-      "slug": "ben-baby",
-      "contributor": {
-       "id": 3821,
-       "description": "Ben Baby"
-      }
-     }
-    ],
-    "byline": "Ben Baby",
-    "links": {
-     "api": {
-      "self": {
-       "href": "https://content.core.api.espn.com/v1/sports/news/50668089"
-      }
-     },
-     "app": {
-      "sportscenter": {
-       "href": "sportscenter://x-callback-url/showStory?uid=50668089"
-      }
-     },
-     "mobile": {
-      "href": "http://m.espn.go.com/nfl/story?storyId=50668089"
-     },
-     "web": {
-      "href": "https://www.espn.com/nfl/story/_/id/50668089/bengals-joe-burrow-tapes-ankle-limited-practice"
-     }
-    },
-    "premium": false
-   },
-   {
-    "id": 50667780,
-    "nowId": "1-50667780",
-    "contentKey": "50667780-1-5-1",
-    "dataSourceIdentifier": "ef61d6ccbda3b",
-    "type": "HeadlineNews",
-    "headline": "Pass rusher Von Miller staying in NFC East after Giants claim him off waivers",
-    "description": "Pass rusher Von Miller was claimed off waivers by the Giants on Wednesday, a day after he was waived by the Cowboys.",
-    "lastModified": "2026-12-02T23:31:42Z",
-    "published": "2026-12-02T23:31:42Z",
-    "images": [
-     {
-      "dataSourceIdentifier": "b76d132df6c5f",
-      "id": 49703297,
-      "type": "header",
-      "name": "Von Miller [1296x729]",
-      "caption": "Outside linebacker Von Miller signed a one-year deal to play for the Dallas Cowboys in 2026.",
-      "credit": "AP Photo/Mark J. Terrill",
-      "height": 729,
-      "width": 1296,
-      "url": "https://a.espncdn.com/photo/2026/0823/r1705841_1296x729_16-9.jpg"
-     },
-     {
-      "type": "Media",
-      "name": "Pass rusher Miller staying in NFC East after Giants claim him off waivers",
-      "caption": "Pass rusher Miller staying in NFC East after Giants claim him off waivers",
-      "height": 324,
-      "width": 576,
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1202/be49147c-5d0b-4d1e-9df7-e889671a655e/be49147c-5d0b-4d1e-9df7-e889671a655e.jpg"
-     }
-    ],
-    "categories": [
-     {
-      "id": 409224,
-      "type": "topic",
-      "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
-      "description": "news",
-      "sportId": 0,
-      "topicId": 781
-     },
-     {
-      "id": 9572,
-      "type": "league",
-      "uid": "s:20~l:28",
-      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
-      "description": "NFL",
-      "sportId": 28,
-      "leagueId": 28,
-      "league": {
-       "id": 28,
-       "description": "NFL",
-       "abbreviation": "NFL",
-       "links": {
-        "mobile": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        },
-        "web": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 1352,
-      "type": "team",
-      "uid": "s:20~l:28~t:19",
-      "guid": "378600ea-2397-8364-8399-b7c1606a49a7",
-      "description": "New York Giants",
-      "sportId": 28,
-      "teamId": 19,
-      "team": {
-       "id": 19,
-       "description": "New York Giants",
-       "abbreviation": "NYG",
-       "shortDisplayName": "Giants",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/nyg/new-york-giants"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/nyg/new-york-giants"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 92489,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:13976",
-      "guid": "cb2f0b03-ac0e-cf36-34c0-e590898cab6c",
-      "description": "Von Miller",
-      "sportId": 28,
-      "athleteId": 13976,
-      "athlete": {
-       "id": 13976,
-       "description": "Von Miller",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/13976/von-miller"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/13976/von-miller"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 1298,
-      "type": "team",
-      "uid": "s:20~l:28~t:6",
-      "guid": "b0fc8fb7-9dbe-e574-9008-6f0ee7c6b234",
-      "description": "Dallas Cowboys",
-      "sportId": 28,
-      "teamId": 6,
-      "team": {
-       "id": 6,
-       "description": "Dallas Cowboys",
-       "abbreviation": "DAL",
-       "shortDisplayName": "Cowboys",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/dal/dallas-cowboys"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/dal/dallas-cowboys"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 696298,
-      "type": "contributor",
-      "guid": "b8dd259e-f5fa-3124-8d1c-5c0caf40d38f",
-      "description": "Jordan Raanan",
-      "slug": "jordan-raanan",
-      "contributor": {
-       "id": 2721,
-       "description": "Jordan Raanan"
-      }
-     }
-    ],
-    "byline": "Jordan Raanan",
-    "links": {
-     "api": {
-      "self": {
-       "href": "https://content.core.api.espn.com/v1/sports/news/50667780"
-      }
-     },
-     "app": {
-      "sportscenter": {
-       "href": "sportscenter://x-callback-url/showStory?uid=50667780"
-      }
-     },
-     "mobile": {
-      "href": "http://m.espn.go.com/nfl/story?storyId=50667780"
-     },
-     "web": {
-      "href": "https://www.espn.com/nfl/story/_/id/50667780/giants-claim-pass-rusher-von-miller-waivers"
-     }
-    },
-    "premium": false
    }
   ]
+ },
+ "scoringPlays": [
+  {
+   "id": "401873079344",
+   "type": {
+    "id": "59",
+    "text": "Field Goal Good",
+    "abbreviation": "FG"
+   },
+   "text": "Brandon McManus 43 Yd Field Goal",
+   "awayScore": 0,
+   "homeScore": 3,
+   "period": {
+    "number": 1
+   },
+   "clock": {
+    "value": 595.0,
+    "displayValue": "9:55"
+   },
+   "team": {
+    "id": "14",
+    "uid": "s:20~l:28~t:14",
+    "displayName": "Los Angeles Rams",
+    "abbreviation": "LAR",
+    "links": [
+     {
+      "href": "https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams",
+      "text": "Clubhouse"
+     },
+     {
+      "href": "https://www.espn.com/nfl/team/schedule/_/name/lar",
+      "text": "Schedule"
+     }
+    ],
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
+    "logos": [
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "default"
+      ],
+      "lastUpdated": "2026-04-24T14:36Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/lar.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "dark"
+      ],
+      "lastUpdated": "2026-04-24T14:27Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "scoreboard"
+      ],
+      "lastUpdated": "2026-04-24T14:36Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/lar.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "scoreboard",
+       "dark"
+      ],
+      "lastUpdated": "2026-04-24T14:27Z"
+     }
+    ]
+   },
+   "scoringType": {
+    "name": "field-goal",
+    "displayName": "Field Goal",
+    "abbreviation": "FG"
+   }
+  },
+  {
+   "id": "401873079764",
+   "type": {
+    "id": "59",
+    "text": "Field Goal Good",
+    "abbreviation": "FG"
+   },
+   "text": "Brandon McManus 41 Yd Field Goal",
+   "awayScore": 0,
+   "homeScore": 6,
+   "period": {
+    "number": 1
+   },
+   "clock": {
+    "value": 192.0,
+    "displayValue": "3:12"
+   },
+   "team": {
+    "id": "14",
+    "uid": "s:20~l:28~t:14",
+    "displayName": "Los Angeles Rams",
+    "abbreviation": "LAR",
+    "links": [
+     {
+      "href": "https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams",
+      "text": "Clubhouse"
+     },
+     {
+      "href": "https://www.espn.com/nfl/team/schedule/_/name/lar",
+      "text": "Schedule"
+     }
+    ],
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
+    "logos": [
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "default"
+      ],
+      "lastUpdated": "2026-04-24T14:36Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/lar.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "dark"
+      ],
+      "lastUpdated": "2026-04-24T14:27Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "scoreboard"
+      ],
+      "lastUpdated": "2026-04-24T14:36Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/lar.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "scoreboard",
+       "dark"
+      ],
+      "lastUpdated": "2026-04-24T14:27Z"
+     }
+    ]
+   },
+   "scoringType": {
+    "name": "field-goal",
+    "displayName": "Field Goal",
+    "abbreviation": "FG"
+   }
+  },
+  {
+   "id": "401873079947",
+   "type": {
+    "id": "59",
+    "text": "Field Goal Good",
+    "abbreviation": "FG"
+   },
+   "text": "Trey Smack 54 Yd Field Goal",
+   "awayScore": 3,
+   "homeScore": 6,
+   "period": {
+    "number": 1
+   },
+   "clock": {
+    "value": 88.0,
+    "displayValue": "1:28"
+   },
+   "team": {
+    "id": "9",
+    "uid": "s:20~l:28~t:9",
+    "displayName": "Green Bay Packers",
+    "abbreviation": "GB",
+    "links": [
+     {
+      "href": "https://www.espn.com/nfl/team/_/name/gb/green-bay-packers",
+      "text": "Clubhouse"
+     },
+     {
+      "href": "https://www.espn.com/nfl/team/schedule/_/name/gb",
+      "text": "Schedule"
+     }
+    ],
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
+    "logos": [
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "default"
+      ],
+      "lastUpdated": "2024-10-28T18:22Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/gb.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "dark"
+      ],
+      "lastUpdated": "2024-06-25T18:49Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "scoreboard"
+      ],
+      "lastUpdated": "2024-06-25T18:49Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/gb.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "scoreboard",
+       "dark"
+      ],
+      "lastUpdated": "2024-06-25T18:49Z"
+     }
+    ]
+   },
+   "scoringType": {
+    "name": "field-goal",
+    "displayName": "Field Goal",
+    "abbreviation": "FG"
+   }
+  },
+  {
+   "id": "4018730791209",
+   "type": {
+    "id": "68",
+    "text": "Rushing Touchdown",
+    "abbreviation": "TD"
+   },
+   "text": "Kyren Williams 7 Yd Rush (Brandon McManus Kick)",
+   "awayScore": 3,
+   "homeScore": 13,
+   "period": {
+    "number": 2
+   },
+   "clock": {
+    "value": 689.0,
+    "displayValue": "11:29"
+   },
+   "team": {
+    "id": "14",
+    "uid": "s:20~l:28~t:14",
+    "displayName": "Los Angeles Rams",
+    "abbreviation": "LAR",
+    "links": [
+     {
+      "href": "https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams",
+      "text": "Clubhouse"
+     },
+     {
+      "href": "https://www.espn.com/nfl/team/schedule/_/name/lar",
+      "text": "Schedule"
+     }
+    ],
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
+    "logos": [
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "default"
+      ],
+      "lastUpdated": "2026-04-24T14:36Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/lar.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "dark"
+      ],
+      "lastUpdated": "2026-04-24T14:27Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "scoreboard"
+      ],
+      "lastUpdated": "2026-04-24T14:36Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/lar.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "scoreboard",
+       "dark"
+      ],
+      "lastUpdated": "2026-04-24T14:27Z"
+     }
+    ]
+   },
+   "scoringType": {
+    "name": "touchdown",
+    "displayName": "Touchdown",
+    "abbreviation": "TD"
+   }
+  },
+  {
+   "id": "4018730791424",
+   "type": {
+    "id": "67",
+    "text": "Passing Touchdown",
+    "abbreviation": "TD"
+   },
+   "text": "Christian Watson 6 Yd pass from Jordan Love (Trey Smack Kick)",
+   "awayScore": 10,
+   "homeScore": 13,
+   "period": {
+    "number": 2
+   },
+   "clock": {
+    "value": 486.0,
+    "displayValue": "8:06"
+   },
+   "team": {
+    "id": "9",
+    "uid": "s:20~l:28~t:9",
+    "displayName": "Green Bay Packers",
+    "abbreviation": "GB",
+    "links": [
+     {
+      "href": "https://www.espn.com/nfl/team/_/name/gb/green-bay-packers",
+      "text": "Clubhouse"
+     },
+     {
+      "href": "https://www.espn.com/nfl/team/schedule/_/name/gb",
+      "text": "Schedule"
+     }
+    ],
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
+    "logos": [
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "default"
+      ],
+      "lastUpdated": "2024-10-28T18:22Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/gb.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "dark"
+      ],
+      "lastUpdated": "2024-06-25T18:49Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "scoreboard"
+      ],
+      "lastUpdated": "2024-06-25T18:49Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/gb.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "scoreboard",
+       "dark"
+      ],
+      "lastUpdated": "2024-06-25T18:49Z"
+     }
+    ]
+   },
+   "scoringType": {
+    "name": "touchdown",
+    "displayName": "Touchdown",
+    "abbreviation": "TD"
+   }
+  },
+  {
+   "id": "4018730791916",
+   "type": {
+    "id": "59",
+    "text": "Field Goal Good",
+    "abbreviation": "FG"
+   },
+   "text": "Trey Smack 48 Yd Field Goal",
+   "awayScore": 13,
+   "homeScore": 13,
+   "period": {
+    "number": 2
+   },
+   "clock": {
+    "value": 110.0,
+    "displayValue": "1:50"
+   },
+   "team": {
+    "id": "9",
+    "uid": "s:20~l:28~t:9",
+    "displayName": "Green Bay Packers",
+    "abbreviation": "GB",
+    "links": [
+     {
+      "href": "https://www.espn.com/nfl/team/_/name/gb/green-bay-packers",
+      "text": "Clubhouse"
+     },
+     {
+      "href": "https://www.espn.com/nfl/team/schedule/_/name/gb",
+      "text": "Schedule"
+     }
+    ],
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
+    "logos": [
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "default"
+      ],
+      "lastUpdated": "2024-10-28T18:22Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/gb.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "dark"
+      ],
+      "lastUpdated": "2024-06-25T18:49Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "scoreboard"
+      ],
+      "lastUpdated": "2024-06-25T18:49Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/gb.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "scoreboard",
+       "dark"
+      ],
+      "lastUpdated": "2024-06-25T18:49Z"
+     }
+    ]
+   },
+   "scoringType": {
+    "name": "field-goal",
+    "displayName": "Field Goal",
+    "abbreviation": "FG"
+   }
+  },
+  {
+   "id": "4018730792509",
+   "type": {
+    "id": "68",
+    "text": "Rushing Touchdown",
+    "abbreviation": "TD"
+   },
+   "text": "Blake Corum 1 Yd Rush (Brandon McManus Kick)",
+   "awayScore": 13,
+   "homeScore": 20,
+   "period": {
+    "number": 3
+   },
+   "clock": {
+    "value": 418.0,
+    "displayValue": "6:58"
+   },
+   "team": {
+    "id": "14",
+    "uid": "s:20~l:28~t:14",
+    "displayName": "Los Angeles Rams",
+    "abbreviation": "LAR",
+    "links": [
+     {
+      "href": "https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams",
+      "text": "Clubhouse"
+     },
+     {
+      "href": "https://www.espn.com/nfl/team/schedule/_/name/lar",
+      "text": "Schedule"
+     }
+    ],
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
+    "logos": [
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "default"
+      ],
+      "lastUpdated": "2026-04-24T14:36Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/lar.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "dark"
+      ],
+      "lastUpdated": "2026-04-24T14:27Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "scoreboard"
+      ],
+      "lastUpdated": "2026-04-24T14:36Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/lar.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "scoreboard",
+       "dark"
+      ],
+      "lastUpdated": "2026-04-24T14:27Z"
+     }
+    ]
+   },
+   "scoringType": {
+    "name": "touchdown",
+    "displayName": "Touchdown",
+    "abbreviation": "TD"
+   }
+  },
+  {
+   "id": "4018730793560",
+   "type": {
+    "id": "59",
+    "text": "Field Goal Good",
+    "abbreviation": "FG"
+   },
+   "text": "Brandon McManus 40 Yd Field Goal",
+   "awayScore": 13,
+   "homeScore": 23,
+   "period": {
+    "number": 4
+   },
+   "clock": {
+    "value": 373.0,
+    "displayValue": "6:13"
+   },
+   "team": {
+    "id": "14",
+    "uid": "s:20~l:28~t:14",
+    "displayName": "Los Angeles Rams",
+    "abbreviation": "LAR",
+    "links": [
+     {
+      "href": "https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams",
+      "text": "Clubhouse"
+     },
+     {
+      "href": "https://www.espn.com/nfl/team/schedule/_/name/lar",
+      "text": "Schedule"
+     }
+    ],
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
+    "logos": [
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "default"
+      ],
+      "lastUpdated": "2026-04-24T14:36Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/lar.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "dark"
+      ],
+      "lastUpdated": "2026-04-24T14:27Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "scoreboard"
+      ],
+      "lastUpdated": "2026-04-24T14:36Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/lar.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "scoreboard",
+       "dark"
+      ],
+      "lastUpdated": "2026-04-24T14:27Z"
+     }
+    ]
+   },
+   "scoringType": {
+    "name": "field-goal",
+    "displayName": "Field Goal",
+    "abbreviation": "FG"
+   }
+  },
+  {
+   "id": "4018730794163",
+   "type": {
+    "id": "59",
+    "text": "Field Goal Good",
+    "abbreviation": "FG"
+   },
+   "text": "Brandon McManus 30 Yd Field Goal ",
+   "awayScore": 13,
+   "homeScore": 26,
+   "period": {
+    "number": 4
+   },
+   "clock": {
+    "value": 27.0,
+    "displayValue": "0:27"
+   },
+   "team": {
+    "id": "14",
+    "uid": "s:20~l:28~t:14",
+    "displayName": "Los Angeles Rams",
+    "abbreviation": "LAR",
+    "links": [
+     {
+      "href": "https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams",
+      "text": "Clubhouse"
+     },
+     {
+      "href": "https://www.espn.com/nfl/team/schedule/_/name/lar",
+      "text": "Schedule"
+     }
+    ],
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
+    "logos": [
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "default"
+      ],
+      "lastUpdated": "2026-04-24T14:36Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/lar.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "dark"
+      ],
+      "lastUpdated": "2026-04-24T14:27Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "scoreboard"
+      ],
+      "lastUpdated": "2026-04-24T14:36Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/lar.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "scoreboard",
+       "dark"
+      ],
+      "lastUpdated": "2026-04-24T14:27Z"
+     }
+    ]
+   },
+   "scoringType": {
+    "name": "field-goal",
+    "displayName": "Field Goal",
+    "abbreviation": "FG"
+   }
+  }
+ ],
+ "article": {
+  "id": 50601719,
+  "nowId": "1-50601719",
+  "contentKey": "50601719-1-21-1",
+  "dataSourceIdentifier": "97ff826d67fb5",
+  "publishedkey": "nfl401873079",
+  "type": "Recap",
+  "gameId": "401873079",
+  "headline": "Blake Corum leads Rams' dominant rushing attack in their 5th straight win, 26-13 over Packers",
+  "description": "\u2014 At some point, Blake Corum realized he should be getting weary while he ran the ball more times than anybody ever had during Sean McVay's 10 seasons in charge of the Los Angeles Rams.",
+  "linkText": "Blake Corum leads Rams' dominant rushing attack in their 5th straight win, 26-13 over Packers",
+  "categorized": "2026-11-26T06:56:28Z",
+  "originallyPosted": "2026-11-26T04:41:32Z",
+  "lastModified": "2026-11-26T05:49:32Z",
+  "published": "2026-11-26T04:41:32Z",
+  "section": "NFL",
+  "source": "AP",
+  "images": [
+   {
+    "type": "Media",
+    "name": "Rams pick up important home win over the Packers",
+    "caption": "Rams pick up important home win over the Packers",
+    "height": 324,
+    "width": 576,
+    "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1126/125366bf-f501-4d3d-9ed7-13ce1273d9e7/125366bf-f501-4d3d-9ed7-13ce1273d9e7.jpg"
+   }
+  ],
+  "video": [],
+  "categories": [
+   {
+    "id": 9572,
+    "type": "league",
+    "uid": "s:20~l:28",
+    "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
+    "description": "NFL",
+    "sportId": 28,
+    "leagueId": 28,
+    "league": {
+     "id": 28,
+     "description": "NFL",
+     "abbreviation": "NFL",
+     "links": {
+      "mobile": {
+       "leagues": {
+        "href": "https://www.espn.com/nfl/"
+       }
+      },
+      "web": {
+       "leagues": {
+        "href": "https://www.espn.com/nfl/"
+       }
+      }
+     }
+    }
+   },
+   {
+    "id": 1519,
+    "type": "team",
+    "uid": "s:20~l:28~t:14",
+    "guid": "2e1473b2-e269-fd7a-1137-c1edacb85986",
+    "description": "Los Angeles Rams",
+    "sportId": 28,
+    "teamId": 14,
+    "team": {
+     "id": 14,
+     "description": "Los Angeles Rams",
+     "abbreviation": "LAR",
+     "shortDisplayName": "Rams",
+     "links": {
+      "mobile": {
+       "teams": {
+        "href": "https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams"
+       }
+      },
+      "web": {
+       "teams": {
+        "href": "https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams"
+       }
+      }
+     }
+    }
+   },
+   {
+    "id": 1861,
+    "type": "team",
+    "uid": "s:20~l:28~t:9",
+    "guid": "06cd3bcf-7a86-53d4-28e7-aa049dd36261",
+    "description": "Green Bay Packers",
+    "sportId": 28,
+    "teamId": 9,
+    "team": {
+     "id": 9,
+     "description": "Green Bay Packers",
+     "abbreviation": "GB",
+     "shortDisplayName": "Packers",
+     "links": {
+      "mobile": {
+       "teams": {
+        "href": "https://www.espn.com/nfl/team/_/name/gb/green-bay-packers"
+       }
+      },
+      "web": {
+       "teams": {
+        "href": "https://www.espn.com/nfl/team/_/name/gb/green-bay-packers"
+       }
+      }
+     }
+    }
+   },
+   {
+    "type": "event",
+    "uid": "s:20~l:28~e:401873079",
+    "guid": "5c35fc65-7d8e-3c8b-9fb0-136d1186958d",
+    "description": "Green Bay Packers @ Los Angeles Rams",
+    "eventId": 401873079,
+    "event": {
+     "id": 401873079,
+     "sport": "football",
+     "league": "nfl",
+     "description": "Green Bay Packers @ Los Angeles Rams",
+     "links": {
+      "mobile": {
+       "event": {
+        "href": "https://www.espn.com/nfl/game/_/gameId/401873079"
+       }
+      },
+      "web": {
+       "event": {
+        "href": "https://www.espn.com/nfl/game/_/gameId/401873079"
+       }
+      }
+     }
+    }
+   }
+  ],
+  "keywords": [
+   "NFL",
+   "Los Angeles Rams",
+   "Green Bay Packers",
+   "Green Bay Packers @ Los Angeles Rams"
+  ],
+  "story": "INGLEWOOD, Calif. -- \u2014 At some point, <a href=\"http://www.espn.com/nfl/player/_/id/4429096/blake-corum\">Blake Corum</a> realized he should be getting weary while he ran the ball more times than anybody ever had during Sean McVay's 10 seasons in charge of the <a href=\"http://www.espn.com/nfl/team/_/name/lar/los-angeles-rams\">Los Angeles Rams</a>.\n\n\r\n              \u201cI just told myself I wasn't tired, even though I probably was,\u201d Corum said. \u201cAnd our offensive line, it doesn't get tired.\u201d\n\n\r\n              Corum simply refused to slow down during the best game of his career \u2014 on his 26th birthday, no less.\n\n\r\n              And while Corum carried the ball a whopping 32 times, he also carried the Rams right back into the thick of the NFC playoff race.\n\n\r\n              Corum rushed for a career-high 184 yards and a touchdown, <a href=\"http://www.espn.com/nfl/player/_/id/4430737/kyren-williams\">Kyren Williams</a> ran for another score and <a href=\"https://apnews.com/hub/los-angeles-rams\">the Rams</a> used a relentless ground game to pound out their fifth consecutive victory, 26-13 over the <a href=\"http://www.espn.com/nfl/team/_/name/gb/green-bay-packers\">Green Bay Packers</a> on Wednesday night.\n\n\r\n              Corum punctuated his breakout season by making the most carries by anybody in the NFL this season and <a href=\"https://x.com/NFL/status/2125791770990575971\">scoring a TD</a> in his seventh consecutive game. The Rams (7-4) extended their unbeaten streak into December with 241 total yards rushing combined with another stout defensive performance, holding the Packers to 244 total yards.\n\n\r\n              \u201cWhat you learn is, every single week you\u2019ve got to adjust and adapt,\u201d McVay said. \u201cThe game honors toughness, and I think we\u2019re playing tougher. We\u2019re learning how to establish possession.\u201d\n\n\r\n              Indeed, Los Angeles controlled the ball for 23:45 in the second half, squeezing the life from <a href=\"https://apnews.com/hub/green-bay-packers\">the Packers</a> inside a lively SoFi Stadium for this Thanksgiving Eve matchup.\n\n\r\n              The Rams did it behind Corum, whose 32 carries were the most by a Rams running back since <a href=\"http://www.espn.com/nfl/player/_/id/2977644/todd-gurley\">Todd Gurley</a> in 2015. He had 25 carries for 161 yards in the second half alone while Los Angeles stayed in control.\n\n\r\n              \u201cWe knew coming in that we would have to be a physical team, and I think we were the more physical team tonight,\u201d Corum said.\n\n\r\n              <a href=\"http://www.espn.com/nfl/player/_/id/4036378/jordan-love\">Jordan Love</a> passed for 198 yards with two interceptions for the Packers (6-5), who have lost two straight for the first time since losing their final five games last season.\n\n\r\n              Green Bay only had the ball for 19:20 \u2014 just 6:15 in the second half \u2014 in a loss that pushed it farther from playoff contention.\n\n\r\n              \u201cLosing the turnover battle, and then on top of that, our inability to stop the run \u2014 which is exactly what we knew they were going to do \u2014 that was a recipe for disaster, and tonight it was,\u201d Packers coach Matt LaFleur said.\n\n\r\n              <a href=\"http://www.espn.com/nfl/player/_/id/4248528/christian-watson\">Christian Watson</a> had four catches for 65 yards and an early touchdown, but the star receiver was ruled out just before halftime with a concussion on a hard hit from Rams safety Kam Kinchens, <a href=\"https://apnews.com/article/rams-packers-christian-watson-kinchens-94923d66731662a7cc213764b4e9cd91\">who was ejected</a>. The combination of Watson's absence and the NFL's worst rushing offense led to the Packers running only 16 plays in the second half.\n\n\r\n              \u201cRight now we\u2019re leaning on the passing game, and when the passing game is not working and I\u2019m not at my best, we\u2019re not going to be able to stay on the field and keep drives going, and that\u2019s what happened,\u201d Love said.\n\n\r\n              <a href=\"http://www.espn.com/nfl/player/_/id/4361423/micah-parsons\">Micah Parsons</a> had a sack in his season debut, but Green Bay's defense couldn't thwart the Rams' methodical ground attack.\n\n\r\n              McVay has changed his offense's focus with star receivers <a href=\"https://apnews.com/article/rams-puka-nacua-211615ea4a1f37e3c76cf07dfd93bf2b\"><a href=\"http://www.espn.com/nfl/player/_/id/4426515/puka-nacua\">Puka Nacua</a></a> and <a href=\"https://apnews.com/article/rams-davante-adams-poona-ford-injuries-b8140c5993e799a0c5a44dab5e8b87b2\"><a href=\"http://www.espn.com/nfl/player/_/id/16800/davante-adams\">Davante Adams</a></a> both injured for the past two games. <a href=\"http://www.espn.com/nfl/player/_/id/12483/matthew-stafford\">Matthew Stafford</a> passed for just 140 yards against the Packers while LA ran the ball 47 times despite losing two starters from in the second half from an offensive line that was already down two previous starters.\n\n\r\n              <a href=\"http://www.espn.com/nfl/player/_/id/16339/brandon-mcmanus\">Brandon McManus</a> also kicked four field goals against his former team for the Rams, who snapped their five-game skid in their rivalry with the Packers. McVay finally earned his first victory over LaFleur, his offensive coordinator in Los Angeles in his debut season in 2017.\n\n\r\n              Rams linebacker <a href=\"http://www.espn.com/nfl/player/_/id/4243181/nate-landman\">Nate Landman</a> produced his fourth forced fumble of the season on the Packers' second drive, leading to Los Angeles' second field goal. Williams scored from 7 yards out early in the second quarter, giving the Rams points on their first three drives for the first time all season.\n\n\r\n              Green Bay responded with a confident 80-yard drive for Watson's short TD catch, but Watson was injured on Kinchens' hit shortly before halftime.\n\n\r\n              After the Rams made a 14-play drive out of halftime ending with Corum's TD plunge, they were rolling downfield again until <a href=\"http://www.espn.com/nfl/player/_/id/4567406/ty'ron-hopper\">Ty'Ron Hopper</a> picked off Stafford's underthrown pass \u2014 but two plays later, <a href=\"http://www.espn.com/nfl/player/_/id/4427120/jaylen-mccollough\">Jaylen McCollough</a> intercepted Love's inaccurate throw to the goal line.\n\n\r\n              <hl2>Rosey recognized by Rams</hl2>\r\n              The Rams debuted their Fearsome White uniforms created in tribute to the 1960s teams led by the Fearsome Foursome defensive line. Rosey Grier, the 94-year-old member of that famed group, wore the jersey to the game and got a huge ovation when he was honored during a timeout. \n\n\r\n              <hl2>Injuries</hl2>\r\n              Packers: LaFleur said Watson is \u201cin a good place,\u201d but had no concrete postgame update. ... RB <a href=\"http://www.espn.com/nfl/player/_/id/4047365/josh-jacobs\">Josh Jacobs</a> missed his second straight game with a finger injury. ... RG <a href=\"http://www.espn.com/nfl/player/_/id/14931/kevin-zeitler\">Kevin Zeitler</a> got his first start, but left in the second quarter with an ankle injury.\n\n\r\n              Rams: TE <a href=\"http://www.espn.com/nfl/player/_/id/4426553/davis-allen\">Davis Allen</a> injured his ankle in the second quarter and didn't return. ... TE <a href=\"http://www.espn.com/nfl/player/_/id/2573401/tyler-higbee\">Tyler Higbee</a> then left in the second half with a chest injury. ... RT <a href=\"http://www.espn.com/nfl/player/_/id/4426512/warren-mcclendon-jr\">Warren McClendon Jr</a>. limped off in the fourth quarter, and on the next play, LG <a href=\"http://www.espn.com/nfl/player/_/id/3912189/bill-murray\">Bill Murray</a> left with an injury. McClendon eventually returned.\n\n\r\n              <hl2>Up next</hl2>\r\n              Packers: At New Orleans on Sunday, Dec. 6.\n\n\r\n              Rams: Host Kansas City on Thursday, Dec. 3.\n\n\r\n              ------\n\n\r\n              \r\n                <a href=\"https://apnews.com/hub/nfl\">See AP\u2019s full NFL coverage here</a>",
+  "allowComments": true,
+  "allowContentReactions": false,
+  "allowSearch": true,
+  "isLiveBlog": false,
+  "links": {
+   "api": {
+    "self": {
+     "href": "https://content.core.api.espn.com/v1/sports/news/50601719"
+    }
+   },
+   "app": {
+    "sportscenter": {
+     "href": "sportscenter://x-callback-url/showStory?uid=50601719"
+    }
+   },
+   "mobile": {
+    "href": "http://m.espn.go.com/nfl/story?storyId=50601719"
+   },
+   "web": {
+    "href": "http://www.espn.com/nfl/recap?gameId=401873079"
+   }
+  },
+  "premium": false
  },
  "winprobability": [
   {
@@ -27559,173 +27615,6 @@
    "playId": "4018730794234"
   }
  ],
- "article": {
-  "id": 50601719,
-  "nowId": "1-50601719",
-  "contentKey": "50601719-1-21-1",
-  "dataSourceIdentifier": "97ff826d67fb5",
-  "publishedkey": "nfl401873079",
-  "type": "Recap",
-  "gameId": "401873079",
-  "headline": "Blake Corum leads Rams' dominant rushing attack in their 5th straight win, 26-13 over Packers",
-  "description": "\u2014 At some point, Blake Corum realized he should be getting weary while he ran the ball more times than anybody ever had during Sean McVay's 10 seasons in charge of the Los Angeles Rams.",
-  "linkText": "Blake Corum leads Rams' dominant rushing attack in their 5th straight win, 26-13 over Packers",
-  "categorized": "2026-11-26T06:56:28Z",
-  "originallyPosted": "2026-11-26T04:41:32Z",
-  "lastModified": "2026-11-26T05:49:32Z",
-  "published": "2026-11-26T04:41:32Z",
-  "section": "NFL",
-  "source": "AP",
-  "images": [
-   {
-    "type": "Media",
-    "name": "Rams pick up important home win over the Packers",
-    "caption": "Rams pick up important home win over the Packers",
-    "height": 324,
-    "width": 576,
-    "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1126/125366bf-f501-4d3d-9ed7-13ce1273d9e7/125366bf-f501-4d3d-9ed7-13ce1273d9e7.jpg"
-   }
-  ],
-  "video": [],
-  "categories": [
-   {
-    "id": 9572,
-    "type": "league",
-    "uid": "s:20~l:28",
-    "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
-    "description": "NFL",
-    "sportId": 28,
-    "leagueId": 28,
-    "league": {
-     "id": 28,
-     "description": "NFL",
-     "abbreviation": "NFL",
-     "links": {
-      "mobile": {
-       "leagues": {
-        "href": "https://www.espn.com/nfl/"
-       }
-      },
-      "web": {
-       "leagues": {
-        "href": "https://www.espn.com/nfl/"
-       }
-      }
-     }
-    }
-   },
-   {
-    "id": 1519,
-    "type": "team",
-    "uid": "s:20~l:28~t:14",
-    "guid": "2e1473b2-e269-fd7a-1137-c1edacb85986",
-    "description": "Los Angeles Rams",
-    "sportId": 28,
-    "teamId": 14,
-    "team": {
-     "id": 14,
-     "description": "Los Angeles Rams",
-     "abbreviation": "LAR",
-     "shortDisplayName": "Rams",
-     "links": {
-      "mobile": {
-       "teams": {
-        "href": "https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams"
-       }
-      },
-      "web": {
-       "teams": {
-        "href": "https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams"
-       }
-      }
-     }
-    }
-   },
-   {
-    "id": 1861,
-    "type": "team",
-    "uid": "s:20~l:28~t:9",
-    "guid": "06cd3bcf-7a86-53d4-28e7-aa049dd36261",
-    "description": "Green Bay Packers",
-    "sportId": 28,
-    "teamId": 9,
-    "team": {
-     "id": 9,
-     "description": "Green Bay Packers",
-     "abbreviation": "GB",
-     "shortDisplayName": "Packers",
-     "links": {
-      "mobile": {
-       "teams": {
-        "href": "https://www.espn.com/nfl/team/_/name/gb/green-bay-packers"
-       }
-      },
-      "web": {
-       "teams": {
-        "href": "https://www.espn.com/nfl/team/_/name/gb/green-bay-packers"
-       }
-      }
-     }
-    }
-   },
-   {
-    "type": "event",
-    "uid": "s:20~l:28~e:401873079",
-    "guid": "5c35fc65-7d8e-3c8b-9fb0-136d1186958d",
-    "description": "Green Bay Packers @ Los Angeles Rams",
-    "eventId": 401873079,
-    "event": {
-     "id": 401873079,
-     "sport": "football",
-     "league": "nfl",
-     "description": "Green Bay Packers @ Los Angeles Rams",
-     "links": {
-      "mobile": {
-       "event": {
-        "href": "https://www.espn.com/nfl/game/_/gameId/401873079"
-       }
-      },
-      "web": {
-       "event": {
-        "href": "https://www.espn.com/nfl/game/_/gameId/401873079"
-       }
-      }
-     }
-    }
-   }
-  ],
-  "keywords": [
-   "NFL",
-   "Los Angeles Rams",
-   "Green Bay Packers",
-   "Green Bay Packers @ Los Angeles Rams"
-  ],
-  "story": "INGLEWOOD, Calif. -- \u2014 At some point, <a href=\"http://www.espn.com/nfl/player/_/id/4429096/blake-corum\">Blake Corum</a> realized he should be getting weary while he ran the ball more times than anybody ever had during Sean McVay's 10 seasons in charge of the <a href=\"http://www.espn.com/nfl/team/_/name/lar/los-angeles-rams\">Los Angeles Rams</a>.\n\n\r\n              \u201cI just told myself I wasn't tired, even though I probably was,\u201d Corum said. \u201cAnd our offensive line, it doesn't get tired.\u201d\n\n\r\n              Corum simply refused to slow down during the best game of his career \u2014 on his 26th birthday, no less.\n\n\r\n              And while Corum carried the ball a whopping 32 times, he also carried the Rams right back into the thick of the NFC playoff race.\n\n\r\n              Corum rushed for a career-high 184 yards and a touchdown, <a href=\"http://www.espn.com/nfl/player/_/id/4430737/kyren-williams\">Kyren Williams</a> ran for another score and <a href=\"https://apnews.com/hub/los-angeles-rams\">the Rams</a> used a relentless ground game to pound out their fifth consecutive victory, 26-13 over the <a href=\"http://www.espn.com/nfl/team/_/name/gb/green-bay-packers\">Green Bay Packers</a> on Wednesday night.\n\n\r\n              Corum punctuated his breakout season by making the most carries by anybody in the NFL this season and <a href=\"https://x.com/NFL/status/2125791770990575971\">scoring a TD</a> in his seventh consecutive game. The Rams (7-4) extended their unbeaten streak into December with 241 total yards rushing combined with another stout defensive performance, holding the Packers to 244 total yards.\n\n\r\n              \u201cWhat you learn is, every single week you\u2019ve got to adjust and adapt,\u201d McVay said. \u201cThe game honors toughness, and I think we\u2019re playing tougher. We\u2019re learning how to establish possession.\u201d\n\n\r\n              Indeed, Los Angeles controlled the ball for 23:45 in the second half, squeezing the life from <a href=\"https://apnews.com/hub/green-bay-packers\">the Packers</a> inside a lively SoFi Stadium for this Thanksgiving Eve matchup.\n\n\r\n              The Rams did it behind Corum, whose 32 carries were the most by a Rams running back since <a href=\"http://www.espn.com/nfl/player/_/id/2977644/todd-gurley\">Todd Gurley</a> in 2015. He had 25 carries for 161 yards in the second half alone while Los Angeles stayed in control.\n\n\r\n              \u201cWe knew coming in that we would have to be a physical team, and I think we were the more physical team tonight,\u201d Corum said.\n\n\r\n              <a href=\"http://www.espn.com/nfl/player/_/id/4036378/jordan-love\">Jordan Love</a> passed for 198 yards with two interceptions for the Packers (6-5), who have lost two straight for the first time since losing their final five games last season.\n\n\r\n              Green Bay only had the ball for 19:20 \u2014 just 6:15 in the second half \u2014 in a loss that pushed it farther from playoff contention.\n\n\r\n              \u201cLosing the turnover battle, and then on top of that, our inability to stop the run \u2014 which is exactly what we knew they were going to do \u2014 that was a recipe for disaster, and tonight it was,\u201d Packers coach Matt LaFleur said.\n\n\r\n              <a href=\"http://www.espn.com/nfl/player/_/id/4248528/christian-watson\">Christian Watson</a> had four catches for 65 yards and an early touchdown, but the star receiver was ruled out just before halftime with a concussion on a hard hit from Rams safety Kam Kinchens, <a href=\"https://apnews.com/article/rams-packers-christian-watson-kinchens-94923d66731662a7cc213764b4e9cd91\">who was ejected</a>. The combination of Watson's absence and the NFL's worst rushing offense led to the Packers running only 16 plays in the second half.\n\n\r\n              \u201cRight now we\u2019re leaning on the passing game, and when the passing game is not working and I\u2019m not at my best, we\u2019re not going to be able to stay on the field and keep drives going, and that\u2019s what happened,\u201d Love said.\n\n\r\n              <a href=\"http://www.espn.com/nfl/player/_/id/4361423/micah-parsons\">Micah Parsons</a> had a sack in his season debut, but Green Bay's defense couldn't thwart the Rams' methodical ground attack.\n\n\r\n              McVay has changed his offense's focus with star receivers <a href=\"https://apnews.com/article/rams-puka-nacua-211615ea4a1f37e3c76cf07dfd93bf2b\"><a href=\"http://www.espn.com/nfl/player/_/id/4426515/puka-nacua\">Puka Nacua</a></a> and <a href=\"https://apnews.com/article/rams-davante-adams-poona-ford-injuries-b8140c5993e799a0c5a44dab5e8b87b2\"><a href=\"http://www.espn.com/nfl/player/_/id/16800/davante-adams\">Davante Adams</a></a> both injured for the past two games. <a href=\"http://www.espn.com/nfl/player/_/id/12483/matthew-stafford\">Matthew Stafford</a> passed for just 140 yards against the Packers while LA ran the ball 47 times despite losing two starters from in the second half from an offensive line that was already down two previous starters.\n\n\r\n              <a href=\"http://www.espn.com/nfl/player/_/id/16339/brandon-mcmanus\">Brandon McManus</a> also kicked four field goals against his former team for the Rams, who snapped their five-game skid in their rivalry with the Packers. McVay finally earned his first victory over LaFleur, his offensive coordinator in Los Angeles in his debut season in 2017.\n\n\r\n              Rams linebacker <a href=\"http://www.espn.com/nfl/player/_/id/4243181/nate-landman\">Nate Landman</a> produced his fourth forced fumble of the season on the Packers' second drive, leading to Los Angeles' second field goal. Williams scored from 7 yards out early in the second quarter, giving the Rams points on their first three drives for the first time all season.\n\n\r\n              Green Bay responded with a confident 80-yard drive for Watson's short TD catch, but Watson was injured on Kinchens' hit shortly before halftime.\n\n\r\n              After the Rams made a 14-play drive out of halftime ending with Corum's TD plunge, they were rolling downfield again until <a href=\"http://www.espn.com/nfl/player/_/id/4567406/ty'ron-hopper\">Ty'Ron Hopper</a> picked off Stafford's underthrown pass \u2014 but two plays later, <a href=\"http://www.espn.com/nfl/player/_/id/4427120/jaylen-mccollough\">Jaylen McCollough</a> intercepted Love's inaccurate throw to the goal line.\n\n\r\n              <hl2>Rosey recognized by Rams</hl2>\r\n              The Rams debuted their Fearsome White uniforms created in tribute to the 1960s teams led by the Fearsome Foursome defensive line. Rosey Grier, the 94-year-old member of that famed group, wore the jersey to the game and got a huge ovation when he was honored during a timeout. \n\n\r\n              <hl2>Injuries</hl2>\r\n              Packers: LaFleur said Watson is \u201cin a good place,\u201d but had no concrete postgame update. ... RB <a href=\"http://www.espn.com/nfl/player/_/id/4047365/josh-jacobs\">Josh Jacobs</a> missed his second straight game with a finger injury. ... RG <a href=\"http://www.espn.com/nfl/player/_/id/14931/kevin-zeitler\">Kevin Zeitler</a> got his first start, but left in the second quarter with an ankle injury.\n\n\r\n              Rams: TE <a href=\"http://www.espn.com/nfl/player/_/id/4426553/davis-allen\">Davis Allen</a> injured his ankle in the second quarter and didn't return. ... TE <a href=\"http://www.espn.com/nfl/player/_/id/2573401/tyler-higbee\">Tyler Higbee</a> then left in the second half with a chest injury. ... RT <a href=\"http://www.espn.com/nfl/player/_/id/4426512/warren-mcclendon-jr\">Warren McClendon Jr</a>. limped off in the fourth quarter, and on the next play, LG <a href=\"http://www.espn.com/nfl/player/_/id/3912189/bill-murray\">Bill Murray</a> left with an injury. McClendon eventually returned.\n\n\r\n              <hl2>Up next</hl2>\r\n              Packers: At New Orleans on Sunday, Dec. 6.\n\n\r\n              Rams: Host Kansas City on Thursday, Dec. 3.\n\n\r\n              ------\n\n\r\n              \r\n                <a href=\"https://apnews.com/hub/nfl\">See AP\u2019s full NFL coverage here</a>",
-  "allowComments": true,
-  "allowContentReactions": false,
-  "allowSearch": true,
-  "isLiveBlog": false,
-  "links": {
-   "api": {
-    "self": {
-     "href": "https://content.core.api.espn.com/v1/sports/news/50601719"
-    }
-   },
-   "app": {
-    "sportscenter": {
-     "href": "sportscenter://x-callback-url/showStory?uid=50601719"
-    }
-   },
-   "mobile": {
-    "href": "http://m.espn.go.com/nfl/story?storyId=50601719"
-   },
-   "web": {
-    "href": "http://www.espn.com/nfl/recap?gameId=401873079"
-   }
-  },
-  "premium": false
- },
- "videos": [],
  "header": {
   "id": "401873079",
   "uid": "s:20~l:28~e:401873079",
@@ -28550,6 +28439,7 @@
    ]
   }
  },
+ "videos": [],
  "wallclockAvailable": true,
  "meta": {
   "gp_topic": "gp-football-nfl-401873079",
