@@ -417,7 +417,7 @@
      "id": "401873096",
      "uid": "s:20~l:28~e:401873096~c:401873096",
      "date": "2026-12-04T01:15Z",
-     "attendance": 0,
+     "attendance": 72662,
      "type": {
       "id": "1",
       "abbreviation": "STD"
@@ -444,6 +444,7 @@
        "type": "team",
        "order": 0,
        "homeAway": "home",
+       "winner": false,
        "team": {
         "id": "14",
         "uid": "s:20~l:28~t:14",
@@ -559,6 +560,11 @@
          "value": 3.0,
          "displayValue": "3",
          "period": 3
+        },
+        {
+         "value": 0.0,
+         "displayValue": "0",
+         "period": 4
         }
        ],
        "statistics": [],
@@ -568,14 +574,14 @@
        "records": [
         {
          "name": "overall",
-         "abbreviation": "Any",
+         "abbreviation": "Game",
          "type": "total",
-         "summary": "7-4"
+         "summary": "7-5"
         },
         {
          "name": "Home",
          "type": "home",
-         "summary": "3-3"
+         "summary": "3-4"
         },
         {
          "name": "Road",
@@ -590,6 +596,7 @@
        "type": "team",
        "order": 1,
        "homeAway": "away",
+       "winner": true,
        "team": {
         "id": "12",
         "uid": "s:20~l:28~t:12",
@@ -689,7 +696,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
         "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/kc.png"
        },
-       "score": "9",
+       "score": "17",
        "linescores": [
         {
          "value": 0.0,
@@ -705,6 +712,11 @@
          "value": 0.0,
          "displayValue": "0",
          "period": 3
+        },
+        {
+         "value": 8.0,
+         "displayValue": "8",
+         "period": 4
         }
        ],
        "statistics": [],
@@ -714,9 +726,9 @@
        "records": [
         {
          "name": "overall",
-         "abbreviation": "Any",
+         "abbreviation": "Game",
          "type": "total",
-         "summary": "8-3"
+         "summary": "9-3"
         },
         {
          "name": "Home",
@@ -726,107 +738,24 @@
         {
          "name": "Road",
          "type": "road",
-         "summary": "3-3"
+         "summary": "4-3"
         }
        ]
       }
      ],
      "notes": [],
-     "situation": {
-      "lastPlay": {
-       "id": "4018730962748",
-       "type": {
-        "id": "24",
-        "text": "Pass Reception",
-        "abbreviation": "REC"
-       },
-       "text": " (Shotgun) P.Mahomes pass short left to J.Downs pushed ob at LA 38 for 9 yards (Q.Lake).",
-       "scoreValue": 0,
-       "team": {
-        "id": "12"
-       },
-       "probability": {
-        "tiePercentage": 0.0,
-        "homeWinPercentage": 0.4696,
-        "awayWinPercentage": 0.5304,
-        "secondsLeft": 0
-       },
-       "statYardage": 9,
-       "drive": {
-        "description": "7 plays, 26 yards, 3:46",
-        "start": {
-         "yardLine": 64,
-         "text": "KC 36"
-        },
-        "end": {
-         "yardLine": 38,
-         "text": "LAR 38"
-        },
-        "timeElapsed": {
-         "displayValue": "3:46"
-        },
-        "result": "INT"
-       },
-       "start": {
-        "yardLine": 47,
-        "team": {
-         "id": "12"
-        }
-       },
-       "end": {
-        "yardLine": 38,
-        "team": {
-         "id": "12"
-        }
-       },
-       "athletesInvolved": [
-        {
-         "id": "4688813",
-         "fullName": "Josh Downs",
-         "displayName": "Josh Downs",
-         "shortName": "J. Downs",
-         "links": [
-          {
-           "rel": [
-            "playercard",
-            "desktop",
-            "athlete"
-           ],
-           "href": "https://www.espn.com/nfl/player/_/id/4688813/josh-downs"
-          }
-         ],
-         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4688813.png",
-         "jersey": "12",
-         "position": "WR",
-         "team": {
-          "id": "12"
-         }
-        }
-       ]
-      },
-      "down": 1,
-      "yardLine": 38,
-      "distance": 10,
-      "downDistanceText": "1st & 10 at LAR 38",
-      "shortDownDistanceText": "1st & 10",
-      "possessionText": "LAR 38",
-      "isRedZone": false,
-      "homeTimeouts": 3,
-      "awayTimeouts": 3,
-      "possession": "12"
-     },
      "status": {
-      "clock": 377.0,
-      "displayClock": "6:17",
-      "period": 3,
+      "clock": 0.0,
+      "displayClock": "0:00",
+      "period": 4,
       "type": {
-       "id": "2",
-       "name": "STATUS_IN_PROGRESS",
-       "state": "in",
-       "completed": false,
-       "description": "In Progress",
-       "detail": "6:17 - 3rd Quarter",
-       "shortDetail": "6:17 - 3rd"
+       "id": "3",
+       "name": "STATUS_FINAL",
+       "state": "post",
+       "completed": true,
+       "description": "Final",
+       "detail": "Final",
+       "shortDetail": "Final"
       },
       "isTBDFlex": false
      },
@@ -846,8 +775,8 @@
        "abbreviation": "PYDS",
        "leaders": [
         {
-         "displayValue": "21/31, 233 YDS, 1 INT",
-         "value": 233.0,
+         "displayValue": "28/43, 315 YDS, 2 INT",
+         "value": 315.0,
          "athlete": {
           "id": "3139477",
           "fullName": "Patrick Mahomes",
@@ -886,8 +815,8 @@
        "abbreviation": "RYDS",
        "leaders": [
         {
-         "displayValue": "12 CAR, 85 YDS",
-         "value": 85.0,
+         "displayValue": "19 CAR, 107 YDS",
+         "value": 107.0,
          "athlete": {
           "id": "4429096",
           "fullName": "Blake Corum",
@@ -926,8 +855,8 @@
        "abbreviation": "RECYDS",
        "leaders": [
         {
-         "displayValue": "6 REC, 73 YDS",
-         "value": 73.0,
+         "displayValue": "8 REC, 86 YDS",
+         "value": 86.0,
          "athlete": {
           "id": "4688813",
           "fullName": "Josh Downs",
@@ -987,18 +916,242 @@
        "region": "us"
       }
      ],
-     "highlights": []
+     "highlights": [
+      {
+       "id": 50681702,
+       "cerebroId": "6b1242593bd784384fbe94a5",
+       "source": "espn",
+       "headline": "Chiefs outlast Rams on the road in back-and-forth battle",
+       "description": "Chiefs outlast Rams on the road in back-and-forth battle",
+       "lastModified": "2026-12-04T05:29:22Z",
+       "originalPublishDate": "2026-12-04T04:32:26Z",
+       "duration": 76,
+       "timeRestrictions": {
+        "embargoDate": "2026-12-04T04:32:24Z",
+        "expirationDate": "2026-12-06T04:32:00Z"
+       },
+       "deviceRestrictions": {
+        "devices": [
+         "settop",
+         "tablet",
+         "handset",
+         "ipad",
+         "desktop"
+        ],
+        "type": "whitelist"
+       },
+       "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1204/1e824c8f-10b9-4da7-ac3d-ff05767c7612/1e824c8f-10b9-4da7-ac3d-ff05767c7612.jpg",
+       "links": {
+        "api": {
+         "artwork": {
+          "href": "https://artwork.api.espn.com/artwork/collections/media/9d5352d1-853e-4e72-8f95-d74631ec99e7"
+         },
+         "self": {
+          "href": "https://content.core.api.espn.com/v1/video/clips/50681702"
+         }
+        },
+        "mobile": {
+         "href": "https://watch.auth.api.espn.com/video/auth/brightcove/9d5352d1-853e-4e72-8f95-d74631ec99e7/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50681702/chiefs-outlast-rams-road-back-forth-battle",
+         "alert": {
+          "href": "https://m.espn.com/general/video/videoAlert?vid=50681702"
+         },
+         "progressiveDownload": {
+          "href": "https://watch.auth.api.espn.com/video/auth/brightcove/9d5352d1-853e-4e72-8f95-d74631ec99e7/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50681702/chiefs-outlast-rams-road-back-forth-battle"
+         },
+         "source": {
+          "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1204/1e824c8f-10b9-4da7-ac3d-ff05767c7612/1e824c8f-10b9-4da7-ac3d-ff05767c7612.mp4"
+         },
+         "streaming": {
+          "href": "https://watch.auth.api.espn.com/video/auth/brightcove/9d5352d1-853e-4e72-8f95-d74631ec99e7/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50681702/chiefs-outlast-rams-road-back-forth-battle"
+         }
+        },
+        "source": {
+         "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1204/1e824c8f-10b9-4da7-ac3d-ff05767c7612/1e824c8f-10b9-4da7-ac3d-ff05767c7612.mp4",
+         "HD": {
+          "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1204/1e824c8f-10b9-4da7-ac3d-ff05767c7612/1e824c8f-10b9-4da7-ac3d-ff05767c7612.mp4"
+         },
+         "HLS": {
+          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1204/1e824c8f-10b9-4da7-ac3d-ff05767c7612/1e824c8f-10b9-4da7-ac3d-ff05767c7612/playlist.m3u8",
+          "9x16": {
+           "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1204/1e824c8f-10b9-4da7-ac3d-ff05767c7612/1e824c8f-10b9-4da7-ac3d-ff05767c7612/playlist.m3u8"
+          },
+          "HD": {
+           "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1204/1e824c8f-10b9-4da7-ac3d-ff05767c7612/1e824c8f-10b9-4da7-ac3d-ff05767c7612/playlist.m3u8"
+          },
+          "cmaf": {
+           "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1204/1e824c8f-10b9-4da7-ac3d-ff05767c7612/1e824c8f-10b9-4da7-ac3d-ff05767c7612/playlist.m3u8",
+           "9x16": {
+            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1204/1e824c8f-10b9-4da7-ac3d-ff05767c7612/1e824c8f-10b9-4da7-ac3d-ff05767c7612/playlist.m3u8"
+           },
+           "cmb": {
+            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1204/1e824c8f-10b9-4da7-ac3d-ff05767c7612/1e824c8f-10b9-4da7-ac3d-ff05767c7612/playlist.m3u8"
+           }
+          },
+          "cmb": {
+           "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1204/1e824c8f-10b9-4da7-ac3d-ff05767c7612/1e824c8f-10b9-4da7-ac3d-ff05767c7612/playlist.m3u8"
+          },
+          "shield": {
+           "href": "https://watch.auth.api.espn.com/video/auth/media/9d5352d1-853e-4e72-8f95-d74631ec99e7/asset"
+          }
+         },
+         "flash": {
+          "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1204/1e824c8f-10b9-4da7-ac3d-ff05767c7612/1e824c8f-10b9-4da7-ac3d-ff05767c7612.mp4"
+         },
+         "full": {
+          "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1204/1e824c8f-10b9-4da7-ac3d-ff05767c7612/1e824c8f-10b9-4da7-ac3d-ff05767c7612.mp4"
+         },
+         "mezzanine": {
+          "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1204/1e824c8f-10b9-4da7-ac3d-ff05767c7612/1e824c8f-10b9-4da7-ac3d-ff05767c7612.mp4"
+         }
+        },
+        "sportscenter": {
+         "href": "sportscenter://x-callback-url/showVideo?videoID=50681702&videoDSI=35f2f3890bf1f"
+        },
+        "web": {
+         "href": "https://www.espn.com/video/clip/_/id/50681702/chiefs-outlast-rams-road-back-forth-battle",
+         "self": {
+          "href": "https://www.espn.com/video/clip/_/id/50681702/chiefs-outlast-rams-road-back-forth-battle",
+          "dsi": {
+           "href": "https://www.espn.com/video/clip?id=35f2f3890bf1f"
+          }
+         }
+        }
+       },
+       "ad": {
+        "bundle": "nfl_one_plays",
+        "sport": "nfl"
+       },
+       "tracking": {
+        "coverageType": "Final Game Highlight",
+        "leagueName": "NFL",
+        "program": "espnnfl",
+        "sportName": "football",
+        "trackingId": "dm_20261204_NFL_chiefs_outlast_rams_on_the_road_in_backandforth_battle",
+        "trackingName": "COM_NFL Highlight (Chiefs outlast Rams on the road in back-and-forth battle) 2026/12/04 ESHEET"
+       }
+      }
+     ],
+     "headlines": [
+      {
+       "type": "Recap",
+       "description": "\u2014 Kenneth Walker rushed for the go-ahead touchdown with 10:55 to play, Patrick Mahomes passed for 315 yards and the Kansas City Chiefs snapped the Los Angeles Rams' five-game winning streak with a 17-10 victory Thursday night.",
+       "shortLinkText": "Kenneth Walker's 4th-quarter TD run and a strong defense send Chiefs to 17-10 win over Rams",
+       "video": [
+        {
+         "id": 50681702,
+         "source": "espn",
+         "headline": "Chiefs outlast Rams on the road in back-and-forth battle",
+         "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1204/1e824c8f-10b9-4da7-ac3d-ff05767c7612/1e824c8f-10b9-4da7-ac3d-ff05767c7612.jpg",
+         "duration": 76,
+         "tracking": {
+          "coverageType": "Final Game Highlight",
+          "leagueName": "NFL",
+          "program": "espnnfl",
+          "sportName": "football",
+          "trackingId": "dm_20261204_NFL_chiefs_outlast_rams_on_the_road_in_backandforth_battle",
+          "trackingName": "COM_NFL Highlight (Chiefs outlast Rams on the road in back-and-forth battle) 2026/12/04 ESHEET"
+         },
+         "deviceRestrictions": {
+          "devices": [
+           "settop",
+           "tablet",
+           "handset",
+           "ipad",
+           "desktop"
+          ],
+          "type": "whitelist"
+         },
+         "links": {
+          "api": {
+           "artwork": {
+            "href": "https://artwork.api.espn.com/artwork/collections/media/9d5352d1-853e-4e72-8f95-d74631ec99e7"
+           },
+           "self": {
+            "href": "https://content.core.api.espn.com/v1/video/clips/50681702"
+           }
+          },
+          "mobile": {
+           "href": "https://watch.auth.api.espn.com/video/auth/brightcove/9d5352d1-853e-4e72-8f95-d74631ec99e7/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50681702/chiefs-outlast-rams-road-back-forth-battle",
+           "alert": {
+            "href": "https://m.espn.com/general/video/videoAlert?vid=50681702"
+           },
+           "progressiveDownload": {
+            "href": "https://watch.auth.api.espn.com/video/auth/brightcove/9d5352d1-853e-4e72-8f95-d74631ec99e7/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50681702/chiefs-outlast-rams-road-back-forth-battle"
+           },
+           "source": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1204/1e824c8f-10b9-4da7-ac3d-ff05767c7612/1e824c8f-10b9-4da7-ac3d-ff05767c7612.mp4"
+           },
+           "streaming": {
+            "href": "https://watch.auth.api.espn.com/video/auth/brightcove/9d5352d1-853e-4e72-8f95-d74631ec99e7/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50681702/chiefs-outlast-rams-road-back-forth-battle"
+           }
+          },
+          "source": {
+           "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1204/1e824c8f-10b9-4da7-ac3d-ff05767c7612/1e824c8f-10b9-4da7-ac3d-ff05767c7612.mp4",
+           "HD": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1204/1e824c8f-10b9-4da7-ac3d-ff05767c7612/1e824c8f-10b9-4da7-ac3d-ff05767c7612.mp4"
+           },
+           "HLS": {
+            "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1204/1e824c8f-10b9-4da7-ac3d-ff05767c7612/1e824c8f-10b9-4da7-ac3d-ff05767c7612/playlist.m3u8",
+            "9x16": {
+             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1204/1e824c8f-10b9-4da7-ac3d-ff05767c7612/1e824c8f-10b9-4da7-ac3d-ff05767c7612/playlist.m3u8"
+            },
+            "HD": {
+             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1204/1e824c8f-10b9-4da7-ac3d-ff05767c7612/1e824c8f-10b9-4da7-ac3d-ff05767c7612/playlist.m3u8"
+            },
+            "cmaf": {
+             "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1204/1e824c8f-10b9-4da7-ac3d-ff05767c7612/1e824c8f-10b9-4da7-ac3d-ff05767c7612/playlist.m3u8",
+             "9x16": {
+              "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1204/1e824c8f-10b9-4da7-ac3d-ff05767c7612/1e824c8f-10b9-4da7-ac3d-ff05767c7612/playlist.m3u8"
+             },
+             "cmb": {
+              "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1204/1e824c8f-10b9-4da7-ac3d-ff05767c7612/1e824c8f-10b9-4da7-ac3d-ff05767c7612/playlist.m3u8"
+             }
+            },
+            "cmb": {
+             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1204/1e824c8f-10b9-4da7-ac3d-ff05767c7612/1e824c8f-10b9-4da7-ac3d-ff05767c7612/playlist.m3u8"
+            },
+            "shield": {
+             "href": "https://watch.auth.api.espn.com/video/auth/media/9d5352d1-853e-4e72-8f95-d74631ec99e7/asset"
+            }
+           },
+           "flash": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1204/1e824c8f-10b9-4da7-ac3d-ff05767c7612/1e824c8f-10b9-4da7-ac3d-ff05767c7612.mp4"
+           },
+           "full": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1204/1e824c8f-10b9-4da7-ac3d-ff05767c7612/1e824c8f-10b9-4da7-ac3d-ff05767c7612.mp4"
+           },
+           "mezzanine": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1204/1e824c8f-10b9-4da7-ac3d-ff05767c7612/1e824c8f-10b9-4da7-ac3d-ff05767c7612.mp4"
+           }
+          },
+          "sportscenter": {
+           "href": "sportscenter://x-callback-url/showVideo?videoID=50681702&videoDSI=35f2f3890bf1f"
+          },
+          "web": {
+           "href": "https://www.espn.com/video/clip/_/id/50681702/chiefs-outlast-rams-road-back-forth-battle",
+           "self": {
+            "href": "https://www.espn.com/video/clip/_/id/50681702/chiefs-outlast-rams-road-back-forth-battle",
+            "dsi": {
+             "href": "https://www.espn.com/video/clip?id=35f2f3890bf1f"
+            }
+           }
+          }
+         }
+        }
+       ]
+      }
+     ]
     }
    ],
    "links": [
     {
      "language": "en-US",
      "rel": [
-      "live",
+      "summary",
       "desktop",
       "event"
      ],
-     "href": "https://www.espn.com/nfl/game?gameId=401873096",
+     "href": "https://www.espn.com/nfl/game/_/gameId/401873096/chiefs-rams",
      "text": "Gamecast",
      "shortText": "Gamecast",
      "isExternal": false,
@@ -1020,6 +1173,18 @@
     {
      "language": "en-US",
      "rel": [
+      "highlights",
+      "desktop"
+     ],
+     "href": "https://www.espn.com/nfl/video?gameId=401873096",
+     "text": "Highlights",
+     "shortText": "Highlights",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
       "pbp",
       "desktop",
       "event"
@@ -1029,37 +1194,33 @@
      "shortText": "Play-by-Play",
      "isExternal": false,
      "isPremium": false
-    }
-   ],
-   "weather": {
-    "displayValue": "12",
-    "temperature": 65,
-    "highTemperature": 65,
-    "conditionId": "A shower",
-    "link": {
+    },
+    {
      "language": "en-US",
      "rel": [
-      "90301"
+      "recap",
+      "desktop",
+      "event"
      ],
-     "href": "http://www.accuweather.com/en/us/sofi-stadium-ca/90301/current-weather/209205_poi?lang=en-us",
-     "text": "Weather",
-     "shortText": "Weather",
-     "isExternal": true,
+     "href": "https://www.espn.com/nfl/recap?gameId=401873096",
+     "text": "Recap",
+     "shortText": "Recap",
+     "isExternal": false,
      "isPremium": false
     }
-   },
+   ],
    "status": {
-    "clock": 377.0,
-    "displayClock": "6:17",
-    "period": 3,
+    "clock": 0.0,
+    "displayClock": "0:00",
+    "period": 4,
     "type": {
-     "id": "2",
-     "name": "STATUS_IN_PROGRESS",
-     "state": "in",
-     "completed": false,
-     "description": "In Progress",
-     "detail": "6:17 - 3rd Quarter",
-     "shortDetail": "6:17 - 3rd"
+     "id": "3",
+     "name": "STATUS_FINAL",
+     "state": "post",
+     "completed": true,
+     "description": "Final",
+     "detail": "Final",
+     "shortDetail": "Final"
     }
    }
   },
@@ -1213,24 +1374,6 @@
         "current": 99
        },
        "statistics": [],
-       "records": [
-        {
-         "name": "overall",
-         "abbreviation": "Any",
-         "type": "total",
-         "summary": "3-8"
-        },
-        {
-         "name": "Home",
-         "type": "home",
-         "summary": "1-5"
-        },
-        {
-         "name": "Road",
-         "type": "road",
-         "summary": "2-3"
-        }
-       ],
        "leaders": [
         {
          "name": "passingLeader",
@@ -1352,6 +1495,24 @@
           }
          ]
         }
+       ],
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "Any",
+         "type": "total",
+         "summary": "3-8"
+        },
+        {
+         "name": "Home",
+         "type": "home",
+         "summary": "1-5"
+        },
+        {
+         "name": "Road",
+         "type": "road",
+         "summary": "2-3"
+        }
        ]
       },
       {
@@ -1464,24 +1625,6 @@
         "current": 99
        },
        "statistics": [],
-       "records": [
-        {
-         "name": "overall",
-         "abbreviation": "Any",
-         "type": "total",
-         "summary": "8-3"
-        },
-        {
-         "name": "Home",
-         "type": "home",
-         "summary": "6-1"
-        },
-        {
-         "name": "Road",
-         "type": "road",
-         "summary": "2-2"
-        }
-       ],
        "leaders": [
         {
          "name": "passingLeader",
@@ -1602,6 +1745,24 @@
            }
           }
          ]
+        }
+       ],
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "Any",
+         "type": "total",
+         "summary": "8-3"
+        },
+        {
+         "name": "Home",
+         "type": "home",
+         "summary": "6-1"
+        },
+        {
+         "name": "Road",
+         "type": "road",
+         "summary": "2-2"
         }
        ]
       }
@@ -1762,8 +1923,8 @@
      },
      "tickets": [
       {
-       "summary": "Tickets as low as $104",
-       "numberAvailable": 2753,
+       "summary": "Tickets as low as $102",
+       "numberAvailable": 2707,
        "links": [
         {
          "href": "https://www.vividseats.com/atlanta-falcons-tickets-atlanta-mercedes-benz-stadium-3-5-2026/production/6487168?wsUser=717"
@@ -1797,7 +1958,7 @@
       {
        "provider": {
         "id": "100",
-        "name": "DraftKings",
+        "name": "Draft Kings",
         "priority": 1,
         "logos": [
          {
@@ -1813,7 +1974,7 @@
           ]
          }
         ],
-        "displayName": "DraftKings"
+        "displayName": "Draft Kings"
        },
        "details": "DET -5.5",
        "overUnder": 54.5,
@@ -1856,7 +2017,7 @@
             "home",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118088%3Foutcomes%3D0ML84695521_1",
            "text": "Home Bet",
@@ -1881,14 +2042,14 @@
         },
         "away": {
          "close": {
-          "odds": "-249",
+          "odds": "-250",
           "link": {
            "language": "en-US",
            "rel": [
             "away",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118088%3Foutcomes%3D0ML84695521_3",
            "text": "Away Bet",
@@ -2121,7 +2282,7 @@
      "rel": [
       "30313"
      ],
-     "href": "http://www.accuweather.com/en/us/mercedes-benz-stadium-ga/30303/hourly-weather-forecast/17252_poi?day=4&hbhhour=13&lang=en-us",
+     "href": "http://www.accuweather.com/en/us/mercedes-benz-stadium-ga/30303/hourly-weather-forecast/17252_poi?day=3&hbhhour=13&lang=en-us",
      "text": "Weather",
      "shortText": "Weather",
      "isExternal": true,
@@ -2843,7 +3004,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $195",
-       "numberAvailable": 2209,
+       "numberAvailable": 2158,
        "links": [
         {
          "href": "https://www.vividseats.com/chicago-bears-tickets-chicago-soldier-field-3-6-2026/production/6488789?wsUser=717"
@@ -2877,7 +3038,7 @@
       {
        "provider": {
         "id": "100",
-        "name": "DraftKings",
+        "name": "Draft Kings",
         "priority": 1,
         "logos": [
          {
@@ -2928,14 +3089,14 @@
         "shortDisplayName": "ML",
         "home": {
          "close": {
-          "odds": "-161",
+          "odds": "-160",
           "link": {
            "language": "en-US",
            "rel": [
             "home",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118040%3Foutcomes%3D0ML84695473_1",
            "text": "Home Bet",
@@ -2967,7 +3128,7 @@
             "away",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118040%3Foutcomes%3D0ML84695473_3",
            "text": "Away Bet",
@@ -3922,7 +4083,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $36",
-       "numberAvailable": 4206,
+       "numberAvailable": 4178,
        "links": [
         {
          "href": "https://www.vividseats.com/cleveland-browns-tickets-cleveland-huntington-bank-field-3-2-2026/production/6489423?wsUser=717"
@@ -3956,7 +4117,7 @@
       {
        "provider": {
         "id": "100",
-        "name": "DraftKings",
+        "name": "Draft Kings",
         "priority": 1,
         "logos": [
          {
@@ -4014,7 +4175,7 @@
             "home",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118090%3Foutcomes%3D0ML84695523_1",
            "text": "Home Bet",
@@ -4039,14 +4200,14 @@
         },
         "away": {
          "close": {
-          "odds": "-355",
+          "odds": "-354",
           "link": {
            "language": "en-US",
            "rel": [
             "away",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118090%3Foutcomes%3D0ML84695523_3",
            "text": "Away Bet",
@@ -4279,7 +4440,7 @@
      "rel": [
       "44114"
      ],
-     "href": "http://www.accuweather.com/en/us/huntington-bank-field-oh/44113/hourly-weather-forecast/41494_poi?day=4&hbhhour=13&lang=en-us",
+     "href": "http://www.accuweather.com/en/us/huntington-bank-field-oh/44113/hourly-weather-forecast/41494_poi?day=3&hbhhour=13&lang=en-us",
      "text": "Weather",
      "shortText": "Weather",
      "isExternal": true,
@@ -5000,8 +5161,8 @@
      },
      "tickets": [
       {
-       "summary": "Tickets as low as $16",
-       "numberAvailable": 2323,
+       "summary": "Tickets as low as $18",
+       "numberAvailable": 2356,
        "links": [
         {
          "href": "https://www.vividseats.com/tennessee-titans-tickets-nashville-nissan-stadium-3-7-2027/production/6493568?wsUser=717"
@@ -5035,7 +5196,7 @@
       {
        "provider": {
         "id": "100",
-        "name": "DraftKings",
+        "name": "Draft Kings",
         "priority": 1,
         "logos": [
          {
@@ -5086,14 +5247,14 @@
         "shortDisplayName": "ML",
         "home": {
          "close": {
-          "odds": "+169",
+          "odds": "+170",
           "link": {
            "language": "en-US",
            "rel": [
             "home",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118239%3Foutcomes%3D0ML84695682_1",
            "text": "Home Bet",
@@ -5118,14 +5279,14 @@
         },
         "away": {
          "close": {
-          "odds": "-202",
+          "odds": "-204",
           "link": {
            "language": "en-US",
            "rel": [
             "away",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118239%3Foutcomes%3D0ML84695682_3",
            "text": "Away Bet",
@@ -6079,8 +6240,8 @@
      },
      "tickets": [
       {
-       "summary": "Tickets as low as $55",
-       "numberAvailable": 2852,
+       "summary": "Tickets as low as $50",
+       "numberAvailable": 2872,
        "links": [
         {
          "href": "https://www.vividseats.com/new-orleans-saints-tickets-new-orleans-caesars-superdome-3-5-2027/production/6493133?wsUser=717"
@@ -6114,7 +6275,7 @@
       {
        "provider": {
         "id": "100",
-        "name": "DraftKings",
+        "name": "Draft Kings",
         "priority": 1,
         "logos": [
          {
@@ -6172,7 +6333,7 @@
             "home",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118171%3Foutcomes%3D0ML84695604_1",
            "text": "Home Bet",
@@ -6204,7 +6365,7 @@
             "away",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118171%3Foutcomes%3D0ML84695604_3",
            "text": "Away Bet",
@@ -7159,7 +7320,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $211",
-       "numberAvailable": 3296,
+       "numberAvailable": 3304,
        "links": [
         {
          "href": "https://www.vividseats.com/new-york-giants-tickets-east-rutherford-metlife-stadium-3-8-2027/production/6494196?wsUser=717"
@@ -7193,7 +7354,7 @@
       {
        "provider": {
         "id": "100",
-        "name": "DraftKings",
+        "name": "Draft Kings",
         "priority": 1,
         "logos": [
          {
@@ -7244,14 +7405,14 @@
         "shortDisplayName": "ML",
         "home": {
          "close": {
-          "odds": "+254",
+          "odds": "+257",
           "link": {
            "language": "en-US",
            "rel": [
             "home",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118107%3Foutcomes%3D0ML84695540_1",
            "text": "Home Bet",
@@ -7276,14 +7437,14 @@
         },
         "away": {
          "close": {
-          "odds": "-314",
+          "odds": "-317",
           "link": {
            "language": "en-US",
            "rel": [
             "away",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118107%3Foutcomes%3D0ML84695540_3",
            "text": "Away Bet",
@@ -7516,7 +7677,7 @@
      "rel": [
       "07073"
      ],
-     "href": "http://www.accuweather.com/en/us/metlife-stadium-nj/07073/hourly-weather-forecast/52866_poi?day=4&hbhhour=13&lang=en-us",
+     "href": "http://www.accuweather.com/en/us/metlife-stadium-nj/07073/hourly-weather-forecast/52866_poi?day=3&hbhhour=13&lang=en-us",
      "text": "Weather",
      "shortText": "Weather",
      "isExternal": true,
@@ -8237,8 +8398,8 @@
      },
      "tickets": [
       {
-       "summary": "Tickets as low as $31",
-       "numberAvailable": 5301,
+       "summary": "Tickets as low as $28",
+       "numberAvailable": 5268,
        "links": [
         {
          "href": "https://www.vividseats.com/tampa-bay-buccaneers-tickets-tampa-raymond-james-stadium-3-5-2027/production/6496272?wsUser=717"
@@ -8272,7 +8433,7 @@
       {
        "provider": {
         "id": "100",
-        "name": "DraftKings",
+        "name": "Draft Kings",
         "priority": 1,
         "logos": [
          {
@@ -8323,14 +8484,14 @@
         "shortDisplayName": "ML",
         "home": {
          "close": {
-          "odds": "-300",
+          "odds": "-295",
           "link": {
            "language": "en-US",
            "rel": [
             "home",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118159%3Foutcomes%3D0ML84695592_1",
            "text": "Home Bet",
@@ -8355,14 +8516,14 @@
         },
         "away": {
          "close": {
-          "odds": "+244",
+          "odds": "+240",
           "link": {
            "language": "en-US",
            "rel": [
             "away",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118159%3Foutcomes%3D0ML84695592_3",
            "text": "Away Bet",
@@ -8595,7 +8756,7 @@
      "rel": [
       "33607"
      ],
-     "href": "http://www.accuweather.com/en/us/raymond-james-stadium-fl/33602/hourly-weather-forecast/53558_poi?day=4&hbhhour=13&lang=en-us",
+     "href": "http://www.accuweather.com/en/us/raymond-james-stadium-fl/33602/hourly-weather-forecast/53558_poi?day=3&hbhhour=13&lang=en-us",
      "text": "Weather",
      "shortText": "Weather",
      "isExternal": true,
@@ -9316,8 +9477,8 @@
      },
      "tickets": [
       {
-       "summary": "Tickets as low as $73",
-       "numberAvailable": 2346,
+       "summary": "Tickets as low as $66",
+       "numberAvailable": 2348,
        "links": [
         {
          "href": "https://www.vividseats.com/denver-broncos-tickets-denver-empower-field-at-mile-high-3-5-2026/production/6489684?wsUser=717"
@@ -9351,7 +9512,7 @@
       {
        "provider": {
         "id": "100",
-        "name": "DraftKings",
+        "name": "Draft Kings",
         "priority": 1,
         "logos": [
          {
@@ -9409,7 +9570,7 @@
             "home",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118275%3Foutcomes%3D0ML84695718_1",
            "text": "Home Bet",
@@ -9441,7 +9602,7 @@
             "away",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118275%3Foutcomes%3D0ML84695718_3",
            "text": "Away Bet",
@@ -10396,7 +10557,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $67",
-       "numberAvailable": 2095,
+       "numberAvailable": 2048,
        "links": [
         {
          "href": "https://www.vividseats.com/arizona-cardinals-tickets-glendale-state-farm-stadium-3-1-2026/production/6486963?wsUser=717"
@@ -10430,7 +10591,7 @@
       {
        "provider": {
         "id": "100",
-        "name": "DraftKings",
+        "name": "Draft Kings",
         "priority": 1,
         "logos": [
          {
@@ -10481,14 +10642,14 @@
         "shortDisplayName": "ML",
         "home": {
          "close": {
-          "odds": "+174",
+          "odds": "+173",
           "link": {
            "language": "en-US",
            "rel": [
             "home",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118116%3Foutcomes%3D0ML84695549_1",
            "text": "Home Bet",
@@ -10513,14 +10674,14 @@
         },
         "away": {
          "close": {
-          "odds": "-209",
+          "odds": "-207",
           "link": {
            "language": "en-US",
            "rel": [
             "away",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118116%3Foutcomes%3D0ML84695549_3",
            "text": "Away Bet",
@@ -11176,24 +11337,6 @@
         "current": 99
        },
        "statistics": [],
-       "records": [
-        {
-         "name": "overall",
-         "abbreviation": "Any",
-         "type": "total",
-         "summary": "6-5"
-        },
-        {
-         "name": "Home",
-         "type": "home",
-         "summary": "2-3"
-        },
-        {
-         "name": "Road",
-         "type": "road",
-         "summary": "4-2"
-        }
-       ],
        "leaders": [
         {
          "name": "passingLeader",
@@ -11314,6 +11457,24 @@
            }
           }
          ]
+        }
+       ],
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "Any",
+         "type": "total",
+         "summary": "6-5"
+        },
+        {
+         "name": "Home",
+         "type": "home",
+         "summary": "2-3"
+        },
+        {
+         "name": "Road",
+         "type": "road",
+         "summary": "4-2"
         }
        ]
       }
@@ -11474,8 +11635,8 @@
      },
      "tickets": [
       {
-       "summary": "Tickets as low as $71",
-       "numberAvailable": 4750,
+       "summary": "Tickets as low as $67",
+       "numberAvailable": 4630,
        "links": [
         {
          "href": "https://www.vividseats.com/minnesota-vikings-tickets-minneapolis-us-bank-stadium-3-3-2027/production/6492302?wsUser=717"
@@ -11509,7 +11670,7 @@
       {
        "provider": {
         "id": "100",
-        "name": "DraftKings",
+        "name": "Draft Kings",
         "priority": 1,
         "logos": [
          {
@@ -11560,14 +11721,14 @@
         "shortDisplayName": "ML",
         "home": {
          "close": {
-          "odds": "-316",
+          "odds": "-317",
           "link": {
            "language": "en-US",
            "rel": [
             "home",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118161%3Foutcomes%3D0ML84695594_1",
            "text": "Home Bet",
@@ -11592,14 +11753,14 @@
         },
         "away": {
          "close": {
-          "odds": "+256",
+          "odds": "+257",
           "link": {
            "language": "en-US",
            "rel": [
             "away",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118161%3Foutcomes%3D0ML84695594_3",
            "text": "Away Bet",
@@ -12553,8 +12714,8 @@
      },
      "tickets": [
       {
-       "summary": "Tickets as low as $144",
-       "numberAvailable": 1933,
+       "summary": "Tickets as low as $143",
+       "numberAvailable": 1909,
        "links": [
         {
          "href": "https://www.vividseats.com/new-england-patriots-tickets-foxborough-gillette-stadium-3-1-2027/production/6492590?wsUser=717"
@@ -12588,7 +12749,7 @@
       {
        "provider": {
         "id": "100",
-        "name": "DraftKings",
+        "name": "Draft Kings",
         "priority": 1,
         "logos": [
          {
@@ -12639,14 +12800,14 @@
         "shortDisplayName": "ML",
         "home": {
          "close": {
-          "odds": "+391",
+          "odds": "+403",
           "link": {
            "language": "en-US",
            "rel": [
             "home",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118211%3Foutcomes%3D0ML84695644_1",
            "text": "Home Bet",
@@ -12671,14 +12832,14 @@
         },
         "away": {
          "close": {
-          "odds": "-512",
+          "odds": "-531",
           "link": {
            "language": "en-US",
            "rel": [
             "away",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118211%3Foutcomes%3D0ML84695644_3",
            "text": "Away Bet",
@@ -12911,7 +13072,7 @@
      "rel": [
       "02035"
      ],
-     "href": "http://www.accuweather.com/en/us/gillette-stadium-ma/02035/hourly-weather-forecast/53587_poi?day=4&hbhhour=16&lang=en-us",
+     "href": "http://www.accuweather.com/en/us/gillette-stadium-ma/02035/hourly-weather-forecast/53587_poi?day=3&hbhhour=16&lang=en-us",
      "text": "Weather",
      "shortText": "Weather",
      "isExternal": true,
@@ -13632,8 +13793,8 @@
      },
      "tickets": [
       {
-       "summary": "Tickets as low as $53",
-       "numberAvailable": 2950,
+       "summary": "Tickets as low as $59",
+       "numberAvailable": 2935,
        "links": [
         {
          "href": "https://www.vividseats.com/pittsburgh-steelers-tickets-pittsburgh-acrisure-stadium-3-7-2027/production/6495159?wsUser=717"
@@ -13667,7 +13828,7 @@
       {
        "provider": {
         "id": "100",
-        "name": "DraftKings",
+        "name": "Draft Kings",
         "priority": 1,
         "logos": [
          {
@@ -13718,14 +13879,14 @@
         "shortDisplayName": "ML",
         "home": {
          "close": {
-          "odds": "+116",
+          "odds": "+115",
           "link": {
            "language": "en-US",
            "rel": [
             "home",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118062%3Foutcomes%3D0ML84695495_1",
            "text": "Home Bet",
@@ -13757,7 +13918,7 @@
             "away",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118062%3Foutcomes%3D0ML84695495_3",
            "text": "Away Bet",
@@ -13990,7 +14151,7 @@
      "rel": [
       "15212"
      ],
-     "href": "http://www.accuweather.com/en/us/acrisure-stadium-pa/15219/hourly-weather-forecast/53633_poi?day=4&hbhhour=20&lang=en-us",
+     "href": "http://www.accuweather.com/en/us/acrisure-stadium-pa/15219/hourly-weather-forecast/53633_poi?day=3&hbhhour=20&lang=en-us",
      "text": "Weather",
      "shortText": "Weather",
      "isExternal": true,
@@ -14712,8 +14873,8 @@
      },
      "tickets": [
       {
-       "summary": "Tickets as low as $210",
-       "numberAvailable": 1929,
+       "summary": "Tickets as low as $200",
+       "numberAvailable": 1924,
        "links": [
         {
          "href": "https://www.vividseats.com/seattle-seahawks-tickets-seattle-lumen-field-3-4-2027/production/6492969?wsUser=717"
@@ -14766,7 +14927,7 @@
       {
        "provider": {
         "id": "100",
-        "name": "DraftKings",
+        "name": "Draft Kings",
         "priority": 1,
         "logos": [
          {
@@ -14817,14 +14978,14 @@
         "shortDisplayName": "ML",
         "home": {
          "close": {
-          "odds": "-288",
+          "odds": "-290",
           "link": {
            "language": "en-US",
            "rel": [
             "home",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118020%3Foutcomes%3D0ML84695453_1",
            "text": "Home Bet",
@@ -14849,14 +15010,14 @@
         },
         "away": {
          "close": {
-          "odds": "+235",
+          "odds": "+237",
           "link": {
            "language": "en-US",
            "rel": [
             "away",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118020%3Foutcomes%3D0ML84695453_3",
            "text": "Away Bet",
@@ -15114,7 +15275,7 @@
  ],
  "provider": {
   "id": "100",
-  "name": "DraftKings",
+  "name": "Draft Kings",
   "priority": 1,
   "logos": [
    {
@@ -15130,6 +15291,6 @@
     ]
    }
   ],
-  "displayName": "DraftKings"
+  "displayName": "Draft Kings"
  }
 }
