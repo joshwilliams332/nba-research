@@ -543,7 +543,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
         "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/lar.png"
        },
-       "score": "7",
+       "score": "10",
        "linescores": [
         {
          "value": 0.0,
@@ -554,6 +554,11 @@
          "value": 7.0,
          "displayValue": "7",
          "period": 2
+        },
+        {
+         "value": 3.0,
+         "displayValue": "3",
+         "period": 3
         }
        ],
        "statistics": [],
@@ -684,7 +689,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
         "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/kc.png"
        },
-       "score": "6",
+       "score": "9",
        "linescores": [
         {
          "value": 0.0,
@@ -692,9 +697,14 @@
          "period": 1
         },
         {
-         "value": 6.0,
-         "displayValue": "6",
+         "value": 9.0,
+         "displayValue": "9",
          "period": 2
+        },
+        {
+         "value": 0.0,
+         "displayValue": "0",
+         "period": 3
         }
        ],
        "statistics": [],
@@ -724,52 +734,57 @@
      "notes": [],
      "situation": {
       "lastPlay": {
-       "id": "4018730961914",
+       "id": "4018730962748",
        "type": {
         "id": "24",
         "text": "Pass Reception",
         "abbreviation": "REC"
        },
-       "text": "(Shotgun) P.Mahomes pass short right to X.Worthy ran ob at KC 40 for 12 yards.",
+       "text": " (Shotgun) P.Mahomes pass short left to J.Downs pushed ob at LA 38 for 9 yards (Q.Lake).",
        "scoreValue": 0,
        "team": {
         "id": "12"
        },
        "probability": {
         "tiePercentage": 0.0,
-        "homeWinPercentage": 0.5115,
-        "awayWinPercentage": 0.48850000000000005,
+        "homeWinPercentage": 0.4696,
+        "awayWinPercentage": 0.5304,
         "secondsLeft": 0
        },
-       "statYardage": 12,
+       "statYardage": 9,
        "drive": {
-        "description": "3 plays, 30 yards, 1:13",
+        "description": "7 plays, 26 yards, 3:46",
         "start": {
-         "yardLine": 80,
-         "text": "KC 20"
+         "yardLine": 64,
+         "text": "KC 36"
+        },
+        "end": {
+         "yardLine": 38,
+         "text": "LAR 38"
         },
         "timeElapsed": {
-         "displayValue": "1:13"
-        }
+         "displayValue": "3:46"
+        },
+        "result": "INT"
        },
        "start": {
-        "yardLine": 72,
+        "yardLine": 47,
         "team": {
          "id": "12"
         }
        },
        "end": {
-        "yardLine": 60,
+        "yardLine": 38,
         "team": {
          "id": "12"
         }
        },
        "athletesInvolved": [
         {
-         "id": "3139477",
-         "fullName": "Patrick Mahomes",
-         "displayName": "Patrick Mahomes",
-         "shortName": "P. Mahomes",
+         "id": "4688813",
+         "fullName": "Josh Downs",
+         "displayName": "Josh Downs",
+         "shortName": "J. Downs",
          "links": [
           {
            "rel": [
@@ -777,12 +792,12 @@
             "desktop",
             "athlete"
            ],
-           "href": "https://www.espn.com/nfl/player/_/id/3139477/patrick-mahomes"
+           "href": "https://www.espn.com/nfl/player/_/id/4688813/josh-downs"
           }
          ],
-         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3139477.png",
-         "jersey": "15",
-         "position": "QB",
+         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4688813.png",
+         "jersey": "12",
+         "position": "WR",
          "team": {
           "id": "12"
          }
@@ -790,28 +805,28 @@
        ]
       },
       "down": 1,
-      "yardLine": 60,
+      "yardLine": 38,
       "distance": 10,
-      "downDistanceText": "1st & 10 at KC 40",
+      "downDistanceText": "1st & 10 at LAR 38",
       "shortDownDistanceText": "1st & 10",
-      "possessionText": "KC 40",
+      "possessionText": "LAR 38",
       "isRedZone": false,
-      "homeTimeouts": 2,
-      "awayTimeouts": 2,
+      "homeTimeouts": 3,
+      "awayTimeouts": 3,
       "possession": "12"
      },
      "status": {
-      "clock": 79.0,
-      "displayClock": "1:19",
-      "period": 2,
+      "clock": 377.0,
+      "displayClock": "6:17",
+      "period": 3,
       "type": {
        "id": "2",
        "name": "STATUS_IN_PROGRESS",
        "state": "in",
        "completed": false,
        "description": "In Progress",
-       "detail": "1:19 - 2nd Quarter",
-       "shortDetail": "1:19 - 2nd"
+       "detail": "6:17 - 3rd Quarter",
+       "shortDetail": "6:17 - 3rd"
       },
       "isTBDFlex": false
      },
@@ -831,8 +846,8 @@
        "abbreviation": "PYDS",
        "leaders": [
         {
-         "displayValue": "15/21, 187 YDS, 1 INT",
-         "value": 187.0,
+         "displayValue": "21/31, 233 YDS, 1 INT",
+         "value": 233.0,
          "athlete": {
           "id": "3139477",
           "fullName": "Patrick Mahomes",
@@ -871,8 +886,8 @@
        "abbreviation": "RYDS",
        "leaders": [
         {
-         "displayValue": "9 CAR, 32 YDS",
-         "value": 32.0,
+         "displayValue": "12 CAR, 85 YDS",
+         "value": 85.0,
          "athlete": {
           "id": "4429096",
           "fullName": "Blake Corum",
@@ -911,8 +926,8 @@
        "abbreviation": "RECYDS",
        "leaders": [
         {
-         "displayValue": "3 REC, 49 YDS",
-         "value": 49.0,
+         "displayValue": "6 REC, 73 YDS",
+         "value": 73.0,
          "athlete": {
           "id": "4688813",
           "fullName": "Josh Downs",
@@ -1017,10 +1032,10 @@
     }
    ],
    "weather": {
-    "displayValue": "7",
-    "temperature": 66,
-    "highTemperature": 66,
-    "conditionId": "Cloudy",
+    "displayValue": "12",
+    "temperature": 65,
+    "highTemperature": 65,
+    "conditionId": "A shower",
     "link": {
      "language": "en-US",
      "rel": [
@@ -1034,17 +1049,17 @@
     }
    },
    "status": {
-    "clock": 79.0,
-    "displayClock": "1:19",
-    "period": 2,
+    "clock": 377.0,
+    "displayClock": "6:17",
+    "period": 3,
     "type": {
      "id": "2",
      "name": "STATUS_IN_PROGRESS",
      "state": "in",
      "completed": false,
      "description": "In Progress",
-     "detail": "1:19 - 2nd Quarter",
-     "shortDetail": "1:19 - 2nd"
+     "detail": "6:17 - 3rd Quarter",
+     "shortDetail": "6:17 - 3rd"
     }
    }
   },
@@ -2828,7 +2843,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $195",
-       "numberAvailable": 2176,
+       "numberAvailable": 2209,
        "links": [
         {
          "href": "https://www.vividseats.com/chicago-bears-tickets-chicago-soldier-field-3-6-2026/production/6488789?wsUser=717"
@@ -3907,7 +3922,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $36",
-       "numberAvailable": 4222,
+       "numberAvailable": 4206,
        "links": [
         {
          "href": "https://www.vividseats.com/cleveland-browns-tickets-cleveland-huntington-bank-field-3-2-2026/production/6489423?wsUser=717"
@@ -4986,7 +5001,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $16",
-       "numberAvailable": 2308,
+       "numberAvailable": 2323,
        "links": [
         {
          "href": "https://www.vividseats.com/tennessee-titans-tickets-nashville-nissan-stadium-3-7-2027/production/6493568?wsUser=717"
@@ -6065,7 +6080,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $55",
-       "numberAvailable": 2830,
+       "numberAvailable": 2852,
        "links": [
         {
          "href": "https://www.vividseats.com/new-orleans-saints-tickets-new-orleans-caesars-superdome-3-5-2027/production/6493133?wsUser=717"
@@ -7144,7 +7159,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $211",
-       "numberAvailable": 3311,
+       "numberAvailable": 3296,
        "links": [
         {
          "href": "https://www.vividseats.com/new-york-giants-tickets-east-rutherford-metlife-stadium-3-8-2027/production/6494196?wsUser=717"
@@ -7229,7 +7244,7 @@
         "shortDisplayName": "ML",
         "home": {
          "close": {
-          "odds": "+255",
+          "odds": "+254",
           "link": {
            "language": "en-US",
            "rel": [
@@ -8222,8 +8237,8 @@
      },
      "tickets": [
       {
-       "summary": "Tickets as low as $30",
-       "numberAvailable": 5322,
+       "summary": "Tickets as low as $31",
+       "numberAvailable": 5301,
        "links": [
         {
          "href": "https://www.vividseats.com/tampa-bay-buccaneers-tickets-tampa-raymond-james-stadium-3-5-2027/production/6496272?wsUser=717"
@@ -9302,7 +9317,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $73",
-       "numberAvailable": 2355,
+       "numberAvailable": 2346,
        "links": [
         {
          "href": "https://www.vividseats.com/denver-broncos-tickets-denver-empower-field-at-mile-high-3-5-2026/production/6489684?wsUser=717"
@@ -9387,7 +9402,7 @@
         "shortDisplayName": "ML",
         "home": {
          "close": {
-          "odds": "-1360",
+          "odds": "-1340",
           "link": {
            "language": "en-US",
            "rel": [
@@ -9419,7 +9434,7 @@
         },
         "away": {
          "close": {
-          "odds": "+810",
+          "odds": "+800",
           "link": {
            "language": "en-US",
            "rel": [
@@ -10381,7 +10396,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $67",
-       "numberAvailable": 2034,
+       "numberAvailable": 2095,
        "links": [
         {
          "href": "https://www.vividseats.com/arizona-cardinals-tickets-glendale-state-farm-stadium-3-1-2026/production/6486963?wsUser=717"
@@ -10466,7 +10481,7 @@
         "shortDisplayName": "ML",
         "home": {
          "close": {
-          "odds": "+176",
+          "odds": "+174",
           "link": {
            "language": "en-US",
            "rel": [
@@ -10498,7 +10513,7 @@
         },
         "away": {
          "close": {
-          "odds": "-211",
+          "odds": "-209",
           "link": {
            "language": "en-US",
            "rel": [
@@ -11989,6 +12004,24 @@
         "current": 99
        },
        "statistics": [],
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "Any",
+         "type": "total",
+         "summary": "6-5"
+        },
+        {
+         "name": "Home",
+         "type": "home",
+         "summary": "3-1"
+        },
+        {
+         "name": "Road",
+         "type": "road",
+         "summary": "3-4"
+        }
+       ],
        "leaders": [
         {
          "name": "passingLeader",
@@ -12109,24 +12142,6 @@
            }
           }
          ]
-        }
-       ],
-       "records": [
-        {
-         "name": "overall",
-         "abbreviation": "Any",
-         "type": "total",
-         "summary": "6-5"
-        },
-        {
-         "name": "Home",
-         "type": "home",
-         "summary": "3-1"
-        },
-        {
-         "name": "Road",
-         "type": "road",
-         "summary": "3-4"
         }
        ]
       },
@@ -12538,8 +12553,8 @@
      },
      "tickets": [
       {
-       "summary": "Tickets as low as $130",
-       "numberAvailable": 1934,
+       "summary": "Tickets as low as $144",
+       "numberAvailable": 1933,
        "links": [
         {
          "href": "https://www.vividseats.com/new-england-patriots-tickets-foxborough-gillette-stadium-3-1-2027/production/6492590?wsUser=717"
@@ -13618,7 +13633,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $53",
-       "numberAvailable": 2993,
+       "numberAvailable": 2950,
        "links": [
         {
          "href": "https://www.vividseats.com/pittsburgh-steelers-tickets-pittsburgh-acrisure-stadium-3-7-2027/production/6495159?wsUser=717"
@@ -14698,7 +14713,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $210",
-       "numberAvailable": 1931,
+       "numberAvailable": 1929,
        "links": [
         {
          "href": "https://www.vividseats.com/seattle-seahawks-tickets-seattle-lumen-field-3-4-2027/production/6492969?wsUser=717"
