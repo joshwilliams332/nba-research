@@ -166,18 +166,18 @@
    ]
   },
   "weather": {
-   "temperature": 68,
-   "highTemperature": 68,
-   "lowTemperature": 68,
-   "conditionId": "15",
+   "temperature": 70,
+   "highTemperature": 70,
+   "lowTemperature": 70,
+   "conditionId": "7",
    "gust": 17,
-   "precipitation": 51,
+   "precipitation": 43,
    "link": {
     "language": "en-US",
     "rel": [
      "30313"
     ],
-    "href": "http://www.accuweather.com/en/us/mercedes-benz-stadium-ga/30303/hourly-weather-forecast/17252_poi?day=2&hbhhour=13&lang=en-us",
+    "href": "http://www.accuweather.com/en/us/mercedes-benz-stadium-ga/30303/hourly-weather-forecast/17252_poi?day=1&hbhhour=13&lang=en-us",
     "text": "Weather",
     "shortText": "Weather",
     "isExternal": true,
@@ -274,6 +274,8 @@
      "homeShootoutScore": "0",
      "awayShootoutScore": "0",
      "gameResult": "W",
+     "leagueName": "National Football League",
+     "leagueAbbreviation": "NFL",
      "opponent": {
       "id": "25",
       "uid": "s:20~l:28~t:25",
@@ -338,9 +340,7 @@
        }
       ]
      },
-     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
-     "leagueName": "National Football League",
-     "leagueAbbreviation": "NFL"
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png"
     },
     {
      "id": "401873025",
@@ -452,6 +452,8 @@
      "homeShootoutScore": "0",
      "awayShootoutScore": "0",
      "gameResult": "L",
+     "leagueName": "National Football League",
+     "leagueAbbreviation": "NFL",
      "opponent": {
       "id": "4",
       "uid": "s:20~l:28~t:4",
@@ -516,9 +518,7 @@
        }
       ]
      },
-     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
-     "leagueName": "National Football League",
-     "leagueAbbreviation": "NFL"
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png"
     },
     {
      "id": "401873058",
@@ -630,6 +630,8 @@
      "homeShootoutScore": "0",
      "awayShootoutScore": "0",
      "gameResult": "L",
+     "leagueName": "National Football League",
+     "leagueAbbreviation": "NFL",
      "opponent": {
       "id": "16",
       "uid": "s:20~l:28~t:16",
@@ -694,9 +696,7 @@
        }
       ]
      },
-     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
-     "leagueName": "National Football League",
-     "leagueAbbreviation": "NFL"
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png"
     }
    ]
   },
@@ -788,8 +788,6 @@
      "homeShootoutScore": "0",
      "awayShootoutScore": "0",
      "gameResult": "W",
-     "leagueName": "National Football League",
-     "leagueAbbreviation": "NFL",
      "opponent": {
       "id": "16",
       "uid": "s:20~l:28~t:16",
@@ -854,7 +852,9 @@
        }
       ]
      },
-     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png"
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
+     "leagueName": "National Football League",
+     "leagueAbbreviation": "NFL"
     },
     {
      "id": "401873042",
@@ -2677,7 +2677,7 @@
   {
    "provider": {
     "id": "100",
-    "name": "DraftKings",
+    "name": "Draft Kings",
     "priority": 1,
     "logos": [
      {
@@ -2702,7 +2702,7 @@
    "awayTeamOdds": {
     "favorite": true,
     "underdog": false,
-    "moneyLine": -312,
+    "moneyLine": -314,
     "spreadOdds": -112.0,
     "team": {
      "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2026/teams/8?lang=en&region=us"
@@ -2713,7 +2713,7 @@
    "homeTeamOdds": {
     "favorite": false,
     "underdog": true,
-    "moneyLine": 253,
+    "moneyLine": 255,
     "spreadOdds": -107.0,
     "team": {
      "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2026/teams/1?lang=en&region=us"
@@ -2728,7 +2728,7 @@
       "home",
       "desktop",
       "bets",
-      "draftkings"
+      "draft-kings"
      ],
      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118088%3Foutcomes%3D0ML84695521_1",
      "text": "Home Bet",
@@ -2752,7 +2752,7 @@
       "away",
       "desktop",
       "bets",
-      "draftkings"
+      "draft-kings"
      ],
      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118088%3Foutcomes%3D0ML84695521_3",
      "text": "Away Bet",
@@ -2885,14 +2885,14 @@
     "shortDisplayName": "ML",
     "home": {
      "close": {
-      "odds": "+253",
+      "odds": "+255",
       "link": {
        "language": "en-US",
        "rel": [
         "home",
         "desktop",
         "bets",
-        "draftkings"
+        "draft-kings"
        ],
        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118088%3Foutcomes%3D0ML84695521_1",
        "text": "Home Bet",
@@ -2917,14 +2917,14 @@
     },
     "away": {
      "close": {
-      "odds": "-312",
+      "odds": "-314",
       "link": {
        "language": "en-US",
        "rel": [
         "away",
         "desktop",
         "bets",
-        "draftkings"
+        "draft-kings"
        ],
        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118088%3Foutcomes%3D0ML84695521_3",
        "text": "Away Bet",
@@ -3256,7 +3256,6 @@
    "records": []
   }
  ],
- "winprobability": [],
  "predictor": {
   "header": "Matchup Predictor",
   "homeTeam": {
@@ -3268,6 +3267,7 @@
    "gameProjection": "80.3"
   }
  },
+ "winprobability": [],
  "news": {
   "header": "NFL News",
   "link": {
@@ -3284,6 +3284,579 @@
    "isPremium": false
   },
   "articles": [
+   {
+    "id": 50672149,
+    "nowId": "1-50672149",
+    "contentKey": "50672149-1-6-1",
+    "dataSourceIdentifier": "440a827ef13ae",
+    "type": "Story",
+    "headline": "Week 13 betting preview: Analysis, best bets, TD predictions for Sunday",
+    "description": "Our experts dive into the odds and player props for Week 13 and offer their betting tips and favorite plays.",
+    "lastModified": "2026-12-06T08:20:14Z",
+    "published": "2026-12-06T08:20:14Z",
+    "images": [
+     {
+      "dataSourceIdentifier": "8d23047ea3b52",
+      "id": 50677049,
+      "type": "header",
+      "name": "Caleb Williams [608x342]",
+      "caption": "Caleb Williams and the Bears will put their six-game winning streak on the line against the Jaguars.",
+      "alt": "Caleb Williams throws the ball over a defender.",
+      "credit": "Harry Murphy/Getty Images",
+      "height": 342,
+      "width": 608,
+      "url": "https://a.espncdn.com/photo/2026/1203/r1755144_608x342_16-9.jpg"
+     },
+     {
+      "dataSourceIdentifier": "e5c8660ef0d94",
+      "id": 50683600,
+      "type": "header",
+      "name": "Jahmyr Gibbs [608x342]",
+      "caption": "Jahmyr Gibbs has scored a league-high 18 total TDs and reached the end zone in every game but one.",
+      "alt": "Jahmyr Gibbs",
+      "credit": "Lauren Leigh Bacho/Getty Images",
+      "height": 342,
+      "width": 608,
+      "url": "https://a.espncdn.com/photo/2026/1204/r1755442_608x342_16-9.jpg"
+     },
+     {
+      "type": "Media",
+      "name": "Dan O says TRUST is the key to Caleb Williams\u2019 emergence in Year 3",
+      "caption": "NFL Live\u2019s Molly McGrath is joined by Courtney Cronin to discuss the chemistry between Caleb Williams and Rome Odunze as Chicago is riding a six-game win streak. ",
+      "height": 324,
+      "width": 576,
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1201/ss_20261201_170612211_37710251070/ss_20261201_170612211_37710251070.jpg"
+     }
+    ],
+    "categories": [
+     {
+      "id": 611584,
+      "type": "league",
+      "guid": "550a1e9e-377e-3019-bf5e-19c027d50a49",
+      "description": "Sports Betting",
+      "sportId": 22000,
+      "leagueId": 22000,
+      "league": {
+       "id": 22000,
+       "description": "Sports Betting"
+      }
+     },
+     {
+      "id": 137817,
+      "type": "topic",
+      "guid": "14f579db-79ec-a898-9405-8fec63e16063",
+      "description": "news \u2013 sports betting",
+      "sportId": 0,
+      "topicId": 179
+     },
+     {
+      "id": 9572,
+      "type": "league",
+      "uid": "s:20~l:28",
+      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
+      "description": "NFL",
+      "sportId": 28,
+      "leagueId": 28,
+      "league": {
+       "id": 28,
+       "description": "NFL",
+       "abbreviation": "NFL",
+       "links": {
+        "mobile": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        },
+        "web": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 129297,
+      "type": "topic",
+      "guid": "ffd795dd-dc60-d4c3-f868-831dc2ec21b3",
+      "description": "news - nfl",
+      "sportId": 0,
+      "topicId": 121
+     },
+     {
+      "id": 1750,
+      "type": "team",
+      "uid": "s:20~l:28~t:3",
+      "guid": "19d73366-b5a5-cca2-a176-a2c024ce0bb3",
+      "description": "Chicago Bears",
+      "sportId": 28,
+      "teamId": 3,
+      "team": {
+       "id": 3,
+       "description": "Chicago Bears",
+       "abbreviation": "CHI",
+       "shortDisplayName": "Bears",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/chi/chicago-bears"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/chi/chicago-bears"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 2996,
+      "type": "team",
+      "uid": "s:20~l:28~t:30",
+      "guid": "ca6fb778-cbf6-d9a3-3e93-01230335fcab",
+      "description": "Jacksonville Jaguars",
+      "sportId": 28,
+      "teamId": 30,
+      "team": {
+       "id": 30,
+       "description": "Jacksonville Jaguars",
+       "abbreviation": "JAX",
+       "shortDisplayName": "Jaguars",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/jax/jacksonville-jaguars"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/jax/jacksonville-jaguars"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 1920,
+      "type": "team",
+      "uid": "s:20~l:28~t:16",
+      "guid": "3db556c9-ed76-a7a5-4ccb-a92fc6db4334",
+      "description": "Minnesota Vikings",
+      "sportId": 28,
+      "teamId": 16,
+      "team": {
+       "id": 16,
+       "description": "Minnesota Vikings",
+       "abbreviation": "MIN",
+       "shortDisplayName": "Vikings",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/min/minnesota-vikings"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/min/minnesota-vikings"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 1805,
+      "type": "team",
+      "uid": "s:20~l:28~t:8",
+      "guid": "56caffee-178d-f6f2-a076-b277486b8c32",
+      "description": "Detroit Lions",
+      "sportId": 28,
+      "teamId": 8,
+      "team": {
+       "id": 8,
+       "description": "Detroit Lions",
+       "abbreviation": "DET",
+       "shortDisplayName": "Lions",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/det/detroit-lions"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/det/detroit-lions"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 1861,
+      "type": "team",
+      "uid": "s:20~l:28~t:9",
+      "guid": "06cd3bcf-7a86-53d4-28e7-aa049dd36261",
+      "description": "Green Bay Packers",
+      "sportId": 28,
+      "teamId": 9,
+      "team": {
+       "id": 9,
+       "description": "Green Bay Packers",
+       "abbreviation": "GB",
+       "shortDisplayName": "Packers",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/gb/green-bay-packers"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/gb/green-bay-packers"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 2664,
+      "type": "team",
+      "uid": "s:20~l:28~t:4",
+      "guid": "75b8623b-8926-b411-0476-3d3602b78523",
+      "description": "Cincinnati Bengals",
+      "sportId": 28,
+      "teamId": 4,
+      "team": {
+       "id": 4,
+       "description": "Cincinnati Bengals",
+       "abbreviation": "CIN",
+       "shortDisplayName": "Bengals",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 2432,
+      "type": "team",
+      "uid": "s:20~l:28~t:7",
+      "guid": "51042145-e3c1-0694-ae0d-f720342ff8fc",
+      "description": "Denver Broncos",
+      "sportId": 28,
+      "teamId": 7,
+      "team": {
+       "id": 7,
+       "description": "Denver Broncos",
+       "abbreviation": "DEN",
+       "shortDisplayName": "Broncos",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/den/denver-broncos"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/den/denver-broncos"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 442886,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:4429059",
+      "guid": "bd8cfa24-9145-3c9e-b8e7-60669972052c",
+      "description": "Woody Marks",
+      "sportId": 28,
+      "athleteId": 4429059,
+      "athlete": {
+       "id": 4429059,
+       "description": "Woody Marks",
+       "links": {
+        "mobile": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4429059/woody-marks"
+         }
+        },
+        "web": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4429059/woody-marks"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 537065,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:4869961",
+      "guid": "d7162f29-5582-3f8e-9288-2f052970127e",
+      "description": "Chris Bell",
+      "sportId": 28,
+      "athleteId": 4869961,
+      "athlete": {
+       "id": 4869961,
+       "description": "Chris Bell",
+       "links": {
+        "mobile": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4869961/chris-bell"
+         }
+        },
+        "web": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4869961/chris-bell"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 440183,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:4686422",
+      "guid": "af81d35e-f3fe-332c-a099-3e7fc4e81130",
+      "description": "Xavier Hutchinson",
+      "sportId": 28,
+      "athleteId": 4686422,
+      "athlete": {
+       "id": 4686422,
+       "description": "Xavier Hutchinson",
+       "links": {
+        "mobile": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4686422/xavier-hutchinson"
+         }
+        },
+        "web": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4686422/xavier-hutchinson"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 529389,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:4361370",
+      "guid": "b36899c0-cd91-5c48-6b32-ec65159c9bb3",
+      "description": "Chris Olave",
+      "sportId": 28,
+      "athleteId": 4361370,
+      "athlete": {
+       "id": 4361370,
+       "description": "Chris Olave",
+       "links": {
+        "mobile": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4361370/chris-olave"
+         }
+        },
+        "web": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4361370/chris-olave"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 444378,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:4430807",
+      "guid": "6667bcb0-dad1-3345-8e5a-a67ed4b010b0",
+      "description": "Bijan Robinson",
+      "sportId": 28,
+      "athleteId": 4430807,
+      "athlete": {
+       "id": 4430807,
+       "description": "Bijan Robinson",
+       "links": {
+        "mobile": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4430807/bijan-robinson"
+         }
+        },
+        "web": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4430807/bijan-robinson"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 493077,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:4433970",
+      "guid": "460fbf74-c64d-3862-b942-852d104e94dd",
+      "description": "JJ McCarthy",
+      "sportId": 28,
+      "athleteId": 4433970,
+      "athlete": {
+       "id": 4433970,
+       "description": "JJ McCarthy",
+       "links": {
+        "mobile": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4433970/jj-mccarthy"
+         }
+        },
+        "web": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4433970/jj-mccarthy"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 2203,
+      "type": "team",
+      "uid": "s:20~l:28~t:2",
+      "guid": "232afaf2-01ac-fcc2-8bd6-66550df1703a",
+      "description": "Buffalo Bills",
+      "sportId": 28,
+      "teamId": 2,
+      "team": {
+       "id": 2,
+       "description": "Buffalo Bills",
+       "abbreviation": "BUF",
+       "shortDisplayName": "Bills",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/buf/buffalo-bills"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/buf/buffalo-bills"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 491424,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:4431586",
+      "guid": "3b7ee967-5e4a-339a-91fd-4115e3308092",
+      "description": "Chop Robinson",
+      "sportId": 28,
+      "athleteId": 4431586,
+      "athlete": {
+       "id": 4431586,
+       "description": "Chop Robinson",
+       "links": {
+        "mobile": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4431586/chop-robinson"
+         }
+        },
+        "web": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4431586/chop-robinson"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 379823,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:4035369",
+      "guid": "3d2c970c-ba26-bcf9-3e98-bd833dd57be6",
+      "description": "Jeffery Simmons",
+      "sportId": 28,
+      "athleteId": 4035369,
+      "athlete": {
+       "id": 4035369,
+       "description": "Jeffery Simmons",
+       "links": {
+        "mobile": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4035369/jeffery-simmons"
+         }
+        },
+        "web": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4035369/jeffery-simmons"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 492995,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:4876017",
+      "guid": "265dea72-f88b-38e4-be49-2a85cc9e0181",
+      "description": "Carson Schwesinger",
+      "sportId": 28,
+      "athleteId": 4876017,
+      "athlete": {
+       "id": 4876017,
+       "description": "Carson Schwesinger",
+       "links": {
+        "mobile": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4876017/carson-schwesinger"
+         }
+        },
+        "web": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4876017/carson-schwesinger"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 696414,
+      "type": "contributor",
+      "guid": "a9526b3a-e70d-366c-8a8d-d84a4864a455",
+      "description": "Mike Clay",
+      "slug": "mike-clay",
+      "contributor": {
+       "id": 2377,
+       "description": "Mike Clay"
+      }
+     }
+    ],
+    "byline": "Ben Solak, Seth Walder, Matt Bowen and Mike Clay",
+    "links": {
+     "api": {
+      "self": {
+       "href": "https://content.core.api.espn.com/v1/sports/news/50672149"
+      }
+     },
+     "app": {
+      "sportscenter": {
+       "href": "sportscenter://x-callback-url/showStory?uid=50672149"
+      }
+     },
+     "mobile": {
+      "href": "http://m.espn.go.com/wireless/story?storyId=50672149"
+     },
+     "web": {
+      "href": "https://www.espn.com/espn/betting/story/_/id/50672149/week-13-nfl-odds-touchdown-props-best-bets-sunday-games"
+     }
+    },
+    "premium": false
+   },
    {
     "id": 50656912,
     "nowId": "1-50656912",
@@ -5506,157 +6079,6 @@
      }
     },
     "premium": false
-   },
-   {
-    "id": 50693720,
-    "nowId": "1-50693720",
-    "contentKey": "50693720-1-5-1",
-    "dataSourceIdentifier": "d1dee15abb6dd",
-    "type": "HeadlineNews",
-    "headline": "Patriots activate WR Romeo Doubs (scapula) from IR",
-    "description": "The Patriots have activated wide receiver Romeo Doubs from injured reserve ahead of Sunday's showdown against the Bills.",
-    "lastModified": "2026-12-05T21:26:27Z",
-    "published": "2026-12-05T21:26:27Z",
-    "images": [
-     {
-      "dataSourceIdentifier": "d898c23e9fdac",
-      "id": 50693627,
-      "type": "header",
-      "name": "Romeo Doubs [1296x729]",
-      "alt": "Romeo Doubs",
-      "credit": "David Rosenblum/Icon Sportswire",
-      "height": 729,
-      "width": 1296,
-      "url": "https://a.espncdn.com/photo/2026/1205/r1755963_1296x729_16-9.jpg"
-     },
-     {
-      "type": "Media",
-      "name": "Patriots' options on defense after Christian Barmore ruled out",
-      "caption": "Mike Reiss reports on the options the Patriots have on defense in their upcoming matchup against the Bills.",
-      "height": 324,
-      "width": 576,
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1204/dm_261204_Patriots_options_on_defense_after_Christian_Barmore_ruled_out/dm_261204_Patriots_options_on_defense_after_Christian_Barmore_ruled_out.jpg"
-     }
-    ],
-    "categories": [
-     {
-      "id": 9572,
-      "type": "league",
-      "uid": "s:20~l:28",
-      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
-      "description": "NFL",
-      "sportId": 28,
-      "leagueId": 28,
-      "league": {
-       "id": 28,
-       "description": "NFL",
-       "abbreviation": "NFL",
-       "links": {
-        "mobile": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        },
-        "web": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 2321,
-      "type": "team",
-      "uid": "s:20~l:28~t:17",
-      "guid": "0078f353-fe3e-67ed-a42c-43cca0568e21",
-      "description": "New England Patriots",
-      "sportId": 28,
-      "teamId": 17,
-      "team": {
-       "id": 17,
-       "description": "New England Patriots",
-       "abbreviation": "NE",
-       "shortDisplayName": "Patriots",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/ne/new-england-patriots"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/ne/new-england-patriots"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 409224,
-      "type": "topic",
-      "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
-      "description": "news",
-      "sportId": 0,
-      "topicId": 781
-     },
-     {
-      "id": 530093,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:4361432",
-      "guid": "931aa964-f11a-a6ef-f449-c1649f193837",
-      "description": "Romeo Doubs",
-      "sportId": 28,
-      "athleteId": 4361432,
-      "athlete": {
-       "id": 4361432,
-       "description": "Romeo Doubs",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4361432/romeo-doubs"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4361432/romeo-doubs"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 696440,
-      "type": "contributor",
-      "guid": "bdee10fe-a1a2-3ced-87dd-43089bf47931",
-      "description": "Mike Reiss",
-      "slug": "mike-reiss",
-      "contributor": {
-       "id": 1800,
-       "description": "Mike Reiss"
-      }
-     }
-    ],
-    "byline": "Mike Reiss",
-    "links": {
-     "api": {
-      "self": {
-       "href": "https://content.core.api.espn.com/v1/sports/news/50693720"
-      }
-     },
-     "app": {
-      "sportscenter": {
-       "href": "sportscenter://x-callback-url/showStory?uid=50693720"
-      }
-     },
-     "mobile": {
-      "href": "http://m.espn.go.com/nfl/story?storyId=50693720"
-     },
-     "web": {
-      "href": "https://www.espn.com/nfl/story/_/id/50693720/patriots-activate-wr-romeo-doubs-scapula-source-says"
-     }
-    },
-    "premium": false
    }
   ]
  },
@@ -6332,7 +6754,7 @@
       "awayTeamOdds": {
        "favorite": true,
        "underdog": false,
-       "moneyLine": -312,
+       "moneyLine": -314,
        "spreadOdds": -112.0,
        "open": {
         "favorite": true,
@@ -6371,12 +6793,12 @@
          "american": "-112"
         },
         "moneyLine": {
-         "value": 1.32,
-         "displayValue": "25/78",
-         "alternateDisplayValue": "-312",
-         "decimal": 1.32,
-         "fraction": "25/78",
-         "american": "-312"
+         "value": 1.31,
+         "displayValue": "50/157",
+         "alternateDisplayValue": "-314",
+         "decimal": 1.31,
+         "fraction": "50/157",
+         "american": "-314"
         }
        },
        "team": {
@@ -6386,7 +6808,7 @@
       "homeTeamOdds": {
        "favorite": false,
        "underdog": true,
-       "moneyLine": 253,
+       "moneyLine": 255,
        "spreadOdds": -107.0,
        "open": {
         "favorite": false,
@@ -6425,12 +6847,12 @@
          "american": "-107"
         },
         "moneyLine": {
-         "value": 3.53,
-         "displayValue": "253/100",
-         "alternateDisplayValue": "+253",
-         "decimal": 3.53,
-         "fraction": "253/100",
-         "american": "+253"
+         "value": 3.55,
+         "displayValue": "51/20",
+         "alternateDisplayValue": "+255",
+         "decimal": 3.55,
+         "fraction": "51/20",
+         "american": "+255"
         }
        },
        "team": {
@@ -6904,27 +7326,27 @@
     "type": "team"
    },
    {
-    "ticketName": "12/6 vs Lions 999 tickets left",
+    "ticketName": "12/6 vs Lions 868 tickets left",
     "ticketLink": "https://www.vividseats.com/atlanta-falcons-tickets-atlanta-mercedes-benz-stadium-3-5-2026/production/6487168?wsUser=717",
     "type": "event"
    },
    {
-    "ticketName": "12/13 @ Browns 5882 tickets left",
+    "ticketName": "12/13 @ Browns 5889 tickets left",
     "ticketLink": "https://www.vividseats.com/cleveland-browns-tickets-cleveland-huntington-bank-field-3-6-2026/production/6489435?wsUser=717",
     "type": "event"
    },
    {
-    "ticketName": "12/20 @ Commanders 4835 tickets left",
+    "ticketName": "12/20 @ Commanders 4840 tickets left",
     "ticketLink": "https://www.vividseats.com/washington-commanders-tickets-landover-northwest-stadium-3-8-2026/production/6493330?wsUser=717",
     "type": "event"
    },
    {
-    "ticketName": "12/27 vs Buccaneers 6989 tickets left",
+    "ticketName": "12/27 vs Buccaneers 6982 tickets left",
     "ticketLink": "https://www.vividseats.com/atlanta-falcons-tickets-atlanta-mercedes-benz-stadium-3-3-2026/production/6487139?wsUser=717",
     "type": "event"
    },
    {
-    "ticketName": "1/3 vs Saints 5424 tickets left",
+    "ticketName": "1/3 vs Saints 5425 tickets left",
     "ticketLink": "https://www.vividseats.com/atlanta-falcons-tickets-atlanta-mercedes-benz-stadium-3-2-2026/production/6487101?wsUser=717",
     "type": "event"
    },
@@ -6938,7 +7360,7 @@
    "opponentTeamName": "Lions",
    "currentTeamName": "Falcons",
    "venueName": "Mercedes-Benz Stadium",
-   "summary": "Tickets as low as $99",
+   "summary": "Tickets as low as $92",
    "date": "2026-12-06T18:00Z",
    "dateDay": "Sun",
    "homeAway": "home",
