@@ -543,7 +543,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
         "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/pit.png"
        },
-       "score": "7",
+       "score": "10",
        "linescores": [
         {
          "value": 0.0,
@@ -554,6 +554,16 @@
          "value": 7.0,
          "displayValue": "7",
          "period": 2
+        },
+        {
+         "value": 3.0,
+         "displayValue": "3",
+         "period": 3
+        },
+        {
+         "value": 0.0,
+         "displayValue": "0",
+         "period": 4
         }
        ],
        "statistics": [],
@@ -684,7 +694,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
         "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/hou.png"
        },
-       "score": "3",
+       "score": "10",
        "linescores": [
         {
          "value": 0.0,
@@ -695,6 +705,16 @@
          "value": 3.0,
          "displayValue": "3",
          "period": 2
+        },
+        {
+         "value": 7.0,
+         "displayValue": "7",
+         "period": 3
+        },
+        {
+         "value": 0.0,
+         "displayValue": "0",
+         "period": 4
         }
        ],
        "statistics": [],
@@ -724,71 +744,94 @@
      "notes": [],
      "situation": {
       "lastPlay": {
-       "id": "4018731072197",
+       "id": "4018731073070",
        "type": {
-        "id": "65",
-        "text": "End of Half",
-        "abbreviation": "EH"
+        "id": "8",
+        "text": "Penalty",
+        "abbreviation": "PEN"
        },
-       "text": "END QUARTER 2",
+       "text": "(13:37) C.Stroud pass incomplete short left to X.Hutchinson.\nPenalty on PIT-C.Heyward, Roughing the Passer, offsetting, enforced at PIT 34 - No Play.\nPenalty on HST-E.Ingram, Offensive Holding, offsetting.",
        "scoreValue": 0,
        "team": {
         "id": "34"
        },
        "probability": {
         "tiePercentage": 0.0,
-        "homeWinPercentage": 0.6468,
-        "awayWinPercentage": 0.35319999999999996,
+        "homeWinPercentage": 0.4049,
+        "awayWinPercentage": 0.5951,
         "secondsLeft": 0
        },
        "statYardage": 0,
        "drive": {
-        "description": "1 play, -1 yard, 0:05",
+        "description": "6 plays, 26 yards, 3:34",
         "start": {
-         "yardLine": 65,
-         "text": "HOU 35"
-        },
-        "end": {
-         "yardLine": 65,
-         "text": "HOU 35"
+         "yardLine": 60,
+         "text": "HOU 40"
         },
         "timeElapsed": {
-         "displayValue": "0:05"
-        },
-        "result": "END OF HALF"
+         "displayValue": "3:34"
+        }
        },
        "start": {
-        "yardLine": 66,
+        "yardLine": 34,
         "team": {
          "id": "34"
         }
        },
        "end": {
-        "yardLine": 66,
+        "yardLine": 34,
         "team": {
          "id": "34"
         }
-       }
+       },
+       "athletesInvolved": [
+        {
+         "id": "4686422",
+         "fullName": "Xavier Hutchinson",
+         "displayName": "Xavier Hutchinson",
+         "shortName": "X. Hutchinson",
+         "links": [
+          {
+           "rel": [
+            "playercard",
+            "desktop",
+            "athlete"
+           ],
+           "href": "https://www.espn.com/nfl/player/_/id/4686422/xavier-hutchinson"
+          }
+         ],
+         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4686422.png",
+         "jersey": "19",
+         "position": "WR",
+         "team": {
+          "id": "34"
+         }
+        }
+       ]
       },
-      "down": 1,
-      "yardLine": 66,
-      "distance": 11,
+      "down": 2,
+      "yardLine": 34,
+      "distance": 6,
+      "downDistanceText": "2nd & 6 at PIT 34",
+      "shortDownDistanceText": "2nd & 6",
+      "possessionText": "PIT 34",
       "isRedZone": false,
       "homeTimeouts": 3,
-      "awayTimeouts": 3
+      "awayTimeouts": 3,
+      "possession": "34"
      },
      "status": {
-      "clock": 0.0,
-      "displayClock": "0:00",
-      "period": 2,
+      "clock": 817.0,
+      "displayClock": "13:37",
+      "period": 4,
       "type": {
-       "id": "23",
-       "name": "STATUS_HALFTIME",
+       "id": "2",
+       "name": "STATUS_IN_PROGRESS",
        "state": "in",
        "completed": false,
-       "description": "Halftime",
-       "detail": "Halftime",
-       "shortDetail": "Halftime"
+       "description": "In Progress",
+       "detail": "13:37 - 4th Quarter",
+       "shortDetail": "13:37 - 4th"
       },
       "isTBDFlex": false
      },
@@ -808,8 +851,8 @@
        "abbreviation": "PYDS",
        "leaders": [
         {
-         "displayValue": "13/20, 213 YDS, 1 TD",
-         "value": 213.0,
+         "displayValue": "15/23, 250 YDS, 1 TD",
+         "value": 250.0,
          "athlete": {
           "id": "3116407",
           "fullName": "Mason Rudolph",
@@ -848,8 +891,8 @@
        "abbreviation": "RYDS",
        "leaders": [
         {
-         "displayValue": "5 CAR, 28 YDS",
-         "value": 28.0,
+         "displayValue": "9 CAR, 44 YDS",
+         "value": 44.0,
          "athlete": {
           "id": "4429059",
           "fullName": "Woody Marks",
@@ -888,13 +931,13 @@
        "abbreviation": "RECYDS",
        "leaders": [
         {
-         "displayValue": "3 REC, 57 YDS",
-         "value": 57.0,
+         "displayValue": "4 REC, 83 YDS",
+         "value": 83.0,
          "athlete": {
-          "id": "4047650",
-          "fullName": "DK Metcalf",
-          "displayName": "DK Metcalf",
-          "shortName": "D. Metcalf",
+          "id": "4686422",
+          "fullName": "Xavier Hutchinson",
+          "displayName": "Xavier Hutchinson",
+          "shortName": "X. Hutchinson",
           "links": [
            {
             "rel": [
@@ -902,21 +945,21 @@
              "desktop",
              "athlete"
             ],
-            "href": "https://www.espn.com/nfl/player/_/id/4047650/dk-metcalf"
+            "href": "https://www.espn.com/nfl/player/_/id/4686422/xavier-hutchinson"
            }
           ],
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4047650.png",
-          "jersey": "4",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4686422.png",
+          "jersey": "19",
           "position": {
            "abbreviation": "WR"
           },
           "team": {
-           "id": "23"
+           "id": "34"
           },
           "active": true
          },
          "team": {
-          "id": "23"
+          "id": "34"
          }
         }
        ]
@@ -995,8 +1038,8 @@
    ],
    "weather": {
     "displayValue": "7",
-    "temperature": 58,
-    "highTemperature": 58,
+    "temperature": 59,
+    "highTemperature": 59,
     "conditionId": "Cloudy",
     "link": {
      "language": "en-US",
@@ -1011,17 +1054,17 @@
     }
    },
    "status": {
-    "clock": 0.0,
-    "displayClock": "0:00",
-    "period": 2,
+    "clock": 817.0,
+    "displayClock": "13:37",
+    "period": 4,
     "type": {
-     "id": "23",
-     "name": "STATUS_HALFTIME",
+     "id": "2",
+     "name": "STATUS_IN_PROGRESS",
      "state": "in",
      "completed": false,
-     "description": "Halftime",
-     "detail": "Halftime",
-     "shortDetail": "Halftime"
+     "description": "In Progress",
+     "detail": "13:37 - 4th Quarter",
+     "shortDetail": "13:37 - 4th"
     }
    }
   },
@@ -1053,7 +1096,7 @@
      "neutralSite": false,
      "conferenceCompetition": false,
      "playByPlayAvailable": true,
-     "recent": true,
+     "recent": false,
      "venue": {
       "id": "5348",
       "fullName": "Mercedes-Benz Stadium",
@@ -2705,7 +2748,7 @@
      "neutralSite": false,
      "conferenceCompetition": false,
      "playByPlayAvailable": true,
-     "recent": true,
+     "recent": false,
      "venue": {
       "id": "3679",
       "fullName": "Huntington Bank Field",
