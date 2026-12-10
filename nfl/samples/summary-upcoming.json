@@ -462,8 +462,6 @@
      "homeShootoutScore": "0",
      "awayShootoutScore": "0",
      "gameResult": "L",
-     "leagueName": "National Football League",
-     "leagueAbbreviation": "NFL",
      "opponent": {
       "id": "8",
       "uid": "s:20~l:28~t:8",
@@ -528,7 +526,9 @@
        }
       ]
      },
-     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png"
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
+     "leagueName": "National Football League",
+     "leagueAbbreviation": "NFL"
     },
     {
      "id": "401873093",
@@ -551,8 +551,6 @@
      "homeShootoutScore": "0",
      "awayShootoutScore": "0",
      "gameResult": "W",
-     "leagueName": "National Football League",
-     "leagueAbbreviation": "NFL",
      "opponent": {
       "id": "24",
       "uid": "s:20~l:28~t:24",
@@ -617,7 +615,9 @@
        }
       ]
      },
-     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png"
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
+     "leagueName": "National Football League",
+     "leagueAbbreviation": "NFL"
     },
     {
      "id": "401873105",
@@ -887,6 +887,8 @@
      "homeShootoutScore": "0",
      "awayShootoutScore": "0",
      "gameResult": "W",
+     "leagueName": "National Football League",
+     "leagueAbbreviation": "NFL",
      "opponent": {
       "id": "9",
       "uid": "s:20~l:28~t:9",
@@ -951,9 +953,7 @@
        }
       ]
      },
-     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
-     "leagueName": "National Football League",
-     "leagueAbbreviation": "NFL"
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png"
     },
     {
      "id": "401873077",
@@ -1065,8 +1065,6 @@
      "homeShootoutScore": "0",
      "awayShootoutScore": "0",
      "gameResult": "W",
-     "leagueName": "National Football League",
-     "leagueAbbreviation": "NFL",
      "opponent": {
       "id": "1",
       "uid": "s:20~l:28~t:1",
@@ -1131,7 +1129,9 @@
        }
       ]
      },
-     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png"
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png",
+     "leagueName": "National Football League",
+     "leagueAbbreviation": "NFL"
     },
     {
      "id": "401873106",
@@ -2734,7 +2734,7 @@
   {
    "provider": {
     "id": "100",
-    "name": "DraftKings",
+    "name": "Draft Kings",
     "priority": 1,
     "logos": [
      {
@@ -2759,7 +2759,7 @@
    "awayTeamOdds": {
     "favorite": true,
     "underdog": false,
-    "moneyLine": -230,
+    "moneyLine": -234,
     "spreadOdds": -115.0,
     "team": {
      "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2026/teams/16?lang=en&region=us"
@@ -2770,7 +2770,7 @@
    "homeTeamOdds": {
     "favorite": false,
     "underdog": true,
-    "moneyLine": 191,
+    "moneyLine": 194,
     "spreadOdds": -104.0,
     "team": {
      "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2026/teams/17?lang=en&region=us"
@@ -2785,7 +2785,7 @@
       "home",
       "desktop",
       "bets",
-      "draftkings"
+      "draft-kings"
      ],
      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118225%3Foutcomes%3D0ML84695658_1",
      "text": "Home Bet",
@@ -2809,7 +2809,7 @@
       "away",
       "desktop",
       "bets",
-      "draftkings"
+      "draft-kings"
      ],
      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118225%3Foutcomes%3D0ML84695658_3",
      "text": "Away Bet",
@@ -2942,14 +2942,14 @@
     "shortDisplayName": "ML",
     "home": {
      "close": {
-      "odds": "+191",
+      "odds": "+194",
       "link": {
        "language": "en-US",
        "rel": [
         "home",
         "desktop",
         "bets",
-        "draftkings"
+        "draft-kings"
        ],
        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118225%3Foutcomes%3D0ML84695658_1",
        "text": "Home Bet",
@@ -2974,14 +2974,14 @@
     },
     "away": {
      "close": {
-      "odds": "-230",
+      "odds": "-234",
       "link": {
        "language": "en-US",
        "rel": [
         "away",
         "desktop",
         "bets",
-        "draftkings"
+        "draft-kings"
        ],
        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118225%3Foutcomes%3D0ML84695658_3",
        "text": "Away Bet",
@@ -3314,195 +3314,43 @@
    "records": []
   }
  ],
- "article": {
-  "id": 50735437,
-  "nowId": "1-50735437",
-  "contentKey": "50735437-1-22-1",
-  "dataSourceIdentifier": "f5eaffcd10dd1",
-  "publishedkey": "nfl401873109",
-  "type": "Preview",
-  "gameId": "401873109",
-  "headline": "Back with Minnesota, Kirk Cousins hoping 2nd time is the charm as Vikings visit Patriots",
-  "description": "\u2014 Kirk Cousins is about to experience d\u00e9j\u00e0 vu for the second time this season.",
-  "title": "Back with Minnesota, Kirk Cousins hoping 2nd time is the charm as Vikings visit Patriots",
-  "linkText": "Back with Minnesota, Kirk Cousins hoping 2nd time is the charm as Vikings visit Patriots",
-  "categorized": "2026-12-09T22:29:36Z",
-  "originallyPosted": "2026-12-09T22:29:34Z",
-  "lastModified": "2026-12-09T22:29:36Z",
-  "published": "2026-12-09T22:29:34Z",
-  "root": "nfl",
-  "section": "NFL",
-  "source": "AP",
-  "images": [
+ "news": {
+  "header": "NFL News",
+  "link": {
+   "language": "en",
+   "rel": [
+    "index",
+    "desktop",
+    "league"
+   ],
+   "href": "https://www.espn.com/nfl/",
+   "text": "All NFL News",
+   "shortText": "All News",
+   "isExternal": false,
+   "isPremium": false
+  },
+  "articles": [
    {
+    "id": 50741776,
+    "nowId": "1-50741776",
+    "contentKey": "50741776-1-293-1",
+    "dataSourceIdentifier": "919293a56cd75",
     "type": "Media",
-    "name": "Rodgers: Cousins absolutely makes Vikings a legit Super Bowl contender",
-    "caption": "Rodgers: Cousins absolutely makes Vikings a legit Super Bowl contender",
-    "height": 324,
-    "width": 576,
-    "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/ss_20261209_082335673_3783301515/ss_20261209_082335673_3783301515.jpg"
-   }
-  ],
-  "video": [
-   {
-    "id": 50731341,
-    "dataSourceIdentifier": "70d2ed99c9a1c",
-    "cerebroId": "6b195656ea8ff31d11423eab",
-    "pccId": "d070b6ae-3ba7-4634-a971-9afc4e0f39b6",
-    "source": "espn",
-    "headline": "Rodgers: Cousins absolutely makes Vikings a legit Super Bowl contender",
-    "shortHeadline": "Rodgers: Cousins absolutely makes Vikings a legit Super Bowl contender",
-    "caption": "Rodgers: Cousins absolutely makes Vikings a legit Super Bowl contender",
-    "title": "Rodgers: Cousins absolutely makes Vikings a legit Super Bowl contender",
-    "description": "Rodgers: Cousins absolutely makes Vikings a legit Super Bowl contender",
-    "shortDescription": "Rodgers: Cousins absolutely makes Vikings a legit Super Bowl contender",
-    "lastModified": "2026-12-09T13:40:19Z",
-    "originalPublishDate": "2026-12-09T13:23:34Z",
-    "premium": false,
-    "syndicatable": true,
-    "duration": 52,
-    "videoRatio": "16:9",
-    "timeRestrictions": {
-     "embargoDate": "2026-12-09T13:23:32Z",
-     "expirationDate": "2026-12-31T13:23:00Z"
-    },
-    "deviceRestrictions": {
-     "devices": [
-      "settop",
-      "tablet",
-      "handset",
-      "ipad",
-      "desktop"
-     ],
-     "type": "whitelist"
-    },
-    "gameId": 401873109,
-    "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/ss_20261209_082335673_3783301515/ss_20261209_082335673_3783301515.jpg",
+    "headline": "Hawkins: Shedeur Sanders has everything that you cannot teach a QB",
+    "description": "Hawkins: Shedeur Sanders has everything that you cannot teach a QB",
+    "lastModified": "2026-12-10T14:51:14Z",
+    "published": "2026-12-10T14:51:14Z",
     "images": [
      {
-      "name": "Poster Image",
-      "caption": "",
+      "name": "Hawkins: Shedeur Sanders has everything that you cannot teach a QB",
+      "caption": "Hawkins: Shedeur Sanders has everything that you cannot teach a QB",
       "alt": "",
-      "credit": "",
       "height": 324,
       "width": 576,
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/ss_20261209_082335673_3783301515/ss_20261209_082335673_3783301515.jpg"
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1210/ss_20261210_093226306_3784536/ss_20261210_093226306_3784536.jpg"
      }
     ],
-    "posterImages": {
-     "default": {
-      "href": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/ss_20261209_082335673_3783301515/ss_20261209_082335673_3783301515_default.jpg",
-      "width": 576,
-      "height": 324
-     },
-     "firstFrame": {
-      "href": "https://cmp-espn.media.dssott.com/opp/img/espn/2026/1209/ss_20261209_082335673_3783301/ss_20261209_082335673_3783301/thumb-1-w720-h406-f4.jpg"
-     },
-     "full": {
-      "href": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/ss_20261209_082335673_3783301515/ss_20261209_082335673_3783301515.jpg"
-     },
-     "square": {
-      "href": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/ss_20261209_082335673_3783301515/ss_20261209_082335673_3783301515_1x1.jpg"
-     },
-     "wide": {
-      "href": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/ss_20261209_082335673_3783301515/ss_20261209_082335673_3783301515_5x2.jpg"
-     }
-    },
-    "links": {
-     "api": {
-      "artwork": {
-       "href": "https://artwork.api.espn.com/artwork/collections/media/d070b6ae-3ba7-4634-a971-9afc4e0f39b6"
-      },
-      "self": {
-       "href": "https://content.core.api.espn.com/v1/video/clips/50731341"
-      }
-     },
-     "mobile": {
-      "href": "https://watch.auth.api.espn.com/video/auth/brightcove/d070b6ae-3ba7-4634-a971-9afc4e0f39b6/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50731341/cousins-absolutely-makes-vikings-legit-super-bowl-contender",
-      "alert": {
-       "href": "https://m.espn.com/general/video/videoAlert?vid=50731341"
-      },
-      "progressiveDownload": {
-       "href": "https://watch.auth.api.espn.com/video/auth/brightcove/d070b6ae-3ba7-4634-a971-9afc4e0f39b6/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50731341/cousins-absolutely-makes-vikings-legit-super-bowl-contender"
-      },
-      "source": {
-       "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1209/ss_20261209_082335673_3783301/ss_20261209_082335673_3783301.mp4"
-      },
-      "streaming": {
-       "href": "https://watch.auth.api.espn.com/video/auth/brightcove/d070b6ae-3ba7-4634-a971-9afc4e0f39b6/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50731341/cousins-absolutely-makes-vikings-legit-super-bowl-contender"
-      }
-     },
-     "source": {
-      "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1209/ss_20261209_082335673_3783301/ss_20261209_082335673_3783301.mp4",
-      "HD": {
-       "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1209/ss_20261209_082335673_3783301/ss_20261209_082335673_3783301.mp4"
-      },
-      "HLS": {
-       "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/2026/1209/ss_20261209_082335673_3783301/ss_20261209_082335673_3783301/playlist.m3u8",
-       "HD": {
-        "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/2026/1209/ss_20261209_082335673_3783301/ss_20261209_082335673_3783301/playlist.m3u8"
-       },
-       "cmaf": {
-        "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/2026/1209/ss_20261209_082335673_3783301/ss_20261209_082335673_3783301/playlist.m3u8"
-       },
-       "shield": {
-        "href": "https://watch.auth.api.espn.com/video/auth/media/d070b6ae-3ba7-4634-a971-9afc4e0f39b6/asset"
-       }
-      },
-      "flash": {
-       "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1209/ss_20261209_082335673_3783301/ss_20261209_082335673_3783301.mp4"
-      },
-      "full": {
-       "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1209/ss_20261209_082335673_3783301/ss_20261209_082335673_3783301.mp4"
-      },
-      "mezzanine": {
-       "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1209/ss_20261209_082335673_3783301/ss_20261209_082335673_3783301.mp4"
-      }
-     },
-     "sportscenter": {
-      "href": "sportscenter://x-callback-url/showVideo?videoID=50731341&videoDSI=70d2ed99c9a1c"
-     },
-     "web": {
-      "href": "https://www.espn.com/video/clip/_/id/50731341/cousins-absolutely-makes-vikings-legit-super-bowl-contender",
-      "self": {
-       "href": "https://www.espn.com/video/clip/_/id/50731341/cousins-absolutely-makes-vikings-legit-super-bowl-contender",
-       "dsi": {
-        "href": "https://www.espn.com/video/clip?id=70d2ed99c9a1c"
-       }
-      },
-      "short": {
-       "href": "https://www.espn.com/video/clip/_/id/50731341/cousins-absolutely-makes-vikings-legit-super-bowl-contender"
-      }
-     }
-    },
     "categories": [
-     {
-      "id": 1920,
-      "type": "team",
-      "uid": "s:20~l:28~t:16",
-      "guid": "3db556c9-ed76-a7a5-4ccb-a92fc6db4334",
-      "description": "Minnesota Vikings",
-      "sportId": 28,
-      "teamId": 16,
-      "team": {
-       "id": 16,
-       "description": "Minnesota Vikings",
-       "abbreviation": "MIN",
-       "shortDisplayName": "Vikings",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/min/minnesota-vikings"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/min/minnesota-vikings"
-         }
-        }
-       }
-      }
-     },
      {
       "id": 9572,
       "type": "league",
@@ -3536,554 +3384,25 @@
       "description": "2 Star Rating"
      },
      {
-      "id": 103992,
+      "id": 466378,
       "type": "athlete",
-      "uid": "s:20~l:28~a:14880",
-      "guid": "53bec012-c2ed-bc7c-a8d5-438611f9faa1",
-      "description": "Kirk Cousins",
+      "uid": "s:20~l:28~a:4432762",
+      "guid": "fecbc03c-f8bf-342e-82be-991901cf6449",
+      "description": "Shedeur Sanders",
       "sportId": 28,
-      "athleteId": 14880,
+      "athleteId": 4432762,
       "athlete": {
-       "id": 14880,
-       "description": "Kirk Cousins",
+       "id": 4432762,
+       "description": "Shedeur Sanders",
        "links": {
         "mobile": {
          "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/14880/kirk-cousins"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/14880/kirk-cousins"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 435021,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:4262921",
-      "guid": "c7fb1996-2530-7f98-9f2f-572debf989f4",
-      "description": "Justin Jefferson",
-      "sportId": 28,
-      "athleteId": 4262921,
-      "athlete": {
-       "id": 4262921,
-       "description": "Justin Jefferson",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4262921/justin-jefferson"
+          "href": "https://www.espn.com/nfl/player/_/id/4432762/shedeur-sanders"
          }
         },
         "web": {
          "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4262921/justin-jefferson"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 702456,
-      "type": "contributor",
-      "guid": "2e89d40c-6a33-38aa-a252-3bbc74f5fe01",
-      "description": "Jordan Rodgers",
-      "slug": "jordan-rodgers",
-      "contributor": {
-       "id": 3206,
-       "description": "Jordan Rodgers"
-      }
-     },
-     {
-      "id": 803270,
-      "type": "topic",
-      "guid": "19469f63-1037-3b39-af81-a65925a1499f",
-      "description": "nfl super bowl",
-      "sportId": 0,
-      "topicId": 4407
-     },
-     {
-      "id": 730035,
-      "type": "editorialindicator",
-      "guid": "765b3968-7a2d-3d80-bded-8ba8b1e1cc03",
-      "description": "Verts - Exclude Content"
-     },
-     {
-      "id": 756046,
-      "type": "series",
-      "guid": "e114d885-c579-4bfb-b35c-4fc63c302d00",
-      "description": "Get Up!",
-      "series": {
-       "description": "Get Up!"
-      }
-     },
-     {
-      "type": "event",
-      "uid": "s:20~l:28~e:401873109",
-      "guid": "d7481146-c7c9-3ebf-969c-74f0336f3120",
-      "description": "Minnesota Vikings @ New England Patriots",
-      "eventId": 401873109,
-      "event": {
-       "id": 401873109,
-       "sport": "football",
-       "league": "nfl",
-       "description": "Minnesota Vikings @ New England Patriots"
-      }
-     }
-    ],
-    "ad": {
-     "bundle": "nfl_game_previews",
-     "sport": "nfl"
-    },
-    "contributingPartner": "wsc",
-    "contributingSystem": "wsc",
-    "tracking": {
-     "coverageType": "Analysis",
-     "leagueName": "NFL",
-     "program": "GetUp",
-     "sportName": "football",
-     "trackingId": "dm_NFL_can_kirk_cousins_lead_the_vikings_to_the_super_bowl_",
-     "trackingName": "COM_NFL Analysis (Rodgers: Cousins absolutely makes Vikings a legit Super Bowl contender) 2026/12/09 Get Up"
-    }
-   }
-  ],
-  "categories": [
-   {
-    "id": 9572,
-    "type": "league",
-    "uid": "s:20~l:28",
-    "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
-    "description": "NFL",
-    "sportId": 28,
-    "leagueId": 28,
-    "league": {
-     "id": 28,
-     "description": "NFL",
-     "abbreviation": "NFL",
-     "links": {
-      "mobile": {
-       "leagues": {
-        "href": "https://www.espn.com/nfl/"
-       }
-      },
-      "web": {
-       "leagues": {
-        "href": "https://www.espn.com/nfl/"
-       }
-      }
-     }
-    }
-   },
-   {
-    "id": 2321,
-    "type": "team",
-    "uid": "s:20~l:28~t:17",
-    "guid": "0078f353-fe3e-67ed-a42c-43cca0568e21",
-    "description": "New England Patriots",
-    "sportId": 28,
-    "teamId": 17,
-    "team": {
-     "id": 17,
-     "description": "New England Patriots",
-     "abbreviation": "NE",
-     "shortDisplayName": "Patriots",
-     "links": {
-      "mobile": {
-       "teams": {
-        "href": "https://www.espn.com/nfl/team/_/name/ne/new-england-patriots"
-       }
-      },
-      "web": {
-       "teams": {
-        "href": "https://www.espn.com/nfl/team/_/name/ne/new-england-patriots"
-       }
-      }
-     }
-    }
-   },
-   {
-    "id": 1920,
-    "type": "team",
-    "uid": "s:20~l:28~t:16",
-    "guid": "3db556c9-ed76-a7a5-4ccb-a92fc6db4334",
-    "description": "Minnesota Vikings",
-    "sportId": 28,
-    "teamId": 16,
-    "team": {
-     "id": 16,
-     "description": "Minnesota Vikings",
-     "abbreviation": "MIN",
-     "shortDisplayName": "Vikings",
-     "links": {
-      "mobile": {
-       "teams": {
-        "href": "https://www.espn.com/nfl/team/_/name/min/minnesota-vikings"
-       }
-      },
-      "web": {
-       "teams": {
-        "href": "https://www.espn.com/nfl/team/_/name/min/minnesota-vikings"
-       }
-      }
-     }
-    }
-   },
-   {
-    "type": "event",
-    "uid": "s:20~l:28~e:401873109",
-    "guid": "d7481146-c7c9-3ebf-969c-74f0336f3120",
-    "description": "Minnesota Vikings @ New England Patriots",
-    "eventId": 401873109,
-    "event": {
-     "id": 401873109,
-     "sport": "football",
-     "league": "nfl",
-     "description": "Minnesota Vikings @ New England Patriots"
-    }
-   }
-  ],
-  "keywords": [
-   "NFL",
-   "New England Patriots",
-   "Minnesota Vikings",
-   "Minnesota Vikings @ New England Patriots"
-  ],
-  "story": "FOXBOROUGH, Mass. -- \u2014 <a href=\"https://apnews.com/article/vikings-offense-cousins-jefferson-1d0c57965520cd1742edc915a5d186ec\"><a href=\"http://www.espn.com/nfl/player/_/id/14880/kirk-cousins\">Kirk Cousins</a></a> is about to experience d\u00e9j\u00e0 vu for the second time this season. \n\n\r\n              Since being traded back to <a href=\"https://apnews.com/hub/minnesota-vikings\">Minnesota</a>, the veteran became the ninth starting quarterback in NFL history to play against the same opponent while playing for two different teams. It also marks the 11th time a quarterback started against the same opponent with two different teams in the same season, including when Cousins did it earlier this season against the Raiders and 49ers.\n\n\r\n              Starting for Las Vegas on Nov. 8, Cousins and the Raiders lost to the <a href=\"http://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers\">San Francisco 49ers</a>. Then, following the Nov. 10 trade, he was back in San Francisco and under center for the Vikings when they lost 35-10 on Nov. 22.\n\n\r\n              He\u2019ll try to flip that familiar script Thursday night when he faces a <a href=\"https://apnews.com/article/patriots-analysis-tommy-devito-vrabel-fd3c75cf37b23a5aae9d529162809f06\"><a href=\"http://www.espn.com/nfl/team/_/name/ne/new-england-patriots\">New England Patriots</a></a> team he and the Raiders fell to 45-17 on the road back on Oct. 11.\n\n\r\n              \u201cI think you\u2019re grateful for every opportunity you get to step out there, and it\u2019s such a blessing to be able to play,\u201d Cousins said. \u201cIn \u201923 I had that taken away for a stretch, and I feel grateful to be back here, so there\u2019s a lot of gratitude, but there\u2019s also that sense of urgency to make good on what is a good opportunity too.\u201d \n\n\r\n              Of the previous instances of a starting quarterback playing against the same opponent while suiting up for two different teams, Norm Snead in 1974 was the only previous one to face the same team two times with two different teams in the same stadium. Snead played at Dallas while playing for the <a href=\"http://www.espn.com/nfl/team/_/name/nyg/new-york-giants\">New York Giants</a> and the 49ers that season.\n\n\r\n              Waiting for Cousins this time is a Patriots team that was <a href=\"https://apnews.com/article/bills-patriots-score-6d1b8d6ef8cf684b554424cc0f572c75\">won two straight games</a> with <a href=\"http://www.espn.com/nfl/player/_/id/4240391/tommy-devito\">Tommy DeVito</a> under center while <a href=\"http://www.espn.com/nfl/player/_/id/4431452/drake-maye\">Drake Maye</a> continues to recover from a broken fibula. New England\u2019s defense also dominated Cousins back in October, sacking him three times and holding him to 243 yards and a touchdown.\n\n\r\n              Though, Patriots coach Mike Vrabel said the differences between the Raiders and Vikings offenses make their previous look at Cousins mostly moot. \n\n\r\n              \u201cI think it\u2019s a different offense. I think he runs the show,\u201d Vrabel said. \u201cHe\u2019s very in control. He gets the ball out quick and he\u2019s decisive. He does a good job of moving around, he\u2019s not just a sitting duck. ... He\u2019s seen a lot of different coverages, seen a lot of different pressures, and so he never looks overly stressed.\u201d\n\n\r\n              <hl2>Need to know</hl2>\r\n              Minnesota (9-3) at New England (7-5)\n\n\r\n              When/where to watch: Thursday, 8:15 p.m. EST, Prime Video.\n\n\r\n              Latest odds: Vikings by 4 1/2\n\n\r\n              Against the spread: Vikings 7-5; Patriots 5-6-1.\n\n\r\n              Last week: Vikings beat Panthers 30-17; Patriots beat Bills 26-24.\n\n\r\n              Last meeting: Vikings beat Patriots 33-26 on Nov. 24, 2022, in Minneapolis\n\n\r\n              Series record: Patriots lead 9-5.\n\n\r\n              <hl2>Matchup to watch</hl2>\r\n              Vikings WR <a href=\"http://www.espn.com/nfl/player/_/id/4262921/justin-jefferson\">Justin Jefferson</a> vs. Patriots CB <a href=\"http://www.espn.com/nfl/player/_/id/4686772/christian-gonzalez\">Christian Gonzalez</a>. Jefferson is coming off a season-high 13 catches for 219 yards against the Panthers. He'll almost certainly be defended primarily by Gonzalez, who is coming off his two best games of the season.\n\n\r\n              <hl2>Stats and stuff</hl2>\r\n              \u2014 Cousins has 25 games with the Vikings of at least 300 passing yards and two touchdowns, 10 more than any other player in franchise history.\n\n\r\n              \u2014 Jefferson has 9,326 receiving yards, the most in NFL history by a player under 28. He also passed Randy Moss last week for second place in Vikings history, trailing Cris Carter (12,383).\n\n\r\n              \u2014 Vikings OLB <a href=\"http://www.espn.com/nfl/player/_/id/3133487/andrew-van-ginkel\">Andrew Van Ginkel</a>, who <a href=\"https://apnews.com/article/vikings-van-ginkel-injury-f5667491255fc5c047eaef86c6b40448\">suffered a season-ending shoulder injury</a> last week, is one of only three players in the league this season with at least 10 sacks and at least three forced fumbles.\n\n\r\n              \u2014 Vikings DT <a href=\"http://www.espn.com/nfl/player/_/id/4360277/jalen-redmond\">Jalen Redmond</a>, who in his third season has already established a career high with 11 quarterback hits, has 2\u00bd sacks in the past two games.\n\n\r\n              \u2014 The Patriots have a 3-0 record against the Vikings at Gillette Stadium. Minnesota is one of six teams New England has not lost to in the stadium during the regular season since it opened in 2002. The Vikings last won in New England on Sept. 17, 2000, when they beat the Patriots 21-13 in the since-demolished Foxboro Stadium.\n\n\r\n              \u2014 The Patriots are 9-0 under head coach Mike Vrabel when they don\u2019t have a turnover. The Patriots had their first game in the 2026 season with zero turnovers last week in their 26-24 win against Buffalo. \n\n\r\n              \u2014 The previous time the Patriots had back-to-back games with no turnovers was the last two games of the 2025 regular season at the N.Y. Jets (12/28) and vs. Miami (1/4/26). \n\n\r\n              \u2014 DeVito completed 76 percent of his passes (19 of 25) last week against Buffalo. \n\n\r\n              \u2014 RB <a href=\"http://www.espn.com/nfl/player/_/id/4569173/rhamondre-stevenson\">Rhamondre Stevenson</a> is in sixth place on the team\u2019s career list for rushing touchdowns (33). He needs one more rushing TD to tie LeGarrette Blount for fifth place and two to tie quarterback Steve Grogan for fourth place.\n\n\r\n              ------\n\n\r\n              AP Pro Football Writer Dave Campbell in Eagan, Minn., contributed to his report.\n\n\r\n              ------\n\n\r\n              \r\n                <a href=\"https://apnews.com/hub/nfl\">See AP\u2019s full NFL coverage here</a>",
-  "allowContentReactions": false,
-  "allowSearch": true,
-  "isLiveBlog": false,
-  "links": {
-   "api": {
-    "news": {
-     "href": "https://content.core.api.espn.com/v1/sports/news/50735437"
-    },
-    "self": {
-     "href": "https://content.core.api.espn.com/v1/sports/news/50735437"
-    }
-   },
-   "app": {
-    "sportscenter": {
-     "href": "sportscenter://x-callback-url/showStory?uid=50735437"
-    }
-   },
-   "mobile": {
-    "href": "http://m.espn.go.com/nfl/story?storyId=50735437"
-   },
-   "web": {
-    "href": "http://www.espn.com/nfl/preview?gameId=401873109"
-   }
-  },
-  "metrics": [
-   {
-    "count": 0,
-    "type": "views"
-   },
-   {
-    "count": 0,
-    "type": "fShares"
-   },
-   {
-    "count": 0,
-    "type": "tweets"
-   },
-   {
-    "count": 0,
-    "type": "comments"
-   },
-   {
-    "count": 0,
-    "type": "emails"
-   },
-   {
-    "count": 0,
-    "type": "votes"
-   },
-   {
-    "count": 0,
-    "type": "popularity"
-   }
-  ],
-  "premium": false
- },
- "winprobability": [],
- "predictor": {
-  "header": "Matchup Predictor",
-  "homeTeam": {
-   "id": "17",
-   "gameProjection": "30.3"
-  },
-  "awayTeam": {
-   "id": "16",
-   "gameProjection": "69.4"
-  }
- },
- "news": {
-  "header": "NFL News",
-  "link": {
-   "language": "en",
-   "rel": [
-    "index",
-    "desktop",
-    "league"
-   ],
-   "href": "https://www.espn.com/nfl/",
-   "text": "All NFL News",
-   "shortText": "All News",
-   "isExternal": false,
-   "isPremium": false
-  },
-  "articles": [
-   {
-    "id": 50726494,
-    "nowId": "1-50726494",
-    "contentKey": "50726494-1-6-1",
-    "dataSourceIdentifier": "644a438a57582",
-    "type": "Story",
-    "headline": "2027 NFL offseason: Early roster needs for all 32 teams for free agency, draft",
-    "description": "Edge rusher for the Titans? Line help for the Rams? DBs for the Steelers? We have offseason needs, free agents to watch and early draft targets for every team.",
-    "lastModified": "2026-12-10T11:33:05Z",
-    "published": "2026-12-10T11:33:05Z",
-    "images": [
-     {
-      "dataSourceIdentifier": "3e7f8e8219b31",
-      "id": 50728723,
-      "type": "header",
-      "name": "Robert Saleh [608x342]",
-      "credit": "Matthew Maxey/Icon Sportswire",
-      "height": 342,
-      "width": 608,
-      "url": "https://a.espncdn.com/photo/2026/1209/r1757593_608x342_16-9.jpg"
-     },
-     {
-      "type": "Media",
-      "name": "Jordan Rodgers: Belichick the only way Dak should stay on Cowboys",
-      "caption": "Jordan Rodgers: Belichick the only way Dak should stay on Cowboys",
-      "height": 324,
-      "width": 576,
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/ss_20261209_084833519_3783305537/ss_20261209_084833519_3783305537.jpg"
-     }
-    ],
-    "categories": [
-     {
-      "id": 9572,
-      "type": "league",
-      "uid": "s:20~l:28",
-      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
-      "description": "NFL",
-      "sportId": 28,
-      "leagueId": 28,
-      "league": {
-       "id": 28,
-       "description": "NFL",
-       "abbreviation": "NFL",
-       "links": {
-        "mobile": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        },
-        "web": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 409222,
-      "type": "topic",
-      "guid": "b66e959d-b64e-9bd6-7d5c-1bcb0d53c0cb",
-      "description": "daily",
-      "sportId": 0,
-      "topicId": 779
-     },
-     {
-      "id": 1583,
-      "type": "team",
-      "uid": "s:20~l:28~t:22",
-      "guid": "8fc7b962-95e1-3cb8-6a7d-b499de9ad546",
-      "description": "Arizona Cardinals",
-      "sportId": 28,
-      "teamId": 22,
-      "team": {
-       "id": 22,
-       "description": "Arizona Cardinals",
-       "abbreviation": "ARI",
-       "shortDisplayName": "Cardinals",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/ari/arizona-cardinals"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/ari/arizona-cardinals"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 1979,
-      "type": "team",
-      "uid": "s:20~l:28~t:1",
-      "guid": "49fd392a-86fe-4df3-1b77-9bbfa18b2ad5",
-      "description": "Atlanta Falcons",
-      "sportId": 28,
-      "teamId": 1,
-      "team": {
-       "id": 1,
-       "description": "Atlanta Falcons",
-       "abbreviation": "ATL",
-       "shortDisplayName": "Falcons",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/atl/atlanta-falcons"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/atl/atlanta-falcons"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 2830,
-      "type": "team",
-      "uid": "s:20~l:28~t:33",
-      "guid": "38248455-3da4-84e4-8090-98b5cc38ffdc",
-      "description": "Baltimore Ravens",
-      "sportId": 28,
-      "teamId": 33,
-      "team": {
-       "id": 33,
-       "description": "Baltimore Ravens",
-       "abbreviation": "BAL",
-       "shortDisplayName": "Ravens",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/bal/baltimore-ravens"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/bal/baltimore-ravens"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 2203,
-      "type": "team",
-      "uid": "s:20~l:28~t:2",
-      "guid": "232afaf2-01ac-fcc2-8bd6-66550df1703a",
-      "description": "Buffalo Bills",
-      "sportId": 28,
-      "teamId": 2,
-      "team": {
-       "id": 2,
-       "description": "Buffalo Bills",
-       "abbreviation": "BUF",
-       "shortDisplayName": "Bills",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/buf/buffalo-bills"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/buf/buffalo-bills"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 2146,
-      "type": "team",
-      "uid": "s:20~l:28~t:29",
-      "guid": "647c27bf-ab86-550e-5b83-91c29e73e4a9",
-      "description": "Carolina Panthers",
-      "sportId": 28,
-      "teamId": 29,
-      "team": {
-       "id": 29,
-       "description": "Carolina Panthers",
-       "abbreviation": "CAR",
-       "shortDisplayName": "Panthers",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/car/carolina-panthers"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/car/carolina-panthers"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 1750,
-      "type": "team",
-      "uid": "s:20~l:28~t:3",
-      "guid": "19d73366-b5a5-cca2-a176-a2c024ce0bb3",
-      "description": "Chicago Bears",
-      "sportId": 28,
-      "teamId": 3,
-      "team": {
-       "id": 3,
-       "description": "Chicago Bears",
-       "abbreviation": "CHI",
-       "shortDisplayName": "Bears",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/chi/chicago-bears"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/chi/chicago-bears"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 2664,
-      "type": "team",
-      "uid": "s:20~l:28~t:4",
-      "guid": "75b8623b-8926-b411-0476-3d3602b78523",
-      "description": "Cincinnati Bengals",
-      "sportId": 28,
-      "teamId": 4,
-      "team": {
-       "id": 4,
-       "description": "Cincinnati Bengals",
-       "abbreviation": "CIN",
-       "shortDisplayName": "Bengals",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals"
+          "href": "https://www.espn.com/nfl/player/_/id/4432762/shedeur-sanders"
          }
         }
        }
@@ -4117,351 +3436,242 @@
       }
      },
      {
-      "id": 1298,
-      "type": "team",
-      "uid": "s:20~l:28~t:6",
-      "guid": "b0fc8fb7-9dbe-e574-9008-6f0ee7c6b234",
-      "description": "Dallas Cowboys",
+      "id": 730035,
+      "type": "editorialindicator",
+      "guid": "765b3968-7a2d-3d80-bded-8ba8b1e1cc03",
+      "description": "Verts - Exclude Content"
+     },
+     {
+      "id": 756046,
+      "type": "series",
+      "guid": "e114d885-c579-4bfb-b35c-4fc63c302d00",
+      "description": "Get Up!",
+      "series": {
+       "description": "Get Up!"
+      }
+     }
+    ],
+    "links": {
+     "api": {
+      "artwork": {
+       "href": "https://artwork.api.espn.com/artwork/collections/media/db917cd4-79e4-4863-acd1-8e9450ead60f"
+      },
+      "self": {
+       "href": "https://content.core.api.espn.com/v1/video/clips/50741776"
+      }
+     },
+     "sportscenter": {
+      "href": "sportscenter://x-callback-url/showVideo?videoID=50741776&videoDSI=919293a56cd75"
+     },
+     "web": {
+      "href": "https://www.espn.com/video/clip/_/id/50741776/shedeur-sanders-everything-cannot-teach-qb",
+      "self": {
+       "href": "https://www.espn.com/video/clip/_/id/50741776/shedeur-sanders-everything-cannot-teach-qb",
+       "dsi": {
+        "href": "https://www.espn.com/video/clip?id=919293a56cd75"
+       }
+      }
+     }
+    },
+    "premium": false
+   },
+   {
+    "id": 50664996,
+    "nowId": "1-50664996",
+    "contentKey": "50664996-1-6-1",
+    "dataSourceIdentifier": "ec1cd343f8988",
+    "type": "Story",
+    "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
+    "description": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
+    "lastModified": "2026-12-10T14:17:03Z",
+    "published": "2026-12-10T14:17:03Z",
+    "images": [
+     {
+      "dataSourceIdentifier": "9c7115db7a5b2",
+      "id": 50664911,
+      "type": "header",
+      "name": "Bakemas [944x531]",
+      "caption": "Maye led off Bakemas with M&M cookies.",
+      "credit": "Ann Michael Maye/Instagram",
+      "height": 531,
+      "width": 944,
+      "url": "https://a.espncdn.com/photo/2026/1202/r1754515_944x531_16-9.png"
+     }
+    ],
+    "categories": [
+     {
+      "id": 9572,
+      "type": "league",
+      "uid": "s:20~l:28",
+      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
+      "description": "NFL",
       "sportId": 28,
-      "teamId": 6,
-      "team": {
-       "id": 6,
-       "description": "Dallas Cowboys",
-       "abbreviation": "DAL",
-       "shortDisplayName": "Cowboys",
+      "leagueId": 28,
+      "league": {
+       "id": 28,
+       "description": "NFL",
+       "abbreviation": "NFL",
        "links": {
         "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/dal/dallas-cowboys"
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
          }
         },
         "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/dal/dallas-cowboys"
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
          }
         }
        }
       }
      },
      {
-      "id": 2432,
-      "type": "team",
-      "uid": "s:20~l:28~t:7",
-      "guid": "51042145-e3c1-0694-ae0d-f720342ff8fc",
-      "description": "Denver Broncos",
+      "id": 490129,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:4431452",
+      "guid": "2fbd2f9e-624d-3e63-9bb5-9bb965782b68",
+      "description": "Drake Maye",
       "sportId": 28,
-      "teamId": 7,
-      "team": {
-       "id": 7,
-       "description": "Denver Broncos",
-       "abbreviation": "DEN",
-       "shortDisplayName": "Broncos",
+      "athleteId": 4431452,
+      "athlete": {
+       "id": 4431452,
+       "description": "Drake Maye",
        "links": {
         "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/den/denver-broncos"
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4431452/drake-maye"
          }
         },
         "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/den/denver-broncos"
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4431452/drake-maye"
          }
         }
        }
       }
      },
      {
-      "id": 1805,
+      "id": 2321,
       "type": "team",
-      "uid": "s:20~l:28~t:8",
-      "guid": "56caffee-178d-f6f2-a076-b277486b8c32",
-      "description": "Detroit Lions",
+      "uid": "s:20~l:28~t:17",
+      "guid": "0078f353-fe3e-67ed-a42c-43cca0568e21",
+      "description": "New England Patriots",
       "sportId": 28,
-      "teamId": 8,
+      "teamId": 17,
       "team": {
-       "id": 8,
-       "description": "Detroit Lions",
-       "abbreviation": "DET",
-       "shortDisplayName": "Lions",
+       "id": 17,
+       "description": "New England Patriots",
+       "abbreviation": "NE",
+       "shortDisplayName": "Patriots",
        "links": {
         "mobile": {
          "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/det/detroit-lions"
+          "href": "https://www.espn.com/nfl/team/_/name/ne/new-england-patriots"
          }
         },
         "web": {
          "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/det/detroit-lions"
+          "href": "https://www.espn.com/nfl/team/_/name/ne/new-england-patriots"
+         }
+        }
+       }
+      }
+     }
+    ],
+    "byline": "ESPN",
+    "links": {
+     "api": {
+      "self": {
+       "href": "https://content.core.api.espn.com/v1/sports/news/50664996"
+      }
+     },
+     "app": {
+      "sportscenter": {
+       "href": "sportscenter://x-callback-url/showStory?uid=50664996"
+      }
+     },
+     "mobile": {
+      "href": "http://m.espn.go.com/nfl/story?storyId=50664996"
+     },
+     "web": {
+      "href": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas"
+     }
+    },
+    "premium": false
+   },
+   {
+    "id": 50741522,
+    "nowId": "1-50741522",
+    "contentKey": "50741522-1-293-1",
+    "dataSourceIdentifier": "65831e3d09b4f",
+    "type": "Media",
+    "headline": "Will Compton: Vikings defense will be 'tallest test' for Tommy DeVito",
+    "description": "Will Compton: Vikings defense will be 'tallest test' for Tommy DeVito",
+    "lastModified": "2026-12-10T14:22:52Z",
+    "published": "2026-12-10T14:22:52Z",
+    "images": [
+     {
+      "name": "Will Compton: Vikings defense will be 'tallest test' for Tommy DeVito",
+      "caption": "Will Compton: Vikings defense will be 'tallest test' for Tommy DeVito",
+      "alt": "",
+      "height": 324,
+      "width": 576,
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1210/ss_20261210_090332437_3784525557/ss_20261210_090332437_3784525557.jpg"
+     }
+    ],
+    "categories": [
+     {
+      "id": 9572,
+      "type": "league",
+      "uid": "s:20~l:28",
+      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
+      "description": "NFL",
+      "sportId": 28,
+      "leagueId": 28,
+      "league": {
+       "id": 28,
+       "description": "NFL",
+       "abbreviation": "NFL",
+       "links": {
+        "mobile": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        },
+        "web": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
          }
         }
        }
       }
      },
      {
-      "id": 1861,
-      "type": "team",
-      "uid": "s:20~l:28~t:9",
-      "guid": "06cd3bcf-7a86-53d4-28e7-aa049dd36261",
-      "description": "Green Bay Packers",
-      "sportId": 28,
-      "teamId": 9,
-      "team": {
-       "id": 9,
-       "description": "Green Bay Packers",
-       "abbreviation": "GB",
-       "shortDisplayName": "Packers",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/gb/green-bay-packers"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/gb/green-bay-packers"
-         }
-        }
-       }
-      }
+      "id": 711826,
+      "type": "editorialindicator",
+      "guid": "122acb1b-7e9e-31cf-88a1-d2dc784385cf",
+      "description": "2 Star Rating"
      },
      {
-      "id": 3053,
-      "type": "team",
-      "uid": "s:20~l:28~t:34",
-      "guid": "595690b3-2161-4913-a7a7-814af2fd2621",
-      "description": "Houston Texans",
+      "id": 227632,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:4240391",
+      "guid": "6902e0f6-2223-d48b-2eb7-e8bdd2f9ce96",
+      "description": "Tommy DeVito",
       "sportId": 28,
-      "teamId": 34,
-      "team": {
-       "id": 34,
-       "description": "Houston Texans",
-       "abbreviation": "HOU",
-       "shortDisplayName": "Texans",
+      "athleteId": 4240391,
+      "athlete": {
+       "id": 4240391,
+       "description": "Tommy DeVito",
        "links": {
         "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/hou/houston-texans"
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4240391/tommy-devito"
          }
         },
         "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/hou/houston-texans"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 2942,
-      "type": "team",
-      "uid": "s:20~l:28~t:11",
-      "guid": "582d14eb-da61-e505-cc40-d972a1b60ed1",
-      "description": "Indianapolis Colts",
-      "sportId": 28,
-      "teamId": 11,
-      "team": {
-       "id": 11,
-       "description": "Indianapolis Colts",
-       "abbreviation": "IND",
-       "shortDisplayName": "Colts",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/ind/indianapolis-colts"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/ind/indianapolis-colts"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 2996,
-      "type": "team",
-      "uid": "s:20~l:28~t:30",
-      "guid": "ca6fb778-cbf6-d9a3-3e93-01230335fcab",
-      "description": "Jacksonville Jaguars",
-      "sportId": 28,
-      "teamId": 30,
-      "team": {
-       "id": 30,
-       "description": "Jacksonville Jaguars",
-       "abbreviation": "JAX",
-       "shortDisplayName": "Jaguars",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/jax/jacksonville-jaguars"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/jax/jacksonville-jaguars"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 2496,
-      "type": "team",
-      "uid": "s:20~l:28~t:12",
-      "guid": "f68f2343-8ceb-7a02-740d-af6338be21d2",
-      "description": "Kansas City Chiefs",
-      "sportId": 28,
-      "teamId": 12,
-      "team": {
-       "id": 12,
-       "description": "Kansas City Chiefs",
-       "abbreviation": "KC",
-       "shortDisplayName": "Chiefs",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/kc/kansas-city-chiefs"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/kc/kansas-city-chiefs"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 2610,
-      "type": "team",
-      "uid": "s:20~l:28~t:24",
-      "guid": "84caf62b-c753-71ea-a787-44fd224a4294",
-      "description": "Los Angeles Chargers",
-      "sportId": 28,
-      "teamId": 24,
-      "team": {
-       "id": 24,
-       "description": "Los Angeles Chargers",
-       "abbreviation": "LAC",
-       "shortDisplayName": "Chargers",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/lac/los-angeles-chargers"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/lac/los-angeles-chargers"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 1519,
-      "type": "team",
-      "uid": "s:20~l:28~t:14",
-      "guid": "2e1473b2-e269-fd7a-1137-c1edacb85986",
-      "description": "Los Angeles Rams",
-      "sportId": 28,
-      "teamId": 14,
-      "team": {
-       "id": 14,
-       "description": "Los Angeles Rams",
-       "abbreviation": "LAR",
-       "shortDisplayName": "Rams",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 2553,
-      "type": "team",
-      "uid": "s:20~l:28~t:13",
-      "guid": "b18540eb-6f2b-534c-e7f9-9bd930518da9",
-      "description": "Las Vegas Raiders",
-      "sportId": 28,
-      "teamId": 13,
-      "team": {
-       "id": 13,
-       "description": "Las Vegas Raiders",
-       "abbreviation": "LV",
-       "shortDisplayName": "Raiders",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/lv/las-vegas-raiders"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/lv/las-vegas-raiders"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 2258,
-      "type": "team",
-      "uid": "s:20~l:28~t:15",
-      "guid": "af33088b-1e19-d27d-dbc0-354fd7151703",
-      "description": "Miami Dolphins",
-      "sportId": 28,
-      "teamId": 15,
-      "team": {
-       "id": 15,
-       "description": "Miami Dolphins",
-       "abbreviation": "MIA",
-       "shortDisplayName": "Dolphins",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/mia/miami-dolphins"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/mia/miami-dolphins"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 1920,
-      "type": "team",
-      "uid": "s:20~l:28~t:16",
-      "guid": "3db556c9-ed76-a7a5-4ccb-a92fc6db4334",
-      "description": "Minnesota Vikings",
-      "sportId": 28,
-      "teamId": 16,
-      "team": {
-       "id": 16,
-       "description": "Minnesota Vikings",
-       "abbreviation": "MIN",
-       "shortDisplayName": "Vikings",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/min/minnesota-vikings"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/min/minnesota-vikings"
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4240391/tommy-devito"
          }
         }
        }
@@ -4495,6 +3705,272 @@
       }
      },
      {
+      "id": 1920,
+      "type": "team",
+      "uid": "s:20~l:28~t:16",
+      "guid": "3db556c9-ed76-a7a5-4ccb-a92fc6db4334",
+      "description": "Minnesota Vikings",
+      "sportId": 28,
+      "teamId": 16,
+      "team": {
+       "id": 16,
+       "description": "Minnesota Vikings",
+       "abbreviation": "MIN",
+       "shortDisplayName": "Vikings",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/min/minnesota-vikings"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/min/minnesota-vikings"
+         }
+        }
+       }
+      }
+     },
+     {
+      "type": "event",
+      "uid": "s:20~l:28~e:401873109",
+      "guid": "d7481146-c7c9-3ebf-969c-74f0336f3120",
+      "description": "Minnesota Vikings @ New England Patriots",
+      "eventId": 401873109,
+      "event": {
+       "id": 401873109,
+       "sport": "football",
+       "league": "nfl",
+       "description": "Minnesota Vikings @ New England Patriots"
+      }
+     }
+    ],
+    "links": {
+     "api": {
+      "artwork": {
+       "href": "https://artwork.api.espn.com/artwork/collections/media/5ad6088c-654e-4574-a65f-b28002d250ac"
+      },
+      "self": {
+       "href": "https://content.core.api.espn.com/v1/video/clips/50741522"
+      }
+     },
+     "sportscenter": {
+      "href": "sportscenter://x-callback-url/showVideo?videoID=50741522&videoDSI=65831e3d09b4f"
+     },
+     "web": {
+      "href": "https://www.espn.com/video/clip/_/id/50741522/vikings-defense-tallest-test-tommy-devito",
+      "self": {
+       "href": "https://www.espn.com/video/clip/_/id/50741522/vikings-defense-tallest-test-tommy-devito",
+       "dsi": {
+        "href": "https://www.espn.com/video/clip?id=65831e3d09b4f"
+       }
+      }
+     }
+    },
+    "premium": false
+   },
+   {
+    "id": 50721456,
+    "nowId": "1-50721456",
+    "contentKey": "50721456-1-6-1",
+    "dataSourceIdentifier": "2899e1a7e7263",
+    "type": "Story",
+    "headline": "Fantasy playbook: Week 14's lineup locks and projected scores for each game",
+    "description": "An all-encompassing look at the matchups to exploit or avoid and lineup locks in fantasy, as well as projected scores for all NFL games.",
+    "lastModified": "2026-12-10T15:11:35Z",
+    "published": "2026-12-10T15:11:35Z",
+    "images": [
+     {
+      "dataSourceIdentifier": "0e001464acf19",
+      "id": 50741142,
+      "type": "header",
+      "name": "Aaron Jones Sr., Jordan Mason [576x324]",
+      "caption": "There's no reason that Aaron Jones Sr. and Jordan Mason can't keep all fantasy managers happy.",
+      "alt": "Jordan Mason #27 celebrates with his teammate Aaron Jones Sr. #33 of the Minnesota Vikings after scoring a touchdown",
+      "credit": "Michael Owens/Getty Images",
+      "height": 324,
+      "width": 576,
+      "url": "https://a.espncdn.com/photo/2026/1210/r1758111_576x324_16-9.jpg"
+     },
+     {
+      "dataSourceIdentifier": "ddce4f9030a9a",
+      "id": 50741093,
+      "type": "header",
+      "name": "Josh Jacobs [576x324]",
+      "caption": "Is Josh Jacobs of the Packers ready to turn a corner is his return from injury?",
+      "alt": "Josh Jacobs #8 of the Green Bay Packers is tackled by Jordan Howden #31 of the New Orleans Saints during the fourth quarter.",
+      "credit": "Sean Gardner/Getty Images",
+      "height": 324,
+      "width": 576,
+      "url": "https://a.espncdn.com/photo/2026/1210/r1758108_576x324_16-9.jpg"
+     },
+     {
+      "dataSourceIdentifier": "f50744822dc23",
+      "id": 50741161,
+      "type": "header",
+      "name": "Trevor Lawrence [576x324]",
+      "caption": "It might be a good idea to bench Trevor Lawrence and his teammates against the Steelers.",
+      "alt": "Jacksonville Jaguars quarterback Trevor Lawrence (16) hands off to Jacksonville Jaguars running back Ameer Abdullah (20)",
+      "credit": "Michael Allio/Icon Sportswire",
+      "height": 324,
+      "width": 576,
+      "url": "https://a.espncdn.com/photo/2026/1210/r1758116_576x324_16-9.jpg"
+     },
+     {
+      "type": "Media",
+      "name": "Mendoza or Young: Who's the better fantasy option in Week 14?",
+      "caption": "Mendoza or Young: Who's the better fantasy option in Week 14?",
+      "height": 324,
+      "width": 576,
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/ss_20261209_110832953_3783375/ss_20261209_110832953_3783375.jpg"
+     }
+    ],
+    "categories": [
+     {
+      "id": 152381,
+      "type": "topic",
+      "guid": "dfe97910-82fd-48e0-fe79-12aaa66fd4f2",
+      "description": "news - fantasy football",
+      "sportId": 0,
+      "topicId": 401
+     },
+     {
+      "id": 141870,
+      "type": "topic",
+      "guid": "ca127063-3a37-f49a-a3fc-0eeb89492361",
+      "description": "news - fantasy",
+      "sportId": 0,
+      "topicId": 240
+     },
+     {
+      "id": 12024,
+      "type": "league",
+      "uid": "s:20~l:3080",
+      "guid": "a472a0eb-d630-3568-bf2a-59572429de6c",
+      "description": "Fantasy NFL",
+      "sportId": 3080,
+      "leagueId": 3080,
+      "league": {
+       "id": 3080,
+       "description": "Fantasy NFL",
+       "abbreviation": "NFLFD"
+      }
+     },
+     {
+      "id": 9572,
+      "type": "league",
+      "uid": "s:20~l:28",
+      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
+      "description": "NFL",
+      "sportId": 28,
+      "leagueId": 28,
+      "league": {
+       "id": 28,
+       "description": "NFL",
+       "abbreviation": "NFL",
+       "links": {
+        "mobile": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        },
+        "web": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 409228,
+      "type": "topic",
+      "guid": "3d170ccb-7b75-54f1-78c4-cfbf3ee3322d",
+      "description": "fantasy",
+      "sportId": 0,
+      "topicId": 785
+     },
+     {
+      "id": 696414,
+      "type": "contributor",
+      "guid": "a9526b3a-e70d-366c-8a8d-d84a4864a455",
+      "description": "Mike Clay",
+      "slug": "mike-clay",
+      "contributor": {
+       "id": 2377,
+       "description": "Mike Clay"
+      }
+     }
+    ],
+    "byline": "Mike Clay",
+    "links": {
+     "api": {
+      "self": {
+       "href": "https://content.core.api.espn.com/v1/sports/news/50721456"
+      }
+     },
+     "app": {
+      "sportscenter": {
+       "href": "sportscenter://x-callback-url/showStory?uid=50721456"
+      }
+     },
+     "mobile": {
+      "href": "http://m.espn.go.com/wireless/story?storyId=50721456"
+     },
+     "web": {
+      "href": "https://www.espn.com/fantasy/football/story/_/id/50721456/fantasy-playbook-projections-lineup-locks-week-14-shadow"
+     }
+    },
+    "premium": false
+   },
+   {
+    "id": 50741509,
+    "nowId": "1-50741509",
+    "contentKey": "50741509-1-293-1",
+    "dataSourceIdentifier": "5cff7fc4875e0",
+    "type": "Media",
+    "headline": "Kellen Moore backs Jalen Kitna after Saints' workout",
+    "description": "Kellen Moore backs Jalen Kitna after Saints' workout",
+    "lastModified": "2026-12-10T14:08:03Z",
+    "published": "2026-12-10T14:08:03Z",
+    "images": [
+     {
+      "name": "Kellen Moore backs Jalen Kitna after Saints' workout",
+      "caption": "Kellen Moore backs Jalen Kitna after Saints' workout",
+      "alt": "",
+      "height": 324,
+      "width": 576,
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1210/dm_261210_saints_moore_on_kitna/dm_261210_saints_moore_on_kitna.jpg"
+     }
+    ],
+    "categories": [
+     {
+      "id": 9572,
+      "type": "league",
+      "uid": "s:20~l:28",
+      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
+      "description": "NFL",
+      "sportId": 28,
+      "leagueId": 28,
+      "league": {
+       "id": 28,
+       "description": "NFL",
+       "abbreviation": "NFL",
+       "links": {
+        "mobile": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        },
+        "web": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        }
+       }
+      }
+     },
+     {
       "id": 2035,
       "type": "team",
       "uid": "s:20~l:28~t:18",
@@ -4516,6 +3992,100 @@
         "web": {
          "teams": {
           "href": "https://www.espn.com/nfl/team/_/name/no/new-orleans-saints"
+         }
+        }
+       }
+      }
+     }
+    ],
+    "links": {
+     "api": {
+      "self": {
+       "href": "https://content.core.api.espn.com/v1/video/clips/50741509"
+      }
+     },
+     "sportscenter": {
+      "href": "sportscenter://x-callback-url/showVideo?videoID=50741509&videoDSI=5cff7fc4875e0"
+     },
+     "web": {
+      "href": "https://www.espn.com/video/clip/_/id/50741509/kellen-moore-backs-jalen-kitna-saints-workout",
+      "self": {
+       "href": "https://www.espn.com/video/clip/_/id/50741509/kellen-moore-backs-jalen-kitna-saints-workout",
+       "dsi": {
+        "href": "https://www.espn.com/video/clip?id=5cff7fc4875e0"
+       }
+      }
+     }
+    },
+    "premium": false
+   },
+   {
+    "id": 50741414,
+    "nowId": "1-50741414",
+    "contentKey": "50741414-1-293-1",
+    "dataSourceIdentifier": "462323aac5a29",
+    "type": "Media",
+    "headline": "Why Hawkins is not surprised by Thibodeaux's reaction to Esiason's comments",
+    "description": "Why Hawkins is not surprised by Thibodeaux's reaction to Esiason's comments",
+    "lastModified": "2026-12-10T13:59:35Z",
+    "published": "2026-12-10T13:59:35Z",
+    "images": [
+     {
+      "name": "Why Hawkins is not surprised by Thibodeaux's reaction to Esiason's comments",
+      "caption": "Why Hawkins is not surprised by Thibodeaux's reaction to Esiason's comments",
+      "alt": "",
+      "height": 324,
+      "width": 576,
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1210/ss_20261210_083558026_3784514530/ss_20261210_083558026_3784514530.jpg"
+     }
+    ],
+    "categories": [
+     {
+      "id": 9572,
+      "type": "league",
+      "uid": "s:20~l:28",
+      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
+      "description": "NFL",
+      "sportId": 28,
+      "leagueId": 28,
+      "league": {
+       "id": 28,
+       "description": "NFL",
+       "abbreviation": "NFL",
+       "links": {
+        "mobile": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        },
+        "web": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 529359,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:4426326",
+      "guid": "e6b16b17-cc50-e144-c567-7fde9ceaa979",
+      "description": "Kayvon Thibodeaux",
+      "sportId": 28,
+      "athleteId": 4426326,
+      "athlete": {
+       "id": 4426326,
+       "description": "Kayvon Thibodeaux",
+       "links": {
+        "mobile": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4426326/kayvon-thibodeaux"
+         }
+        },
+        "web": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4426326/kayvon-thibodeaux"
          }
         }
        }
@@ -4549,1072 +4119,81 @@
       }
      },
      {
-      "id": 2378,
-      "type": "team",
-      "uid": "s:20~l:28~t:20",
-      "guid": "732d3caf-b350-1e34-48c6-b7cebb4a0d88",
-      "description": "New York Jets",
+      "id": 92494,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:13958",
+      "guid": "4f61ccbd-9cbc-ff14-a2de-6e19bdd6df3d",
+      "description": "Andrew Hawkins",
       "sportId": 28,
-      "teamId": 20,
-      "team": {
-       "id": 20,
-       "description": "New York Jets",
-       "abbreviation": "NYJ",
-       "shortDisplayName": "Jets",
+      "athleteId": 13958,
+      "athlete": {
+       "id": 13958,
+       "description": "Andrew Hawkins",
        "links": {
         "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/nyj/new-york-jets"
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/13958/andrew-hawkins"
          }
         },
         "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/nyj/new-york-jets"
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/13958/andrew-hawkins"
          }
         }
        }
       }
      },
      {
-      "id": 1407,
-      "type": "team",
-      "uid": "s:20~l:28~t:21",
-      "guid": "d1a9b001-1df7-fbd7-ae4c-6ca7065286ec",
-      "description": "Philadelphia Eagles",
-      "sportId": 28,
-      "teamId": 21,
-      "team": {
-       "id": 21,
-       "description": "Philadelphia Eagles",
-       "abbreviation": "PHI",
-       "shortDisplayName": "Eagles",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/phi/philadelphia-eagles"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/phi/philadelphia-eagles"
-         }
-        }
-       }
-      }
+      "id": 759728,
+      "type": "socialaccount",
+      "guid": "fff72e7f-a921-362f-b925-610f903c9850",
+      "description": "ESPN Get Up"
      },
      {
-      "id": 2776,
-      "type": "team",
-      "uid": "s:20~l:28~t:23",
-      "guid": "debcd592-8d53-71f1-fc15-5c8b8ef9df6e",
-      "description": "Pittsburgh Steelers",
-      "sportId": 28,
-      "teamId": 23,
-      "team": {
-       "id": 23,
-       "description": "Pittsburgh Steelers",
-       "abbreviation": "PIT",
-       "shortDisplayName": "Steelers",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/pit/pittsburgh-steelers"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/pit/pittsburgh-steelers"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 1637,
-      "type": "team",
-      "uid": "s:20~l:28~t:25",
-      "guid": "985a261f-296c-c95c-32a5-addc4df75001",
-      "description": "San Francisco 49ers",
-      "sportId": 28,
-      "teamId": 25,
-      "team": {
-       "id": 25,
-       "description": "San Francisco 49ers",
-       "abbreviation": "SF",
-       "shortDisplayName": "49ers",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 1693,
-      "type": "team",
-      "uid": "s:20~l:28~t:26",
-      "guid": "3767a23c-a17d-294f-288a-9086ad1f0680",
-      "description": "Seattle Seahawks",
-      "sportId": 28,
-      "teamId": 26,
-      "team": {
-       "id": 26,
-       "description": "Seattle Seahawks",
-       "abbreviation": "SEA",
-       "shortDisplayName": "Seahawks",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/sea/seattle-seahawks"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/sea/seattle-seahawks"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 2091,
-      "type": "team",
-      "uid": "s:20~l:28~t:27",
-      "guid": "13e8b157-a75a-ff24-ae91-fa3d52ddf204",
-      "description": "Tampa Bay Buccaneers",
-      "sportId": 28,
-      "teamId": 27,
-      "team": {
-       "id": 27,
-       "description": "Tampa Bay Buccaneers",
-       "abbreviation": "TB",
-       "shortDisplayName": "Buccaneers",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 2886,
-      "type": "team",
-      "uid": "s:20~l:28~t:10",
-      "guid": "0a0aea59-9a5e-01b3-57a3-0151cf4bf393",
-      "description": "Tennessee Titans",
-      "sportId": 28,
-      "teamId": 10,
-      "team": {
-       "id": 10,
-       "description": "Tennessee Titans",
-       "abbreviation": "TEN",
-       "shortDisplayName": "Titans",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/ten/tennessee-titans"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/ten/tennessee-titans"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 1462,
-      "type": "team",
-      "uid": "s:20~l:28~t:28",
-      "guid": "fbeaf73e-6d6c-cca4-0809-713d9d741f90",
-      "description": "Washington Commanders",
-      "sportId": 28,
-      "teamId": 28,
-      "team": {
-       "id": 28,
-       "description": "Washington Commanders",
-       "abbreviation": "WSH",
-       "shortDisplayName": "Commanders",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/wsh/washington-commanders"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/wsh/washington-commanders"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 124385,
-      "type": "topic",
-      "guid": "093fbaac-1a6f-6dfa-f7c8-09f9e5981148",
-      "description": "nfl free agency",
-      "sportId": 0,
-      "topicId": 52
-     },
-     {
-      "id": 30937,
-      "type": "league",
-      "guid": "4509a056-5f02-4fb8-b6bb-de7cc5a923ec",
-      "description": "NFL Draft",
-      "sportId": 0,
-      "leagueId": 3400,
-      "league": {
-       "id": 3400,
-       "description": "NFL Draft"
-      }
-     },
-     {
-      "id": 699228,
-      "type": "contributor",
-      "guid": "17d53108-4857-3017-91c0-5f7306519148",
-      "description": "Aaron Schatz",
-      "slug": "aaron-schatz",
-      "contributor": {
-       "id": 1585,
-       "description": "Aaron Schatz"
-      }
-     },
-     {
-      "id": 700448,
-      "type": "contributor",
-      "guid": "037de313-2fe3-3e3c-a5f6-da543b98e5d2",
-      "description": "NFL Nation",
-      "slug": "nfl-nation",
-      "contributor": {
-       "id": 3824,
-       "description": "NFL Nation"
-      }
+      "id": 730035,
+      "type": "editorialindicator",
+      "guid": "765b3968-7a2d-3d80-bded-8ba8b1e1cc03",
+      "description": "Verts - Exclude Content"
      }
     ],
-    "byline": "Aaron Schatz, Jordan Reid and NFL Nation",
     "links": {
      "api": {
+      "artwork": {
+       "href": "https://artwork.api.espn.com/artwork/collections/media/2afa4388-9adc-4287-b555-d56ec4e0236d"
+      },
       "self": {
-       "href": "https://content.core.api.espn.com/v1/sports/news/50726494"
+       "href": "https://content.core.api.espn.com/v1/video/clips/50741414"
       }
      },
-     "app": {
-      "sportscenter": {
-       "href": "sportscenter://x-callback-url/showStory?uid=50726494"
-      }
-     },
-     "mobile": {
-      "href": "http://m.espn.go.com/nfl/story?storyId=50726494"
+     "sportscenter": {
+      "href": "sportscenter://x-callback-url/showVideo?videoID=50741414&videoDSI=462323aac5a29"
      },
      "web": {
-      "href": "https://www.espn.com/nfl/story/_/id/50726494/2027-nfl-offseason-needs-free-agency-draft-prospects"
-     }
-    },
-    "premium": false
-   },
-   {
-    "id": 50731339,
-    "nowId": "1-50731339",
-    "contentKey": "50731339-1-6-1",
-    "dataSourceIdentifier": "ad12c5f10388a",
-    "type": "Story",
-    "headline": "How Vikings unlocked Hockenson even before Cousins arrived",
-    "description": "Hockenson hadn't been the same since a 2023 knee injury, but he's had a renaissance ahead of 2027 free agency.",
-    "lastModified": "2026-12-10T11:00:01Z",
-    "published": "2026-12-10T11:00:01Z",
-    "images": [
-     {
-      "dataSourceIdentifier": "47050d097863c",
-      "id": 50731520,
-      "type": "header",
-      "name": "Hock 1 [608x342]",
-      "caption": "In 11 games this season, T.J. Hockenson has 50 catches on 61 targets for 524 and four touchdowns.",
-      "credit": "Michael Owens/Getty Images",
-      "height": 342,
-      "width": 608,
-      "url": "https://a.espncdn.com/photo/2026/1209/r1757675_608x342_16-9.jpg"
-     },
-     {
-      "dataSourceIdentifier": "24106326d22a7",
-      "id": 50731499,
-      "type": "header",
-      "name": "Hock 2 [608x342]",
-      "caption": "Not only is T.J. Hockenson fully recovered from his the torn ACL and MCL he suffered in 2023, but how he's being used in games has changed.",
-      "credit": "Jeffrey Becker-Imagn Images",
-      "height": 342,
-      "width": 608,
-      "url": "https://a.espncdn.com/photo/2026/1209/r1757676_608x342_16-9.jpg"
-     },
-     {
-      "dataSourceIdentifier": "0bf8d0c4ab042",
-      "id": 50731483,
-      "type": "header",
-      "name": "Hock 3 [608x342]",
-      "caption": "With four touchdowns and six games remaining, Hockenson is in position to top his career high in TDs (six).",
-      "credit": "Stephen Maturen/Getty Images",
-      "height": 342,
-      "width": 608,
-      "url": "https://a.espncdn.com/photo/2026/1209/r1757678_608x342_16-9.jpg"
-     },
-     {
-      "type": "Media",
-      "name": "Have the Vikings fixed their offense?",
-      "caption": "Kevin Seifert highlights the Vikings offense in their win against the Panthers.",
-      "height": 324,
-      "width": 576,
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_16x9_Vkings_IA/dm_261207_16x9_Vkings_IA.jpg"
-     }
-    ],
-    "categories": [
-     {
-      "id": 9572,
-      "type": "league",
-      "uid": "s:20~l:28",
-      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
-      "description": "NFL",
-      "sportId": 28,
-      "leagueId": 28,
-      "league": {
-       "id": 28,
-       "description": "NFL",
-       "abbreviation": "NFL",
-       "links": {
-        "mobile": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        },
-        "web": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 1920,
-      "type": "team",
-      "uid": "s:20~l:28~t:16",
-      "guid": "3db556c9-ed76-a7a5-4ccb-a92fc6db4334",
-      "description": "Minnesota Vikings",
-      "sportId": 28,
-      "teamId": 16,
-      "team": {
-       "id": 16,
-       "description": "Minnesota Vikings",
-       "abbreviation": "MIN",
-       "shortDisplayName": "Vikings",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/min/minnesota-vikings"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/min/minnesota-vikings"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 379806,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:4036133",
-      "guid": "632b52a0-c5f6-fadd-3e6f-a358218982f9",
-      "description": "TJ Hockenson",
-      "sportId": 28,
-      "athleteId": 4036133,
-      "athlete": {
-       "id": 4036133,
-       "description": "TJ Hockenson",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4036133/tj-hockenson"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4036133/tj-hockenson"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 103992,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:14880",
-      "guid": "53bec012-c2ed-bc7c-a8d5-438611f9faa1",
-      "description": "Kirk Cousins",
-      "sportId": 28,
-      "athleteId": 14880,
-      "athlete": {
-       "id": 14880,
-       "description": "Kirk Cousins",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/14880/kirk-cousins"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/14880/kirk-cousins"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 698426,
-      "type": "contributor",
-      "guid": "5241557e-e83a-3754-aace-665eca5b4994",
-      "description": "Kevin Seifert",
-      "slug": "kevin-seifert",
-      "contributor": {
-       "id": 1300,
-       "description": "Kevin Seifert"
-      }
-     }
-    ],
-    "byline": "Kevin Seifert",
-    "links": {
-     "api": {
+      "href": "https://www.espn.com/video/clip/_/id/50741414/why-hawkins-not-surprised-thibodeaux-reaction-esiason-comments",
       "self": {
-       "href": "https://content.core.api.espn.com/v1/sports/news/50731339"
-      }
-     },
-     "app": {
-      "sportscenter": {
-       "href": "sportscenter://x-callback-url/showStory?uid=50731339"
-      }
-     },
-     "mobile": {
-      "href": "http://m.espn.go.com/nfl/story?storyId=50731339"
-     },
-     "web": {
-      "href": "https://www.espn.com/nfl/story/_/id/50731339/vikings-tj-hockenson-kirk-cousins-free-agency"
-     }
-    },
-    "premium": false
-   },
-   {
-    "id": 50726456,
-    "nowId": "1-50726456",
-    "contentKey": "50726456-1-6-1",
-    "dataSourceIdentifier": "5000654f901a5",
-    "type": "Story",
-    "headline": "Bad luck or sign of things to come? A.J. Brown's first six months with Patriots",
-    "description": "Things haven't gone exactly as planned for the Patriots since trading for Brown, who has missed most of the season with injuries.",
-    "lastModified": "2026-12-10T11:00:20Z",
-    "published": "2026-12-10T11:00:20Z",
-    "images": [
-     {
-      "dataSourceIdentifier": "aca8250b3d50f",
-      "id": 50726436,
-      "type": "header",
-      "name": "AJ Brown lede? [608x342]",
-      "caption": "Brown missed only six games over four seasons with the Eagles.",
-      "alt": "AJ Brown",
-      "credit": "Kathryn Riley/Getty Images",
-      "height": 342,
-      "width": 608,
-      "url": "https://a.espncdn.com/photo/2026/1209/r1757517_608x342_16-9.jpg"
-     },
-     {
-      "dataSourceIdentifier": "38a7fe26fcff0",
-      "id": 50726386,
-      "type": "header",
-      "name": "AJ Brown hurt [608x342]",
-      "caption": "A.J. Brown was injured in the Patriots' first game of the season, and he has struggled to stay healthy for the first time in his career.",
-      "credit": "Cooper Neill/Getty Images",
-      "height": 342,
-      "width": 608,
-      "url": "https://a.espncdn.com/photo/2026/1209/r1757516_608x342_16-9.jpg"
-     },
-     {
-      "type": "Media",
-      "name": "Everyone except Drake Maye available vs. Vikings",
-      "caption": "Mike Reiss reports on the entire Patriots roster being available to play against the Vikings, except Drake Maye.",
-      "height": 324,
-      "width": 576,
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/dm_261209_Everyone_except_Drake_Maye_available_vs_Vikings/dm_261209_Everyone_except_Drake_Maye_available_vs_Vikings.jpg"
-     }
-    ],
-    "categories": [
-     {
-      "id": 9572,
-      "type": "league",
-      "uid": "s:20~l:28",
-      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
-      "description": "NFL",
-      "sportId": 28,
-      "leagueId": 28,
-      "league": {
-       "id": 28,
-       "description": "NFL",
-       "abbreviation": "NFL",
-       "links": {
-        "mobile": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        },
-        "web": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        }
+       "href": "https://www.espn.com/video/clip/_/id/50741414/why-hawkins-not-surprised-thibodeaux-reaction-esiason-comments",
+       "dsi": {
+        "href": "https://www.espn.com/video/clip?id=462323aac5a29"
        }
       }
-     },
-     {
-      "id": 2321,
-      "type": "team",
-      "uid": "s:20~l:28~t:17",
-      "guid": "0078f353-fe3e-67ed-a42c-43cca0568e21",
-      "description": "New England Patriots",
-      "sportId": 28,
-      "teamId": 17,
-      "team": {
-       "id": 17,
-       "description": "New England Patriots",
-       "abbreviation": "NE",
-       "shortDisplayName": "Patriots",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/ne/new-england-patriots"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/ne/new-england-patriots"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 380051,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:4047646",
-      "guid": "53cf1afe-22f9-ea1f-7d9b-a992d25c8ac5",
-      "description": "AJ Brown",
-      "sportId": 28,
-      "athleteId": 4047646,
-      "athlete": {
-       "id": 4047646,
-       "description": "AJ Brown",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4047646/aj-brown"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4047646/aj-brown"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 696440,
-      "type": "contributor",
-      "guid": "bdee10fe-a1a2-3ced-87dd-43089bf47931",
-      "description": "Mike Reiss",
-      "slug": "mike-reiss",
-      "contributor": {
-       "id": 1800,
-       "description": "Mike Reiss"
-      }
-     }
-    ],
-    "byline": "Mike Reiss",
-    "links": {
-     "api": {
-      "self": {
-       "href": "https://content.core.api.espn.com/v1/sports/news/50726456"
-      }
-     },
-     "app": {
-      "sportscenter": {
-       "href": "sportscenter://x-callback-url/showStory?uid=50726456"
-      }
-     },
-     "mobile": {
-      "href": "http://m.espn.go.com/nfl/story?storyId=50726456"
-     },
-     "web": {
-      "href": "https://www.espn.com/nfl/story/_/id/50726456/new-england-patriots-aj-brown-injury-return"
-     }
-    },
-    "premium": false
-   },
-   {
-    "id": 50733352,
-    "nowId": "1-50733352",
-    "contentKey": "50733352-1-6-1",
-    "dataSourceIdentifier": "406c23cad96d9",
-    "type": "Story",
-    "headline": "How can Packers fix their rush D before they face the Bills?",
-    "description": "The Rams and Saints ran wild in Weeks 12 and 13. Up next? The Bills' Josh Allen and James Cook III.",
-    "lastModified": "2026-12-10T11:00:21Z",
-    "published": "2026-12-10T11:00:21Z",
-    "images": [
-     {
-      "dataSourceIdentifier": "b54114ad63b20",
-      "id": 50733705,
-      "type": "header",
-      "name": "Packers D [608x342]",
-      "credit": "Cooper Neill/Getty Images",
-      "height": 342,
-      "width": 608,
-      "url": "https://a.espncdn.com/photo/2026/1209/r1757792_608x342_16-9.jpg"
-     },
-     {
-      "type": "Media",
-      "name": "Golden, Watson continue to shine in Week 13 win",
-      "caption": "Rob Demovsky discusses the amazing play of WRs Matthew Golden and Cristian Watson.",
-      "height": 324,
-      "width": 576,
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_SC4U_16x9_Packers_IA_12-6/dm_261206_SC4U_16x9_Packers_IA_12-6.jpg"
-     }
-    ],
-    "categories": [
-     {
-      "id": 9572,
-      "type": "league",
-      "uid": "s:20~l:28",
-      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
-      "description": "NFL",
-      "sportId": 28,
-      "leagueId": 28,
-      "league": {
-       "id": 28,
-       "description": "NFL",
-       "abbreviation": "NFL",
-       "links": {
-        "mobile": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        },
-        "web": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 1861,
-      "type": "team",
-      "uid": "s:20~l:28~t:9",
-      "guid": "06cd3bcf-7a86-53d4-28e7-aa049dd36261",
-      "description": "Green Bay Packers",
-      "sportId": 28,
-      "teamId": 9,
-      "team": {
-       "id": 9,
-       "description": "Green Bay Packers",
-       "abbreviation": "GB",
-       "shortDisplayName": "Packers",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/gb/green-bay-packers"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/gb/green-bay-packers"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 470130,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:4361423",
-      "guid": "19e0d5a6-9c4e-83d1-c9c2-5cfa322727f5",
-      "description": "Micah Parsons",
-      "sportId": 28,
-      "athleteId": 4361423,
-      "athlete": {
-       "id": 4361423,
-       "description": "Micah Parsons",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4361423/micah-parsons"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4361423/micah-parsons"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 696303,
-      "type": "contributor",
-      "guid": "ea87f8d2-5ce6-3674-82f4-717fc740555b",
-      "description": "Rob Demovsky",
-      "slug": "rob-demovsky",
-      "contributor": {
-       "id": 2311,
-       "description": "Rob Demovsky"
-      }
-     }
-    ],
-    "byline": "Rob Demovsky",
-    "links": {
-     "api": {
-      "self": {
-       "href": "https://content.core.api.espn.com/v1/sports/news/50733352"
-      }
-     },
-     "app": {
-      "sportscenter": {
-       "href": "sportscenter://x-callback-url/showStory?uid=50733352"
-      }
-     },
-     "mobile": {
-      "href": "http://m.espn.go.com/nfl/story?storyId=50733352"
-     },
-     "web": {
-      "href": "https://www.espn.com/nfl/story/_/id/50733352/packers-bills-snf-rush-defense-micah-parsons"
-     }
-    },
-    "premium": false
-   },
-   {
-    "id": 50735898,
-    "nowId": "1-50735898",
-    "contentKey": "50735898-1-6-1",
-    "dataSourceIdentifier": "2cf1a02f0e62a",
-    "type": "Story",
-    "headline": "What has gone wrong statistically for Kellen Moore in 2026?",
-    "description": "The second-year head coach has helped New Orleans improve, but there are still glaring issues holding the 3-9 team back.",
-    "lastModified": "2026-12-10T11:00:10Z",
-    "published": "2026-12-10T11:00:10Z",
-    "images": [
-     {
-      "dataSourceIdentifier": "6c9ff6f237764",
-      "id": 48199915,
-      "type": "header",
-      "name": "Kellen Moore [608x342]",
-      "caption": "In his almost two full seasons with the Saints, coach Kellen Moore has a 9-20 record.",
-      "alt": "Kellen Moore",
-      "credit": "Matthew Hinton/AP Photo",
-      "height": 342,
-      "width": 608,
-      "url": "https://a.espncdn.com/photo/2026/0314/r1628067_608x342_16-9.jpg"
-     },
-     {
-      "dataSourceIdentifier": "c00f943ae41b1",
-      "id": 50708507,
-      "type": "header",
-      "name": "Unhappy Saints fans [608x342]",
-      "caption": "A Saints fan holds a sign reading \"No Moore Gloomis,\" a reference to Saints coach Kellen Moore and general manager Mickey Loomis during the Week 13 game against the Packers at Caesars Superdome on Dec. 6",
-      "credit": "Derick Hingle/Icon Sportswire",
-      "height": 342,
-      "width": 608,
-      "url": "https://a.espncdn.com/photo/2026/1206/r1756609_608x342_16-9.jpg"
-     },
-     {
-      "type": "Media",
-      "name": "Packers fans take over Superdome amid Saints frustration",
-      "caption": "Katherine Terrell on the Saints' 33-20 loss to the Packers in Week 13.",
-      "height": 324,
-      "width": 576,
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_IA_Saints_16x9/dm_261206_IA_Saints_16x9.jpg"
-     }
-    ],
-    "categories": [
-     {
-      "id": 9572,
-      "type": "league",
-      "uid": "s:20~l:28",
-      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
-      "description": "NFL",
-      "sportId": 28,
-      "leagueId": 28,
-      "league": {
-       "id": 28,
-       "description": "NFL",
-       "abbreviation": "NFL",
-       "links": {
-        "mobile": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        },
-        "web": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 2035,
-      "type": "team",
-      "uid": "s:20~l:28~t:18",
-      "guid": "97d2f6c9-2f22-459c-306a-046941ccab2a",
-      "description": "New Orleans Saints",
-      "sportId": 28,
-      "teamId": 18,
-      "team": {
-       "id": 18,
-       "description": "New Orleans Saints",
-       "abbreviation": "NO",
-       "shortDisplayName": "Saints",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/no/new-orleans-saints"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/no/new-orleans-saints"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 696390,
-      "type": "contributor",
-      "guid": "20a90658-548b-3df5-9b3f-d35801f93fd1",
-      "description": "Katherine Terrell",
-      "slug": "katherine-terrell",
-      "contributor": {
-       "id": 2725,
-       "description": "Katherine Terrell"
-      }
-     }
-    ],
-    "byline": "Katherine Terrell",
-    "links": {
-     "api": {
-      "self": {
-       "href": "https://content.core.api.espn.com/v1/sports/news/50735898"
-      }
-     },
-     "app": {
-      "sportscenter": {
-       "href": "sportscenter://x-callback-url/showStory?uid=50735898"
-      }
-     },
-     "mobile": {
-      "href": "http://m.espn.go.com/nfl/story?storyId=50735898"
-     },
-     "web": {
-      "href": "https://www.espn.com/nfl/story/_/id/50735898/new-orleans-saints-kellen-moore-wrong-statistics-2026"
-     }
-    },
-    "premium": false
-   },
-   {
-    "id": 50733943,
-    "nowId": "1-50733943",
-    "contentKey": "50733943-1-6-1",
-    "dataSourceIdentifier": "1cd9f40542fc8",
-    "type": "Story",
-    "headline": "Is Cowboys' D worse with Pettine over Parker as playcaller?",
-    "description": "Dallas is still searching for answers on defense despite the playcaller change.",
-    "lastModified": "2026-12-10T11:00:10Z",
-    "published": "2026-12-10T11:00:10Z",
-    "images": [
-     {
-      "dataSourceIdentifier": "c0d494b70394a",
-      "id": 50733891,
-      "type": "header",
-      "name": "CP Pettine [608x342]",
-      "caption": "Christian Parker remains the Cowboys' defensive coordinator, but senior defensive assistant Mike Pettine has called the plays the past three games.",
-      "credit": "AP Photo/LM Otero",
-      "height": 342,
-      "width": 608,
-      "url": "https://a.espncdn.com/photo/2026/1209/r1757802_608x342_16-9.jpg"
-     },
-     {
-      "type": "Media",
-      "name": "Jordan Rodgers: Belichick the only way Dak should stay on Cowboys",
-      "caption": "Jordan Rodgers: Belichick the only way Dak should stay on Cowboys",
-      "height": 324,
-      "width": 576,
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/ss_20261209_084833519_3783305537/ss_20261209_084833519_3783305537.jpg"
-     }
-    ],
-    "categories": [
-     {
-      "id": 9572,
-      "type": "league",
-      "uid": "s:20~l:28",
-      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
-      "description": "NFL",
-      "sportId": 28,
-      "leagueId": 28,
-      "league": {
-       "id": 28,
-       "description": "NFL",
-       "abbreviation": "NFL",
-       "links": {
-        "mobile": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        },
-        "web": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 1298,
-      "type": "team",
-      "uid": "s:20~l:28~t:6",
-      "guid": "b0fc8fb7-9dbe-e574-9008-6f0ee7c6b234",
-      "description": "Dallas Cowboys",
-      "sportId": 28,
-      "teamId": 6,
-      "team": {
-       "id": 6,
-       "description": "Dallas Cowboys",
-       "abbreviation": "DAL",
-       "shortDisplayName": "Cowboys",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/dal/dallas-cowboys"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/dal/dallas-cowboys"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 386421,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:4043089",
-      "guid": "0560338d-145e-5e9d-6b1d-2fe35cbde68c",
-      "description": "Jalen Thompson",
-      "sportId": 28,
-      "athleteId": 4043089,
-      "athlete": {
-       "id": 4043089,
-       "description": "Jalen Thompson",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4043089/jalen-thompson"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4043089/jalen-thompson"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 379804,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:4040982",
-      "guid": "b299da3f-168e-d279-dc79-8d7b0d926def",
-      "description": "Quinnen Williams",
-      "sportId": 28,
-      "athleteId": 4040982,
-      "athlete": {
-       "id": 4040982,
-       "description": "Quinnen Williams",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4040982/quinnen-williams"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4040982/quinnen-williams"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 696310,
-      "type": "contributor",
-      "guid": "a1f6ce35-0e83-3559-a7fd-ff8cb4fc8f25",
-      "description": "Todd Archer",
-      "slug": "todd-archer",
-      "contributor": {
-       "id": 1915,
-       "description": "Todd Archer"
-      }
-     }
-    ],
-    "byline": "Todd Archer",
-    "links": {
-     "api": {
-      "self": {
-       "href": "https://content.core.api.espn.com/v1/sports/news/50733943"
-      }
-     },
-     "app": {
-      "sportscenter": {
-       "href": "sportscenter://x-callback-url/showStory?uid=50733943"
-      }
-     },
-     "mobile": {
-      "href": "http://m.espn.go.com/nfl/story?storyId=50733943"
-     },
-     "web": {
-      "href": "https://www.espn.com/nfl/story/_/id/50733943/dallas-cowboys-pettine-christian-parker-playcaller"
      }
     },
     "premium": false
    }
   ]
  },
+ "predictor": {
+  "header": "Matchup Predictor",
+  "homeTeam": {
+   "id": "17",
+   "gameProjection": "30.3"
+  },
+  "awayTeam": {
+   "id": "16",
+   "gameProjection": "69.4"
+  }
+ },
+ "winprobability": [],
  "header": {
   "id": "401873109",
   "uid": "s:20~l:28~e:401873109",
@@ -6134,7 +4713,7 @@
       "awayTeamOdds": {
        "favorite": true,
        "underdog": false,
-       "moneyLine": -230,
+       "moneyLine": -234,
        "spreadOdds": -115.0,
        "open": {
         "favorite": false,
@@ -6173,12 +4752,12 @@
          "american": "-115"
         },
         "moneyLine": {
-         "value": 1.43,
-         "displayValue": "10/23",
-         "alternateDisplayValue": "-230",
-         "decimal": 1.43,
-         "fraction": "10/23",
-         "american": "-230"
+         "value": 1.42,
+         "displayValue": "50/117",
+         "alternateDisplayValue": "-234",
+         "decimal": 1.42,
+         "fraction": "50/117",
+         "american": "-234"
         }
        },
        "team": {
@@ -6188,7 +4767,7 @@
       "homeTeamOdds": {
        "favorite": false,
        "underdog": true,
-       "moneyLine": 191,
+       "moneyLine": 194,
        "spreadOdds": -104.0,
        "open": {
         "favorite": true,
@@ -6227,12 +4806,12 @@
          "american": "-104"
         },
         "moneyLine": {
-         "value": 2.91,
-         "displayValue": "191/100",
-         "alternateDisplayValue": "+191",
-         "decimal": 2.91,
-         "fraction": "191/100",
-         "american": "+191"
+         "value": 2.94,
+         "displayValue": "97/50",
+         "alternateDisplayValue": "+194",
+         "decimal": 2.94,
+         "fraction": "97/50",
+         "american": "+194"
         }
        },
        "team": {
@@ -6458,6 +5037,17 @@
     "href": "https://www.espn.com/nfl/preview/_/gameId/401873109",
     "text": "Preview",
     "shortText": "Preview",
+    "isExternal": false,
+    "isPremium": false
+   },
+   {
+    "rel": [
+     "videos",
+     "desktop"
+    ],
+    "href": "http://www.espn.com/nfl/video/_/gameId/401873109",
+    "text": "Videos",
+    "shortText": "Videos",
     "isExternal": false,
     "isPremium": false
    },
@@ -6782,6 +5372,570 @@
    ]
   }
  },
+ "article": {
+  "id": 50735437,
+  "nowId": "1-50735437",
+  "contentKey": "50735437-1-22-1",
+  "dataSourceIdentifier": "f5eaffcd10dd1",
+  "publishedkey": "nfl401873109",
+  "type": "Preview",
+  "gameId": "401873109",
+  "headline": "Back with Minnesota, Kirk Cousins hoping 2nd time is the charm as Vikings visit Patriots",
+  "description": "\u2014 Kirk Cousins is about to experience d\u00e9j\u00e0 vu for the second time this season.",
+  "title": "Back with Minnesota, Kirk Cousins hoping 2nd time is the charm as Vikings visit Patriots",
+  "linkText": "Back with Minnesota, Kirk Cousins hoping 2nd time is the charm as Vikings visit Patriots",
+  "categorized": "2026-12-10T14:22:53Z",
+  "originallyPosted": "2026-12-09T22:29:34Z",
+  "lastModified": "2026-12-09T22:29:36Z",
+  "published": "2026-12-09T22:29:34Z",
+  "root": "nfl",
+  "section": "NFL",
+  "source": "AP",
+  "images": [
+   {
+    "type": "Media",
+    "name": "Will Compton: Vikings defense will be 'tallest test' for Tommy DeVito",
+    "caption": "Will Compton: Vikings defense will be 'tallest test' for Tommy DeVito",
+    "height": 324,
+    "width": 576,
+    "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1210/ss_20261210_090332437_3784525557/ss_20261210_090332437_3784525557.jpg"
+   }
+  ],
+  "video": [
+   {
+    "id": 50741522,
+    "dataSourceIdentifier": "65831e3d09b4f",
+    "cerebroId": "6b1ab133630e737518ec9ae6",
+    "pccId": "5ad6088c-654e-4574-a65f-b28002d250ac",
+    "source": "espn",
+    "headline": "Will Compton: Vikings defense will be 'tallest test' for Tommy DeVito",
+    "shortHeadline": "Will Compton: Vikings defense will be 'tallest test' for Tommy DeVito",
+    "caption": "Will Compton: Vikings defense will be 'tallest test' for Tommy DeVito",
+    "title": "Will Compton: Vikings defense will be 'tallest test' for Tommy DeVito",
+    "description": "Will Compton: Vikings defense will be 'tallest test' for Tommy DeVito",
+    "shortDescription": "Will Compton: Vikings defense will be 'tallest test' for Tommy DeVito",
+    "lastModified": "2026-12-10T14:22:52Z",
+    "originalPublishDate": "2026-12-10T14:03:31Z",
+    "premium": false,
+    "syndicatable": true,
+    "duration": 70,
+    "videoRatio": "16:9",
+    "timeRestrictions": {
+     "embargoDate": "2026-12-10T14:03:30Z",
+     "expirationDate": "2026-12-11T14:03:00Z"
+    },
+    "deviceRestrictions": {
+     "devices": [
+      "settop",
+      "tablet",
+      "handset",
+      "ipad",
+      "desktop"
+     ],
+     "type": "whitelist"
+    },
+    "gameId": 401873109,
+    "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1210/ss_20261210_090332437_3784525557/ss_20261210_090332437_3784525557.jpg",
+    "images": [
+     {
+      "name": "Poster Image",
+      "caption": "",
+      "alt": "",
+      "credit": "",
+      "height": 324,
+      "width": 576,
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1210/ss_20261210_090332437_3784525557/ss_20261210_090332437_3784525557.jpg"
+     }
+    ],
+    "posterImages": {
+     "default": {
+      "href": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1210/ss_20261210_090332437_3784525557/ss_20261210_090332437_3784525557_default.jpg",
+      "width": 576,
+      "height": 324
+     },
+     "firstFrame": {
+      "href": "https://cmp-espn.media.dssott.com/opp/img/espn/2026/1210/ss_20261210_090332437_3784525/ss_20261210_090332437_3784525/thumb-1-w720-h406-f4.jpg"
+     },
+     "full": {
+      "href": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1210/ss_20261210_090332437_3784525557/ss_20261210_090332437_3784525557.jpg"
+     },
+     "square": {
+      "href": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1210/ss_20261210_090332437_3784525557/ss_20261210_090332437_3784525557_1x1.jpg"
+     },
+     "wide": {
+      "href": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1210/ss_20261210_090332437_3784525557/ss_20261210_090332437_3784525557_5x2.jpg"
+     }
+    },
+    "links": {
+     "api": {
+      "artwork": {
+       "href": "https://artwork.api.espn.com/artwork/collections/media/5ad6088c-654e-4574-a65f-b28002d250ac"
+      },
+      "self": {
+       "href": "https://content.core.api.espn.com/v1/video/clips/50741522"
+      }
+     },
+     "mobile": {
+      "href": "https://watch.auth.api.espn.com/video/auth/brightcove/5ad6088c-654e-4574-a65f-b28002d250ac/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50741522/vikings-defense-tallest-test-tommy-devito",
+      "alert": {
+       "href": "https://m.espn.com/general/video/videoAlert?vid=50741522"
+      },
+      "progressiveDownload": {
+       "href": "https://watch.auth.api.espn.com/video/auth/brightcove/5ad6088c-654e-4574-a65f-b28002d250ac/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50741522/vikings-defense-tallest-test-tommy-devito"
+      },
+      "source": {
+       "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1210/ss_20261210_090332437_3784525/ss_20261210_090332437_3784525.mp4"
+      },
+      "streaming": {
+       "href": "https://watch.auth.api.espn.com/video/auth/brightcove/5ad6088c-654e-4574-a65f-b28002d250ac/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50741522/vikings-defense-tallest-test-tommy-devito"
+      }
+     },
+     "source": {
+      "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1210/ss_20261210_090332437_3784525/ss_20261210_090332437_3784525.mp4",
+      "HD": {
+       "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1210/ss_20261210_090332437_3784525/ss_20261210_090332437_3784525.mp4"
+      },
+      "HLS": {
+       "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/2026/1210/ss_20261210_090332437_3784525/ss_20261210_090332437_3784525/playlist.m3u8",
+       "HD": {
+        "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/2026/1210/ss_20261210_090332437_3784525/ss_20261210_090332437_3784525/playlist.m3u8"
+       },
+       "cmaf": {
+        "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/2026/1210/ss_20261210_090332437_3784525/ss_20261210_090332437_3784525/playlist.m3u8"
+       },
+       "shield": {
+        "href": "https://watch.auth.api.espn.com/video/auth/media/5ad6088c-654e-4574-a65f-b28002d250ac/asset"
+       }
+      },
+      "flash": {
+       "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1210/ss_20261210_090332437_3784525/ss_20261210_090332437_3784525.mp4"
+      },
+      "full": {
+       "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1210/ss_20261210_090332437_3784525/ss_20261210_090332437_3784525.mp4"
+      },
+      "mezzanine": {
+       "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1210/ss_20261210_090332437_3784525/ss_20261210_090332437_3784525.mp4"
+      }
+     },
+     "sportscenter": {
+      "href": "sportscenter://x-callback-url/showVideo?videoID=50741522&videoDSI=65831e3d09b4f"
+     },
+     "web": {
+      "href": "https://www.espn.com/video/clip/_/id/50741522/vikings-defense-tallest-test-tommy-devito",
+      "self": {
+       "href": "https://www.espn.com/video/clip/_/id/50741522/vikings-defense-tallest-test-tommy-devito",
+       "dsi": {
+        "href": "https://www.espn.com/video/clip?id=65831e3d09b4f"
+       }
+      },
+      "short": {
+       "href": "https://www.espn.com/video/clip/_/id/50741522/vikings-defense-tallest-test-tommy-devito"
+      }
+     }
+    },
+    "categories": [
+     {
+      "id": 9572,
+      "type": "league",
+      "uid": "s:20~l:28",
+      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
+      "description": "NFL",
+      "sportId": 28,
+      "leagueId": 28,
+      "league": {
+       "id": 28,
+       "description": "NFL",
+       "abbreviation": "NFL",
+       "links": {
+        "mobile": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        },
+        "web": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 711826,
+      "type": "editorialindicator",
+      "guid": "122acb1b-7e9e-31cf-88a1-d2dc784385cf",
+      "description": "2 Star Rating"
+     },
+     {
+      "id": 227632,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:4240391",
+      "guid": "6902e0f6-2223-d48b-2eb7-e8bdd2f9ce96",
+      "description": "Tommy DeVito",
+      "sportId": 28,
+      "athleteId": 4240391,
+      "athlete": {
+       "id": 4240391,
+       "description": "Tommy DeVito",
+       "links": {
+        "mobile": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4240391/tommy-devito"
+         }
+        },
+        "web": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4240391/tommy-devito"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 2321,
+      "type": "team",
+      "uid": "s:20~l:28~t:17",
+      "guid": "0078f353-fe3e-67ed-a42c-43cca0568e21",
+      "description": "New England Patriots",
+      "sportId": 28,
+      "teamId": 17,
+      "team": {
+       "id": 17,
+       "description": "New England Patriots",
+       "abbreviation": "NE",
+       "shortDisplayName": "Patriots",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/ne/new-england-patriots"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/ne/new-england-patriots"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 1920,
+      "type": "team",
+      "uid": "s:20~l:28~t:16",
+      "guid": "3db556c9-ed76-a7a5-4ccb-a92fc6db4334",
+      "description": "Minnesota Vikings",
+      "sportId": 28,
+      "teamId": 16,
+      "team": {
+       "id": 16,
+       "description": "Minnesota Vikings",
+       "abbreviation": "MIN",
+       "shortDisplayName": "Vikings",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/min/minnesota-vikings"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/min/minnesota-vikings"
+         }
+        }
+       }
+      }
+     },
+     {
+      "type": "event",
+      "uid": "s:20~l:28~e:401873109",
+      "guid": "d7481146-c7c9-3ebf-969c-74f0336f3120",
+      "description": "Minnesota Vikings @ New England Patriots",
+      "eventId": 401873109,
+      "event": {
+       "id": 401873109,
+       "sport": "football",
+       "league": "nfl",
+       "description": "Minnesota Vikings @ New England Patriots"
+      }
+     }
+    ],
+    "ad": {
+     "bundle": "nfl_game_previews",
+     "sport": "nfl"
+    },
+    "contributingPartner": "wsc",
+    "contributingSystem": "wsc",
+    "tracking": {
+     "coverageType": "Analysis",
+     "leagueName": "NFL",
+     "program": "GetUp",
+     "sportName": "football",
+     "trackingId": "dm_NFL_what_does_it_mean_for_devito_if_her_defeats_the_vikings_",
+     "trackingName": "COM_NFL Analysis (Will Compton: Vikings defense will be 'tallest test' for Tommy DeVito ) 2026/12/10 Get Up"
+    }
+   }
+  ],
+  "categories": [
+   {
+    "id": 9572,
+    "type": "league",
+    "uid": "s:20~l:28",
+    "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
+    "description": "NFL",
+    "sportId": 28,
+    "leagueId": 28,
+    "league": {
+     "id": 28,
+     "description": "NFL",
+     "abbreviation": "NFL",
+     "links": {
+      "mobile": {
+       "leagues": {
+        "href": "https://www.espn.com/nfl/"
+       }
+      },
+      "web": {
+       "leagues": {
+        "href": "https://www.espn.com/nfl/"
+       }
+      }
+     }
+    }
+   },
+   {
+    "id": 2321,
+    "type": "team",
+    "uid": "s:20~l:28~t:17",
+    "guid": "0078f353-fe3e-67ed-a42c-43cca0568e21",
+    "description": "New England Patriots",
+    "sportId": 28,
+    "teamId": 17,
+    "team": {
+     "id": 17,
+     "description": "New England Patriots",
+     "abbreviation": "NE",
+     "shortDisplayName": "Patriots",
+     "links": {
+      "mobile": {
+       "teams": {
+        "href": "https://www.espn.com/nfl/team/_/name/ne/new-england-patriots"
+       }
+      },
+      "web": {
+       "teams": {
+        "href": "https://www.espn.com/nfl/team/_/name/ne/new-england-patriots"
+       }
+      }
+     }
+    }
+   },
+   {
+    "id": 1920,
+    "type": "team",
+    "uid": "s:20~l:28~t:16",
+    "guid": "3db556c9-ed76-a7a5-4ccb-a92fc6db4334",
+    "description": "Minnesota Vikings",
+    "sportId": 28,
+    "teamId": 16,
+    "team": {
+     "id": 16,
+     "description": "Minnesota Vikings",
+     "abbreviation": "MIN",
+     "shortDisplayName": "Vikings",
+     "links": {
+      "mobile": {
+       "teams": {
+        "href": "https://www.espn.com/nfl/team/_/name/min/minnesota-vikings"
+       }
+      },
+      "web": {
+       "teams": {
+        "href": "https://www.espn.com/nfl/team/_/name/min/minnesota-vikings"
+       }
+      }
+     }
+    }
+   },
+   {
+    "type": "event",
+    "uid": "s:20~l:28~e:401873109",
+    "guid": "d7481146-c7c9-3ebf-969c-74f0336f3120",
+    "description": "Minnesota Vikings @ New England Patriots",
+    "eventId": 401873109,
+    "event": {
+     "id": 401873109,
+     "sport": "football",
+     "league": "nfl",
+     "description": "Minnesota Vikings @ New England Patriots"
+    }
+   }
+  ],
+  "keywords": [
+   "NFL",
+   "New England Patriots",
+   "Minnesota Vikings",
+   "Minnesota Vikings @ New England Patriots"
+  ],
+  "story": "FOXBOROUGH, Mass. -- \u2014 <a href=\"https://apnews.com/article/vikings-offense-cousins-jefferson-1d0c57965520cd1742edc915a5d186ec\"><a href=\"http://www.espn.com/nfl/player/_/id/14880/kirk-cousins\">Kirk Cousins</a></a> is about to experience d\u00e9j\u00e0 vu for the second time this season. \n\n\r\n              Since being traded back to <a href=\"https://apnews.com/hub/minnesota-vikings\">Minnesota</a>, the veteran became the ninth starting quarterback in NFL history to play against the same opponent while playing for two different teams. It also marks the 11th time a quarterback started against the same opponent with two different teams in the same season, including when Cousins did it earlier this season against the Raiders and 49ers.\n\n\r\n              Starting for Las Vegas on Nov. 8, Cousins and the Raiders lost to the <a href=\"http://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers\">San Francisco 49ers</a>. Then, following the Nov. 10 trade, he was back in San Francisco and under center for the Vikings when they lost 35-10 on Nov. 22.\n\n\r\n              He\u2019ll try to flip that familiar script Thursday night when he faces a <a href=\"https://apnews.com/article/patriots-analysis-tommy-devito-vrabel-fd3c75cf37b23a5aae9d529162809f06\"><a href=\"http://www.espn.com/nfl/team/_/name/ne/new-england-patriots\">New England Patriots</a></a> team he and the Raiders fell to 45-17 on the road back on Oct. 11.\n\n\r\n              \u201cI think you\u2019re grateful for every opportunity you get to step out there, and it\u2019s such a blessing to be able to play,\u201d Cousins said. \u201cIn \u201923 I had that taken away for a stretch, and I feel grateful to be back here, so there\u2019s a lot of gratitude, but there\u2019s also that sense of urgency to make good on what is a good opportunity too.\u201d \n\n\r\n              Of the previous instances of a starting quarterback playing against the same opponent while suiting up for two different teams, Norm Snead in 1974 was the only previous one to face the same team two times with two different teams in the same stadium. Snead played at Dallas while playing for the <a href=\"http://www.espn.com/nfl/team/_/name/nyg/new-york-giants\">New York Giants</a> and the 49ers that season.\n\n\r\n              Waiting for Cousins this time is a Patriots team that was <a href=\"https://apnews.com/article/bills-patriots-score-6d1b8d6ef8cf684b554424cc0f572c75\">won two straight games</a> with <a href=\"http://www.espn.com/nfl/player/_/id/4240391/tommy-devito\">Tommy DeVito</a> under center while <a href=\"http://www.espn.com/nfl/player/_/id/4431452/drake-maye\">Drake Maye</a> continues to recover from a broken fibula. New England\u2019s defense also dominated Cousins back in October, sacking him three times and holding him to 243 yards and a touchdown.\n\n\r\n              Though, Patriots coach Mike Vrabel said the differences between the Raiders and Vikings offenses make their previous look at Cousins mostly moot. \n\n\r\n              \u201cI think it\u2019s a different offense. I think he runs the show,\u201d Vrabel said. \u201cHe\u2019s very in control. He gets the ball out quick and he\u2019s decisive. He does a good job of moving around, he\u2019s not just a sitting duck. ... He\u2019s seen a lot of different coverages, seen a lot of different pressures, and so he never looks overly stressed.\u201d\n\n\r\n              <hl2>Need to know</hl2>\r\n              Minnesota (9-3) at New England (7-5)\n\n\r\n              When/where to watch: Thursday, 8:15 p.m. EST, Prime Video.\n\n\r\n              Latest odds: Vikings by 4 1/2\n\n\r\n              Against the spread: Vikings 7-5; Patriots 5-6-1.\n\n\r\n              Last week: Vikings beat Panthers 30-17; Patriots beat Bills 26-24.\n\n\r\n              Last meeting: Vikings beat Patriots 33-26 on Nov. 24, 2022, in Minneapolis\n\n\r\n              Series record: Patriots lead 9-5.\n\n\r\n              <hl2>Matchup to watch</hl2>\r\n              Vikings WR <a href=\"http://www.espn.com/nfl/player/_/id/4262921/justin-jefferson\">Justin Jefferson</a> vs. Patriots CB <a href=\"http://www.espn.com/nfl/player/_/id/4686772/christian-gonzalez\">Christian Gonzalez</a>. Jefferson is coming off a season-high 13 catches for 219 yards against the Panthers. He'll almost certainly be defended primarily by Gonzalez, who is coming off his two best games of the season.\n\n\r\n              <hl2>Stats and stuff</hl2>\r\n              \u2014 Cousins has 25 games with the Vikings of at least 300 passing yards and two touchdowns, 10 more than any other player in franchise history.\n\n\r\n              \u2014 Jefferson has 9,326 receiving yards, the most in NFL history by a player under 28. He also passed Randy Moss last week for second place in Vikings history, trailing Cris Carter (12,383).\n\n\r\n              \u2014 Vikings OLB <a href=\"http://www.espn.com/nfl/player/_/id/3133487/andrew-van-ginkel\">Andrew Van Ginkel</a>, who <a href=\"https://apnews.com/article/vikings-van-ginkel-injury-f5667491255fc5c047eaef86c6b40448\">suffered a season-ending shoulder injury</a> last week, is one of only three players in the league this season with at least 10 sacks and at least three forced fumbles.\n\n\r\n              \u2014 Vikings DT <a href=\"http://www.espn.com/nfl/player/_/id/4360277/jalen-redmond\">Jalen Redmond</a>, who in his third season has already established a career high with 11 quarterback hits, has 2\u00bd sacks in the past two games.\n\n\r\n              \u2014 The Patriots have a 3-0 record against the Vikings at Gillette Stadium. Minnesota is one of six teams New England has not lost to in the stadium during the regular season since it opened in 2002. The Vikings last won in New England on Sept. 17, 2000, when they beat the Patriots 21-13 in the since-demolished Foxboro Stadium.\n\n\r\n              \u2014 The Patriots are 9-0 under head coach Mike Vrabel when they don\u2019t have a turnover. The Patriots had their first game in the 2026 season with zero turnovers last week in their 26-24 win against Buffalo. \n\n\r\n              \u2014 The previous time the Patriots had back-to-back games with no turnovers was the last two games of the 2025 regular season at the N.Y. Jets (12/28) and vs. Miami (1/4/26). \n\n\r\n              \u2014 DeVito completed 76 percent of his passes (19 of 25) last week against Buffalo. \n\n\r\n              \u2014 RB <a href=\"http://www.espn.com/nfl/player/_/id/4569173/rhamondre-stevenson\">Rhamondre Stevenson</a> is in sixth place on the team\u2019s career list for rushing touchdowns (33). He needs one more rushing TD to tie LeGarrette Blount for fifth place and two to tie quarterback Steve Grogan for fourth place.\n\n\r\n              ------\n\n\r\n              AP Pro Football Writer Dave Campbell in Eagan, Minn., contributed to his report.\n\n\r\n              ------\n\n\r\n              \r\n                <a href=\"https://apnews.com/hub/nfl\">See AP\u2019s full NFL coverage here</a>",
+  "allowContentReactions": false,
+  "allowSearch": true,
+  "isLiveBlog": false,
+  "links": {
+   "api": {
+    "news": {
+     "href": "https://content.core.api.espn.com/v1/sports/news/50735437"
+    },
+    "self": {
+     "href": "https://content.core.api.espn.com/v1/sports/news/50735437"
+    }
+   },
+   "app": {
+    "sportscenter": {
+     "href": "sportscenter://x-callback-url/showStory?uid=50735437"
+    }
+   },
+   "mobile": {
+    "href": "http://m.espn.go.com/nfl/story?storyId=50735437"
+   },
+   "web": {
+    "href": "http://www.espn.com/nfl/preview?gameId=401873109"
+   }
+  },
+  "metrics": [
+   {
+    "count": 0,
+    "type": "views"
+   },
+   {
+    "count": 0,
+    "type": "fShares"
+   },
+   {
+    "count": 0,
+    "type": "tweets"
+   },
+   {
+    "count": 0,
+    "type": "comments"
+   },
+   {
+    "count": 0,
+    "type": "emails"
+   },
+   {
+    "count": 0,
+    "type": "votes"
+   },
+   {
+    "count": 0,
+    "type": "popularity"
+   }
+  ],
+  "premium": false
+ },
+ "videos": [
+  {
+   "id": 50731341,
+   "cerebroId": "6b195656ea8ff31d11423eab",
+   "source": "espn",
+   "headline": "Rodgers: Cousins absolutely makes Vikings a legit Super Bowl contender",
+   "description": "Rodgers: Cousins absolutely makes Vikings a legit Super Bowl contender",
+   "lastModified": "2026-12-09T13:40:19Z",
+   "originalPublishDate": "2026-12-09T13:23:34Z",
+   "duration": 52,
+   "timeRestrictions": {
+    "embargoDate": "2026-12-09T13:23:32Z",
+    "expirationDate": "2026-12-31T13:23:00Z"
+   },
+   "deviceRestrictions": {
+    "devices": [
+     "settop",
+     "tablet",
+     "handset",
+     "ipad",
+     "desktop"
+    ],
+    "type": "whitelist"
+   },
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/ss_20261209_082335673_3783301515/ss_20261209_082335673_3783301515.jpg",
+   "links": {
+    "api": {
+     "artwork": {
+      "href": "https://artwork.api.espn.com/artwork/collections/media/d070b6ae-3ba7-4634-a971-9afc4e0f39b6"
+     },
+     "self": {
+      "href": "https://content.core.api.espn.com/v1/video/clips/50731341"
+     }
+    },
+    "mobile": {
+     "href": "https://watch.auth.api.espn.com/video/auth/brightcove/d070b6ae-3ba7-4634-a971-9afc4e0f39b6/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50731341/cousins-absolutely-makes-vikings-legit-super-bowl-contender",
+     "alert": {
+      "href": "https://m.espn.com/general/video/videoAlert?vid=50731341"
+     },
+     "progressiveDownload": {
+      "href": "https://watch.auth.api.espn.com/video/auth/brightcove/d070b6ae-3ba7-4634-a971-9afc4e0f39b6/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50731341/cousins-absolutely-makes-vikings-legit-super-bowl-contender"
+     },
+     "source": {
+      "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1209/ss_20261209_082335673_3783301/ss_20261209_082335673_3783301.mp4"
+     },
+     "streaming": {
+      "href": "https://watch.auth.api.espn.com/video/auth/brightcove/d070b6ae-3ba7-4634-a971-9afc4e0f39b6/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50731341/cousins-absolutely-makes-vikings-legit-super-bowl-contender"
+     }
+    },
+    "source": {
+     "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1209/ss_20261209_082335673_3783301/ss_20261209_082335673_3783301.mp4",
+     "HD": {
+      "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1209/ss_20261209_082335673_3783301/ss_20261209_082335673_3783301.mp4"
+     },
+     "HLS": {
+      "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/2026/1209/ss_20261209_082335673_3783301/ss_20261209_082335673_3783301/playlist.m3u8",
+      "HD": {
+       "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/2026/1209/ss_20261209_082335673_3783301/ss_20261209_082335673_3783301/playlist.m3u8"
+      },
+      "cmaf": {
+       "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/2026/1209/ss_20261209_082335673_3783301/ss_20261209_082335673_3783301/playlist.m3u8"
+      },
+      "shield": {
+       "href": "https://watch.auth.api.espn.com/video/auth/media/d070b6ae-3ba7-4634-a971-9afc4e0f39b6/asset"
+      }
+     },
+     "flash": {
+      "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1209/ss_20261209_082335673_3783301/ss_20261209_082335673_3783301.mp4"
+     },
+     "full": {
+      "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1209/ss_20261209_082335673_3783301/ss_20261209_082335673_3783301.mp4"
+     },
+     "mezzanine": {
+      "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1209/ss_20261209_082335673_3783301/ss_20261209_082335673_3783301.mp4"
+     }
+    },
+    "sportscenter": {
+     "href": "sportscenter://x-callback-url/showVideo?videoID=50731341&videoDSI=70d2ed99c9a1c"
+    },
+    "web": {
+     "href": "https://www.espn.com/video/clip/_/id/50731341/cousins-absolutely-makes-vikings-legit-super-bowl-contender",
+     "self": {
+      "href": "https://www.espn.com/video/clip/_/id/50731341/cousins-absolutely-makes-vikings-legit-super-bowl-contender",
+      "dsi": {
+       "href": "https://www.espn.com/video/clip?id=70d2ed99c9a1c"
+      }
+     }
+    }
+   },
+   "ad": {
+    "bundle": "nfl_game_previews",
+    "sport": "nfl"
+   },
+   "tracking": {
+    "coverageType": "Analysis",
+    "leagueName": "NFL",
+    "program": "GetUp",
+    "sportName": "football",
+    "trackingId": "dm_NFL_can_kirk_cousins_lead_the_vikings_to_the_super_bowl_",
+    "trackingName": "COM_NFL Analysis (Rodgers: Cousins absolutely makes Vikings a legit Super Bowl contender) 2026/12/09 Get Up"
+   }
+  }
+ ],
  "wallclockAvailable": false,
  "ticketsInfo": {
   "tickets": [
@@ -6796,22 +5950,22 @@
     "type": "team"
    },
    {
-    "ticketName": "12/10 vs Vikings 904 tickets left",
+    "ticketName": "12/10 vs Vikings 896 tickets left",
     "ticketLink": "https://www.vividseats.com/new-england-patriots-tickets-foxborough-gillette-stadium-3-6-2027/production/6492635?wsUser=717",
     "type": "event"
    },
    {
-    "ticketName": "12/21 @ Chiefs 6426 tickets left",
+    "ticketName": "12/21 @ Chiefs 6424 tickets left",
     "ticketLink": "https://www.vividseats.com/kansas-city-chiefs-tickets-kansas-city-geha-field-at-arrowhead-stadium-3-5-2026/production/6491112?wsUser=717",
     "type": "event"
    },
    {
-    "ticketName": "12/27 @ Jets 3277 tickets left",
+    "ticketName": "12/27 @ Jets 3259 tickets left",
     "ticketLink": "https://www.vividseats.com/new-york-jets-tickets-east-rutherford-metlife-stadium-3-8-2027/production/6494617?wsUser=717",
     "type": "event"
    },
    {
-    "ticketName": "1/3 vs Broncos 2268 tickets left",
+    "ticketName": "1/3 vs Broncos 2236 tickets left",
     "ticketLink": "https://www.vividseats.com/new-england-patriots-tickets-foxborough-gillette-stadium-3-2-2027/production/6492604?wsUser=717",
     "type": "event"
    },
@@ -6825,7 +5979,7 @@
    "opponentTeamName": "Vikings",
    "currentTeamName": "Patriots",
    "venueName": "Gillette Stadium",
-   "summary": "Tickets as low as $86",
+   "summary": "Tickets as low as $58",
    "date": "2026-12-11T01:15Z",
    "dateDay": "Thu",
    "homeAway": "home",
