@@ -551,8 +551,6 @@
      "homeShootoutScore": "0",
      "awayShootoutScore": "0",
      "gameResult": "W",
-     "leagueName": "National Football League",
-     "leagueAbbreviation": "NFL",
      "opponent": {
       "id": "18",
       "uid": "s:20~l:28~t:18",
@@ -617,7 +615,9 @@
        }
       ]
      },
-     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png"
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
+     "leagueName": "National Football League",
+     "leagueAbbreviation": "NFL"
     },
     {
      "id": "401873097",
@@ -798,6 +798,8 @@
      "homeShootoutScore": "0",
      "awayShootoutScore": "0",
      "gameResult": "W",
+     "leagueName": "National Football League",
+     "leagueAbbreviation": "NFL",
      "opponent": {
       "id": "20",
       "uid": "s:20~l:28~t:20",
@@ -862,9 +864,7 @@
        }
       ]
      },
-     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png",
-     "leagueName": "National Football League",
-     "leagueAbbreviation": "NFL"
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png"
     },
     {
      "id": "401873058",
@@ -887,8 +887,6 @@
      "homeShootoutScore": "0",
      "awayShootoutScore": "0",
      "gameResult": "W",
-     "leagueName": "National Football League",
-     "leagueAbbreviation": "NFL",
      "opponent": {
       "id": "1",
       "uid": "s:20~l:28~t:1",
@@ -953,7 +951,9 @@
        }
       ]
      },
-     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png"
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png",
+     "leagueName": "National Football League",
+     "leagueAbbreviation": "NFL"
     },
     {
      "id": "401873067",
@@ -2364,6 +2364,67 @@
    },
    "injuries": [
     {
+     "status": "Out",
+     "date": "2026-12-11T20:15Z",
+     "athlete": {
+      "id": "4591008",
+      "uid": "s:20~l:28~a:4591008",
+      "guid": "cdfc95fa-e490-3798-a65f-f9bcbc95ec23",
+      "lastName": "Norman-Lott",
+      "fullName": "Omarr Norman-Lott",
+      "displayName": "Omarr Norman-Lott",
+      "shortName": "O. Norman-Lott",
+      "links": [
+       {
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4591008/omarr-norman-lott",
+        "text": "Player Card"
+       }
+      ],
+      "headshot": {
+       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4591008.png",
+       "alt": "Omarr Norman-Lott"
+      },
+      "jersey": "55",
+      "position": {
+       "name": "Defensive Tackle",
+       "displayName": "Defensive Tackle",
+       "abbreviation": "DT"
+      },
+      "collegeAthlete": {
+       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/4591008?lang=en&region=us"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "type": {
+      "id": "4",
+      "name": "INJURY_STATUS_OUT",
+      "description": "out",
+      "abbreviation": "O"
+     },
+     "details": {
+      "fantasyStatus": {
+       "description": "OUT",
+       "abbreviation": "OUT",
+       "displayDescription": "Out"
+      },
+      "type": "Knee",
+      "location": "Leg",
+      "detail": "Not Specified",
+      "side": "Not Specified",
+      "returnDate": "2026-12-21"
+     }
+    },
+    {
      "status": "Injured Reserve",
      "date": "2026-12-09T00:22Z",
      "athlete": {
@@ -2416,67 +2477,6 @@
        "description": "IR-R",
        "abbreviation": "IR-R",
        "displayDescription": "IR-R"
-      },
-      "type": "Knee",
-      "location": "Leg",
-      "detail": "Not Specified",
-      "side": "Not Specified",
-      "returnDate": "2026-12-13"
-     }
-    },
-    {
-     "status": "Questionable",
-     "date": "2026-12-08T12:17Z",
-     "athlete": {
-      "id": "4591008",
-      "uid": "s:20~l:28~a:4591008",
-      "guid": "cdfc95fa-e490-3798-a65f-f9bcbc95ec23",
-      "lastName": "Norman-Lott",
-      "fullName": "Omarr Norman-Lott",
-      "displayName": "Omarr Norman-Lott",
-      "shortName": "O. Norman-Lott",
-      "links": [
-       {
-        "rel": [
-         "playercard",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/_/id/4591008/omarr-norman-lott",
-        "text": "Player Card"
-       }
-      ],
-      "headshot": {
-       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4591008.png",
-       "alt": "Omarr Norman-Lott"
-      },
-      "jersey": "55",
-      "position": {
-       "name": "Defensive Tackle",
-       "displayName": "Defensive Tackle",
-       "abbreviation": "DT"
-      },
-      "collegeAthlete": {
-       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/4591008?lang=en&region=us"
-      },
-      "status": {
-       "id": "1",
-       "name": "Active",
-       "type": "active",
-       "abbreviation": "Active"
-      }
-     },
-     "type": {
-      "id": "2",
-      "name": "INJURY_STATUS_QUESTIONABLE",
-      "description": "questionable",
-      "abbreviation": "Q"
-     },
-     "details": {
-      "fantasyStatus": {
-       "description": "QUESTIONABLE",
-       "abbreviation": "QUESTIONABLE",
-       "displayDescription": "Questionable"
       },
       "type": "Knee",
       "location": "Leg",
@@ -2696,8 +2696,8 @@
    "details": "KC -2.5",
    "overUnder": 47.5,
    "spread": 2.5,
-   "overOdds": -108.0,
-   "underOdds": -111.0,
+   "overOdds": -109.0,
+   "underOdds": -110.0,
    "awayTeamOdds": {
     "favorite": true,
     "underdog": false,
@@ -3025,7 +3025,7 @@
     "over": {
      "close": {
       "line": "o47.5",
-      "odds": "-108",
+      "odds": "-109",
       "link": {
        "language": "en-US",
        "rel": [
@@ -3059,7 +3059,7 @@
     "under": {
      "close": {
       "line": "u47.5",
-      "odds": "-111",
+      "odds": "-110",
       "link": {
        "language": "en-US",
        "rel": [
@@ -3256,7 +3256,6 @@
    "records": []
   }
  ],
- "winprobability": [],
  "predictor": {
   "header": "Matchup Predictor",
   "homeTeam": {
@@ -3285,23 +3284,25 @@
   },
   "articles": [
    {
-    "id": 50753238,
-    "nowId": "1-50753238",
-    "contentKey": "50753238-1-293-1",
-    "dataSourceIdentifier": "815a3b425cb8a",
-    "type": "Media",
-    "headline": "Dan Campbell confirms plan to play Wagner vs. Titans",
-    "description": "Dan Campbell confirms plan to play Wagner vs. Titans",
-    "lastModified": "2026-12-11T18:00:13Z",
-    "published": "2026-12-11T18:00:13Z",
+    "id": 50754728,
+    "nowId": "1-50754728",
+    "contentKey": "50754728-1-5-1",
+    "dataSourceIdentifier": "7bfa701d27155",
+    "type": "HeadlineNews",
+    "headline": "Lions keeping TE Sam LaPorta by reaching 4-year, $76M extension",
+    "description": "After being unable to reach an agreement through the first part of the 2026 season, the Lions and tight end Sam LaPorta have finally come to terms on a four-year, $76 million extension, according to his agent.",
+    "lastModified": "2026-12-11T21:27:58Z",
+    "published": "2026-12-11T21:27:58Z",
     "images": [
      {
-      "name": "Dan Campbell confirms plan to play Wagner vs. Titans",
-      "caption": "Dan Campbell confirms plan to play Wagner vs. Titans",
-      "alt": "",
-      "height": 324,
-      "width": 576,
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/ss_20261211_125530085_3785946/ss_20261211_125530085_3785946.jpg"
+      "dataSourceIdentifier": "e595e79aa8f18",
+      "id": 50127642,
+      "type": "header",
+      "name": "Sam LaPorta [1296x729]",
+      "credit": "Jared C. Tilton/Getty Images",
+      "height": 729,
+      "width": 1296,
+      "url": "https://a.espncdn.com/photo/2026/1007/r1727531_1296x729_16-9.jpg"
      }
     ],
     "categories": [
@@ -3330,12 +3331,6 @@
         }
        }
       }
-     },
-     {
-      "id": 711826,
-      "type": "editorialindicator",
-      "guid": "122acb1b-7e9e-31cf-88a1-d2dc784385cf",
-      "description": "2 Star Rating"
      },
      {
       "id": 1805,
@@ -3365,295 +3360,25 @@
       }
      },
      {
-      "id": 103796,
+      "id": 391566,
       "type": "athlete",
-      "uid": "s:20~l:28~a:14979",
-      "guid": "64bf5618-8d27-f5d5-aea5-d13547514fca",
-      "description": "Bobby Wagner",
+      "uid": "s:20~l:28~a:4430027",
+      "guid": "c61b32e3-c420-9298-3430-a9fef88819f4",
+      "description": "Sam LaPorta",
       "sportId": 28,
-      "athleteId": 14979,
+      "athleteId": 4430027,
       "athlete": {
-       "id": 14979,
-       "description": "Bobby Wagner",
+       "id": 4430027,
+       "description": "Sam LaPorta",
        "links": {
         "mobile": {
          "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/14979/bobby-wagner"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/14979/bobby-wagner"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 730035,
-      "type": "editorialindicator",
-      "guid": "765b3968-7a2d-3d80-bded-8ba8b1e1cc03",
-      "description": "Verts - Exclude Content"
-     }
-    ],
-    "links": {
-     "api": {
-      "artwork": {
-       "href": "https://artwork.api.espn.com/artwork/collections/media/e140e706-7722-47d2-80a2-26ae28859b0c"
-      },
-      "self": {
-       "href": "https://content.core.api.espn.com/v1/video/clips/50753238"
-      }
-     },
-     "sportscenter": {
-      "href": "sportscenter://x-callback-url/showVideo?videoID=50753238&videoDSI=815a3b425cb8a"
-     },
-     "web": {
-      "href": "https://www.espn.com/video/clip/_/id/50753238/dan-campbell-confirms-plan-play-wagner-vs-titans",
-      "self": {
-       "href": "https://www.espn.com/video/clip/_/id/50753238/dan-campbell-confirms-plan-play-wagner-vs-titans",
-       "dsi": {
-        "href": "https://www.espn.com/video/clip?id=815a3b425cb8a"
-       }
-      }
-     }
-    },
-    "premium": false
-   },
-   {
-    "id": 50753108,
-    "nowId": "1-50753108",
-    "contentKey": "50753108-1-5-1",
-    "dataSourceIdentifier": "3c92a063ad3d6",
-    "type": "HeadlineNews",
-    "headline": "Sources: Jaxson Dart's return highly unlikely this season",
-    "description": "New York Giants quarterback Jaxson Dart's return this season is highly unlikely, multiple sources told ESPN.",
-    "lastModified": "2026-12-11T18:06:43Z",
-    "published": "2026-12-11T18:06:43Z",
-    "images": [
-     {
-      "dataSourceIdentifier": "fb41404777026",
-      "id": 50006324,
-      "type": "header",
-      "name": "Jaxson Dart for Week 3 buzz [600x400]",
-      "credit": "Harry How/Getty Images",
-      "height": 400,
-      "width": 600,
-      "url": "https://a.espncdn.com/photo/2026/0922/r1720452_600x400_3-2.jpg"
-     },
-     {
-      "dataSourceIdentifier": "0d7b2c9e5e74f",
-      "id": 50007929,
-      "type": "header",
-      "name": "Jaxson Dart ground [600x400]",
-      "credit": "Logan Bowles/Getty Images",
-      "height": 400,
-      "width": 600,
-      "url": "https://a.espncdn.com/photo/2026/0922/r1720553_600x400_3-2.jpg"
-     },
-     {
-      "dataSourceIdentifier": "4f7336c1e9840",
-      "id": 50007952,
-      "type": "header",
-      "name": "Jaxson Dart [600x400]",
-      "credit": "Gary A. Vasquez-Imagn Images",
-      "height": 400,
-      "width": 600,
-      "url": "https://a.espncdn.com/photo/2026/0922/r1720555_600x400_3-2.jpg"
-     }
-    ],
-    "categories": [
-     {
-      "id": 409224,
-      "type": "topic",
-      "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
-      "description": "news",
-      "sportId": 0,
-      "topicId": 781
-     },
-     {
-      "id": 9572,
-      "type": "league",
-      "uid": "s:20~l:28",
-      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
-      "description": "NFL",
-      "sportId": 28,
-      "leagueId": 28,
-      "league": {
-       "id": 28,
-       "description": "NFL",
-       "abbreviation": "NFL",
-       "links": {
-        "mobile": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        },
-        "web": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 1352,
-      "type": "team",
-      "uid": "s:20~l:28~t:19",
-      "guid": "378600ea-2397-8364-8399-b7c1606a49a7",
-      "description": "New York Giants",
-      "sportId": 28,
-      "teamId": 19,
-      "team": {
-       "id": 19,
-       "description": "New York Giants",
-       "abbreviation": "NYG",
-       "shortDisplayName": "Giants",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/nyg/new-york-giants"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/nyg/new-york-giants"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 491567,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:4689114",
-      "guid": "13e97d3e-2171-371b-9a7a-2c44670b5a62",
-      "description": "Jaxson Dart",
-      "sportId": 28,
-      "athleteId": 4689114,
-      "athlete": {
-       "id": 4689114,
-       "description": "Jaxson Dart",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4689114/jaxson-dart"
+          "href": "https://www.espn.com/nfl/player/_/id/4430027/sam-laporta"
          }
         },
         "web": {
          "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4689114/jaxson-dart"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 696298,
-      "type": "contributor",
-      "guid": "b8dd259e-f5fa-3124-8d1c-5c0caf40d38f",
-      "description": "Jordan Raanan",
-      "slug": "jordan-raanan",
-      "contributor": {
-       "id": 2721,
-       "description": "Jordan Raanan"
-      }
-     }
-    ],
-    "byline": "Jordan Raanan",
-    "links": {
-     "api": {
-      "self": {
-       "href": "https://content.core.api.espn.com/v1/sports/news/50753108"
-      }
-     },
-     "app": {
-      "sportscenter": {
-       "href": "sportscenter://x-callback-url/showStory?uid=50753108"
-      }
-     },
-     "mobile": {
-      "href": "http://m.espn.go.com/nfl/story?storyId=50753108"
-     },
-     "web": {
-      "href": "https://www.espn.com/nfl/story/_/id/50753108/jaxson-dart-return-highly-unlikely-season"
-     }
-    },
-    "premium": false
-   },
-   {
-    "id": 50752803,
-    "nowId": "1-50752803",
-    "contentKey": "50752803-1-5-1",
-    "dataSourceIdentifier": "ee9e60b074b80",
-    "type": "HeadlineNews",
-    "headline": "Falcons sign K Jake Moody to 2-year extension",
-    "description": "The Falcons have signed kicker Jake Moody to a two-year extension. Moody joined the team in November.",
-    "lastModified": "2026-12-11T17:15:48Z",
-    "published": "2026-12-11T17:15:48Z",
-    "images": [
-     {
-      "dataSourceIdentifier": "912a49c871d21",
-      "id": 50752644,
-      "type": "header",
-      "name": "Jake Moody [1296x729]",
-      "alt": "Jake Moody",
-      "credit": "Rich von Biberstein/Icon Sportswire",
-      "height": 729,
-      "width": 1296,
-      "url": "https://a.espncdn.com/photo/2026/1211/r1758688_1296x729_16-9.jpg"
-     }
-    ],
-    "categories": [
-     {
-      "id": 9572,
-      "type": "league",
-      "uid": "s:20~l:28",
-      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
-      "description": "NFL",
-      "sportId": 28,
-      "leagueId": 28,
-      "league": {
-       "id": 28,
-       "description": "NFL",
-       "abbreviation": "NFL",
-       "links": {
-        "mobile": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        },
-        "web": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 1979,
-      "type": "team",
-      "uid": "s:20~l:28~t:1",
-      "guid": "49fd392a-86fe-4df3-1b77-9bbfa18b2ad5",
-      "description": "Atlanta Falcons",
-      "sportId": 28,
-      "teamId": 1,
-      "team": {
-       "id": 1,
-       "description": "Atlanta Falcons",
-       "abbreviation": "ATL",
-       "shortDisplayName": "Falcons",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/atl/atlanta-falcons"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/atl/atlanta-falcons"
+          "href": "https://www.espn.com/nfl/player/_/id/4430027/sam-laporta"
          }
         }
        }
@@ -3668,78 +3393,63 @@
       "topicId": 781
      },
      {
-      "id": 227200,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:4372066",
-      "guid": "a57c4217-cb21-ccd7-ed1e-025b58f34030",
-      "description": "Jake Moody",
-      "sportId": 28,
-      "athleteId": 4372066,
-      "athlete": {
-       "id": 4372066,
-       "description": "Jake Moody",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4372066/jake-moody"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4372066/jake-moody"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 696353,
+      "id": 699227,
       "type": "contributor",
-      "guid": "99dc8264-cb24-3d5b-b2bf-1a5e36dfeca0",
-      "description": "Marc Raimondi",
-      "slug": "marc-raimondi",
+      "guid": "e65f9cfa-e76d-3d88-aebb-5008ce7f54ae",
+      "description": "Eric Woodyard",
+      "slug": "eric-woodyard",
       "contributor": {
-       "id": 3788,
-       "description": "Marc Raimondi"
+       "id": 3833,
+       "description": "Eric Woodyard"
       }
      }
     ],
-    "byline": "Marc Raimondi",
+    "byline": "Eric Woodyard",
     "links": {
      "api": {
       "self": {
-       "href": "https://content.core.api.espn.com/v1/sports/news/50752803"
+       "href": "https://content.core.api.espn.com/v1/sports/news/50754728"
       }
      },
      "app": {
       "sportscenter": {
-       "href": "sportscenter://x-callback-url/showStory?uid=50752803"
+       "href": "sportscenter://x-callback-url/showStory?uid=50754728"
       }
      },
      "mobile": {
-      "href": "http://m.espn.go.com/nfl/story?storyId=50752803"
+      "href": "http://m.espn.go.com/nfl/story?storyId=50754728"
      },
      "web": {
-      "href": "https://www.espn.com/nfl/story/_/id/50752803/falcons-sign-k-jake-moody-2-year-extension"
+      "href": "https://www.espn.com/nfl/story/_/id/50754728/lions-te-sam-laporta-reach-4-year-76m-extension"
      }
     },
     "premium": false
    },
    {
-    "id": 50752584,
-    "nowId": "1-50752584",
-    "contentKey": "50752584-1-293-1",
-    "dataSourceIdentifier": "ba912f70f1dab",
-    "type": "Media",
-    "headline": "Stephen A.: Belichick and Jerry Jones would be a 'marriage made in heaven'",
-    "description": "Stephen A.: Belichick and Jerry Jones would be a 'marriage made in heaven'",
-    "lastModified": "2026-12-11T16:55:56Z",
-    "published": "2026-12-11T16:55:56Z",
+    "id": 50754368,
+    "nowId": "1-50754368",
+    "contentKey": "50754368-1-6-1",
+    "dataSourceIdentifier": "8b2614759d137",
+    "type": "Story",
+    "headline": "Dallas Cowboys cheerleaders file trademark for Christmas day uniforms",
+    "description": "The Cowboys cheerleaders began wearing the uniforms as early as 2012.",
+    "lastModified": "2026-12-11T21:18:26Z",
+    "published": "2026-12-11T21:18:26Z",
     "images": [
      {
+      "dataSourceIdentifier": "c299ddb30171b",
+      "id": 50754633,
+      "type": "header",
+      "name": "Cowboys cheerleaders [608x342]",
+      "credit": "Ron Jenkins/Getty Images",
+      "height": 342,
+      "width": 608,
+      "url": "https://a.espncdn.com/photo/2026/1211/r1758802_608x342_16-9.jpg"
+     },
+     {
+      "type": "Media",
       "name": "Stephen A.: Belichick and Jerry Jones would be a 'marriage made in heaven'",
       "caption": "Stephen A.: Belichick and Jerry Jones would be a 'marriage made in heaven'",
-      "alt": "",
       "height": 324,
       "width": 576,
       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/ss_20261211_114504016_3785897714/ss_20261211_114504016_3785897714.jpg"
@@ -3773,17 +3483,6 @@
       }
      },
      {
-      "id": 756521,
-      "type": "contributor",
-      "guid": "46e60515-dc1c-33ff-b46c-7790f6ac696d",
-      "description": "Stephen A. Smith",
-      "slug": "stephen-a.-smith",
-      "contributor": {
-       "id": 4320,
-       "description": "Stephen A. Smith"
-      }
-     },
-     {
       "id": 1298,
       "type": "team",
       "uid": "s:20~l:28~t:6",
@@ -3811,109 +3510,70 @@
       }
      },
      {
-      "id": 759727,
-      "type": "socialaccount",
-      "guid": "d6f1a81b-2094-3981-8e21-0fb0508378c1",
-      "description": "ESPN First Take"
-     },
-     {
-      "id": 730035,
-      "type": "editorialindicator",
-      "guid": "765b3968-7a2d-3d80-bded-8ba8b1e1cc03",
-      "description": "Verts - Exclude Content"
+      "id": 696430,
+      "type": "contributor",
+      "guid": "6036236c-c4bc-377d-9769-e06efaf32459",
+      "description": "Michael Rothstein",
+      "slug": "michael-rothstein",
+      "contributor": {
+       "id": 2139,
+       "description": "Michael Rothstein"
+      }
      }
     ],
+    "byline": "Michael Rothstein",
     "links": {
      "api": {
-      "artwork": {
-       "href": "https://artwork.api.espn.com/artwork/collections/media/2d148bff-231a-4241-8ea3-3c101b723333"
-      },
       "self": {
-       "href": "https://content.core.api.espn.com/v1/video/clips/50752584"
+       "href": "https://content.core.api.espn.com/v1/sports/news/50754368"
       }
      },
-     "sportscenter": {
-      "href": "sportscenter://x-callback-url/showVideo?videoID=50752584&videoDSI=ba912f70f1dab"
+     "app": {
+      "sportscenter": {
+       "href": "sportscenter://x-callback-url/showStory?uid=50754368"
+      }
+     },
+     "mobile": {
+      "href": "http://m.espn.go.com/nfl/story?storyId=50754368"
      },
      "web": {
-      "href": "https://www.espn.com/video/clip/_/id/50752584/belichick-jerry-jones-marriage-made-heaven",
-      "self": {
-       "href": "https://www.espn.com/video/clip/_/id/50752584/belichick-jerry-jones-marriage-made-heaven",
-       "dsi": {
-        "href": "https://www.espn.com/video/clip?id=ba912f70f1dab"
-       }
-      }
+      "href": "https://www.espn.com/nfl/story/_/id/50754368/dallas-cowboys-cheerleaders-christmas-uniforms-trademark"
      }
     },
     "premium": false
    },
    {
-    "id": 50752400,
-    "nowId": "1-50752400",
-    "contentKey": "50752400-1-293-1",
-    "dataSourceIdentifier": "c9572fd4fe256",
-    "type": "Media",
-    "headline": "What is Justin Jefferson's fantasy ceiling with Kirk Cousins?",
-    "description": "What is Justin Jefferson's fantasy ceiling with Kirk Cousins?",
-    "lastModified": "2026-12-11T16:52:08Z",
-    "published": "2026-12-11T16:52:08Z",
+    "id": 50754623,
+    "nowId": "1-50754623",
+    "contentKey": "50754623-1-5-1",
+    "dataSourceIdentifier": "bd0bb1fccc248",
+    "type": "HeadlineNews",
+    "headline": "Lions RB Jahmyr Gibbs (ankle) returns to practice, feels 'really good'",
+    "description": "Lions RB Jahmyr Gibbs, who had not practiced all week due to an ankle injury, says he \"felt really good\" after returning to practice Friday.",
+    "lastModified": "2026-12-11T21:27:52Z",
+    "published": "2026-12-11T21:27:52Z",
     "images": [
      {
-      "name": "What is Justin Jefferson's fantasy ceiling with Kirk Cousins?",
-      "caption": "What is Justin Jefferson's fantasy ceiling with Kirk Cousins?",
-      "alt": "",
-      "height": 324,
-      "width": 576,
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/ss_20261211_111659849_3785882/ss_20261211_111659849_3785882.jpg"
+      "dataSourceIdentifier": "aa60caa2f4759",
+      "id": 49919930,
+      "type": "header",
+      "name": "Jahmyr Gibbs for DFS Week 1 (260912) [600x400]",
+      "caption": "Jahmyrr Gibbs is the most expensive player to roster in Week 1 DFS lineups, but his projection says he's worth it.",
+      "alt": "Jahmyr Gibbs #0 of the Detroit Lions looks on during warmups before the NFL 2025 game against the Baltimore Ravens at M&T Bank Stadium on September 22, 2025",
+      "credit": "Jess Rapfogel/Getty Images",
+      "height": 400,
+      "width": 600,
+      "url": "https://a.espncdn.com/photo/2026/0912/r1715614_600x400_3-2.jpg"
      }
     ],
     "categories": [
      {
-      "id": 12024,
-      "type": "league",
-      "uid": "s:20~l:3080",
-      "guid": "a472a0eb-d630-3568-bf2a-59572429de6c",
-      "description": "Fantasy NFL",
-      "sportId": 3080,
-      "leagueId": 3080,
-      "league": {
-       "id": 3080,
-       "description": "Fantasy NFL",
-       "abbreviation": "NFLFD"
-      }
-     },
-     {
-      "id": 435021,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:4262921",
-      "guid": "c7fb1996-2530-7f98-9f2f-572debf989f4",
-      "description": "Justin Jefferson",
-      "sportId": 28,
-      "athleteId": 4262921,
-      "athlete": {
-       "id": 4262921,
-       "description": "Justin Jefferson",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4262921/justin-jefferson"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4262921/justin-jefferson"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 409228,
+      "id": 409224,
       "type": "topic",
-      "guid": "3d170ccb-7b75-54f1-78c4-cfbf3ee3322d",
-      "description": "fantasy",
+      "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
+      "description": "news",
       "sportId": 0,
-      "topicId": 785
+      "topicId": 781
      },
      {
       "id": 9572,
@@ -3940,105 +3600,166 @@
         }
        }
       }
-     }
-    ],
-    "links": {
-     "api": {
-      "artwork": {
-       "href": "https://artwork.api.espn.com/artwork/collections/media/0795562e-27b6-4cc9-afd2-9bad6957b90a"
-      },
-      "self": {
-       "href": "https://content.core.api.espn.com/v1/video/clips/50752400"
-      }
      },
-     "sportscenter": {
-      "href": "sportscenter://x-callback-url/showVideo?videoID=50752400&videoDSI=c9572fd4fe256"
-     },
-     "web": {
-      "href": "https://www.espn.com/video/clip/_/id/50752400/what-justin-jefferson-fantasy-ceiling-kirk-cousins",
-      "self": {
-       "href": "https://www.espn.com/video/clip/_/id/50752400/what-justin-jefferson-fantasy-ceiling-kirk-cousins",
-       "dsi": {
-        "href": "https://www.espn.com/video/clip?id=c9572fd4fe256"
-       }
-      }
-     }
-    },
-    "premium": false
-   },
-   {
-    "id": 50752389,
-    "nowId": "1-50752389",
-    "contentKey": "50752389-1-293-1",
-    "dataSourceIdentifier": "1a53d0c64eda0",
-    "type": "Media",
-    "headline": "Why Field Yates expects Josh Jacobs' best game of the season vs. Bills",
-    "description": "Why Field Yates expects Josh Jacobs' best game of the season vs. Bills  ",
-    "lastModified": "2026-12-11T16:54:57Z",
-    "published": "2026-12-11T16:54:57Z",
-    "images": [
      {
-      "name": "Why Field Yates expects Josh Jacobs' best game of the season vs. Bills",
-      "caption": "Why Field Yates expects Josh Jacobs' best game of the season vs. Bills ",
-      "alt": "",
-      "height": 324,
-      "width": 576,
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/ss_20261211_111400747_3785879/ss_20261211_111400747_3785879.jpg"
-     }
-    ],
-    "categories": [
-     {
-      "id": 379791,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:4047365",
-      "guid": "a83b6715-f018-aedf-190e-f77f026c7e4a",
-      "description": "Josh Jacobs",
+      "id": 1805,
+      "type": "team",
+      "uid": "s:20~l:28~t:8",
+      "guid": "56caffee-178d-f6f2-a076-b277486b8c32",
+      "description": "Detroit Lions",
       "sportId": 28,
-      "athleteId": 4047365,
-      "athlete": {
-       "id": 4047365,
-       "description": "Josh Jacobs",
+      "teamId": 8,
+      "team": {
+       "id": 8,
+       "description": "Detroit Lions",
+       "abbreviation": "DET",
+       "shortDisplayName": "Lions",
        "links": {
         "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4047365/josh-jacobs"
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/det/detroit-lions"
          }
         },
         "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4047365/josh-jacobs"
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/det/detroit-lions"
          }
         }
        }
       }
      },
      {
-      "id": 12024,
-      "type": "league",
-      "uid": "s:20~l:3080",
-      "guid": "a472a0eb-d630-3568-bf2a-59572429de6c",
-      "description": "Fantasy NFL",
-      "sportId": 3080,
-      "leagueId": 3080,
-      "league": {
-       "id": 3080,
-       "description": "Fantasy NFL",
-       "abbreviation": "NFLFD"
+      "id": 438406,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:4429795",
+      "guid": "d85aed19-e3b8-3788-935e-55f636ad86e9",
+      "description": "Jahmyr Gibbs",
+      "sportId": 28,
+      "athleteId": 4429795,
+      "athlete": {
+       "id": 4429795,
+       "description": "Jahmyr Gibbs",
+       "links": {
+        "mobile": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4429795/jahmyr-gibbs"
+         }
+        },
+        "web": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4429795/jahmyr-gibbs"
+         }
+        }
+       }
       }
      },
      {
-      "id": 409228,
-      "type": "topic",
-      "guid": "3d170ccb-7b75-54f1-78c4-cfbf3ee3322d",
-      "description": "fantasy",
-      "sportId": 0,
-      "topicId": 785
+      "id": 699227,
+      "type": "contributor",
+      "guid": "e65f9cfa-e76d-3d88-aebb-5008ce7f54ae",
+      "description": "Eric Woodyard",
+      "slug": "eric-woodyard",
+      "contributor": {
+       "id": 3833,
+       "description": "Eric Woodyard"
+      }
+     }
+    ],
+    "byline": "Eric Woodyard",
+    "links": {
+     "api": {
+      "self": {
+       "href": "https://content.core.api.espn.com/v1/sports/news/50754623"
+      }
+     },
+     "app": {
+      "sportscenter": {
+       "href": "sportscenter://x-callback-url/showStory?uid=50754623"
+      }
+     },
+     "mobile": {
+      "href": "http://m.espn.go.com/nfl/story?storyId=50754623"
+     },
+     "web": {
+      "href": "https://www.espn.com/nfl/story/_/id/50754623/lions-rb-jahmyr-gibbs-returns-practice-feels-really-good"
+     }
+    },
+    "premium": false
+   },
+   {
+    "id": 50754455,
+    "nowId": "1-50754455",
+    "contentKey": "50754455-1-5-1",
+    "dataSourceIdentifier": "f043ec5584500",
+    "type": "HeadlineNews",
+    "headline": "Texans' Blake Fisher using assault accusation as 'learning experience'",
+    "description": "Texans OT Blake Fisher, who has been accused of assault after walking into a group he had argued with, said he's using the situation as a \"learning experience.\"",
+    "lastModified": "2026-12-11T21:18:26Z",
+    "published": "2026-12-11T21:18:26Z",
+    "images": [
+     {
+      "dataSourceIdentifier": "e971f9816cc8c",
+      "id": 50634146,
+      "type": "header",
+      "name": "Blake Fisher [1296x729]",
+      "credit": "Troy Taormina-Imagn Images",
+      "height": 729,
+      "width": 1296,
+      "url": "https://a.espncdn.com/photo/2026/1129/r1753042_1296x729_16-9.jpg"
+     }
+    ],
+    "categories": [
+     {
+      "id": 489290,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:4432699",
+      "guid": "17c3ff27-570a-3bde-95e5-bce26b8b4977",
+      "description": "Blake Fisher",
+      "sportId": 28,
+      "athleteId": 4432699,
+      "athlete": {
+       "id": 4432699,
+       "description": "Blake Fisher",
+       "links": {
+        "mobile": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4432699/blake-fisher"
+         }
+        },
+        "web": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4432699/blake-fisher"
+         }
+        }
+       }
+      }
      },
      {
-      "id": 730035,
-      "type": "editorialindicator",
-      "guid": "765b3968-7a2d-3d80-bded-8ba8b1e1cc03",
-      "description": "Verts - Exclude Content"
+      "id": 3053,
+      "type": "team",
+      "uid": "s:20~l:28~t:34",
+      "guid": "595690b3-2161-4913-a7a7-814af2fd2621",
+      "description": "Houston Texans",
+      "sportId": 28,
+      "teamId": 34,
+      "team": {
+       "id": 34,
+       "description": "Houston Texans",
+       "abbreviation": "HOU",
+       "shortDisplayName": "Texans",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/hou/houston-texans"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/hou/houston-texans"
+         }
+        }
+       }
+      }
      },
      {
       "id": 9572,
@@ -4065,34 +3786,612 @@
         }
        }
       }
+     },
+     {
+      "id": 409224,
+      "type": "topic",
+      "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
+      "description": "news",
+      "sportId": 0,
+      "topicId": 781
+     },
+     {
+      "id": 698737,
+      "type": "contributor",
+      "guid": "ff38a289-37df-35fc-b04d-1b75c41e73d9",
+      "description": "DJ Bien-Aime",
+      "slug": "dj-bien-aime",
+      "contributor": {
+       "id": 3921,
+       "description": "DJ Bien-Aime"
+      }
      }
     ],
+    "byline": "DJ Bien-Aime",
     "links": {
      "api": {
-      "artwork": {
-       "href": "https://artwork.api.espn.com/artwork/collections/media/4de6b37d-0174-45a1-a2c2-ce0494472d17"
-      },
       "self": {
-       "href": "https://content.core.api.espn.com/v1/video/clips/50752389"
+       "href": "https://content.core.api.espn.com/v1/sports/news/50754455"
       }
      },
-     "sportscenter": {
-      "href": "sportscenter://x-callback-url/showVideo?videoID=50752389&videoDSI=1a53d0c64eda0"
+     "app": {
+      "sportscenter": {
+       "href": "sportscenter://x-callback-url/showStory?uid=50754455"
+      }
+     },
+     "mobile": {
+      "href": "http://m.espn.go.com/nfl/story?storyId=50754455"
      },
      "web": {
-      "href": "https://www.espn.com/video/clip/_/id/50752389/why-field-yates-expects-josh-jacobs-best-game-season-vs-bills",
-      "self": {
-       "href": "https://www.espn.com/video/clip/_/id/50752389/why-field-yates-expects-josh-jacobs-best-game-season-vs-bills",
-       "dsi": {
-        "href": "https://www.espn.com/video/clip?id=1a53d0c64eda0"
+      "href": "https://www.espn.com/nfl/story/_/id/50754455/texans-blake-fisher-using-assault-accusation-learning-experience"
+     }
+    },
+    "premium": false
+   },
+   {
+    "id": 50754421,
+    "nowId": "1-50754421",
+    "contentKey": "50754421-1-5-1",
+    "dataSourceIdentifier": "cf2cebd2cb4b5",
+    "type": "HeadlineNews",
+    "headline": "Bears RB D'Andre Swift questionable, CB Kyler Gordon set to play vs. Dolphins",
+    "description": "Bears running back D'Andre Swift is listed as questionable to play against the Dolphins after being a limited participant in practice all week. Nickel cornerback Kyler Gordon will make his return after missing the past three games.",
+    "lastModified": "2026-12-11T20:55:59Z",
+    "published": "2026-12-11T20:55:59Z",
+    "images": [
+     {
+      "dataSourceIdentifier": "d791d095bd5a6",
+      "id": 50253832,
+      "type": "header",
+      "name": "Chicago Bears running back D'Andre Swift (4) rushes for a touchdown photodesk [1296x729]",
+      "credit": "AP Photo/Nam Y. Huh",
+      "height": 729,
+      "width": 1296,
+      "url": "https://a.espncdn.com/photo/2026/1023/r1734814_1296x729_16-9.jpg"
+     }
+    ],
+    "categories": [
+     {
+      "id": 1750,
+      "type": "team",
+      "uid": "s:20~l:28~t:3",
+      "guid": "19d73366-b5a5-cca2-a176-a2c024ce0bb3",
+      "description": "Chicago Bears",
+      "sportId": 28,
+      "teamId": 3,
+      "team": {
+       "id": 3,
+       "description": "Chicago Bears",
+       "abbreviation": "CHI",
+       "shortDisplayName": "Bears",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/chi/chicago-bears"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/chi/chicago-bears"
+         }
+        }
        }
       }
+     },
+     {
+      "id": 9572,
+      "type": "league",
+      "uid": "s:20~l:28",
+      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
+      "description": "NFL",
+      "sportId": 28,
+      "leagueId": 28,
+      "league": {
+       "id": 28,
+       "description": "NFL",
+       "abbreviation": "NFL",
+       "links": {
+        "mobile": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        },
+        "web": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 435107,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:4259545",
+      "guid": "53a49a95-4f5b-fb94-9672-ef5787f431ee",
+      "description": "D'Andre Swift",
+      "sportId": 28,
+      "athleteId": 4259545,
+      "athlete": {
+       "id": 4259545,
+       "description": "D'Andre Swift",
+       "links": {
+        "mobile": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4259545/dandre-swift"
+         }
+        },
+        "web": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4259545/dandre-swift"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 529411,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:4361093",
+      "guid": "a2a25046-4d98-447c-c664-48f6c4335608",
+      "description": "Kyler Gordon",
+      "sportId": 28,
+      "athleteId": 4361093,
+      "athlete": {
+       "id": 4361093,
+       "description": "Kyler Gordon",
+       "links": {
+        "mobile": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4361093/kyler-gordon"
+         }
+        },
+        "web": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4361093/kyler-gordon"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 2258,
+      "type": "team",
+      "uid": "s:20~l:28~t:15",
+      "guid": "af33088b-1e19-d27d-dbc0-354fd7151703",
+      "description": "Miami Dolphins",
+      "sportId": 28,
+      "teamId": 15,
+      "team": {
+       "id": 15,
+       "description": "Miami Dolphins",
+       "abbreviation": "MIA",
+       "shortDisplayName": "Dolphins",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/mia/miami-dolphins"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/mia/miami-dolphins"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 543465,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:4723086",
+      "guid": "678445c0-543b-31f1-b924-67545f33ebbb",
+      "description": "Colston Loveland",
+      "sportId": 28,
+      "athleteId": 4723086,
+      "athlete": {
+       "id": 4723086,
+       "description": "Colston Loveland",
+       "links": {
+        "mobile": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4723086/colston-loveland"
+         }
+        },
+        "web": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4723086/colston-loveland"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 530476,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:4240459",
+      "guid": "58052f03-213d-886b-86e1-467fe5bd207f",
+      "description": "Josh Blackwell",
+      "sportId": 28,
+      "athleteId": 4240459,
+      "athlete": {
+       "id": 4240459,
+       "description": "Josh Blackwell",
+       "links": {
+        "mobile": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4240459/josh-blackwell"
+         }
+        },
+        "web": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4240459/josh-blackwell"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 451602,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:4608686",
+      "guid": "b00b9764-fa7b-326a-ba35-9676bab28b09",
+      "description": "Kyle Monangai",
+      "sportId": 28,
+      "athleteId": 4608686,
+      "athlete": {
+       "id": 4608686,
+       "description": "Kyle Monangai",
+       "links": {
+        "mobile": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4608686/kyle-monangai"
+         }
+        },
+        "web": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4608686/kyle-monangai"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 390129,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:4426386",
+      "guid": "21ceb60a-e2be-da9e-bd22-dd5f3560220c",
+      "description": "Roschon Johnson",
+      "sportId": 28,
+      "athleteId": 4426386,
+      "athlete": {
+       "id": 4426386,
+       "description": "Roschon Johnson",
+       "links": {
+        "mobile": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4426386/roschon-johnson"
+         }
+        },
+        "web": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4426386/roschon-johnson"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 436151,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:4243315",
+      "guid": "4994d715-a012-66e6-ddbf-8280b6c9f7c3",
+      "description": "Salvon Ahmed",
+      "sportId": 28,
+      "athleteId": 4243315,
+      "athlete": {
+       "id": 4243315,
+       "description": "Salvon Ahmed",
+       "links": {
+        "mobile": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4243315/salvon-ahmed"
+         }
+        },
+        "web": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4243315/salvon-ahmed"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 2996,
+      "type": "team",
+      "uid": "s:20~l:28~t:30",
+      "guid": "ca6fb778-cbf6-d9a3-3e93-01230335fcab",
+      "description": "Jacksonville Jaguars",
+      "sportId": 28,
+      "teamId": 30,
+      "team": {
+       "id": 30,
+       "description": "Jacksonville Jaguars",
+       "abbreviation": "JAX",
+       "shortDisplayName": "Jaguars",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/jax/jacksonville-jaguars"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/jax/jacksonville-jaguars"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 1979,
+      "type": "team",
+      "uid": "s:20~l:28~t:1",
+      "guid": "49fd392a-86fe-4df3-1b77-9bbfa18b2ad5",
+      "description": "Atlanta Falcons",
+      "sportId": 28,
+      "teamId": 1,
+      "team": {
+       "id": 1,
+       "description": "Atlanta Falcons",
+       "abbreviation": "ATL",
+       "shortDisplayName": "Falcons",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/atl/atlanta-falcons"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/atl/atlanta-falcons"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 1805,
+      "type": "team",
+      "uid": "s:20~l:28~t:8",
+      "guid": "56caffee-178d-f6f2-a076-b277486b8c32",
+      "description": "Detroit Lions",
+      "sportId": 28,
+      "teamId": 8,
+      "team": {
+       "id": 8,
+       "description": "Detroit Lions",
+       "abbreviation": "DET",
+       "shortDisplayName": "Lions",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/det/detroit-lions"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/det/detroit-lions"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 2091,
+      "type": "team",
+      "uid": "s:20~l:28~t:27",
+      "guid": "13e8b157-a75a-ff24-ae91-fa3d52ddf204",
+      "description": "Tampa Bay Buccaneers",
+      "sportId": 28,
+      "teamId": 27,
+      "team": {
+       "id": 27,
+       "description": "Tampa Bay Buccaneers",
+       "abbreviation": "TB",
+       "shortDisplayName": "Buccaneers",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 696378,
+      "type": "contributor",
+      "guid": "62542aff-50b7-3753-881e-e1e90708e353",
+      "description": "Courtney Cronin",
+      "slug": "courtney-cronin",
+      "contributor": {
+       "id": 3108,
+       "description": "Courtney Cronin"
+      }
+     }
+    ],
+    "byline": "Courtney Cronin",
+    "links": {
+     "api": {
+      "self": {
+       "href": "https://content.core.api.espn.com/v1/sports/news/50754421"
+      }
+     },
+     "app": {
+      "sportscenter": {
+       "href": "sportscenter://x-callback-url/showStory?uid=50754421"
+      }
+     },
+     "mobile": {
+      "href": "http://m.espn.go.com/nfl/story?storyId=50754421"
+     },
+     "web": {
+      "href": "https://www.espn.com/nfl/story/_/id/50754421/bears-list-dandre-swift-questionable-vs-dolphins"
+     }
+    },
+    "premium": false
+   },
+   {
+    "id": 50754040,
+    "nowId": "1-50754040",
+    "contentKey": "50754040-1-5-1",
+    "dataSourceIdentifier": "bf5a54a25159b",
+    "type": "HeadlineNews",
+    "headline": "Rashee Rice: 'Won't be able to afford' to pay debts from lawsuits",
+    "description": "Chiefs wide receiver Rashee Rice spoke in a hearing about his filing for bankruptcy. He claimed in November that he had more than $3.45 million in debts.",
+    "lastModified": "2026-12-11T21:00:18Z",
+    "published": "2026-12-11T21:00:18Z",
+    "images": [
+     {
+      "dataSourceIdentifier": "aea81fdcbefe7",
+      "id": 50104485,
+      "type": "header",
+      "name": "Rashee Rice [1296x729]",
+      "credit": "Icon Sportswire",
+      "height": 729,
+      "width": 1296,
+      "url": "https://a.espncdn.com/photo/2026/1004/r1726051_1296x729_16-9.jpg"
+     }
+    ],
+    "categories": [
+     {
+      "id": 389698,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:4428331",
+      "guid": "48cfbe28-2b59-e0df-3ce3-2e981cd56c7e",
+      "description": "Rashee Rice",
+      "sportId": 28,
+      "athleteId": 4428331,
+      "athlete": {
+       "id": 4428331,
+       "description": "Rashee Rice",
+       "links": {
+        "mobile": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4428331/rashee-rice"
+         }
+        },
+        "web": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4428331/rashee-rice"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 2496,
+      "type": "team",
+      "uid": "s:20~l:28~t:12",
+      "guid": "f68f2343-8ceb-7a02-740d-af6338be21d2",
+      "description": "Kansas City Chiefs",
+      "sportId": 28,
+      "teamId": 12,
+      "team": {
+       "id": 12,
+       "description": "Kansas City Chiefs",
+       "abbreviation": "KC",
+       "shortDisplayName": "Chiefs",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/kc/kansas-city-chiefs"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/kc/kansas-city-chiefs"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 9572,
+      "type": "league",
+      "uid": "s:20~l:28",
+      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
+      "description": "NFL",
+      "sportId": 28,
+      "leagueId": 28,
+      "league": {
+       "id": 28,
+       "description": "NFL",
+       "abbreviation": "NFL",
+       "links": {
+        "mobile": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        },
+        "web": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 409224,
+      "type": "topic",
+      "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
+      "description": "news",
+      "sportId": 0,
+      "topicId": 781
+     },
+     {
+      "id": 696430,
+      "type": "contributor",
+      "guid": "6036236c-c4bc-377d-9769-e06efaf32459",
+      "description": "Michael Rothstein",
+      "slug": "michael-rothstein",
+      "contributor": {
+       "id": 2139,
+       "description": "Michael Rothstein"
+      }
+     }
+    ],
+    "byline": "Michael Rothstein",
+    "links": {
+     "api": {
+      "self": {
+       "href": "https://content.core.api.espn.com/v1/sports/news/50754040"
+      }
+     },
+     "app": {
+      "sportscenter": {
+       "href": "sportscenter://x-callback-url/showStory?uid=50754040"
+      }
+     },
+     "mobile": {
+      "href": "http://m.espn.go.com/nfl/story?storyId=50754040"
+     },
+     "web": {
+      "href": "https://www.espn.com/nfl/story/_/id/50754040/chiefs-rashee-rice-explains-bankruptcy-filing-hearing"
      }
     },
     "premium": false
    }
   ]
  },
+ "winprobability": [],
  "header": {
   "id": "401873119",
   "uid": "s:20~l:28~e:401873119",
@@ -4717,20 +5016,20 @@
       },
       "current": {
        "over": {
-        "value": 1.92,
-        "displayValue": "25/27",
-        "alternateDisplayValue": "-108",
-        "decimal": 1.92,
-        "fraction": "25/27",
-        "american": "-108"
+        "value": 1.91,
+        "displayValue": "100/109",
+        "alternateDisplayValue": "-109",
+        "decimal": 1.91,
+        "fraction": "100/109",
+        "american": "-109"
        },
        "under": {
         "value": 1.9,
-        "displayValue": "100/111",
-        "alternateDisplayValue": "-111",
+        "displayValue": "10/11",
+        "alternateDisplayValue": "-110",
         "decimal": 1.9,
-        "fraction": "100/111",
-        "american": "-111"
+        "fraction": "10/11",
+        "american": "-110"
        },
        "total": {
         "alternateDisplayValue": "47.5",
@@ -5177,6 +5476,59 @@
      ]
     }
    ]
+  }
+ },
+ "ticketsInfo": {
+  "tickets": [
+   {
+    "ticketName": "All NFL Tickets",
+    "ticketLink": "https://www.vividseats.com/nfl/?wsUser=717",
+    "type": "league"
+   },
+   {
+    "ticketName": "All Bengals Tickets",
+    "ticketLink": "https://www.vividseats.com/cincinnati-bengals-tickets--sports-nfl-football/performer/172?wsUser=717",
+    "type": "team"
+   },
+   {
+    "ticketName": "12/13 vs Chiefs 2376 tickets left",
+    "ticketLink": "https://www.vividseats.com/cincinnati-bengals-tickets-cincinnati-paycor-stadium-3-8-2026/production/6489069?wsUser=717",
+    "type": "event"
+   },
+   {
+    "ticketName": "12/20 @ Panthers 3379 tickets left",
+    "ticketLink": "https://www.vividseats.com/carolina-panthers-tickets-charlotte-bank-of-america-stadium-3-7-2026/production/6488725?wsUser=717",
+    "type": "event"
+   },
+   {
+    "ticketName": "12/27 @ Colts 1917 tickets left",
+    "ticketLink": "https://www.vividseats.com/indianapolis-colts-tickets-indianapolis-lucas-oil-stadium-3-5-2026/production/6490117?wsUser=717",
+    "type": "event"
+   },
+   {
+    "ticketName": "12/31 vs Ravens 3817 tickets left",
+    "ticketLink": "https://www.vividseats.com/cincinnati-bengals-tickets-cincinnati-paycor-stadium-3-1-2026/production/6488960?wsUser=717",
+    "type": "event"
+   },
+   {
+    "ticketName": "1/10 vs Browns 6163 tickets left",
+    "ticketLink": "https://www.vividseats.com/cincinnati-bengals-tickets-cincinnati-paycor-stadium-3-2-2026/production/6488992?wsUser=717",
+    "type": "event"
+   }
+  ],
+  "seatSituation": {
+   "opponentTeamName": "Chiefs",
+   "currentTeamName": "Bengals",
+   "venueName": "Paycor Stadium",
+   "summary": "Tickets as low as $143",
+   "date": "2026-12-13T18:00Z",
+   "dateDay": "Sun",
+   "homeAway": "home",
+   "eventLink": "https://www.vividseats.com/cincinnati-bengals-tickets-cincinnati-paycor-stadium-3-8-2026/production/6489069?wsUser=717",
+   "venueLink": "https://www.vividseats.com/paul-brown-stadium-tickets/venue/1942?wsUser=717",
+   "genericLink": "https://www.vividseats.com/?wsUser=717",
+   "teamLink": "https://www.vividseats.com/cincinnati-bengals-tickets--sports-nfl-football/performer/172?wsUser=717",
+   "timeValid": true
   }
  },
  "article": {
@@ -5687,59 +6039,6 @@
   }
  ],
  "wallclockAvailable": false,
- "ticketsInfo": {
-  "tickets": [
-   {
-    "ticketName": "All NFL Tickets",
-    "ticketLink": "https://www.vividseats.com/nfl/?wsUser=717",
-    "type": "league"
-   },
-   {
-    "ticketName": "All Bengals Tickets",
-    "ticketLink": "https://www.vividseats.com/cincinnati-bengals-tickets--sports-nfl-football/performer/172?wsUser=717",
-    "type": "team"
-   },
-   {
-    "ticketName": "12/13 vs Chiefs 2418 tickets left",
-    "ticketLink": "https://www.vividseats.com/cincinnati-bengals-tickets-cincinnati-paycor-stadium-3-8-2026/production/6489069?wsUser=717",
-    "type": "event"
-   },
-   {
-    "ticketName": "12/20 @ Panthers 3404 tickets left",
-    "ticketLink": "https://www.vividseats.com/carolina-panthers-tickets-charlotte-bank-of-america-stadium-3-7-2026/production/6488725?wsUser=717",
-    "type": "event"
-   },
-   {
-    "ticketName": "12/27 @ Colts 1920 tickets left",
-    "ticketLink": "https://www.vividseats.com/indianapolis-colts-tickets-indianapolis-lucas-oil-stadium-3-5-2026/production/6490117?wsUser=717",
-    "type": "event"
-   },
-   {
-    "ticketName": "12/31 vs Ravens 3818 tickets left",
-    "ticketLink": "https://www.vividseats.com/cincinnati-bengals-tickets-cincinnati-paycor-stadium-3-1-2026/production/6488960?wsUser=717",
-    "type": "event"
-   },
-   {
-    "ticketName": "1/10 vs Browns 6163 tickets left",
-    "ticketLink": "https://www.vividseats.com/cincinnati-bengals-tickets-cincinnati-paycor-stadium-3-2-2026/production/6488992?wsUser=717",
-    "type": "event"
-   }
-  ],
-  "seatSituation": {
-   "opponentTeamName": "Chiefs",
-   "currentTeamName": "Bengals",
-   "venueName": "Paycor Stadium",
-   "summary": "Tickets as low as $148",
-   "date": "2026-12-13T18:00Z",
-   "dateDay": "Sun",
-   "homeAway": "home",
-   "eventLink": "https://www.vividseats.com/cincinnati-bengals-tickets-cincinnati-paycor-stadium-3-8-2026/production/6489069?wsUser=717",
-   "venueLink": "https://www.vividseats.com/paul-brown-stadium-tickets/venue/1942?wsUser=717",
-   "genericLink": "https://www.vividseats.com/?wsUser=717",
-   "teamLink": "https://www.vividseats.com/cincinnati-bengals-tickets--sports-nfl-football/performer/172?wsUser=717",
-   "timeValid": true
-  }
- },
  "meta": {
   "gp_topic": "gp-football-nfl-401873119",
   "gameSwitcherEnabled": true,
