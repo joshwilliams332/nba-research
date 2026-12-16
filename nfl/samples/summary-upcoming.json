@@ -284,8 +284,6 @@
      "homeShootoutScore": "0",
      "awayShootoutScore": "0",
      "gameResult": "W",
-     "leagueName": "National Football League",
-     "leagueAbbreviation": "NFL",
      "opponent": {
       "id": "33",
       "uid": "s:20~l:28~t:33",
@@ -350,7 +348,9 @@
        }
       ]
      },
-     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png"
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
+     "leagueName": "National Football League",
+     "leagueAbbreviation": "NFL"
     },
     {
      "id": "401873074",
@@ -551,8 +551,6 @@
      "homeShootoutScore": "0",
      "awayShootoutScore": "0",
      "gameResult": "L",
-     "leagueName": "National Football League",
-     "leagueAbbreviation": "NFL",
      "opponent": {
       "id": "27",
       "uid": "s:20~l:28~t:27",
@@ -617,7 +615,9 @@
        }
       ]
      },
-     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png"
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png",
+     "leagueName": "National Football League",
+     "leagueAbbreviation": "NFL"
     },
     {
      "id": "401873118",
@@ -2698,7 +2698,7 @@
   {
    "provider": {
     "id": "100",
-    "name": "DraftKings",
+    "name": "Draft Kings",
     "priority": 1,
     "logos": [
      {
@@ -2723,7 +2723,7 @@
    "awayTeamOdds": {
     "favorite": true,
     "underdog": false,
-    "moneyLine": -650,
+    "moneyLine": -640,
     "spreadOdds": -114.0,
     "team": {
      "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2026/teams/25?lang=en&region=us"
@@ -2734,7 +2734,7 @@
    "homeTeamOdds": {
     "favorite": false,
     "underdog": true,
-    "moneyLine": 473,
+    "moneyLine": 469,
     "spreadOdds": -106.0,
     "team": {
      "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2026/teams/24?lang=en&region=us"
@@ -2749,7 +2749,7 @@
       "home",
       "desktop",
       "bets",
-      "draftkings"
+      "draft-kings"
      ],
      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118234%3Foutcomes%3D0ML84695677_1",
      "text": "Home Bet",
@@ -2773,7 +2773,7 @@
       "away",
       "desktop",
       "bets",
-      "draftkings"
+      "draft-kings"
      ],
      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118234%3Foutcomes%3D0ML84695677_3",
      "text": "Away Bet",
@@ -2906,14 +2906,14 @@
     "shortDisplayName": "ML",
     "home": {
      "close": {
-      "odds": "+473",
+      "odds": "+469",
       "link": {
        "language": "en-US",
        "rel": [
         "home",
         "desktop",
         "bets",
-        "draftkings"
+        "draft-kings"
        ],
        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118234%3Foutcomes%3D0ML84695677_1",
        "text": "Home Bet",
@@ -2938,14 +2938,14 @@
     },
     "away": {
      "close": {
-      "odds": "-650",
+      "odds": "-640",
       "link": {
        "language": "en-US",
        "rel": [
         "away",
         "desktop",
         "bets",
-        "draftkings"
+        "draft-kings"
        ],
        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118234%3Foutcomes%3D0ML84695677_3",
        "text": "Away Bet",
@@ -3278,18 +3278,6 @@
    "records": []
   }
  ],
- "predictor": {
-  "header": "Matchup Predictor",
-  "homeTeam": {
-   "id": "24",
-   "gameProjection": "13.9"
-  },
-  "awayTeam": {
-   "id": "25",
-   "gameProjection": "86"
-  }
- },
- "winprobability": [],
  "news": {
   "header": "NFL News",
   "link": {
@@ -4435,6 +4423,66 @@
    }
   ]
  },
+ "winprobability": [],
+ "ticketsInfo": {
+  "tickets": [
+   {
+    "ticketName": "All NFL Tickets",
+    "ticketLink": "https://www.vividseats.com/nfl/?wsUser=717",
+    "type": "league"
+   },
+   {
+    "ticketName": "All Chargers Tickets",
+    "ticketLink": "https://www.vividseats.com/los-angeles-chargers-tickets--sports-nfl-football/performer/755?wsUser=717",
+    "type": "team"
+   },
+   {
+    "ticketName": "12/17 vs 49ers 1163 tickets left",
+    "ticketLink": "https://www.vividseats.com/los-angeles-chargers-tickets-inglewood-sofi-stadium-3-7-2026/production/6491372?wsUser=717",
+    "type": "event"
+   },
+   {
+    "ticketName": "12/27 @ Dolphins 4822 tickets left",
+    "ticketLink": "https://www.vividseats.com/miami-dolphins-tickets-miami-gardens-hard-rock-stadium-3-5-2026/production/6492070?wsUser=717",
+    "type": "event"
+   },
+   {
+    "ticketName": "1/3 vs Chiefs 7555 tickets left",
+    "ticketLink": "https://www.vividseats.com/los-angeles-chargers-tickets-inglewood-sofi-stadium-3-2-2026/production/6491352?wsUser=717",
+    "type": "event"
+   },
+   {
+    "ticketName": "1/10 @ Broncos 3199 tickets left",
+    "ticketLink": "https://www.vividseats.com/denver-broncos-tickets-denver-empower-field-at-mile-high-3-1-2026/production/6489641?wsUser=717",
+    "type": "event"
+   }
+  ],
+  "seatSituation": {
+   "opponentTeamName": "49ers",
+   "currentTeamName": "Chargers",
+   "venueName": "SoFi Stadium",
+   "summary": "Tickets as low as $244",
+   "date": "2026-12-18T01:15Z",
+   "dateDay": "Thu",
+   "homeAway": "home",
+   "eventLink": "https://www.vividseats.com/los-angeles-chargers-tickets-inglewood-sofi-stadium-3-7-2026/production/6491372?wsUser=717",
+   "venueLink": "https://www.vividseats.com/sofi-stadium-tickets/venue/21877?wsUser=717",
+   "genericLink": "https://www.vividseats.com/?wsUser=717",
+   "teamLink": "https://www.vividseats.com/los-angeles-chargers-tickets--sports-nfl-football/performer/755?wsUser=717",
+   "timeValid": true
+  }
+ },
+ "predictor": {
+  "header": "Matchup Predictor",
+  "homeTeam": {
+   "id": "24",
+   "gameProjection": "13.9"
+  },
+  "awayTeam": {
+   "id": "25",
+   "gameProjection": "86"
+  }
+ },
  "header": {
   "id": "401873124",
   "uid": "s:20~l:28~e:401873124",
@@ -4954,7 +5002,7 @@
       "awayTeamOdds": {
        "favorite": true,
        "underdog": false,
-       "moneyLine": -650,
+       "moneyLine": -640,
        "spreadOdds": -114.0,
        "open": {
         "favorite": false,
@@ -4994,11 +5042,11 @@
         },
         "moneyLine": {
          "value": 1.15,
-         "displayValue": "2/13",
-         "alternateDisplayValue": "-650",
+         "displayValue": "5/32",
+         "alternateDisplayValue": "-640",
          "decimal": 1.15,
-         "fraction": "2/13",
-         "american": "-650"
+         "fraction": "5/32",
+         "american": "-640"
         }
        },
        "team": {
@@ -5008,7 +5056,7 @@
       "homeTeamOdds": {
        "favorite": false,
        "underdog": true,
-       "moneyLine": 473,
+       "moneyLine": 469,
        "spreadOdds": -106.0,
        "open": {
         "favorite": true,
@@ -5047,12 +5095,12 @@
          "american": "-106"
         },
         "moneyLine": {
-         "value": 5.73,
-         "displayValue": "473/100",
-         "alternateDisplayValue": "+473",
-         "decimal": 5.73,
-         "fraction": "473/100",
-         "american": "+473"
+         "value": 5.69,
+         "displayValue": "469/100",
+         "alternateDisplayValue": "+469",
+         "decimal": 5.69,
+         "fraction": "469/100",
+         "american": "+469"
         }
        },
        "team": {
@@ -5637,54 +5685,6 @@
   }
  },
  "wallclockAvailable": false,
- "ticketsInfo": {
-  "tickets": [
-   {
-    "ticketName": "All NFL Tickets",
-    "ticketLink": "https://www.vividseats.com/nfl/?wsUser=717",
-    "type": "league"
-   },
-   {
-    "ticketName": "All Chargers Tickets",
-    "ticketLink": "https://www.vividseats.com/los-angeles-chargers-tickets--sports-nfl-football/performer/755?wsUser=717",
-    "type": "team"
-   },
-   {
-    "ticketName": "12/17 vs 49ers 1163 tickets left",
-    "ticketLink": "https://www.vividseats.com/los-angeles-chargers-tickets-inglewood-sofi-stadium-3-7-2026/production/6491372?wsUser=717",
-    "type": "event"
-   },
-   {
-    "ticketName": "12/27 @ Dolphins 4822 tickets left",
-    "ticketLink": "https://www.vividseats.com/miami-dolphins-tickets-miami-gardens-hard-rock-stadium-3-5-2026/production/6492070?wsUser=717",
-    "type": "event"
-   },
-   {
-    "ticketName": "1/3 vs Chiefs 7555 tickets left",
-    "ticketLink": "https://www.vividseats.com/los-angeles-chargers-tickets-inglewood-sofi-stadium-3-2-2026/production/6491352?wsUser=717",
-    "type": "event"
-   },
-   {
-    "ticketName": "1/10 @ Broncos 3199 tickets left",
-    "ticketLink": "https://www.vividseats.com/denver-broncos-tickets-denver-empower-field-at-mile-high-3-1-2026/production/6489641?wsUser=717",
-    "type": "event"
-   }
-  ],
-  "seatSituation": {
-   "opponentTeamName": "49ers",
-   "currentTeamName": "Chargers",
-   "venueName": "SoFi Stadium",
-   "summary": "Tickets as low as $244",
-   "date": "2026-12-18T01:15Z",
-   "dateDay": "Thu",
-   "homeAway": "home",
-   "eventLink": "https://www.vividseats.com/los-angeles-chargers-tickets-inglewood-sofi-stadium-3-7-2026/production/6491372?wsUser=717",
-   "venueLink": "https://www.vividseats.com/sofi-stadium-tickets/venue/21877?wsUser=717",
-   "genericLink": "https://www.vividseats.com/?wsUser=717",
-   "teamLink": "https://www.vividseats.com/los-angeles-chargers-tickets--sports-nfl-football/performer/755?wsUser=717",
-   "timeValid": true
-  }
- },
  "meta": {
   "gp_topic": "gp-football-nfl-401873124",
   "gameSwitcherEnabled": true,
