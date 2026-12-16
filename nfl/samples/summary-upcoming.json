@@ -373,6 +373,8 @@
      "homeShootoutScore": "0",
      "awayShootoutScore": "0",
      "gameResult": "L",
+     "leagueName": "National Football League",
+     "leagueAbbreviation": "NFL",
      "opponent": {
       "id": "20",
       "uid": "s:20~l:28~t:20",
@@ -437,9 +439,7 @@
        }
       ]
      },
-     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png",
-     "leagueName": "National Football League",
-     "leagueAbbreviation": "NFL"
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png"
     },
     {
      "id": "401873093",
@@ -462,6 +462,8 @@
      "homeShootoutScore": "0",
      "awayShootoutScore": "0",
      "gameResult": "L",
+     "leagueName": "National Football League",
+     "leagueAbbreviation": "NFL",
      "opponent": {
       "id": "17",
       "uid": "s:20~l:28~t:17",
@@ -526,9 +528,7 @@
        }
       ]
      },
-     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
-     "leagueName": "National Football League",
-     "leagueAbbreviation": "NFL"
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png"
     },
     {
      "id": "401873101",
@@ -887,6 +887,8 @@
      "homeShootoutScore": "0",
      "awayShootoutScore": "0",
      "gameResult": "W",
+     "leagueName": "National Football League",
+     "leagueAbbreviation": "NFL",
      "opponent": {
       "id": "16",
       "uid": "s:20~l:28~t:16",
@@ -951,9 +953,7 @@
        }
       ]
      },
-     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
-     "leagueName": "National Football League",
-     "leagueAbbreviation": "NFL"
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png"
     },
     {
      "id": "401873091",
@@ -2698,7 +2698,7 @@
   {
    "provider": {
     "id": "100",
-    "name": "Draft Kings",
+    "name": "DraftKings",
     "priority": 1,
     "logos": [
      {
@@ -2723,7 +2723,7 @@
    "awayTeamOdds": {
     "favorite": true,
     "underdog": false,
-    "moneyLine": -640,
+    "moneyLine": -650,
     "spreadOdds": -114.0,
     "team": {
      "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2026/teams/25?lang=en&region=us"
@@ -2734,7 +2734,7 @@
    "homeTeamOdds": {
     "favorite": false,
     "underdog": true,
-    "moneyLine": 471,
+    "moneyLine": 472,
     "spreadOdds": -106.0,
     "team": {
      "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2026/teams/24?lang=en&region=us"
@@ -2749,7 +2749,7 @@
       "home",
       "desktop",
       "bets",
-      "draft-kings"
+      "draftkings"
      ],
      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118234%3Foutcomes%3D0ML84695677_1",
      "text": "Home Bet",
@@ -2773,7 +2773,7 @@
       "away",
       "desktop",
       "bets",
-      "draft-kings"
+      "draftkings"
      ],
      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118234%3Foutcomes%3D0ML84695677_3",
      "text": "Away Bet",
@@ -2906,14 +2906,14 @@
     "shortDisplayName": "ML",
     "home": {
      "close": {
-      "odds": "+471",
+      "odds": "+472",
       "link": {
        "language": "en-US",
        "rel": [
         "home",
         "desktop",
         "bets",
-        "draft-kings"
+        "draftkings"
        ],
        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118234%3Foutcomes%3D0ML84695677_1",
        "text": "Home Bet",
@@ -2938,14 +2938,14 @@
     },
     "away": {
      "close": {
-      "odds": "-640",
+      "odds": "-650",
       "link": {
        "language": "en-US",
        "rel": [
         "away",
         "desktop",
         "bets",
-        "draft-kings"
+        "draftkings"
        ],
        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118234%3Foutcomes%3D0ML84695677_3",
        "text": "Away Bet",
@@ -3278,6 +3278,7 @@
    "records": []
   }
  ],
+ "winprobability": [],
  "predictor": {
   "header": "Matchup Predictor",
   "homeTeam": {
@@ -3289,7 +3290,6 @@
    "gameProjection": "86"
   }
  },
- "winprobability": [],
  "news": {
   "header": "NFL News",
   "link": {
@@ -3307,6 +3307,221 @@
   },
   "articles": [
    {
+    "id": 50798513,
+    "nowId": "1-50798513",
+    "contentKey": "50798513-1-5-1",
+    "dataSourceIdentifier": "e445fda159dea",
+    "type": "HeadlineNews",
+    "headline": "Sources: Ex-Giants HC Joe Judge leaves Ole Miss, rejoins Kiffin as LSU's new OC",
+    "description": "Former Giants head coach Joe Judge is leaving his position at Ole Miss to rejoin Lane Kiffin as LSU's offensive coordinator next season, sources told ESPN.",
+    "lastModified": "2026-12-16T13:25:40Z",
+    "published": "2026-12-16T13:25:40Z",
+    "images": [
+     {
+      "dataSourceIdentifier": "e21ea66e00373",
+      "id": 34031785,
+      "type": "header",
+      "name": "Joe Judge, Patriots [1296x729]",
+      "caption": "Offensive assistant Joe Judge has made a positive impression on Patriots players during offseason workouts: \"I'm excited so far,\" receiver Kendrick Bourne said of Judge.",
+      "credit": "AP Photo/Michael Dwyer",
+      "height": 729,
+      "width": 1296,
+      "url": "https://a.espncdn.com/photo/2022/0603/r1020974_1296x729_16-9.jpg"
+     }
+    ],
+    "categories": [
+     {
+      "id": 9571,
+      "type": "league",
+      "uid": "s:20~l:23",
+      "guid": "0f8e3d42-fa27-3f60-9e8d-276e4892f50e",
+      "description": "NCAA Football",
+      "sportId": 23,
+      "leagueId": 23,
+      "league": {
+       "id": 23,
+       "description": "NCAA Football",
+       "abbreviation": "NCAAF",
+       "links": {
+        "mobile": {
+         "leagues": {
+          "href": "https://www.espn.com/college-football/"
+         }
+        },
+        "web": {
+         "leagues": {
+          "href": "https://www.espn.com/college-football/"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 9572,
+      "type": "league",
+      "uid": "s:20~l:28",
+      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
+      "description": "NFL",
+      "sportId": 28,
+      "leagueId": 28,
+      "league": {
+       "id": 28,
+       "description": "NFL",
+       "abbreviation": "NFL",
+       "links": {
+        "mobile": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        },
+        "web": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 1098,
+      "type": "team",
+      "uid": "s:20~l:23~t:99",
+      "guid": "b9a22bd6-7449-92bc-0e95-a6d8da673b3e",
+      "description": "LSU Tigers",
+      "sportId": 23,
+      "teamId": 99,
+      "team": {
+       "id": 99,
+       "description": "LSU Tigers",
+       "abbreviation": "LSU",
+       "shortDisplayName": "LSU",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/college-football/team/_/id/99/lsu-tigers"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/college-football/team/_/id/99/lsu-tigers"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 99,
+      "type": "team",
+      "guid": "bb1fe57d-d53d-3f5d-a207-281ead34f543",
+      "description": "Louisiana State University",
+      "sportId": 3170,
+      "teamId": 99,
+      "team": {
+       "id": 99,
+       "description": "Louisiana State University",
+       "abbreviation": "LSU",
+       "shortDisplayName": "LSU"
+      }
+     },
+     {
+      "id": 1099,
+      "type": "team",
+      "uid": "s:20~l:23~t:145",
+      "guid": "f6196074-c394-4821-7b0b-c4271d9467de",
+      "description": "Ole Miss Rebels",
+      "sportId": 23,
+      "teamId": 145,
+      "team": {
+       "id": 145,
+       "description": "Ole Miss Rebels",
+       "abbreviation": "MISS",
+       "shortDisplayName": "Ole Miss",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/college-football/team/_/id/145/ole-miss-rebels"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/college-football/team/_/id/145/ole-miss-rebels"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 145,
+      "type": "team",
+      "guid": "858e51f9-aa4c-36c9-8f15-ff77c703ad51",
+      "description": "University of Mississippi",
+      "sportId": 3170,
+      "teamId": 145,
+      "team": {
+       "id": 145,
+       "description": "University of Mississippi",
+       "abbreviation": "Ole Miss",
+       "shortDisplayName": "Ole Miss"
+      }
+     },
+     {
+      "id": 1352,
+      "type": "team",
+      "uid": "s:20~l:28~t:19",
+      "guid": "378600ea-2397-8364-8399-b7c1606a49a7",
+      "description": "New York Giants",
+      "sportId": 28,
+      "teamId": 19,
+      "team": {
+       "id": 19,
+       "description": "New York Giants",
+       "abbreviation": "NYG",
+       "shortDisplayName": "Giants",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/nyg/new-york-giants"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/nyg/new-york-giants"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 409224,
+      "type": "topic",
+      "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
+      "description": "news",
+      "sportId": 0,
+      "topicId": 781
+     }
+    ],
+    "byline": "Mark Schlabach",
+    "links": {
+     "api": {
+      "self": {
+       "href": "https://content.core.api.espn.com/v1/sports/news/50798513"
+      }
+     },
+     "app": {
+      "sportscenter": {
+       "href": "sportscenter://x-callback-url/showStory?uid=50798513"
+      }
+     },
+     "mobile": {
+      "href": "http://m.espn.go.com/ncf/story?storyId=50798513"
+     },
+     "web": {
+      "href": "https://www.espn.com/college-football/story/_/id/50798513/sources-ex-giants-hc-joe-judge-rejoins-lane-kiffin-lsu"
+     }
+    },
+    "premium": false
+   },
+   {
     "id": 50772386,
     "nowId": "1-50772386",
     "contentKey": "50772386-1-6-1",
@@ -3314,8 +3529,8 @@
     "type": "Story",
     "headline": "2027 NFL mock drafts: Latest player, team pick predictions",
     "description": "Check out our experts' NFL mock drafts for the 2027 cycle, including projected landing spots for all the top quarterbacks.",
-    "lastModified": "2026-12-16T11:17:44Z",
-    "published": "2026-12-16T11:17:44Z",
+    "lastModified": "2026-12-16T13:19:11Z",
+    "published": "2026-12-16T13:19:11Z",
     "images": [
      {
       "dataSourceIdentifier": "fd2c778193888",
@@ -4450,6 +4665,20 @@
       }
      },
      {
+      "id": 142,
+      "type": "team",
+      "guid": "d6890e67-a13d-326b-9c9b-4cc708773883",
+      "description": "University of Missouri",
+      "sportId": 3170,
+      "teamId": 142,
+      "team": {
+       "id": 142,
+       "description": "University of Missouri",
+       "abbreviation": "Missouri",
+       "shortDisplayName": "Missouri"
+      }
+     },
+     {
       "id": 1080,
       "type": "team",
       "uid": "s:20~l:23~t:84",
@@ -5364,189 +5593,6 @@
      }
     },
     "premium": false
-   },
-   {
-    "id": 50784567,
-    "nowId": "1-50784567",
-    "contentKey": "50784567-1-6-1",
-    "dataSourceIdentifier": "262f296575b25",
-    "type": "Story",
-    "headline": "Dolphins' Hafley, Willis, Sullivan bring 'Green Bay South' to Lambeau vs. Packers",
-    "description": "Coach Jeff Hafley and GM Jon-Eric Sullivan are building the Dolphins in the image of their former employer.",
-    "lastModified": "2026-12-16T11:31:49Z",
-    "published": "2026-12-16T11:31:49Z",
-    "images": [
-     {
-      "dataSourceIdentifier": "9ab2a4eb978aa",
-      "id": 50784602,
-      "type": "header",
-      "name": "Hafley lead photo",
-      "caption": "Hafley spent two seasons as Packers defensive coordinator, then got the head coach job in Miami ahead of the 2026 campaign.",
-      "alt": "Hafley signing",
-      "credit": "Mark Hoffman/USA TODAY Network via Imagn Images",
-      "height": 342,
-      "width": 608,
-      "url": "https://a.espncdn.com/photo/2026/0119/r1602883_608x342_16-9.jpg"
-     },
-     {
-      "dataSourceIdentifier": "b6e84fe59ca70",
-      "id": 50784659,
-      "type": "header",
-      "name": "Sullivan and Hafley [608x342] - Copy",
-      "caption": "Jon-Eric Sullivan, left, and Jeff Hafley, right, are hoping to apply much of what they learned in Green Bay.",
-      "alt": "Sullivan and Hafley",
-      "credit": "Photo by Peter Joneleit/Icon Sportswire",
-      "height": 342,
-      "width": 608,
-      "url": "https://a.espncdn.com/photo/2026/0227/r1620993_608x342_16-9.jpg"
-     },
-     {
-      "type": "Media",
-      "name": "Why Dolphins deserve some credit despite loss to Bears",
-      "caption": "Marcel Louis-Jacques breaks down the Dolphins tough loss to the Bears in Week 14.",
-      "height": 324,
-      "width": 576,
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/dm_261213_NFL_InstantAnalysis_Dolphins_IA/dm_261213_NFL_InstantAnalysis_Dolphins_IA.jpg"
-     }
-    ],
-    "categories": [
-     {
-      "id": 9572,
-      "type": "league",
-      "uid": "s:20~l:28",
-      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
-      "description": "NFL",
-      "sportId": 28,
-      "leagueId": 28,
-      "league": {
-       "id": 28,
-       "description": "NFL",
-       "abbreviation": "NFL",
-       "links": {
-        "mobile": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        },
-        "web": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 1861,
-      "type": "team",
-      "uid": "s:20~l:28~t:9",
-      "guid": "06cd3bcf-7a86-53d4-28e7-aa049dd36261",
-      "description": "Green Bay Packers",
-      "sportId": 28,
-      "teamId": 9,
-      "team": {
-       "id": 9,
-       "description": "Green Bay Packers",
-       "abbreviation": "GB",
-       "shortDisplayName": "Packers",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/gb/green-bay-packers"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/gb/green-bay-packers"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 2258,
-      "type": "team",
-      "uid": "s:20~l:28~t:15",
-      "guid": "af33088b-1e19-d27d-dbc0-354fd7151703",
-      "description": "Miami Dolphins",
-      "sportId": 28,
-      "teamId": 15,
-      "team": {
-       "id": 15,
-       "description": "Miami Dolphins",
-       "abbreviation": "MIA",
-       "shortDisplayName": "Dolphins",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/mia/miami-dolphins"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/mia/miami-dolphins"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 529420,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:4242512",
-      "guid": "77d56116-fed8-b61e-d8d8-9a30107e2104",
-      "description": "Malik Willis",
-      "sportId": 28,
-      "athleteId": 4242512,
-      "athlete": {
-       "id": 4242512,
-       "description": "Malik Willis",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4242512/malik-willis"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4242512/malik-willis"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 699226,
-      "type": "contributor",
-      "guid": "9e013aca-c4b7-3aee-a8c2-9e9e875e1179",
-      "description": "Marcel Louis-Jacques",
-      "slug": "marcel-louis-jacques",
-      "contributor": {
-       "id": 3814,
-       "description": "Marcel Louis-Jacques"
-      }
-     }
-    ],
-    "byline": "Marcel Louis-Jacques",
-    "links": {
-     "api": {
-      "self": {
-       "href": "https://content.core.api.espn.com/v1/sports/news/50784567"
-      }
-     },
-     "app": {
-      "sportscenter": {
-       "href": "sportscenter://x-callback-url/showStory?uid=50784567"
-      }
-     },
-     "mobile": {
-      "href": "http://m.espn.go.com/nfl/story?storyId=50784567"
-     },
-     "web": {
-      "href": "https://www.espn.com/nfl/story/_/id/50784567/dolphins-hafley-willis-green-bay-packers-return"
-     }
-    },
-    "premium": false
    }
   ]
  },
@@ -6069,7 +6115,7 @@
       "awayTeamOdds": {
        "favorite": true,
        "underdog": false,
-       "moneyLine": -640,
+       "moneyLine": -650,
        "spreadOdds": -114.0,
        "open": {
         "favorite": false,
@@ -6109,11 +6155,11 @@
         },
         "moneyLine": {
          "value": 1.15,
-         "displayValue": "5/32",
-         "alternateDisplayValue": "-640",
+         "displayValue": "2/13",
+         "alternateDisplayValue": "-650",
          "decimal": 1.15,
-         "fraction": "5/32",
-         "american": "-640"
+         "fraction": "2/13",
+         "american": "-650"
         }
        },
        "team": {
@@ -6123,7 +6169,7 @@
       "homeTeamOdds": {
        "favorite": false,
        "underdog": true,
-       "moneyLine": 471,
+       "moneyLine": 472,
        "spreadOdds": -106.0,
        "open": {
         "favorite": true,
@@ -6162,12 +6208,12 @@
          "american": "-106"
         },
         "moneyLine": {
-         "value": 5.71,
-         "displayValue": "471/100",
-         "alternateDisplayValue": "+471",
-         "decimal": 5.71,
-         "fraction": "471/100",
-         "american": "+471"
+         "value": 5.72,
+         "displayValue": "118/25",
+         "alternateDisplayValue": "+472",
+         "decimal": 5.72,
+         "fraction": "118/25",
+         "american": "+472"
         }
        },
        "team": {
@@ -6765,12 +6811,12 @@
     "type": "team"
    },
    {
-    "ticketName": "12/17 vs 49ers 1144 tickets left",
+    "ticketName": "12/17 vs 49ers 1140 tickets left",
     "ticketLink": "https://www.vividseats.com/los-angeles-chargers-tickets-inglewood-sofi-stadium-3-7-2026/production/6491372?wsUser=717",
     "type": "event"
    },
    {
-    "ticketName": "12/27 @ Dolphins 4825 tickets left",
+    "ticketName": "12/27 @ Dolphins 4821 tickets left",
     "ticketLink": "https://www.vividseats.com/miami-dolphins-tickets-miami-gardens-hard-rock-stadium-3-5-2026/production/6492070?wsUser=717",
     "type": "event"
    },
