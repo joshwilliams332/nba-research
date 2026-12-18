@@ -447,6 +447,11 @@
          "value": 7.0,
          "displayValue": "7",
          "period": 1
+        },
+        {
+         "value": 0.0,
+         "displayValue": "0",
+         "period": 2
         }
        ],
        "statistics": [],
@@ -577,12 +582,17 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
         "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/sf.png"
        },
-       "score": "13",
+       "score": "21",
        "linescores": [
         {
-         "value": 13.0,
-         "displayValue": "13",
+         "value": 14.0,
+         "displayValue": "14",
          "period": 1
+        },
+        {
+         "value": 7.0,
+         "displayValue": "7",
+         "period": 2
         }
        ],
        "statistics": [],
@@ -612,57 +622,52 @@
      "notes": [],
      "situation": {
       "lastPlay": {
-       "id": "401873124864",
+       "id": "4018731241756",
        "type": {
-        "id": "68",
-        "text": "Rushing Touchdown",
-        "abbreviation": "TD"
+        "id": "24",
+        "text": "Pass Reception",
+        "abbreviation": "REC"
        },
-       "text": " K.Black up the middle for 8 yards, TOUCHDOWN.",
-       "scoreValue": 6,
+       "text": " B.Purdy pass short middle to K.Juszczyk to LAC 48 for no gain (T.Tuipulotu).",
+       "scoreValue": 0,
        "team": {
         "id": "25"
        },
        "probability": {
         "tiePercentage": 0.0,
-        "homeWinPercentage": 0.0893,
-        "awayWinPercentage": 0.9107,
+        "homeWinPercentage": 0.0323,
+        "awayWinPercentage": 0.9677,
         "secondsLeft": 0
        },
-       "statYardage": 8,
+       "statYardage": 0,
        "drive": {
-        "description": "7 plays, 70 yards, 3:29",
+        "description": "1 play, 0 yards, 0:00",
         "start": {
-         "yardLine": 70,
-         "text": "SF 30"
-        },
-        "end": {
-         "yardLine": 0,
-         "text": "LAC 0"
+         "yardLine": 48,
+         "text": "LAC 48"
         },
         "timeElapsed": {
-         "displayValue": "3:29"
-        },
-        "result": "TD"
+         "displayValue": "0:00"
+        }
        },
        "start": {
-        "yardLine": 8,
+        "yardLine": 48,
         "team": {
          "id": "25"
         }
        },
        "end": {
-        "yardLine": 0,
+        "yardLine": 48,
         "team": {
          "id": "25"
         }
        },
        "athletesInvolved": [
         {
-         "id": "4696044",
-         "fullName": "Kaelon Black",
-         "displayName": "Kaelon Black",
-         "shortName": "K. Black",
+         "id": "16002",
+         "fullName": "Kyle Juszczyk",
+         "displayName": "Kyle Juszczyk",
+         "shortName": "K. Juszczyk",
          "links": [
           {
            "rel": [
@@ -670,37 +675,41 @@
             "desktop",
             "athlete"
            ],
-           "href": "https://www.espn.com/nfl/player/_/id/4696044/kaelon-black"
+           "href": "https://www.espn.com/nfl/player/_/id/16002/kyle-juszczyk"
           }
          ],
-         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4696044.png",
-         "jersey": "26",
-         "position": "RB",
+         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/16002.png",
+         "jersey": "44",
+         "position": "FB",
          "team": {
           "id": "25"
          }
         }
        ]
       },
-      "down": -1,
-      "yardLine": 0,
+      "down": 2,
+      "yardLine": 48,
       "distance": 10,
-      "isRedZone": true,
+      "downDistanceText": "2nd & 10 at LAC 48",
+      "shortDownDistanceText": "2nd & 10",
+      "possessionText": "LAC 48",
+      "isRedZone": false,
       "homeTimeouts": 3,
-      "awayTimeouts": 3
+      "awayTimeouts": 3,
+      "possession": "25"
      },
      "status": {
-      "clock": 100.0,
-      "displayClock": "1:40",
-      "period": 1,
+      "clock": 217.0,
+      "displayClock": "3:37",
+      "period": 2,
       "type": {
        "id": "2",
        "name": "STATUS_IN_PROGRESS",
        "state": "in",
        "completed": false,
        "description": "In Progress",
-       "detail": "1:40 - 1st Quarter",
-       "shortDetail": "1:40 - 1st"
+       "detail": "3:37 - 2nd Quarter",
+       "shortDetail": "3:37 - 2nd"
       },
       "isTBDFlex": false
      },
@@ -720,8 +729,8 @@
        "abbreviation": "PYDS",
        "leaders": [
         {
-         "displayValue": "6/7, 124 YDS, 1 TD",
-         "value": 124.0,
+         "displayValue": "13/15, 206 YDS, 2 TD",
+         "value": 206.0,
          "athlete": {
           "id": "4361741",
           "fullName": "Brock Purdy",
@@ -760,8 +769,8 @@
        "abbreviation": "RYDS",
        "leaders": [
         {
-         "displayValue": "8 CAR, 37 YDS",
-         "value": 37.0,
+         "displayValue": "11 CAR, 41 YDS",
+         "value": 41.0,
          "athlete": {
           "id": "4685382",
           "fullName": "Omarion Hampton",
@@ -800,8 +809,8 @@
        "abbreviation": "RECYDS",
        "leaders": [
         {
-         "displayValue": "2 REC, 64 YDS, 1 TD",
-         "value": 64.0,
+         "displayValue": "4 REC, 91 YDS, 1 TD",
+         "value": 91.0,
          "athlete": {
           "id": "3117251",
           "fullName": "Christian McCaffrey",
@@ -907,8 +916,8 @@
    ],
    "weather": {
     "displayValue": "33",
-    "temperature": 67,
-    "highTemperature": 67,
+    "temperature": 63,
+    "highTemperature": 63,
     "conditionId": "Clear",
     "link": {
      "language": "en-US",
@@ -923,17 +932,17 @@
     }
    },
    "status": {
-    "clock": 100.0,
-    "displayClock": "1:40",
-    "period": 1,
+    "clock": 217.0,
+    "displayClock": "3:37",
+    "period": 2,
     "type": {
      "id": "2",
      "name": "STATUS_IN_PROGRESS",
      "state": "in",
      "completed": false,
      "description": "In Progress",
-     "detail": "1:40 - 1st Quarter",
-     "shortDetail": "1:40 - 1st"
+     "detail": "3:37 - 2nd Quarter",
+     "shortDetail": "3:37 - 2nd"
     }
    }
   },
@@ -1636,8 +1645,8 @@
      },
      "tickets": [
       {
-       "summary": "Tickets as low as $45",
-       "numberAvailable": 2025,
+       "summary": "Tickets as low as $52",
+       "numberAvailable": 2043,
        "links": [
         {
          "href": "https://www.vividseats.com/philadelphia-eagles-tickets-philadelphia-lincoln-financial-field-3-5-2027/production/6494988?wsUser=717"
@@ -2718,7 +2727,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $433",
-       "numberAvailable": 1423,
+       "numberAvailable": 1412,
        "links": [
         {
          "href": "https://www.vividseats.com/buffalo-bills-tickets-orchard-park-highmark-stadium-3-7-2026/production/6488375?wsUser=717"
@@ -3798,7 +3807,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $130",
-       "numberAvailable": 1461,
+       "numberAvailable": 1459,
        "links": [
         {
          "href": "https://www.vividseats.com/green-bay-packers-tickets-green-bay-lambeau-field-3-7-2026/production/6489958?wsUser=717"
@@ -4328,24 +4337,6 @@
         "current": 99
        },
        "statistics": [],
-       "records": [
-        {
-         "name": "overall",
-         "abbreviation": "Any",
-         "type": "total",
-         "summary": "2-11"
-        },
-        {
-         "name": "Home",
-         "type": "home",
-         "summary": "1-5"
-        },
-        {
-         "name": "Road",
-         "type": "road",
-         "summary": "1-6"
-        }
-       ],
        "leaders": [
         {
          "name": "passingLeader",
@@ -4466,6 +4457,24 @@
            }
           }
          ]
+        }
+       ],
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "Any",
+         "type": "total",
+         "summary": "2-11"
+        },
+        {
+         "name": "Home",
+         "type": "home",
+         "summary": "1-5"
+        },
+        {
+         "name": "Road",
+         "type": "road",
+         "summary": "1-6"
         }
        ]
       },
@@ -4878,7 +4887,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $15",
-       "numberAvailable": 1807,
+       "numberAvailable": 1797,
        "links": [
         {
          "href": "https://www.vividseats.com/tennessee-titans-tickets-nashville-nissan-stadium-3-2-2027/production/6493539?wsUser=717"
@@ -5958,7 +5967,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $103",
-       "numberAvailable": 2707,
+       "numberAvailable": 2660,
        "links": [
         {
          "href": "https://www.vividseats.com/new-york-giants-tickets-east-rutherford-metlife-stadium-3-5-2027/production/6494180?wsUser=717"
@@ -7819,6 +7828,24 @@
         "current": 99
        },
        "statistics": [],
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "Any",
+         "type": "total",
+         "summary": "3-10"
+        },
+        {
+         "name": "Home",
+         "type": "home",
+         "summary": "1-6"
+        },
+        {
+         "name": "Road",
+         "type": "road",
+         "summary": "2-4"
+        }
+       ],
        "leaders": [
         {
          "name": "passingLeader",
@@ -7939,24 +7966,6 @@
            }
           }
          ]
-        }
-       ],
-       "records": [
-        {
-         "name": "overall",
-         "abbreviation": "Any",
-         "type": "total",
-         "summary": "3-10"
-        },
-        {
-         "name": "Home",
-         "type": "home",
-         "summary": "1-6"
-        },
-        {
-         "name": "Road",
-         "type": "road",
-         "summary": "2-4"
         }
        ]
       }
@@ -8118,7 +8127,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $37",
-       "numberAvailable": 4487,
+       "numberAvailable": 4483,
        "links": [
         {
          "href": "https://www.vividseats.com/tampa-bay-buccaneers-tickets-tampa-raymond-james-stadium-3-8-2027/production/6496283?wsUser=717"
@@ -9198,7 +9207,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $67",
-       "numberAvailable": 3333,
+       "numberAvailable": 3331,
        "links": [
         {
          "href": "https://www.vividseats.com/washington-commanders-tickets-landover-northwest-stadium-3-8-2026/production/6493330?wsUser=717"
@@ -10277,8 +10286,8 @@
      },
      "tickets": [
       {
-       "summary": "Tickets as low as $100",
-       "numberAvailable": 2683,
+       "summary": "Tickets as low as $102",
+       "numberAvailable": 2654,
        "links": [
         {
          "href": "https://www.vividseats.com/carolina-panthers-tickets-charlotte-bank-of-america-stadium-3-7-2026/production/6488725?wsUser=717"
@@ -12438,7 +12447,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $22",
-       "numberAvailable": 4296,
+       "numberAvailable": 4293,
        "links": [
         {
          "href": "https://www.vividseats.com/arizona-cardinals-tickets-glendale-state-farm-stadium-3-6-2026/production/6487016?wsUser=717"
@@ -13219,24 +13228,6 @@
         "current": 99
        },
        "statistics": [],
-       "records": [
-        {
-         "name": "overall",
-         "abbreviation": "Any",
-         "type": "total",
-         "summary": "10-3"
-        },
-        {
-         "name": "Home",
-         "type": "home",
-         "summary": "6-0"
-        },
-        {
-         "name": "Road",
-         "type": "road",
-         "summary": "4-3"
-        }
-       ],
        "leaders": [
         {
          "name": "passingLeader",
@@ -13357,6 +13348,24 @@
            }
           }
          ]
+        }
+       ],
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "Any",
+         "type": "total",
+         "summary": "10-3"
+        },
+        {
+         "name": "Home",
+         "type": "home",
+         "summary": "6-0"
+        },
+        {
+         "name": "Road",
+         "type": "road",
+         "summary": "4-3"
         }
        ]
       }
@@ -13518,7 +13527,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $178",
-       "numberAvailable": 2102,
+       "numberAvailable": 2091,
        "links": [
         {
          "href": "https://www.vividseats.com/las-vegas-raiders-tickets-las-vegas-allegiant-stadium-3-1-2026/production/6491177?wsUser=717"
@@ -14597,8 +14606,8 @@
      },
      "tickets": [
       {
-       "summary": "Tickets as low as $173",
-       "numberAvailable": 3251,
+       "summary": "Tickets as low as $174",
+       "numberAvailable": 3241,
        "links": [
         {
          "href": "https://www.vividseats.com/los-angeles-rams-tickets-inglewood-sofi-stadium-3-4-2026/production/6491606?wsUser=717"
@@ -15678,7 +15687,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $159",
-       "numberAvailable": 3754,
+       "numberAvailable": 3735,
        "links": [
         {
          "href": "https://www.vividseats.com/minnesota-vikings-tickets-minneapolis-us-bank-stadium-3-6-2027/production/6492310?wsUser=717"
@@ -16759,7 +16768,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $121",
-       "numberAvailable": 4573,
+       "numberAvailable": 4526,
        "links": [
         {
          "href": "https://www.vividseats.com/kansas-city-chiefs-tickets-kansas-city-geha-field-at-arrowhead-stadium-3-5-2026/production/6491112?wsUser=717"
