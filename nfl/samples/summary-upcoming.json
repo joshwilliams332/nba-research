@@ -373,8 +373,6 @@
      "homeShootoutScore": "0",
      "awayShootoutScore": "0",
      "gameResult": "W",
-     "leagueName": "National Football League",
-     "leagueAbbreviation": "NFL",
      "opponent": {
       "id": "23",
       "uid": "s:20~l:28~t:23",
@@ -439,7 +437,9 @@
        }
       ]
      },
-     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png"
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
+     "leagueName": "National Football League",
+     "leagueAbbreviation": "NFL"
     },
     {
      "id": "401873080",
@@ -640,6 +640,8 @@
      "homeShootoutScore": "0",
      "awayShootoutScore": "0",
      "gameResult": "L",
+     "leagueName": "National Football League",
+     "leagueAbbreviation": "NFL",
      "opponent": {
       "id": "11",
       "uid": "s:20~l:28~t:11",
@@ -704,9 +706,7 @@
        }
       ]
      },
-     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
-     "leagueName": "National Football League",
-     "leagueAbbreviation": "NFL"
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png"
     }
    ]
   },
@@ -1065,8 +1065,6 @@
      "homeShootoutScore": "0",
      "awayShootoutScore": "0",
      "gameResult": "W",
-     "leagueName": "National Football League",
-     "leagueAbbreviation": "NFL",
      "opponent": {
       "id": "6",
       "uid": "s:20~l:28~t:6",
@@ -1131,7 +1129,9 @@
        }
       ]
      },
-     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png"
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
+     "leagueName": "National Football League",
+     "leagueAbbreviation": "NFL"
     },
     {
      "id": "401873121",
@@ -1154,8 +1154,6 @@
      "homeShootoutScore": "0",
      "awayShootoutScore": "0",
      "gameResult": "W",
-     "leagueName": "National Football League",
-     "leagueAbbreviation": "NFL",
      "opponent": {
       "id": "19",
       "uid": "s:20~l:28~t:19",
@@ -1220,7 +1218,9 @@
        }
       ]
      },
-     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png"
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
+     "leagueName": "National Football League",
+     "leagueAbbreviation": "NFL"
     }
    ]
   }
@@ -2687,7 +2687,7 @@
   {
    "provider": {
     "id": "100",
-    "name": "Draft Kings",
+    "name": "DraftKings",
     "priority": 1,
     "logos": [
      {
@@ -2723,7 +2723,7 @@
    "homeTeamOdds": {
     "favorite": false,
     "underdog": true,
-    "moneyLine": 513,
+    "moneyLine": 512,
     "spreadOdds": -111.0,
     "team": {
      "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2026/teams/21?lang=en&region=us"
@@ -2738,7 +2738,7 @@
       "home",
       "desktop",
       "bets",
-      "draft-kings"
+      "draftkings"
      ],
      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118079%3Foutcomes%3D0ML84695512_1",
      "text": "Home Bet",
@@ -2762,7 +2762,7 @@
       "away",
       "desktop",
       "bets",
-      "draft-kings"
+      "draftkings"
      ],
      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118079%3Foutcomes%3D0ML84695512_3",
      "text": "Away Bet",
@@ -2895,14 +2895,14 @@
     "shortDisplayName": "ML",
     "home": {
      "close": {
-      "odds": "+513",
+      "odds": "+512",
       "link": {
        "language": "en-US",
        "rel": [
         "home",
         "desktop",
         "bets",
-        "draft-kings"
+        "draftkings"
        ],
        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118079%3Foutcomes%3D0ML84695512_1",
        "text": "Home Bet",
@@ -2934,7 +2934,7 @@
         "away",
         "desktop",
         "bets",
-        "draft-kings"
+        "draftkings"
        ],
        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118079%3Foutcomes%3D0ML84695512_3",
        "text": "Away Bet",
@@ -3267,18 +3267,6 @@
    "records": []
   }
  ],
- "winprobability": [],
- "predictor": {
-  "header": "Matchup Predictor",
-  "homeTeam": {
-   "id": "21",
-   "gameProjection": "11.8"
-  },
-  "awayTeam": {
-   "id": "26",
-   "gameProjection": "88.1"
-  }
- },
  "news": {
   "header": "NFL News",
   "link": {
@@ -3296,6 +3284,117 @@
   },
   "articles": [
    {
+    "id": 50822135,
+    "nowId": "1-50822135",
+    "contentKey": "50822135-1-293-1",
+    "dataSourceIdentifier": "ced1b9c725472",
+    "type": "Media",
+    "headline": "Jaguars getting help back on special teams",
+    "description": "Mike DiRocco explains the reinforcements the Jaguars are getting on special teams.",
+    "lastModified": "2026-12-19T01:02:42Z",
+    "published": "2026-12-19T01:02:42Z",
+    "images": [
+     {
+      "name": "Jaguars getting help back on special teams",
+      "caption": "Mike DiRocco explains the reinforcements the Jaguars are getting on special teams.",
+      "alt": "",
+      "height": 324,
+      "width": 576,
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1218/dm_261218_JAGS_IA_1218/dm_261218_JAGS_IA_1218.jpg"
+     }
+    ],
+    "categories": [
+     {
+      "id": 2996,
+      "type": "team",
+      "uid": "s:20~l:28~t:30",
+      "guid": "ca6fb778-cbf6-d9a3-3e93-01230335fcab",
+      "description": "Jacksonville Jaguars",
+      "sportId": 28,
+      "teamId": 30,
+      "team": {
+       "id": 30,
+       "description": "Jacksonville Jaguars",
+       "abbreviation": "JAX",
+       "shortDisplayName": "Jaguars",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/jax/jacksonville-jaguars"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/jax/jacksonville-jaguars"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 9572,
+      "type": "league",
+      "uid": "s:20~l:28",
+      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
+      "description": "NFL",
+      "sportId": 28,
+      "leagueId": 28,
+      "league": {
+       "id": 28,
+       "description": "NFL",
+       "abbreviation": "NFL",
+       "links": {
+        "mobile": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        },
+        "web": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 711824,
+      "type": "editorialindicator",
+      "guid": "d348c764-47d9-3e31-bd75-d39dfde52c26",
+      "description": "SC4U  - Eligible"
+     },
+     {
+      "id": 718171,
+      "type": "editorialindicator",
+      "guid": "2a4cc294-9e85-38be-b7ed-12d8b3f3c646",
+      "description": "SC4U - InstantAnalysis"
+     }
+    ],
+    "links": {
+     "api": {
+      "artwork": {
+       "href": "https://artwork.api.espn.com/artwork/collections/media/35a16006-2502-4d59-92a7-cf48fb0d5e1c"
+      },
+      "self": {
+       "href": "https://content.core.api.espn.com/v1/video/clips/50822135"
+      }
+     },
+     "sportscenter": {
+      "href": "sportscenter://x-callback-url/showVideo?videoID=50822135&videoDSI=ced1b9c725472"
+     },
+     "web": {
+      "href": "https://www.espn.com/video/clip/_/id/50822135/jaguars-getting-help-back-special-teams",
+      "self": {
+       "href": "https://www.espn.com/video/clip/_/id/50822135/jaguars-getting-help-back-special-teams",
+       "dsi": {
+        "href": "https://www.espn.com/video/clip?id=ced1b9c725472"
+       }
+      }
+     }
+    },
+    "premium": false
+   },
+   {
     "id": 50809116,
     "nowId": "1-50809116",
     "contentKey": "50809116-1-6-1",
@@ -3303,8 +3402,8 @@
     "type": "Story",
     "headline": "Fantasy football Week 15 inactives: Who's in and who's out?",
     "description": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-    "lastModified": "2026-12-18T23:07:35Z",
-    "published": "2026-12-18T23:07:35Z",
+    "lastModified": "2026-12-19T00:56:17Z",
+    "published": "2026-12-19T00:56:17Z",
     "images": [
      {
       "dataSourceIdentifier": "3cc88964361b1",
@@ -4648,363 +4747,21 @@
      }
     },
     "premium": false
-   },
-   {
-    "id": 50820622,
-    "nowId": "1-50820622",
-    "contentKey": "50820622-1-5-1",
-    "dataSourceIdentifier": "2c7e580f48f04",
-    "type": "HeadlineNews",
-    "headline": "49ers' Mike Evans, Deebo Samuel likely not out long term",
-    "description": "49ers coach Kyle Shanahan said injuries to Mike Evans and Deebo Samuel will be monitored, and he was optimistic that neither player would be out long term.",
-    "lastModified": "2026-12-18T21:34:28Z",
-    "published": "2026-12-18T21:34:28Z",
-    "images": [
-     {
-      "dataSourceIdentifier": "83ed3601f75ce",
-      "id": 50820602,
-      "type": "header",
-      "name": "261218 Niners WRs [1296x729]",
-      "credit": "AP Photo/Jeff Chiu",
-      "height": 729,
-      "width": 1296,
-      "url": "https://a.espncdn.com/photo/2026/1218/r1761725_1296x729_16-9.jpg"
-     },
-     {
-      "type": "Media",
-      "name": "49ers dealing with more injury concerns at wide receiver",
-      "caption": "Nick Wagoner reports on the injuries to Mike Evans and Deebo Samuel and the potential return of rookie De'Zhaun Stribling.",
-      "height": 324,
-      "width": 576,
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1218/dm_261218_niners/dm_261218_niners.jpg"
-     }
-    ],
-    "categories": [
-     {
-      "id": 380048,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:3126486",
-      "guid": "7f300cb7-f0a1-a43a-d0b0-f8a57bf04eb3",
-      "description": "Deebo Samuel Sr",
-      "sportId": 28,
-      "athleteId": 3126486,
-      "athlete": {
-       "id": 3126486,
-       "description": "Deebo Samuel Sr",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/3126486/deebo-samuel-sr"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/3126486/deebo-samuel-sr"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 126377,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:16737",
-      "guid": "5073fc58-91c1-4e3d-826d-af754f9f40c7",
-      "description": "Mike Evans",
-      "sportId": 28,
-      "athleteId": 16737,
-      "athlete": {
-       "id": 16737,
-       "description": "Mike Evans",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/16737/mike-evans"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/16737/mike-evans"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 1637,
-      "type": "team",
-      "uid": "s:20~l:28~t:25",
-      "guid": "985a261f-296c-c95c-32a5-addc4df75001",
-      "description": "San Francisco 49ers",
-      "sportId": 28,
-      "teamId": 25,
-      "team": {
-       "id": 25,
-       "description": "San Francisco 49ers",
-       "abbreviation": "SF",
-       "shortDisplayName": "49ers",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 9572,
-      "type": "league",
-      "uid": "s:20~l:28",
-      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
-      "description": "NFL",
-      "sportId": 28,
-      "leagueId": 28,
-      "league": {
-       "id": 28,
-       "description": "NFL",
-       "abbreviation": "NFL",
-       "links": {
-        "mobile": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        },
-        "web": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 409224,
-      "type": "topic",
-      "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
-      "description": "news",
-      "sportId": 0,
-      "topicId": 781
-     },
-     {
-      "id": 696302,
-      "type": "contributor",
-      "guid": "138f8e60-058f-3c5a-9eb4-7dcd2f50d36d",
-      "description": "Nick Wagoner",
-      "slug": "nick-wagoner",
-      "contributor": {
-       "id": 2313,
-       "description": "Nick Wagoner"
-      }
-     }
-    ],
-    "byline": "Nick Wagoner",
-    "links": {
-     "api": {
-      "self": {
-       "href": "https://content.core.api.espn.com/v1/sports/news/50820622"
-      }
-     },
-     "app": {
-      "sportscenter": {
-       "href": "sportscenter://x-callback-url/showStory?uid=50820622"
-      }
-     },
-     "mobile": {
-      "href": "http://m.espn.go.com/nfl/story?storyId=50820622"
-     },
-     "web": {
-      "href": "https://www.espn.com/nfl/story/_/id/50820622/49ers-mike-evans-deebo-samuel-likely-not-long-term"
-     }
-    },
-    "premium": false
    }
   ]
  },
- "article": {
-  "id": 50813108,
-  "nowId": "1-50813108",
-  "contentKey": "50813108-1-22-1",
-  "dataSourceIdentifier": "5aa17adca8e5a",
-  "publishedkey": "nfl401873125",
-  "type": "Preview",
-  "gameId": "401873125",
-  "headline": "Defending Super Bowl champion Seahawks must keep playoff hopes alive with win against woeful Eagles",
-  "description": "\u2014 The NFL has improbably turned its regular-season schedule release each spring into one of the most anticipated days of the sports calendar.",
-  "title": "Defending Super Bowl champion Seahawks must keep playoff hopes alive with win against woeful Eagles",
-  "linkText": "Defending Super Bowl champion Seahawks must keep playoff hopes alive with win against woeful Eagles",
-  "categorized": "2026-12-17T23:22:33Z",
-  "originallyPosted": "2026-12-17T23:22:32Z",
-  "lastModified": "2026-12-17T23:22:33Z",
-  "published": "2026-12-17T23:22:32Z",
-  "root": "nfl",
-  "section": "NFL",
-  "source": "AP",
-  "images": [],
-  "video": [],
-  "categories": [
-   {
-    "id": 9572,
-    "type": "league",
-    "uid": "s:20~l:28",
-    "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
-    "description": "NFL",
-    "sportId": 28,
-    "leagueId": 28,
-    "league": {
-     "id": 28,
-     "description": "NFL",
-     "abbreviation": "NFL",
-     "links": {
-      "mobile": {
-       "leagues": {
-        "href": "https://www.espn.com/nfl/"
-       }
-      },
-      "web": {
-       "leagues": {
-        "href": "https://www.espn.com/nfl/"
-       }
-      }
-     }
-    }
-   },
-   {
-    "id": 1407,
-    "type": "team",
-    "uid": "s:20~l:28~t:21",
-    "guid": "d1a9b001-1df7-fbd7-ae4c-6ca7065286ec",
-    "description": "Philadelphia Eagles",
-    "sportId": 28,
-    "teamId": 21,
-    "team": {
-     "id": 21,
-     "description": "Philadelphia Eagles",
-     "abbreviation": "PHI",
-     "shortDisplayName": "Eagles",
-     "links": {
-      "mobile": {
-       "teams": {
-        "href": "https://www.espn.com/nfl/team/_/name/phi/philadelphia-eagles"
-       }
-      },
-      "web": {
-       "teams": {
-        "href": "https://www.espn.com/nfl/team/_/name/phi/philadelphia-eagles"
-       }
-      }
-     }
-    }
-   },
-   {
-    "id": 1693,
-    "type": "team",
-    "uid": "s:20~l:28~t:26",
-    "guid": "3767a23c-a17d-294f-288a-9086ad1f0680",
-    "description": "Seattle Seahawks",
-    "sportId": 28,
-    "teamId": 26,
-    "team": {
-     "id": 26,
-     "description": "Seattle Seahawks",
-     "abbreviation": "SEA",
-     "shortDisplayName": "Seahawks",
-     "links": {
-      "mobile": {
-       "teams": {
-        "href": "https://www.espn.com/nfl/team/_/name/sea/seattle-seahawks"
-       }
-      },
-      "web": {
-       "teams": {
-        "href": "https://www.espn.com/nfl/team/_/name/sea/seattle-seahawks"
-       }
-      }
-     }
-    }
-   },
-   {
-    "type": "event",
-    "uid": "s:20~l:28~e:401873125",
-    "guid": "677adf53-45fe-3ec5-bbec-302f57706e72",
-    "description": "Seattle Seahawks @ Philadelphia Eagles",
-    "eventId": 401873125,
-    "event": {
-     "id": 401873125,
-     "sport": "football",
-     "league": "nfl",
-     "description": "Seattle Seahawks @ Philadelphia Eagles"
-    }
-   }
-  ],
-  "keywords": [
-   "NFL",
-   "Philadelphia Eagles",
-   "Seattle Seahawks",
-   "Seattle Seahawks @ Philadelphia Eagles"
-  ],
-  "story": "PHILADELPHIA -- \u2014 The NFL has improbably turned its regular-season schedule release each spring into one of the most anticipated days of the sports calendar.\n\n\r\n              The rivalries! The holiday games! Monday Night Football!\n\n\r\n              Yes, a game like the one scheduled for Saturday in Philadelphia hovered near the top of the so-called most anticipated games of the season.\n\n\r\n              Eagles. Seahawks. A December showdown between the last two Super Bowl champions.\n\n\r\n              What's not to like?\n\n\r\n              Well, this matchup is another reason to ignore the phony hype and to show patience and wait until the week or so before the actual game to try to muster any excitement for what's on the schedule.\n\n\r\n              Because this one has all the electricity of a dead socket.\n\n\r\n              The Eagles' season has long been over; the only matters of concern down the stretch are draft position and the fate of coach Nick Sirianni. The Eagles (4-9) are coming off their <a href=\"https://apnews.com/article/eagles-colts-shutout-sirianni-7d85cdac77be84fb309a7bcd3be3fc26\">first shutout loss since 2017</a> and will be mathematically eliminated from the playoffs with a loss.\n\n\r\n              Sirianni is on the hot seat, as is beleaguered offensive coordinator <a href=\"http://www.espn.com/nfl/player/_/id/2517017/sean-mannion\">Sean Mannion</a>. Vic Fangio, the veteran defensive coordinator who has contemplated retirement, also isn't expected back next season. Sirianni said he's tried to keep the focus over the final weeks on winning a game, more than his concerns about his job.\n\n\r\n              \u201cThere\u2019s not a lot of discussions about anything else,\u201d Sirianni said. \u201cI\u2019d be happy to talk about that with any guy that ends up coming talking to me about it. Am I actively pursuing it? To be honest with you, no.\u201d\n\n\r\n              And while the Eagles are playing out the string, Seattle is playing for something considerably more meaningful. The Seahawks (8-5) aren't quite locked in for a playoff spot and another run at a Super Bowl.\n\n\r\n              With four regular-season games remaining and the Seahawks in a tight race for the final NFC wild-card spot, losing as a double-digit road favorite might be a death knell in their run toward the postseason.\n\n\r\n              Possible? Sure.\n\n\r\n              But take a look at what Seattle accomplished last week in a <a href=\"https://apnews.com/article/giants-seahawks-score-badaed8e1f81b95cd91539382b22f80d\">game against the NFC East-leading <a href=\"http://www.espn.com/nfl/team/_/name/nyg/new-york-giants\">New York Giants</a></a>. Try a 38-10 win. <a href=\"http://www.espn.com/nfl/player/_/id/3912547/sam-darnold\">Sam Darnold</a> completed 14 of 18 passes for 234 yards and five touchdown passes and had a perfect passer rating of 158.3 for the first time in his career. He did not commit a turnover for a second straight game.\n\n\r\n              \u201cI feel like when our process is right throughout the week and we\u2019re doing all the right things, then you guys see the results on game day,\u201d Darnold said.\n\n\r\n              Seattle expects to see a W on Saturday.\n\n\r\n              <hl2>Need to know</hl2>\r\n              Seattle (8-5) at Philadelphia (4-9)\n\n\r\n              When/where to watch: Saturday, 5 p.m. EST, FOX\n\n\r\n              Latest odds: Seahawks by 11 1/2.\n\n\r\n              Against the spread: Seahawks 6-5-2; Eagles 3-10.\n\n\r\n              Last week: Seahawks beat the Giants 38-10; Eagles lost to the Colts 27-0.\n\n\r\n              Last meeting: Seahawks beat the Eagles 20-17 on Dec. 18, 2023, at Seattle.\n\n\r\n              Series record: Seahawks lead 13-7.\n\n\r\n              <hl2>Matchup to watch</hl2>\r\n              <a href=\"http://www.espn.com/nfl/player/_/id/4430878/jaxon-smith-njigba\">Jaxon Smith-Njigba</a> vs. Eagles defense. Smith-Njigba popped off with seven receptions for 171 yards and three touchdowns \u2014 with six catches for 154 yards and all three scores coming in the second half \u2014 against the Giants. Smith-Njigba leads the NFL in receiving yards (1,548) and touchdowns (14) and his 95 catches are second to CeeDee Lamb\u2019s 100 for Dallas. The Eagles defense allowed 27 points, 386 yards, three passing touchdowns, 190 rushing yards and 25 first downs against the woeful Colts. The Colts converted 11 of 19 times on third and fourth down. Just imagine what a credible offense like Seattle's can do against the Eagles.\n\n\r\n              Joe Milton and the NFL's No. 1-ranked pass defense should be scary for the Eagles.\n\n\r\n              <hl2>Stats and stuff</hl2>\r\n              \u2014 Seahawks have not allowed a 100-yard rusher in 42 consecutive games, including playoffs, a franchise record and longest current streak in the NFL.\n\n\r\n              \u2014 Eagles tight end <a href=\"http://www.espn.com/nfl/player/_/id/15835/zach-ertz\">Zach Ertz</a> is two catches shy of tying Harold Carmichael\u2019s record of 589 career receptions (1971-83) for the most in team history.\n\n\r\n              \u2014 Seahawks are 31-10 in their last 41 games, including playoffs, with eight of those losses by four points or fewer.\n\n\r\n              \u2014 Seattle is 17-0, including playoffs, under coach Mike Macdonald since 2024 when winning the turnover battle.\n\n\r\n              \u2014 Eagles wide receiver <a href=\"http://www.espn.com/nfl/player/_/id/4870795/makai-lemon\">Makai Lemon</a> ranks third among NFL rookies in receptions (50) this season, trailing K.C. Concepcion (57) and <a href=\"http://www.espn.com/nfl/player/_/id/4871023/carnell-tate\">Carnell Tate</a> (56).\n\n\r\n              \u2014 Macdonald needs one road win to tie Allie Sherman and Nick Sirianni for third-place for the most road wins by a head coach in his first three seasons in NFL history with 18.\n\n\r\n              \u2014 Philadelphia's <a href=\"http://www.espn.com/nfl/player/_/id/3050478/jake-elliott\">Jake Elliott</a> is one of four NFL kickers to connect on five-plus field goals from 50-plus yards without a miss (also <a href=\"http://www.espn.com/nfl/player/_/id/4568263/ryan-fitzgerald\">Ryan Fitzgerald</a>, <a href=\"http://www.espn.com/nfl/player/_/id/4697745/tyler-loop\">Tyler Loop</a> and <a href=\"http://www.espn.com/nfl/player/_/id/4360234/evan-mcpherson\">Evan McPherson</a>) and he is one of just two kickers who are perfect from 45-plus yards (McPherson). \n\n\r\n              \u2014 Darnold has nine fourth-quarter or overtime comebacks since 2024 (T-5th in NFL).\n\n\r\n              ------\n\n\r\n              AP Sports Writer Fernando Ramirez in Seattle contributed to this report.\n\n\r\n              ------\n\n\r\n              \r\n                <a href=\"https://apnews.com/hub/nfl\">See AP\u2019s full NFL coverage here</a>",
-  "allowContentReactions": false,
-  "allowSearch": true,
-  "isLiveBlog": false,
-  "links": {
-   "api": {
-    "news": {
-     "href": "https://content.core.api.espn.com/v1/sports/news/50813108"
-    },
-    "self": {
-     "href": "https://content.core.api.espn.com/v1/sports/news/50813108"
-    }
-   },
-   "app": {
-    "sportscenter": {
-     "href": "sportscenter://x-callback-url/showStory?uid=50813108"
-    }
-   },
-   "mobile": {
-    "href": "http://m.espn.go.com/nfl/story?storyId=50813108"
-   },
-   "web": {
-    "href": "http://www.espn.com/nfl/preview?gameId=401873125"
-   }
+ "predictor": {
+  "header": "Matchup Predictor",
+  "homeTeam": {
+   "id": "21",
+   "gameProjection": "11.8"
   },
-  "metrics": [
-   {
-    "count": 0,
-    "type": "views"
-   },
-   {
-    "count": 0,
-    "type": "fShares"
-   },
-   {
-    "count": 0,
-    "type": "tweets"
-   },
-   {
-    "count": 0,
-    "type": "comments"
-   },
-   {
-    "count": 0,
-    "type": "emails"
-   },
-   {
-    "count": 0,
-    "type": "votes"
-   },
-   {
-    "count": 0,
-    "type": "popularity"
-   }
-  ],
-  "premium": false
+  "awayTeam": {
+   "id": "26",
+   "gameProjection": "88.1"
+  }
  },
+ "winprobability": [],
  "header": {
   "id": "401873125",
   "uid": "s:20~l:28~e:401873125",
@@ -5576,7 +5333,7 @@
       "homeTeamOdds": {
        "favorite": false,
        "underdog": true,
-       "moneyLine": 513,
+       "moneyLine": 512,
        "spreadOdds": -111.0,
        "open": {
         "favorite": true,
@@ -5615,12 +5372,12 @@
          "american": "-111"
         },
         "moneyLine": {
-         "value": 6.13,
-         "displayValue": "513/100",
-         "alternateDisplayValue": "+513",
-         "decimal": 6.13,
-         "fraction": "513/100",
-         "american": "+513"
+         "value": 6.12,
+         "displayValue": "128/25",
+         "alternateDisplayValue": "+512",
+         "decimal": 6.12,
+         "fraction": "128/25",
+         "american": "+512"
         }
        },
        "team": {
@@ -6080,7 +5837,192 @@
    ]
   }
  },
+ "article": {
+  "id": 50813108,
+  "nowId": "1-50813108",
+  "contentKey": "50813108-1-22-1",
+  "dataSourceIdentifier": "5aa17adca8e5a",
+  "publishedkey": "nfl401873125",
+  "type": "Preview",
+  "gameId": "401873125",
+  "headline": "Defending Super Bowl champion Seahawks must keep playoff hopes alive with win against woeful Eagles",
+  "description": "\u2014 The NFL has improbably turned its regular-season schedule release each spring into one of the most anticipated days of the sports calendar.",
+  "title": "Defending Super Bowl champion Seahawks must keep playoff hopes alive with win against woeful Eagles",
+  "linkText": "Defending Super Bowl champion Seahawks must keep playoff hopes alive with win against woeful Eagles",
+  "categorized": "2026-12-17T23:22:33Z",
+  "originallyPosted": "2026-12-17T23:22:32Z",
+  "lastModified": "2026-12-17T23:22:33Z",
+  "published": "2026-12-17T23:22:32Z",
+  "root": "nfl",
+  "section": "NFL",
+  "source": "AP",
+  "images": [],
+  "video": [],
+  "categories": [
+   {
+    "id": 9572,
+    "type": "league",
+    "uid": "s:20~l:28",
+    "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
+    "description": "NFL",
+    "sportId": 28,
+    "leagueId": 28,
+    "league": {
+     "id": 28,
+     "description": "NFL",
+     "abbreviation": "NFL",
+     "links": {
+      "mobile": {
+       "leagues": {
+        "href": "https://www.espn.com/nfl/"
+       }
+      },
+      "web": {
+       "leagues": {
+        "href": "https://www.espn.com/nfl/"
+       }
+      }
+     }
+    }
+   },
+   {
+    "id": 1407,
+    "type": "team",
+    "uid": "s:20~l:28~t:21",
+    "guid": "d1a9b001-1df7-fbd7-ae4c-6ca7065286ec",
+    "description": "Philadelphia Eagles",
+    "sportId": 28,
+    "teamId": 21,
+    "team": {
+     "id": 21,
+     "description": "Philadelphia Eagles",
+     "abbreviation": "PHI",
+     "shortDisplayName": "Eagles",
+     "links": {
+      "mobile": {
+       "teams": {
+        "href": "https://www.espn.com/nfl/team/_/name/phi/philadelphia-eagles"
+       }
+      },
+      "web": {
+       "teams": {
+        "href": "https://www.espn.com/nfl/team/_/name/phi/philadelphia-eagles"
+       }
+      }
+     }
+    }
+   },
+   {
+    "id": 1693,
+    "type": "team",
+    "uid": "s:20~l:28~t:26",
+    "guid": "3767a23c-a17d-294f-288a-9086ad1f0680",
+    "description": "Seattle Seahawks",
+    "sportId": 28,
+    "teamId": 26,
+    "team": {
+     "id": 26,
+     "description": "Seattle Seahawks",
+     "abbreviation": "SEA",
+     "shortDisplayName": "Seahawks",
+     "links": {
+      "mobile": {
+       "teams": {
+        "href": "https://www.espn.com/nfl/team/_/name/sea/seattle-seahawks"
+       }
+      },
+      "web": {
+       "teams": {
+        "href": "https://www.espn.com/nfl/team/_/name/sea/seattle-seahawks"
+       }
+      }
+     }
+    }
+   },
+   {
+    "type": "event",
+    "uid": "s:20~l:28~e:401873125",
+    "guid": "677adf53-45fe-3ec5-bbec-302f57706e72",
+    "description": "Seattle Seahawks @ Philadelphia Eagles",
+    "eventId": 401873125,
+    "event": {
+     "id": 401873125,
+     "sport": "football",
+     "league": "nfl",
+     "description": "Seattle Seahawks @ Philadelphia Eagles"
+    }
+   }
+  ],
+  "keywords": [
+   "NFL",
+   "Philadelphia Eagles",
+   "Seattle Seahawks",
+   "Seattle Seahawks @ Philadelphia Eagles"
+  ],
+  "story": "PHILADELPHIA -- \u2014 The NFL has improbably turned its regular-season schedule release each spring into one of the most anticipated days of the sports calendar.\n\n\r\n              The rivalries! The holiday games! Monday Night Football!\n\n\r\n              Yes, a game like the one scheduled for Saturday in Philadelphia hovered near the top of the so-called most anticipated games of the season.\n\n\r\n              Eagles. Seahawks. A December showdown between the last two Super Bowl champions.\n\n\r\n              What's not to like?\n\n\r\n              Well, this matchup is another reason to ignore the phony hype and to show patience and wait until the week or so before the actual game to try to muster any excitement for what's on the schedule.\n\n\r\n              Because this one has all the electricity of a dead socket.\n\n\r\n              The Eagles' season has long been over; the only matters of concern down the stretch are draft position and the fate of coach Nick Sirianni. The Eagles (4-9) are coming off their <a href=\"https://apnews.com/article/eagles-colts-shutout-sirianni-7d85cdac77be84fb309a7bcd3be3fc26\">first shutout loss since 2017</a> and will be mathematically eliminated from the playoffs with a loss.\n\n\r\n              Sirianni is on the hot seat, as is beleaguered offensive coordinator <a href=\"http://www.espn.com/nfl/player/_/id/2517017/sean-mannion\">Sean Mannion</a>. Vic Fangio, the veteran defensive coordinator who has contemplated retirement, also isn't expected back next season. Sirianni said he's tried to keep the focus over the final weeks on winning a game, more than his concerns about his job.\n\n\r\n              \u201cThere\u2019s not a lot of discussions about anything else,\u201d Sirianni said. \u201cI\u2019d be happy to talk about that with any guy that ends up coming talking to me about it. Am I actively pursuing it? To be honest with you, no.\u201d\n\n\r\n              And while the Eagles are playing out the string, Seattle is playing for something considerably more meaningful. The Seahawks (8-5) aren't quite locked in for a playoff spot and another run at a Super Bowl.\n\n\r\n              With four regular-season games remaining and the Seahawks in a tight race for the final NFC wild-card spot, losing as a double-digit road favorite might be a death knell in their run toward the postseason.\n\n\r\n              Possible? Sure.\n\n\r\n              But take a look at what Seattle accomplished last week in a <a href=\"https://apnews.com/article/giants-seahawks-score-badaed8e1f81b95cd91539382b22f80d\">game against the NFC East-leading <a href=\"http://www.espn.com/nfl/team/_/name/nyg/new-york-giants\">New York Giants</a></a>. Try a 38-10 win. <a href=\"http://www.espn.com/nfl/player/_/id/3912547/sam-darnold\">Sam Darnold</a> completed 14 of 18 passes for 234 yards and five touchdown passes and had a perfect passer rating of 158.3 for the first time in his career. He did not commit a turnover for a second straight game.\n\n\r\n              \u201cI feel like when our process is right throughout the week and we\u2019re doing all the right things, then you guys see the results on game day,\u201d Darnold said.\n\n\r\n              Seattle expects to see a W on Saturday.\n\n\r\n              <hl2>Need to know</hl2>\r\n              Seattle (8-5) at Philadelphia (4-9)\n\n\r\n              When/where to watch: Saturday, 5 p.m. EST, FOX\n\n\r\n              Latest odds: Seahawks by 11 1/2.\n\n\r\n              Against the spread: Seahawks 6-5-2; Eagles 3-10.\n\n\r\n              Last week: Seahawks beat the Giants 38-10; Eagles lost to the Colts 27-0.\n\n\r\n              Last meeting: Seahawks beat the Eagles 20-17 on Dec. 18, 2023, at Seattle.\n\n\r\n              Series record: Seahawks lead 13-7.\n\n\r\n              <hl2>Matchup to watch</hl2>\r\n              <a href=\"http://www.espn.com/nfl/player/_/id/4430878/jaxon-smith-njigba\">Jaxon Smith-Njigba</a> vs. Eagles defense. Smith-Njigba popped off with seven receptions for 171 yards and three touchdowns \u2014 with six catches for 154 yards and all three scores coming in the second half \u2014 against the Giants. Smith-Njigba leads the NFL in receiving yards (1,548) and touchdowns (14) and his 95 catches are second to CeeDee Lamb\u2019s 100 for Dallas. The Eagles defense allowed 27 points, 386 yards, three passing touchdowns, 190 rushing yards and 25 first downs against the woeful Colts. The Colts converted 11 of 19 times on third and fourth down. Just imagine what a credible offense like Seattle's can do against the Eagles.\n\n\r\n              Joe Milton and the NFL's No. 1-ranked pass defense should be scary for the Eagles.\n\n\r\n              <hl2>Stats and stuff</hl2>\r\n              \u2014 Seahawks have not allowed a 100-yard rusher in 42 consecutive games, including playoffs, a franchise record and longest current streak in the NFL.\n\n\r\n              \u2014 Eagles tight end <a href=\"http://www.espn.com/nfl/player/_/id/15835/zach-ertz\">Zach Ertz</a> is two catches shy of tying Harold Carmichael\u2019s record of 589 career receptions (1971-83) for the most in team history.\n\n\r\n              \u2014 Seahawks are 31-10 in their last 41 games, including playoffs, with eight of those losses by four points or fewer.\n\n\r\n              \u2014 Seattle is 17-0, including playoffs, under coach Mike Macdonald since 2024 when winning the turnover battle.\n\n\r\n              \u2014 Eagles wide receiver <a href=\"http://www.espn.com/nfl/player/_/id/4870795/makai-lemon\">Makai Lemon</a> ranks third among NFL rookies in receptions (50) this season, trailing K.C. Concepcion (57) and <a href=\"http://www.espn.com/nfl/player/_/id/4871023/carnell-tate\">Carnell Tate</a> (56).\n\n\r\n              \u2014 Macdonald needs one road win to tie Allie Sherman and Nick Sirianni for third-place for the most road wins by a head coach in his first three seasons in NFL history with 18.\n\n\r\n              \u2014 Philadelphia's <a href=\"http://www.espn.com/nfl/player/_/id/3050478/jake-elliott\">Jake Elliott</a> is one of four NFL kickers to connect on five-plus field goals from 50-plus yards without a miss (also <a href=\"http://www.espn.com/nfl/player/_/id/4568263/ryan-fitzgerald\">Ryan Fitzgerald</a>, <a href=\"http://www.espn.com/nfl/player/_/id/4697745/tyler-loop\">Tyler Loop</a> and <a href=\"http://www.espn.com/nfl/player/_/id/4360234/evan-mcpherson\">Evan McPherson</a>) and he is one of just two kickers who are perfect from 45-plus yards (McPherson). \n\n\r\n              \u2014 Darnold has nine fourth-quarter or overtime comebacks since 2024 (T-5th in NFL).\n\n\r\n              ------\n\n\r\n              AP Sports Writer Fernando Ramirez in Seattle contributed to this report.\n\n\r\n              ------\n\n\r\n              \r\n                <a href=\"https://apnews.com/hub/nfl\">See AP\u2019s full NFL coverage here</a>",
+  "allowContentReactions": false,
+  "allowSearch": true,
+  "isLiveBlog": false,
+  "links": {
+   "api": {
+    "news": {
+     "href": "https://content.core.api.espn.com/v1/sports/news/50813108"
+    },
+    "self": {
+     "href": "https://content.core.api.espn.com/v1/sports/news/50813108"
+    }
+   },
+   "app": {
+    "sportscenter": {
+     "href": "sportscenter://x-callback-url/showStory?uid=50813108"
+    }
+   },
+   "mobile": {
+    "href": "http://m.espn.go.com/nfl/story?storyId=50813108"
+   },
+   "web": {
+    "href": "http://www.espn.com/nfl/preview?gameId=401873125"
+   }
+  },
+  "metrics": [
+   {
+    "count": 0,
+    "type": "views"
+   },
+   {
+    "count": 0,
+    "type": "fShares"
+   },
+   {
+    "count": 0,
+    "type": "tweets"
+   },
+   {
+    "count": 0,
+    "type": "comments"
+   },
+   {
+    "count": 0,
+    "type": "emails"
+   },
+   {
+    "count": 0,
+    "type": "votes"
+   },
+   {
+    "count": 0,
+    "type": "popularity"
+   }
+  ],
+  "premium": false
+ },
  "wallclockAvailable": false,
+ "meta": {
+  "gp_topic": "gp-football-nfl-401873125",
+  "gameSwitcherEnabled": true,
+  "picker_topic": "picker-football-nfl",
+  "gameState": "pre"
+ },
  "ticketsInfo": {
   "tickets": [
    {
@@ -6094,7 +6036,7 @@
     "type": "team"
    },
    {
-    "ticketName": "12/19 vs Seahawks 1103 tickets left",
+    "ticketName": "12/19 vs Seahawks 1095 tickets left",
     "ticketLink": "https://www.vividseats.com/philadelphia-eagles-tickets-philadelphia-lincoln-financial-field-3-5-2027/production/6494988?wsUser=717",
     "type": "event"
    },
@@ -6104,7 +6046,7 @@
     "type": "event"
    },
    {
-    "ticketName": "1/3 @ 49ers 4854 tickets left",
+    "ticketName": "1/3 @ 49ers 4844 tickets left",
     "ticketLink": "https://www.vividseats.com/san-francisco-49ers-tickets-santa-clara-levis-stadium-3-6-2027/production/6495887?wsUser=717",
     "type": "event"
    },
@@ -6128,12 +6070,6 @@
    "teamLink": "https://www.vividseats.com/philadelphia-eagles-tickets--sports-nfl-football/performer/669?wsUser=717",
    "timeValid": true
   }
- },
- "meta": {
-  "gp_topic": "gp-football-nfl-401873125",
-  "gameSwitcherEnabled": true,
-  "picker_topic": "picker-football-nfl",
-  "gameState": "pre"
  },
  "standings": {
   "fullViewLink": {
