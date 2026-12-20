@@ -315,7 +315,7 @@
      "id": "401873125",
      "uid": "s:20~l:28~e:401873125~c:401873125",
      "date": "2026-12-19T22:00Z",
-     "attendance": 0,
+     "attendance": 69879,
      "type": {
       "id": "1",
       "abbreviation": "STD"
@@ -342,6 +342,7 @@
        "type": "team",
        "order": 0,
        "homeAway": "home",
+       "winner": false,
        "team": {
         "id": "21",
         "uid": "s:20~l:28~t:21",
@@ -457,6 +458,11 @@
          "value": 7.0,
          "displayValue": "7",
          "period": 3
+        },
+        {
+         "value": 0.0,
+         "displayValue": "0",
+         "period": 4
         }
        ],
        "statistics": [],
@@ -466,14 +472,14 @@
        "records": [
         {
          "name": "overall",
-         "abbreviation": "Any",
+         "abbreviation": "Game",
          "type": "total",
-         "summary": "4-9"
+         "summary": "4-10"
         },
         {
          "name": "Home",
          "type": "home",
-         "summary": "2-5"
+         "summary": "2-6"
         },
         {
          "name": "Road",
@@ -488,6 +494,7 @@
        "type": "team",
        "order": 1,
        "homeAway": "away",
+       "winner": true,
        "team": {
         "id": "26",
         "uid": "s:20~l:28~t:26",
@@ -587,7 +594,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
         "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/sea.png"
        },
-       "score": "15",
+       "score": "25",
        "linescores": [
         {
          "value": 3.0,
@@ -603,6 +610,11 @@
          "value": 9.0,
          "displayValue": "9",
          "period": 3
+        },
+        {
+         "value": 10.0,
+         "displayValue": "10",
+         "period": 4
         }
        ],
        "statistics": [],
@@ -612,9 +624,9 @@
        "records": [
         {
          "name": "overall",
-         "abbreviation": "Any",
+         "abbreviation": "Game",
          "type": "total",
-         "summary": "8-5"
+         "summary": "9-5"
         },
         {
          "name": "Home",
@@ -624,83 +636,24 @@
         {
          "name": "Road",
          "type": "road",
-         "summary": "2-3"
+         "summary": "3-3"
         }
        ]
       }
      ],
      "notes": [],
-     "situation": {
-      "lastPlay": {
-       "id": "4018731252609",
-       "type": {
-        "id": "74",
-        "text": "Official Timeout",
-        "abbreviation": "Off TO"
-       },
-       "text": "Official Timeout at 01:29.",
-       "scoreValue": 0,
-       "team": {
-        "id": "26"
-       },
-       "probability": {
-        "tiePercentage": 0.0,
-        "homeWinPercentage": 0.3447,
-        "awayWinPercentage": 0.6553,
-        "secondsLeft": 0
-       },
-       "statYardage": 0,
-       "drive": {
-        "description": "10 plays, 60 yards, 5:45",
-        "start": {
-         "yardLine": 60,
-         "text": "SEA 40"
-        },
-        "end": {
-         "yardLine": 0,
-         "text": "PHI 0"
-        },
-        "timeElapsed": {
-         "displayValue": "5:45"
-        },
-        "result": "TD"
-       },
-       "start": {
-        "yardLine": 65,
-        "team": {
-         "id": "26"
-        }
-       },
-       "end": {
-        "yardLine": 65,
-        "team": {
-         "id": "26"
-        }
-       }
-      },
-      "down": 1,
-      "yardLine": 65,
-      "distance": 10,
-      "downDistanceText": "1st & 10 at SEA 35",
-      "shortDownDistanceText": "1st & 10",
-      "possessionText": "SEA 35",
-      "isRedZone": false,
-      "homeTimeouts": 3,
-      "awayTimeouts": 3,
-      "possession": "26"
-     },
      "status": {
-      "clock": 89.0,
-      "displayClock": "1:29",
-      "period": 3,
+      "clock": 0.0,
+      "displayClock": "0:00",
+      "period": 4,
       "type": {
-       "id": "2",
-       "name": "STATUS_IN_PROGRESS",
-       "state": "in",
-       "completed": false,
-       "description": "In Progress",
-       "detail": "1:29 - 3rd Quarter",
-       "shortDetail": "1:29 - 3rd"
+       "id": "3",
+       "name": "STATUS_FINAL",
+       "state": "post",
+       "completed": true,
+       "description": "Final",
+       "detail": "Final",
+       "shortDetail": "Final"
       },
       "isTBDFlex": false
      },
@@ -720,8 +673,8 @@
        "abbreviation": "PYDS",
        "leaders": [
         {
-         "displayValue": "13/17, 197 YDS, 1 TD",
-         "value": 197.0,
+         "displayValue": "16/24, 235 YDS, 1 TD",
+         "value": 235.0,
          "athlete": {
           "id": "4360698",
           "fullName": "Joe Milton III",
@@ -800,8 +753,8 @@
        "abbreviation": "RECYDS",
        "leaders": [
         {
-         "displayValue": "2 REC, 83 YDS, 1 TD",
-         "value": 83.0,
+         "displayValue": "4 REC, 99 YDS, 1 TD",
+         "value": 99.0,
          "athlete": {
           "id": "4241478",
           "fullName": "DeVonta Smith",
@@ -861,18 +814,132 @@
        "region": "us"
       }
      ],
-     "highlights": []
+     "highlights": [
+      {
+       "id": 50832522,
+       "cerebroId": "6b2724c2aa73c87ff8dc8e3d",
+       "source": "espn",
+       "headline": "Seattle Seahawks vs. Philadelphia Eagles: Game Highlights",
+       "description": "Seattle Seahawks vs. Philadelphia Eagles: Game Highlights",
+       "lastModified": "2026-12-20T00:55:05Z",
+       "originalPublishDate": "2026-12-20T00:43:46Z",
+       "duration": 65,
+       "timeRestrictions": {
+        "embargoDate": "2026-12-20T00:43:45Z",
+        "expirationDate": "2026-12-22T00:43:45Z"
+       },
+       "deviceRestrictions": {
+        "devices": [
+         "settop",
+         "tablet",
+         "handset",
+         "ipad",
+         "desktop"
+        ],
+        "type": "whitelist"
+       },
+       "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/63bbbb6a-835f-40e5-8006-40745d98a885/63bbbb6a-835f-40e5-8006-40745d98a885.jpg",
+       "links": {
+        "api": {
+         "artwork": {
+          "href": "https://artwork.api.espn.com/artwork/collections/media/32d45d66-464c-4f6d-8b30-19c9a33e36ac"
+         },
+         "self": {
+          "href": "https://content.core.api.espn.com/v1/video/clips/50832522"
+         }
+        },
+        "mobile": {
+         "href": "https://watch.auth.api.espn.com/video/auth/brightcove/32d45d66-464c-4f6d-8b30-19c9a33e36ac/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50832522/game-highlights",
+         "alert": {
+          "href": "https://m.espn.com/general/video/videoAlert?vid=50832522"
+         },
+         "progressiveDownload": {
+          "href": "https://watch.auth.api.espn.com/video/auth/brightcove/32d45d66-464c-4f6d-8b30-19c9a33e36ac/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50832522/game-highlights"
+         },
+         "source": {
+          "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/63bbbb6a-835f-40e5-8006-40745d98a885/63bbbb6a-835f-40e5-8006-40745d98a885.mp4"
+         },
+         "streaming": {
+          "href": "https://watch.auth.api.espn.com/video/auth/brightcove/32d45d66-464c-4f6d-8b30-19c9a33e36ac/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50832522/game-highlights"
+         }
+        },
+        "source": {
+         "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/63bbbb6a-835f-40e5-8006-40745d98a885/63bbbb6a-835f-40e5-8006-40745d98a885.mp4",
+         "HD": {
+          "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/63bbbb6a-835f-40e5-8006-40745d98a885/63bbbb6a-835f-40e5-8006-40745d98a885.mp4"
+         },
+         "HLS": {
+          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1220/63bbbb6a-835f-40e5-8006-40745d98a885/63bbbb6a-835f-40e5-8006-40745d98a885/playlist.m3u8",
+          "9x16": {
+           "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/63bbbb6a-835f-40e5-8006-40745d98a885/63bbbb6a-835f-40e5-8006-40745d98a885/playlist.m3u8"
+          },
+          "HD": {
+           "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1220/63bbbb6a-835f-40e5-8006-40745d98a885/63bbbb6a-835f-40e5-8006-40745d98a885/playlist.m3u8"
+          },
+          "cmaf": {
+           "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1220/63bbbb6a-835f-40e5-8006-40745d98a885/63bbbb6a-835f-40e5-8006-40745d98a885/playlist.m3u8",
+           "9x16": {
+            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1220/63bbbb6a-835f-40e5-8006-40745d98a885/63bbbb6a-835f-40e5-8006-40745d98a885/playlist.m3u8"
+           },
+           "cmb": {
+            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1220/63bbbb6a-835f-40e5-8006-40745d98a885/63bbbb6a-835f-40e5-8006-40745d98a885/playlist.m3u8"
+           }
+          },
+          "cmb": {
+           "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1220/63bbbb6a-835f-40e5-8006-40745d98a885/63bbbb6a-835f-40e5-8006-40745d98a885/playlist.m3u8"
+          },
+          "shield": {
+           "href": "https://watch.auth.api.espn.com/video/auth/media/32d45d66-464c-4f6d-8b30-19c9a33e36ac/asset"
+          }
+         },
+         "flash": {
+          "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/63bbbb6a-835f-40e5-8006-40745d98a885/63bbbb6a-835f-40e5-8006-40745d98a885.mp4"
+         },
+         "full": {
+          "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/63bbbb6a-835f-40e5-8006-40745d98a885/63bbbb6a-835f-40e5-8006-40745d98a885.mp4"
+         },
+         "mezzanine": {
+          "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/63bbbb6a-835f-40e5-8006-40745d98a885/63bbbb6a-835f-40e5-8006-40745d98a885.mp4"
+         }
+        },
+        "sportscenter": {
+         "href": "sportscenter://x-callback-url/showVideo?videoID=50832522&videoDSI=8dd874540808d"
+        },
+        "web": {
+         "href": "https://www.espn.com/video/clip/_/id/50832522/game-highlights",
+         "self": {
+          "href": "https://www.espn.com/video/clip/_/id/50832522/game-highlights",
+          "dsi": {
+           "href": "https://www.espn.com/video/clip?id=8dd874540808d"
+          }
+         }
+        }
+       },
+       "ad": {
+        "bundle": "sportscenter",
+        "sport": "nfl"
+       },
+       "tracking": {
+        "coverageType": "Final Game Highlight",
+        "leagueName": "NFL",
+        "program": "espnnfl",
+        "sportName": "football",
+        "trackingId": "dm_20261219_NFL_seattle_seahawks_vs_philadelphia_eagles_game_highlights",
+        "trackingName": "COM_NFL Highlight (Seattle Seahawks vs. Philadelphia Eagles: Game Highlights) 2026/12/19 ESHEET"
+       }
+      }
+     ]
     }
    ],
    "links": [
     {
      "language": "en-US",
      "rel": [
-      "live",
+      "summary",
       "desktop",
       "event"
      ],
-     "href": "https://www.espn.com/nfl/game?gameId=401873125",
+     "href": "https://www.espn.com/nfl/game/_/gameId/401873125/seahawks-eagles",
      "text": "Gamecast",
      "shortText": "Gamecast",
      "isExternal": false,
@@ -894,6 +961,18 @@
     {
      "language": "en-US",
      "rel": [
+      "highlights",
+      "desktop"
+     ],
+     "href": "https://www.espn.com/nfl/video?gameId=401873125",
+     "text": "Highlights",
+     "shortText": "Highlights",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
       "pbp",
       "desktop",
       "event"
@@ -905,35 +984,18 @@
      "isPremium": false
     }
    ],
-   "weather": {
-    "displayValue": "35",
-    "temperature": 36,
-    "highTemperature": 36,
-    "conditionId": "Partly cloudy",
-    "link": {
-     "language": "en-US",
-     "rel": [
-      "19103"
-     ],
-     "href": "http://www.accuweather.com/en/us/lincoln-financial-field-pa/19107/current-weather/43025_poi?lang=en-us",
-     "text": "Weather",
-     "shortText": "Weather",
-     "isExternal": true,
-     "isPremium": false
-    }
-   },
    "status": {
-    "clock": 89.0,
-    "displayClock": "1:29",
-    "period": 3,
+    "clock": 0.0,
+    "displayClock": "0:00",
+    "period": 4,
     "type": {
-     "id": "2",
-     "name": "STATUS_IN_PROGRESS",
-     "state": "in",
-     "completed": false,
-     "description": "In Progress",
-     "detail": "1:29 - 3rd Quarter",
-     "shortDetail": "1:29 - 3rd"
+     "id": "3",
+     "name": "STATUS_FINAL",
+     "state": "post",
+     "completed": true,
+     "description": "Final",
+     "detail": "Final",
+     "shortDetail": "Final"
     }
    }
   },
@@ -1636,8 +1698,8 @@
      },
      "tickets": [
       {
-       "summary": "Tickets as low as $418",
-       "numberAvailable": 386,
+       "summary": "Tickets as low as $673",
+       "numberAvailable": 154,
        "links": [
         {
          "href": "https://www.vividseats.com/buffalo-bills-tickets-orchard-park-highmark-stadium-3-7-2026/production/6488375?wsUser=717"
@@ -1723,7 +1785,7 @@
         "shortDisplayName": "ML",
         "home": {
          "close": {
-          "odds": "-177",
+          "odds": "-178",
           "link": {
            "language": "en-US",
            "rel": [
@@ -1755,7 +1817,7 @@
         },
         "away": {
          "close": {
-          "odds": "+149",
+          "odds": "+150",
           "link": {
            "language": "en-US",
            "rel": [
@@ -1792,7 +1854,7 @@
         "home": {
          "close": {
           "line": "-3",
-          "odds": "-119",
+          "odds": "-120",
           "link": {
            "language": "en-US",
            "rel": [
@@ -1826,7 +1888,7 @@
         "away": {
          "close": {
           "line": "+3",
-          "odds": "-101",
+          "odds": "+100",
           "link": {
            "language": "en-US",
            "rel": [
@@ -1987,10 +2049,10 @@
     }
    ],
    "weather": {
-    "displayValue": "Cloudy",
+    "displayValue": "Flurries",
     "temperature": 30,
     "highTemperature": 30,
-    "conditionId": "7",
+    "conditionId": "19",
     "link": {
      "language": "en-US",
      "rel": [
@@ -3604,7 +3666,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $74",
-       "numberAvailable": 5316,
+       "numberAvailable": 5126,
        "links": [
         {
          "href": "https://www.vividseats.com/green-bay-packers-tickets-green-bay-lambeau-field-3-7-2026/production/6489958?wsUser=717"
@@ -4683,8 +4745,8 @@
      },
      "tickets": [
       {
-       "summary": "Tickets as low as $21",
-       "numberAvailable": 1225,
+       "summary": "Tickets as low as $15",
+       "numberAvailable": 1178,
        "links": [
         {
          "href": "https://www.vividseats.com/tennessee-titans-tickets-nashville-nissan-stadium-3-2-2027/production/6493539?wsUser=717"
@@ -5764,7 +5826,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $108",
-       "numberAvailable": 1299,
+       "numberAvailable": 1284,
        "links": [
         {
          "href": "https://www.vividseats.com/new-york-giants-tickets-east-rutherford-metlife-stadium-3-5-2027/production/6494180?wsUser=717"
@@ -6294,24 +6356,6 @@
         "current": 99
        },
        "statistics": [],
-       "records": [
-        {
-         "name": "overall",
-         "abbreviation": "Any",
-         "type": "total",
-         "summary": "8-5"
-        },
-        {
-         "name": "Home",
-         "type": "home",
-         "summary": "6-0"
-        },
-        {
-         "name": "Road",
-         "type": "road",
-         "summary": "2-5"
-        }
-       ],
        "leaders": [
         {
          "name": "passingLeader",
@@ -6432,6 +6476,24 @@
            }
           }
          ]
+        }
+       ],
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "Any",
+         "type": "total",
+         "summary": "8-5"
+        },
+        {
+         "name": "Home",
+         "type": "home",
+         "summary": "6-0"
+        },
+        {
+         "name": "Road",
+         "type": "road",
+         "summary": "2-5"
         }
        ]
       },
@@ -6843,8 +6905,8 @@
      },
      "tickets": [
       {
-       "summary": "Tickets as low as $69",
-       "numberAvailable": 704,
+       "summary": "Tickets as low as $68",
+       "numberAvailable": 685,
        "links": [
         {
          "href": "https://www.vividseats.com/pittsburgh-steelers-tickets-pittsburgh-acrisure-stadium-3-1-2027/production/6495077?wsUser=717"
@@ -7070,7 +7132,7 @@
         "over": {
          "close": {
           "line": "o40.5",
-          "odds": "-103",
+          "odds": "-107",
           "link": {
            "language": "en-US",
            "rel": [
@@ -7104,7 +7166,7 @@
         "under": {
          "close": {
           "line": "u40.5",
-          "odds": "-116",
+          "odds": "-112",
           "link": {
            "language": "en-US",
            "rel": [
@@ -7923,8 +7985,8 @@
      },
      "tickets": [
       {
-       "summary": "Tickets as low as $41",
-       "numberAvailable": 2608,
+       "summary": "Tickets as low as $40",
+       "numberAvailable": 2591,
        "links": [
         {
          "href": "https://www.vividseats.com/tampa-bay-buccaneers-tickets-tampa-raymond-james-stadium-3-8-2027/production/6496283?wsUser=717"
@@ -9004,7 +9066,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $65",
-       "numberAvailable": 1886,
+       "numberAvailable": 1843,
        "links": [
         {
          "href": "https://www.vividseats.com/washington-commanders-tickets-landover-northwest-stadium-3-8-2026/production/6493330?wsUser=717"
@@ -10083,8 +10145,8 @@
      },
      "tickets": [
       {
-       "summary": "Tickets as low as $75",
-       "numberAvailable": 1091,
+       "summary": "Tickets as low as $97",
+       "numberAvailable": 1090,
        "links": [
         {
          "href": "https://www.vividseats.com/carolina-panthers-tickets-charlotte-bank-of-america-stadium-3-7-2026/production/6488725?wsUser=717"
@@ -10169,7 +10231,7 @@
         "shortDisplayName": "ML",
         "home": {
          "close": {
-          "odds": "+152",
+          "odds": "+149",
           "link": {
            "language": "en-US",
            "rel": [
@@ -10201,7 +10263,7 @@
         },
         "away": {
          "close": {
-          "odds": "-180",
+          "odds": "-177",
           "link": {
            "language": "en-US",
            "rel": [
@@ -10238,7 +10300,7 @@
         "home": {
          "close": {
           "line": "+3.5",
-          "odds": "-117",
+          "odds": "-123",
           "link": {
            "language": "en-US",
            "rel": [
@@ -10272,7 +10334,7 @@
         "away": {
          "close": {
           "line": "-3.5",
-          "odds": "-103",
+          "odds": "+102",
           "link": {
            "language": "en-US",
            "rel": [
@@ -11163,8 +11225,8 @@
      },
      "tickets": [
       {
-       "summary": "Tickets as low as $37",
-       "numberAvailable": 1277,
+       "summary": "Tickets as low as $36",
+       "numberAvailable": 1242,
        "links": [
         {
          "href": "https://www.vividseats.com/houston-texans-tickets-houston-nrg-stadium-3-2-2026/production/6490002?wsUser=717"
@@ -12244,7 +12306,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $25",
-       "numberAvailable": 3031,
+       "numberAvailable": 2988,
        "links": [
         {
          "href": "https://www.vividseats.com/arizona-cardinals-tickets-glendale-state-farm-stadium-3-6-2026/production/6487016?wsUser=717"
@@ -12361,7 +12423,7 @@
         },
         "away": {
          "close": {
-          "odds": "-220",
+          "odds": "-221",
           "link": {
            "language": "en-US",
            "rel": [
@@ -13323,8 +13385,8 @@
      },
      "tickets": [
       {
-       "summary": "Tickets as low as $161",
-       "numberAvailable": 1286,
+       "summary": "Tickets as low as $156",
+       "numberAvailable": 1267,
        "links": [
         {
          "href": "https://www.vividseats.com/las-vegas-raiders-tickets-las-vegas-allegiant-stadium-3-1-2026/production/6491177?wsUser=717"
@@ -14403,8 +14465,8 @@
      },
      "tickets": [
       {
-       "summary": "Tickets as low as $172",
-       "numberAvailable": 1154,
+       "summary": "Tickets as low as $173",
+       "numberAvailable": 1129,
        "links": [
         {
          "href": "https://www.vividseats.com/los-angeles-rams-tickets-inglewood-sofi-stadium-3-4-2026/production/6491606?wsUser=717"
@@ -15483,8 +15545,8 @@
      },
      "tickets": [
       {
-       "summary": "Tickets as low as $163",
-       "numberAvailable": 2315,
+       "summary": "Tickets as low as $161",
+       "numberAvailable": 2268,
        "links": [
         {
          "href": "https://www.vividseats.com/minnesota-vikings-tickets-minneapolis-us-bank-stadium-3-6-2027/production/6492310?wsUser=717"
@@ -16564,8 +16626,8 @@
      },
      "tickets": [
       {
-       "summary": "Tickets as low as $133",
-       "numberAvailable": 3557,
+       "summary": "Tickets as low as $130",
+       "numberAvailable": 3533,
        "links": [
         {
          "href": "https://www.vividseats.com/kansas-city-chiefs-tickets-kansas-city-geha-field-at-arrowhead-stadium-3-5-2026/production/6491112?wsUser=717"
