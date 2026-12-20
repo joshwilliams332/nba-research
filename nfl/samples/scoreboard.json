@@ -452,6 +452,11 @@
          "value": 14.0,
          "displayValue": "14",
          "period": 2
+        },
+        {
+         "value": 0.0,
+         "displayValue": "0",
+         "period": 3
         }
        ],
        "statistics": [],
@@ -593,6 +598,11 @@
          "value": 7.0,
          "displayValue": "7",
          "period": 2
+        },
+        {
+         "value": 0.0,
+         "displayValue": "0",
+         "period": 3
         }
        ],
        "statistics": [],
@@ -622,71 +632,94 @@
      "notes": [],
      "situation": {
       "lastPlay": {
-       "id": "4018731331995",
+       "id": "4018731332506",
        "type": {
-        "id": "65",
-        "text": "End of Half",
-        "abbreviation": "EH"
+        "id": "24",
+        "text": "Pass Reception",
+        "abbreviation": "REC"
        },
-       "text": "END QUARTER 2",
+       "text": " (Shotgun) M.Willis pass short left to C.Bell to 50 for 4 yards (I.McDuffie).",
        "scoreValue": 0,
        "team": {
-        "id": "9"
+        "id": "15"
        },
        "probability": {
         "tiePercentage": 0.0,
-        "homeWinPercentage": 0.9079,
-        "awayWinPercentage": 0.09209999999999996,
+        "homeWinPercentage": 0.8788,
+        "awayWinPercentage": 0.12119999999999997,
         "secondsLeft": 0
        },
-       "statYardage": 0,
+       "statYardage": 4,
        "drive": {
-        "description": "1 play, -1 yard, 0:03",
+        "description": "5 plays, 40 yards, 2:38",
         "start": {
-         "yardLine": 34,
-         "text": "GB 34"
-        },
-        "end": {
-         "yardLine": 34,
-         "text": "GB 34"
+         "yardLine": 90,
+         "text": "MIA 10"
         },
         "timeElapsed": {
-         "displayValue": "0:03"
-        },
-        "result": "END OF HALF"
+         "displayValue": "2:38"
+        }
        },
        "start": {
-        "yardLine": 33,
+        "yardLine": 54,
         "team": {
-         "id": "9"
+         "id": "15"
         }
        },
        "end": {
-        "yardLine": 33,
+        "yardLine": 50,
         "team": {
-         "id": "9"
+         "id": "15"
         }
-       }
+       },
+       "athletesInvolved": [
+        {
+         "id": "4869961",
+         "fullName": "Chris Bell",
+         "displayName": "Chris Bell",
+         "shortName": "C. Bell",
+         "links": [
+          {
+           "rel": [
+            "playercard",
+            "desktop",
+            "athlete"
+           ],
+           "href": "https://www.espn.com/nfl/player/_/id/4869961/chris-bell"
+          }
+         ],
+         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4869961.png",
+         "jersey": "18",
+         "position": "WR",
+         "team": {
+          "id": "15"
+         }
+        }
+       ]
       },
-      "down": 1,
-      "yardLine": 33,
-      "distance": 11,
+      "down": 3,
+      "yardLine": 50,
+      "distance": 2,
+      "downDistanceText": "3rd & 2 at 50",
+      "shortDownDistanceText": "3rd & 2",
+      "possessionText": "50",
       "isRedZone": false,
       "homeTimeouts": 3,
-      "awayTimeouts": 3
+      "awayTimeouts": 3,
+      "possession": "15"
      },
      "status": {
-      "clock": 0.0,
-      "displayClock": "0:00",
-      "period": 2,
+      "clock": 342.0,
+      "displayClock": "5:42",
+      "period": 3,
       "type": {
-       "id": "23",
-       "name": "STATUS_HALFTIME",
+       "id": "2",
+       "name": "STATUS_IN_PROGRESS",
        "state": "in",
        "completed": false,
-       "description": "Halftime",
-       "detail": "Halftime",
-       "shortDetail": "Halftime"
+       "description": "In Progress",
+       "detail": "5:42 - 3rd Quarter",
+       "shortDetail": "5:42 - 3rd"
       },
       "isTBDFlex": false
      },
@@ -706,8 +739,8 @@
        "abbreviation": "PYDS",
        "leaders": [
         {
-         "displayValue": "10/16, 103 YDS, 1 TD",
-         "value": 103.0,
+         "displayValue": "12/21, 122 YDS, 1 TD",
+         "value": 122.0,
          "athlete": {
           "id": "4036378",
           "fullName": "Jordan Love",
@@ -893,8 +926,8 @@
    ],
    "weather": {
     "displayValue": "7",
-    "temperature": 39,
-    "highTemperature": 39,
+    "temperature": 37,
+    "highTemperature": 37,
     "conditionId": "Cloudy",
     "link": {
      "language": "en-US",
@@ -909,17 +942,17 @@
     }
    },
    "status": {
-    "clock": 0.0,
-    "displayClock": "0:00",
-    "period": 2,
+    "clock": 342.0,
+    "displayClock": "5:42",
+    "period": 3,
     "type": {
-     "id": "23",
-     "name": "STATUS_HALFTIME",
+     "id": "2",
+     "name": "STATUS_IN_PROGRESS",
      "state": "in",
      "completed": false,
-     "description": "Halftime",
-     "detail": "Halftime",
-     "shortDetail": "Halftime"
+     "description": "In Progress",
+     "detail": "5:42 - 3rd Quarter",
+     "shortDetail": "5:42 - 3rd"
     }
    }
   },
@@ -1079,6 +1112,11 @@
          "value": 6.0,
          "displayValue": "6",
          "period": 2
+        },
+        {
+         "value": 0.0,
+         "displayValue": "0",
+         "period": 3
         }
        ],
        "statistics": [],
@@ -1220,6 +1258,11 @@
          "value": 7.0,
          "displayValue": "7",
          "period": 2
+        },
+        {
+         "value": 0.0,
+         "displayValue": "0",
+         "period": 3
         }
        ],
        "statistics": [],
@@ -1249,38 +1292,37 @@
      "notes": [],
      "situation": {
       "lastPlay": {
-       "id": "4018731312318",
+       "id": "4018731312714",
        "type": {
-        "id": "53",
-        "text": "Kickoff",
-        "abbreviation": "K"
+        "id": "3",
+        "text": "Pass Incompletion"
        },
-       "text": "S.Shrader kicks 67 yards from IND 35 to TEN -2. J.Chestnut to TEN 28 for 30 yards (G.Gumbs).",
+       "text": " (Shotgun) C.Ward pass incomplete short middle to T.Pollard.",
        "scoreValue": 0,
        "team": {
         "id": "10"
        },
        "probability": {
         "tiePercentage": 0.0,
-        "homeWinPercentage": 0.8211,
-        "awayWinPercentage": 0.17889999999999995,
+        "homeWinPercentage": 0.8515,
+        "awayWinPercentage": 0.14849999999999997,
         "secondsLeft": 0
        },
-       "statYardage": 30,
+       "statYardage": 0,
        "drive": {
-        "description": "0 plays, 0 yards, 0:00",
+        "description": "4 plays, 19 yards, 1:58",
         "start": {
-         "yardLine": 0,
-         "text": "TEN 0"
+         "yardLine": 9,
+         "text": "TEN 9"
         },
         "timeElapsed": {
-         "displayValue": "0:00"
+         "displayValue": "1:58"
         }
        },
        "start": {
-        "yardLine": 65,
+        "yardLine": 28,
         "team": {
-         "id": "11"
+         "id": "10"
         }
        },
        "end": {
@@ -1291,10 +1333,10 @@
        },
        "athletesInvolved": [
         {
-         "id": "4367567",
-         "fullName": "Julius Chestnut",
-         "displayName": "Julius Chestnut",
-         "shortName": "J. Chestnut",
+         "id": "3916148",
+         "fullName": "Tony Pollard",
+         "displayName": "Tony Pollard",
+         "shortName": "T. Pollard",
          "links": [
           {
            "rel": [
@@ -1302,11 +1344,11 @@
             "desktop",
             "athlete"
            ],
-           "href": "https://www.espn.com/nfl/player/_/id/4367567/julius-chestnut"
+           "href": "https://www.espn.com/nfl/player/_/id/3916148/tony-pollard"
           }
          ],
-         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4367567.png",
-         "jersey": "36",
+         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3916148.png",
+         "jersey": "20",
          "position": "RB",
          "team": {
           "id": "10"
@@ -1314,28 +1356,29 @@
         }
        ]
       },
-      "down": 1,
+      "down": 3,
       "yardLine": 28,
-      "distance": 10,
-      "downDistanceText": "1st & 10 at TEN 28",
-      "shortDownDistanceText": "1st & 10",
+      "distance": 12,
+      "downDistanceText": "3rd & 12 at TEN 28",
+      "shortDownDistanceText": "3rd & 12",
       "possessionText": "TEN 28",
       "isRedZone": false,
-      "homeTimeouts": 0,
-      "awayTimeouts": 3
+      "homeTimeouts": 3,
+      "awayTimeouts": 3,
+      "possession": "10"
      },
      "status": {
-      "clock": 63.0,
-      "displayClock": "1:03",
-      "period": 2,
+      "clock": 573.0,
+      "displayClock": "9:33",
+      "period": 3,
       "type": {
        "id": "2",
        "name": "STATUS_IN_PROGRESS",
        "state": "in",
        "completed": false,
        "description": "In Progress",
-       "detail": "1:03 - 2nd Quarter",
-       "shortDetail": "1:03 - 2nd"
+       "detail": "9:33 - 3rd Quarter",
+       "shortDetail": "9:33 - 3rd"
       },
       "isTBDFlex": false
      },
@@ -1355,7 +1398,7 @@
        "abbreviation": "PYDS",
        "leaders": [
         {
-         "displayValue": "19/27, 208 YDS, 2 TD",
+         "displayValue": "19/28, 208 YDS, 2 TD",
          "value": 208.0,
          "athlete": {
           "id": "4688380",
@@ -1395,8 +1438,8 @@
        "abbreviation": "RYDS",
        "leaders": [
         {
-         "displayValue": "12 CAR, 73 YDS",
-         "value": 73.0,
+         "displayValue": "17 CAR, 106 YDS",
+         "value": 106.0,
          "athlete": {
           "id": "3916148",
           "fullName": "Tony Pollard",
@@ -1558,17 +1601,17 @@
     }
    },
    "status": {
-    "clock": 63.0,
-    "displayClock": "1:03",
-    "period": 2,
+    "clock": 573.0,
+    "displayClock": "9:33",
+    "period": 3,
     "type": {
      "id": "2",
      "name": "STATUS_IN_PROGRESS",
      "state": "in",
      "completed": false,
      "description": "In Progress",
-     "detail": "1:03 - 2nd Quarter",
-     "shortDetail": "1:03 - 2nd"
+     "detail": "9:33 - 3rd Quarter",
+     "shortDetail": "9:33 - 3rd"
     }
    }
   },
@@ -1717,7 +1760,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
         "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/nyg.png"
        },
-       "score": "0",
+       "score": "7",
        "linescores": [
         {
          "value": 0.0,
@@ -1728,6 +1771,11 @@
          "value": 0.0,
          "displayValue": "0",
          "period": 2
+        },
+        {
+         "value": 7.0,
+         "displayValue": "7",
+         "period": 3
         }
        ],
        "statistics": [],
@@ -1869,6 +1917,11 @@
          "value": 7.0,
          "displayValue": "7",
          "period": 2
+        },
+        {
+         "value": 0.0,
+         "displayValue": "0",
+         "period": 3
         }
        ],
        "statistics": [],
@@ -1898,71 +1951,90 @@
      "notes": [],
      "situation": {
       "lastPlay": {
-       "id": "4018731302064",
+       "id": "-551933",
        "type": {
-        "id": "65",
-        "text": "End of Half",
-        "abbreviation": "EH"
+        "id": "61",
+        "text": "Extra Point Good",
+        "abbreviation": "XP"
        },
-       "text": "END QUARTER 2",
-       "scoreValue": 0,
+       "text": "(Ben Sauls Kick)",
+       "scoreValue": 1,
        "team": {
-        "id": "5"
-       },
-       "probability": {
-        "tiePercentage": 0.0,
-        "homeWinPercentage": 0.2644,
-        "awayWinPercentage": 0.7356,
-        "secondsLeft": 0
+        "id": "19"
        },
        "statYardage": 0,
        "drive": {
-        "description": "5 plays, 28 yards, 0:34",
+        "description": "14 plays, 71 yards, 9:08",
         "start": {
-         "yardLine": 51,
-         "text": "CLE 49"
+         "yardLine": 29,
+         "text": "NYG 29"
         },
         "end": {
-         "yardLine": 79,
-         "text": "CLE 21"
+         "yardLine": 100,
+         "text": "CLE 0"
         },
         "timeElapsed": {
-         "displayValue": "0:34"
+         "displayValue": "9:08"
         },
-        "result": "BLOCKED FG, DOWNS"
+        "result": "TD"
        },
        "start": {
-        "yardLine": 70,
+        "yardLine": 85,
         "team": {
-         "id": "5"
+         "id": "19"
         }
        },
        "end": {
-        "yardLine": 70,
+        "yardLine": 50,
         "team": {
-         "id": "5"
+         "id": "19"
         }
-       }
+       },
+       "athletesInvolved": [
+        {
+         "id": "4696981",
+         "fullName": "Cam Skattebo",
+         "displayName": "Cam Skattebo",
+         "shortName": "C. Skattebo",
+         "links": [
+          {
+           "rel": [
+            "playercard",
+            "desktop",
+            "athlete"
+           ],
+           "href": "https://www.espn.com/nfl/player/_/id/4696981/cam-skattebo"
+          }
+         ],
+         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4696981.png",
+         "jersey": "44",
+         "position": "RB",
+         "team": {
+          "id": "19"
+         }
+        }
+       ]
       },
       "down": 1,
-      "yardLine": 70,
-      "distance": 10,
+      "yardLine": 50,
+      "distance": 1,
       "isRedZone": false,
-      "homeTimeouts": 3,
-      "awayTimeouts": 3
+      "homeTimeouts": 2,
+      "awayTimeouts": 3,
+      "possession": "19"
      },
      "status": {
-      "clock": 0.0,
-      "displayClock": "0:00",
-      "period": 2,
+      "clock": 352.0,
+      "displayClock": "5:52",
+      "period": 3,
       "type": {
-       "id": "23",
-       "name": "STATUS_HALFTIME",
+       "id": "2",
+       "name": "STATUS_IN_PROGRESS",
        "state": "in",
        "completed": false,
-       "description": "Halftime",
-       "detail": "Halftime",
-       "shortDetail": "Halftime"
+       "description": "In Progress",
+       "detail": "5:52 - 3rd Quarter",
+       "shortDetail": "5:52 - 3rd"
       },
       "isTBDFlex": false
      },
@@ -2169,8 +2241,8 @@
    ],
    "weather": {
     "displayValue": "1",
-    "temperature": 45,
-    "highTemperature": 45,
+    "temperature": 44,
+    "highTemperature": 44,
     "conditionId": "Sunny",
     "link": {
      "language": "en-US",
@@ -2185,17 +2257,17 @@
     }
    },
    "status": {
-    "clock": 0.0,
-    "displayClock": "0:00",
-    "period": 2,
+    "clock": 352.0,
+    "displayClock": "5:52",
+    "period": 3,
     "type": {
-     "id": "23",
-     "name": "STATUS_HALFTIME",
+     "id": "2",
+     "name": "STATUS_IN_PROGRESS",
      "state": "in",
      "completed": false,
-     "description": "Halftime",
-     "detail": "Halftime",
-     "shortDetail": "Halftime"
+     "description": "In Progress",
+     "detail": "5:52 - 3rd Quarter",
+     "shortDetail": "5:52 - 3rd"
     }
    }
   },
@@ -2355,6 +2427,11 @@
          "value": 10.0,
          "displayValue": "10",
          "period": 2
+        },
+        {
+         "value": 0.0,
+         "displayValue": "0",
+         "period": 3
         }
        ],
        "statistics": [],
@@ -2496,6 +2573,11 @@
          "value": 7.0,
          "displayValue": "7",
          "period": 2
+        },
+        {
+         "value": 0.0,
+         "displayValue": "0",
+         "period": 3
         }
        ],
        "statistics": [],
@@ -2525,71 +2607,94 @@
      "notes": [],
      "situation": {
       "lastPlay": {
-       "id": "4018731282109",
+       "id": "4018731282482",
        "type": {
-        "id": "65",
-        "text": "End of Half",
-        "abbreviation": "EH"
+        "id": "5",
+        "text": "Rush",
+        "abbreviation": "RUSH"
        },
-       "text": "END QUARTER 2",
+       "text": " R.Dowdle left guard to PIT 39 for 6 yards (T.Simpson).",
        "scoreValue": 0,
        "team": {
-        "id": "33"
+        "id": "23"
        },
        "probability": {
         "tiePercentage": 0.0,
-        "homeWinPercentage": 0.7128,
-        "awayWinPercentage": 0.2872,
+        "homeWinPercentage": 0.746,
+        "awayWinPercentage": 0.254,
         "secondsLeft": 0
        },
-       "statYardage": 0,
+       "statYardage": 6,
        "drive": {
-        "description": "1 play, -1 yard, 0:05",
+        "description": "2 plays, 19 yards, 0:38",
         "start": {
-         "yardLine": 65,
-         "text": "BAL 35"
-        },
-        "end": {
-         "yardLine": 65,
-         "text": "BAL 35"
+         "yardLine": 20,
+         "text": "PIT 20"
         },
         "timeElapsed": {
-         "displayValue": "0:05"
-        },
-        "result": "END OF HALF"
+         "displayValue": "0:38"
+        }
        },
        "start": {
-        "yardLine": 66,
+        "yardLine": 33,
         "team": {
-         "id": "33"
+         "id": "23"
         }
        },
        "end": {
-        "yardLine": 66,
+        "yardLine": 39,
         "team": {
-         "id": "33"
+         "id": "23"
         }
-       }
+       },
+       "athletesInvolved": [
+        {
+         "id": "4038815",
+         "fullName": "Rico Dowdle",
+         "displayName": "Rico Dowdle",
+         "shortName": "R. Dowdle",
+         "links": [
+          {
+           "rel": [
+            "playercard",
+            "desktop",
+            "athlete"
+           ],
+           "href": "https://www.espn.com/nfl/player/_/id/4038815/rico-dowdle"
+          }
+         ],
+         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4038815.png",
+         "jersey": "13",
+         "position": "RB",
+         "team": {
+          "id": "23"
+         }
+        }
+       ]
       },
-      "down": 1,
-      "yardLine": 66,
-      "distance": 11,
+      "down": 2,
+      "yardLine": 39,
+      "distance": 4,
+      "downDistanceText": "2nd & 4 at PIT 39",
+      "shortDownDistanceText": "2nd & 4",
+      "possessionText": "PIT 39",
       "isRedZone": false,
       "homeTimeouts": 3,
-      "awayTimeouts": 3
+      "awayTimeouts": 3,
+      "possession": "23"
      },
      "status": {
-      "clock": 0.0,
-      "displayClock": "0:00",
-      "period": 2,
+      "clock": 569.0,
+      "displayClock": "9:29",
+      "period": 3,
       "type": {
-       "id": "23",
-       "name": "STATUS_HALFTIME",
+       "id": "2",
+       "name": "STATUS_IN_PROGRESS",
        "state": "in",
        "completed": false,
-       "description": "Halftime",
-       "detail": "Halftime",
-       "shortDetail": "Halftime"
+       "description": "In Progress",
+       "detail": "9:29 - 3rd Quarter",
+       "shortDetail": "9:29 - 3rd"
       },
       "isTBDFlex": false
      },
@@ -2609,8 +2714,8 @@
        "abbreviation": "PYDS",
        "leaders": [
         {
-         "displayValue": "12/19, 98 YDS",
-         "value": 98.0,
+         "displayValue": "14/22, 115 YDS",
+         "value": 115.0,
          "athlete": {
           "id": "3116407",
           "fullName": "Mason Rudolph",
@@ -2689,13 +2794,13 @@
        "abbreviation": "RECYDS",
        "leaders": [
         {
-         "displayValue": "2 REC, 32 YDS",
-         "value": 32.0,
+         "displayValue": "4 REC, 33 YDS",
+         "value": 33.0,
          "athlete": {
-          "id": "4047650",
-          "fullName": "DK Metcalf",
-          "displayName": "DK Metcalf",
-          "shortName": "D. Metcalf",
+          "id": "4429615",
+          "fullName": "Zay Flowers",
+          "displayName": "Zay Flowers",
+          "shortName": "Z. Flowers",
           "links": [
            {
             "rel": [
@@ -2703,21 +2808,21 @@
              "desktop",
              "athlete"
             ],
-            "href": "https://www.espn.com/nfl/player/_/id/4047650/dk-metcalf"
+            "href": "https://www.espn.com/nfl/player/_/id/4429615/zay-flowers"
            }
           ],
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4047650.png",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429615.png",
           "jersey": "4",
           "position": {
            "abbreviation": "WR"
           },
           "team": {
-           "id": "23"
+           "id": "33"
           },
           "active": true
          },
          "team": {
-          "id": "23"
+          "id": "33"
          }
         }
        ]
@@ -2812,17 +2917,17 @@
     }
    },
    "status": {
-    "clock": 0.0,
-    "displayClock": "0:00",
-    "period": 2,
+    "clock": 569.0,
+    "displayClock": "9:29",
+    "period": 3,
     "type": {
-     "id": "23",
-     "name": "STATUS_HALFTIME",
+     "id": "2",
+     "name": "STATUS_IN_PROGRESS",
      "state": "in",
      "completed": false,
-     "description": "Halftime",
-     "detail": "Halftime",
-     "shortDetail": "Halftime"
+     "description": "In Progress",
+     "detail": "9:29 - 3rd Quarter",
+     "shortDetail": "9:29 - 3rd"
     }
    }
   },
@@ -2971,7 +3076,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
         "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/tb.png"
        },
-       "score": "10",
+       "score": "16",
        "linescores": [
         {
          "value": 0.0,
@@ -2982,6 +3087,11 @@
          "value": 10.0,
          "displayValue": "10",
          "period": 2
+        },
+        {
+         "value": 6.0,
+         "displayValue": "6",
+         "period": 3
         }
        ],
        "statistics": [],
@@ -3112,7 +3222,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
         "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/no.png"
        },
-       "score": "3",
+       "score": "6",
        "linescores": [
         {
          "value": 3.0,
@@ -3123,6 +3233,11 @@
          "value": 0.0,
          "displayValue": "0",
          "period": 2
+        },
+        {
+         "value": 3.0,
+         "displayValue": "3",
+         "period": 3
         }
        ],
        "statistics": [],
@@ -3152,71 +3267,95 @@
      "notes": [],
      "situation": {
       "lastPlay": {
-       "id": "4018731342080",
+       "id": "4018731342642",
        "type": {
-        "id": "65",
-        "text": "End of Half",
-        "abbreviation": "EH"
+        "id": "68",
+        "text": "Rushing Touchdown",
+        "abbreviation": "TD"
        },
-       "text": "END QUARTER 2",
-       "scoreValue": 0,
+       "text": "D.Feeney reported in as eligible.  S.Tucker up the middle for 1 yard, TOUCHDOWN. The Replay Official reviewed the runner broke the plane ruling, and the play was Upheld. The ruling on the field stands.",
+       "scoreValue": 6,
        "team": {
-        "id": "18"
+        "id": "27"
        },
        "probability": {
         "tiePercentage": 0.0,
-        "homeWinPercentage": 0.8579,
-        "awayWinPercentage": 0.1421,
+        "homeWinPercentage": 0.921,
+        "awayWinPercentage": 0.07899999999999996,
         "secondsLeft": 0
        },
-       "statYardage": 0,
+       "statYardage": 1,
        "drive": {
-        "description": "4 plays, 32 yards, 0:25",
+        "description": "8 plays, 67 yards, 5:03",
         "start": {
-         "yardLine": 72,
-         "text": "NO 28"
+         "yardLine": 33,
+         "text": "TB 33"
         },
         "end": {
-         "yardLine": 58,
-         "text": "NO 42"
+         "yardLine": 100,
+         "text": "NO 0"
         },
         "timeElapsed": {
-         "displayValue": "0:25"
+         "displayValue": "5:03"
         },
-        "result": "END OF HALF"
+        "result": "TD"
        },
        "start": {
-        "yardLine": 40,
+        "yardLine": 99,
         "team": {
-         "id": "18"
+         "id": "27"
         }
        },
        "end": {
-        "yardLine": 40,
+        "yardLine": 100,
         "team": {
-         "id": "18"
+         "id": "27"
         }
-       }
+       },
+       "athletesInvolved": [
+        {
+         "id": "4430871",
+         "fullName": "Sean Tucker",
+         "displayName": "Sean Tucker",
+         "shortName": "S. Tucker",
+         "links": [
+          {
+           "rel": [
+            "playercard",
+            "desktop",
+            "athlete"
+           ],
+           "href": "https://www.espn.com/nfl/player/_/id/4430871/sean-tucker"
+          }
+         ],
+         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430871.png",
+         "jersey": "44",
+         "position": "RB",
+         "team": {
+          "id": "27"
+         }
+        }
+       ]
       },
-      "down": 1,
-      "yardLine": 40,
+      "down": -1,
+      "yardLine": 100,
       "distance": 10,
-      "isRedZone": false,
+      "isRedZone": true,
       "homeTimeouts": 3,
       "awayTimeouts": 3
      },
      "status": {
-      "clock": 0.0,
-      "displayClock": "0:00",
-      "period": 2,
+      "clock": 418.0,
+      "displayClock": "6:58",
+      "period": 3,
       "type": {
-       "id": "23",
-       "name": "STATUS_HALFTIME",
+       "id": "2",
+       "name": "STATUS_IN_PROGRESS",
        "state": "in",
        "completed": false,
-       "description": "Halftime",
-       "detail": "Halftime",
-       "shortDetail": "Halftime"
+       "description": "In Progress",
+       "detail": "6:58 - 3rd Quarter",
+       "shortDetail": "6:58 - 3rd"
       },
       "isTBDFlex": false
      },
@@ -3236,7 +3375,7 @@
        "abbreviation": "PYDS",
        "leaders": [
         {
-         "displayValue": "18/25, 151 YDS, 1 INT",
+         "displayValue": "18/27, 151 YDS, 1 INT",
          "value": 151.0,
          "athlete": {
           "id": "4426339",
@@ -3276,8 +3415,8 @@
        "abbreviation": "RYDS",
        "leaders": [
         {
-         "displayValue": "12 CAR, 55 YDS, 1 TD",
-         "value": 55.0,
+         "displayValue": "17 CAR, 65 YDS, 2 TD",
+         "value": 65.0,
          "athlete": {
           "id": "4430871",
           "fullName": "Sean Tucker",
@@ -3423,8 +3562,8 @@
    ],
    "weather": {
     "displayValue": "6",
-    "temperature": 65,
-    "highTemperature": 65,
+    "temperature": 67,
+    "highTemperature": 67,
     "conditionId": "Mostly cloudy",
     "link": {
      "language": "en-US",
@@ -3439,17 +3578,17 @@
     }
    },
    "status": {
-    "clock": 0.0,
-    "displayClock": "0:00",
-    "period": 2,
+    "clock": 418.0,
+    "displayClock": "6:58",
+    "period": 3,
     "type": {
-     "id": "23",
-     "name": "STATUS_HALFTIME",
+     "id": "2",
+     "name": "STATUS_IN_PROGRESS",
      "state": "in",
      "completed": false,
-     "description": "Halftime",
-     "detail": "Halftime",
-     "shortDetail": "Halftime"
+     "description": "In Progress",
+     "detail": "6:58 - 3rd Quarter",
+     "shortDetail": "6:58 - 3rd"
     }
    }
   },
@@ -3598,7 +3737,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
         "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/wsh.png"
        },
-       "score": "7",
+       "score": "14",
        "linescores": [
         {
          "value": 0.0,
@@ -3611,8 +3750,8 @@
          "period": 2
         },
         {
-         "value": 0.0,
-         "displayValue": "0",
+         "value": 7.0,
+         "displayValue": "7",
          "period": 3
         }
        ],
@@ -3744,7 +3883,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
         "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/atl.png"
        },
-       "score": "0",
+       "score": "7",
        "linescores": [
         {
          "value": 0.0,
@@ -3757,8 +3896,8 @@
          "period": 2
         },
         {
-         "value": 0.0,
-         "displayValue": "0",
+         "value": 7.0,
+         "displayValue": "7",
          "period": 3
         }
        ],
@@ -3789,85 +3928,63 @@
      "notes": [],
      "situation": {
       "lastPlay": {
-       "id": "4018731271945",
+       "id": "4018731272629",
        "type": {
-        "id": "24",
-        "text": "Pass Reception",
-        "abbreviation": "REC"
+        "id": "74",
+        "text": "Official Timeout",
+        "abbreviation": "Off TO"
        },
-       "text": " (Shotgun) M.Mariota pass short middle to S.Diggs to WAS 43 for 23 yards (C.Henderson).",
+       "text": "Official Timeout at 04:25.",
        "scoreValue": 0,
        "team": {
         "id": "28"
        },
        "probability": {
         "tiePercentage": 0.0,
-        "homeWinPercentage": 0.8913,
-        "awayWinPercentage": 0.10870000000000002,
+        "homeWinPercentage": 0.8773,
+        "awayWinPercentage": 0.12270000000000003,
         "secondsLeft": 0
        },
-       "statYardage": 23,
+       "statYardage": 0,
        "drive": {
-        "description": "2 plays, 17 yards, 0:50",
+        "description": "3 plays, -9 yards, 1:21",
         "start": {
-         "yardLine": 26,
-         "text": "WSH 26"
+         "yardLine": 48,
+         "text": "WSH 48"
+        },
+        "end": {
+         "yardLine": 53,
+         "text": "ATL 47"
         },
         "timeElapsed": {
-         "displayValue": "0:50"
-        }
+         "displayValue": "1:21"
+        },
+        "result": "FUMBLE RETURN TD"
        },
        "start": {
-        "yardLine": 20,
+        "yardLine": 35,
         "team": {
          "id": "28"
         }
        },
        "end": {
-        "yardLine": 43,
+        "yardLine": 35,
         "team": {
          "id": "28"
         }
-       },
-       "athletesInvolved": [
-        {
-         "id": "2976212",
-         "fullName": "Stefon Diggs",
-         "displayName": "Stefon Diggs",
-         "shortName": "S. Diggs",
-         "links": [
-          {
-           "rel": [
-            "playercard",
-            "desktop",
-            "athlete"
-           ],
-           "href": "https://www.espn.com/nfl/player/_/id/2976212/stefon-diggs"
-          }
-         ],
-         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2976212.png",
-         "jersey": "3",
-         "position": "WR",
-         "team": {
-          "id": "28"
-         }
-        }
-       ]
+       }
       },
-      "down": 1,
-      "yardLine": 43,
-      "distance": 10,
-      "downDistanceText": "1st & 10 at WSH 43",
-      "shortDownDistanceText": "1st & 10",
-      "possessionText": "WSH 43",
-      "isRedZone": false,
+      "down": -1,
+      "yardLine": 35,
+      "distance": 0,
+      "isRedZone": true,
       "homeTimeouts": 3,
       "awayTimeouts": 3,
       "possession": "28"
      },
      "status": {
-      "clock": 850.0,
-      "displayClock": "14:10",
+      "clock": 265.0,
+      "displayClock": "4:25",
       "period": 3,
       "type": {
        "id": "2",
@@ -3875,8 +3992,8 @@
        "state": "in",
        "completed": false,
        "description": "In Progress",
-       "detail": "14:10 - 3rd Quarter",
-       "shortDetail": "14:10 - 3rd"
+       "detail": "4:25 - 3rd Quarter",
+       "shortDetail": "4:25 - 3rd"
       },
       "isTBDFlex": false
      },
@@ -3936,8 +4053,8 @@
        "abbreviation": "RYDS",
        "leaders": [
         {
-         "displayValue": "13 CAR, 43 YDS",
-         "value": 43.0,
+         "displayValue": "20 CAR, 58 YDS",
+         "value": 58.0,
          "athlete": {
           "id": "4430807",
           "fullName": "Bijan Robinson",
@@ -4082,10 +4199,10 @@
     }
    ],
    "weather": {
-    "displayValue": "3",
-    "temperature": 47,
-    "highTemperature": 47,
-    "conditionId": "Partly sunny",
+    "displayValue": "1",
+    "temperature": 46,
+    "highTemperature": 46,
+    "conditionId": "Sunny",
     "link": {
      "language": "en-US",
      "rel": [
@@ -4099,8 +4216,8 @@
     }
    },
    "status": {
-    "clock": 850.0,
-    "displayClock": "14:10",
+    "clock": 265.0,
+    "displayClock": "4:25",
     "period": 3,
     "type": {
      "id": "2",
@@ -4108,8 +4225,8 @@
      "state": "in",
      "completed": false,
      "description": "In Progress",
-     "detail": "14:10 - 3rd Quarter",
-     "shortDetail": "14:10 - 3rd"
+     "detail": "4:25 - 3rd Quarter",
+     "shortDetail": "4:25 - 3rd"
     }
    }
   },
@@ -4258,7 +4375,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
         "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/car.png"
        },
-       "score": "24",
+       "score": "31",
        "linescores": [
         {
          "value": 14.0,
@@ -4266,9 +4383,14 @@
          "period": 1
         },
         {
-         "value": 10.0,
-         "displayValue": "10",
+         "value": 17.0,
+         "displayValue": "17",
          "period": 2
+        },
+        {
+         "value": 0.0,
+         "displayValue": "0",
+         "period": 3
         }
        ],
        "statistics": [],
@@ -4410,6 +4532,11 @@
          "value": 6.0,
          "displayValue": "6",
          "period": 2
+        },
+        {
+         "value": 0.0,
+         "displayValue": "0",
+         "period": 3
         }
        ],
        "statistics": [],
@@ -4439,72 +4566,94 @@
      "notes": [],
      "situation": {
       "lastPlay": {
-       "id": "4018731292280",
+       "id": "4018731292690",
        "type": {
-        "id": "74",
-        "text": "Official Timeout",
-        "abbreviation": "Off TO"
+        "id": "24",
+        "text": "Pass Reception",
+        "abbreviation": "REC"
        },
-       "text": "Official Timeout at 00:55.",
+       "text": " (Shotgun) B.Young pass short right to C.Hubbard to CAR 31 for 2 yards (J.Allen; B.Carter).",
        "scoreValue": 0,
        "team": {
-        "id": "4"
+        "id": "29"
        },
        "probability": {
         "tiePercentage": 0.0,
-        "homeWinPercentage": 0.7671,
-        "awayWinPercentage": 0.2329,
+        "homeWinPercentage": 0.9149,
+        "awayWinPercentage": 0.08509999999999995,
         "secondsLeft": 0
        },
-       "statYardage": 0,
+       "statYardage": 2,
        "drive": {
-        "description": "10 plays, 51 yards, 1:37",
+        "description": "2 plays, 3 yards, 0:38",
         "start": {
-         "yardLine": 73,
-         "text": "CIN 27"
-        },
-        "end": {
-         "yardLine": 22,
-         "text": "CAR 22"
+         "yardLine": 28,
+         "text": "CAR 28"
         },
         "timeElapsed": {
-         "displayValue": "1:37"
-        },
-        "result": "FG"
+         "displayValue": "0:38"
+        }
        },
        "start": {
-        "yardLine": 65,
+        "yardLine": 29,
         "team": {
-         "id": "4"
+         "id": "29"
         }
        },
        "end": {
-        "yardLine": 65,
+        "yardLine": 31,
         "team": {
-         "id": "4"
+         "id": "29"
         }
-       }
+       },
+       "athletesInvolved": [
+        {
+         "id": "3054840",
+         "fullName": "Jonathan Allen",
+         "displayName": "Jonathan Allen",
+         "shortName": "J. Allen",
+         "links": [
+          {
+           "rel": [
+            "playercard",
+            "desktop",
+            "athlete"
+           ],
+           "href": "https://www.espn.com/nfl/player/_/id/3054840/jonathan-allen"
+          }
+         ],
+         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3054840.png",
+         "jersey": "93",
+         "position": "DT",
+         "team": {
+          "id": "4"
+         }
+        }
+       ]
       },
-      "down": -1,
-      "yardLine": 65,
-      "distance": 0,
-      "isRedZone": true,
+      "down": 3,
+      "yardLine": 31,
+      "distance": 7,
+      "downDistanceText": "3rd & 7 at CAR 31",
+      "shortDownDistanceText": "3rd & 7",
+      "possessionText": "CAR 31",
+      "isRedZone": false,
       "homeTimeouts": 3,
-      "awayTimeouts": 2,
-      "possession": "4"
+      "awayTimeouts": 3,
+      "possession": "29"
      },
      "status": {
-      "clock": 55.0,
-      "displayClock": "0:55",
-      "period": 2,
+      "clock": 862.0,
+      "displayClock": "14:22",
+      "period": 3,
       "type": {
        "id": "2",
        "name": "STATUS_IN_PROGRESS",
        "state": "in",
        "completed": false,
        "description": "In Progress",
-       "detail": "0:55 - 2nd Quarter",
-       "shortDetail": "0:55 - 2nd"
+       "detail": "14:22 - 3rd Quarter",
+       "shortDetail": "14:22 - 3rd"
       },
       "isTBDFlex": false
      },
@@ -4524,8 +4673,8 @@
        "abbreviation": "PYDS",
        "leaders": [
         {
-         "displayValue": "13/17, 228 YDS, 2 TD",
-         "value": 228.0,
+         "displayValue": "17/23, 255 YDS, 3 TD",
+         "value": 255.0,
          "athlete": {
           "id": "4685720",
           "fullName": "Bryce Young",
@@ -4564,13 +4713,13 @@
        "abbreviation": "RYDS",
        "leaders": [
         {
-         "displayValue": "7 CAR, 57 YDS",
-         "value": 57.0,
+         "displayValue": "13 CAR, 62 YDS, 1 TD",
+         "value": 62.0,
          "athlete": {
-          "id": "4362238",
-          "fullName": "Chase Brown",
-          "displayName": "Chase Brown",
-          "shortName": "C. Brown",
+          "id": "4241416",
+          "fullName": "Chuba Hubbard",
+          "displayName": "Chuba Hubbard",
+          "shortName": "C. Hubbard",
           "links": [
            {
             "rel": [
@@ -4578,21 +4727,21 @@
              "desktop",
              "athlete"
             ],
-            "href": "https://www.espn.com/nfl/player/_/id/4362238/chase-brown"
+            "href": "https://www.espn.com/nfl/player/_/id/4241416/chuba-hubbard"
            }
           ],
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362238.png",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241416.png",
           "jersey": "30",
           "position": {
            "abbreviation": "RB"
           },
           "team": {
-           "id": "4"
+           "id": "29"
           },
           "active": true
          },
          "team": {
-          "id": "4"
+          "id": "29"
          }
         }
        ]
@@ -4604,8 +4753,8 @@
        "abbreviation": "RECYDS",
        "leaders": [
         {
-         "displayValue": "4 REC, 155 YDS, 2 TD",
-         "value": 155.0,
+         "displayValue": "5 REC, 171 YDS, 2 TD",
+         "value": 171.0,
          "athlete": {
           "id": "4685472",
           "fullName": "Tetairoa McMillan",
@@ -4711,8 +4860,8 @@
    ],
    "weather": {
     "displayValue": "1",
-    "temperature": 53,
-    "highTemperature": 53,
+    "temperature": 52,
+    "highTemperature": 52,
     "conditionId": "Sunny",
     "link": {
      "language": "en-US",
@@ -4727,17 +4876,17 @@
     }
    },
    "status": {
-    "clock": 55.0,
-    "displayClock": "0:55",
-    "period": 2,
+    "clock": 862.0,
+    "displayClock": "14:22",
+    "period": 3,
     "type": {
      "id": "2",
      "name": "STATUS_IN_PROGRESS",
      "state": "in",
      "completed": false,
      "description": "In Progress",
-     "detail": "0:55 - 2nd Quarter",
-     "shortDetail": "0:55 - 2nd"
+     "detail": "14:22 - 3rd Quarter",
+     "shortDetail": "14:22 - 3rd"
     }
    }
   },
@@ -4886,7 +5035,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
         "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/hou.png"
        },
-       "score": "0",
+       "score": "3",
        "linescores": [
         {
          "value": 0.0,
@@ -4894,9 +5043,14 @@
          "period": 1
         },
         {
+         "value": 3.0,
+         "displayValue": "3",
+         "period": 2
+        },
+        {
          "value": 0.0,
          "displayValue": "0",
-         "period": 2
+         "period": 3
         }
        ],
        "statistics": [],
@@ -5038,6 +5192,11 @@
          "value": 10.0,
          "displayValue": "10",
          "period": 2
+        },
+        {
+         "value": 0.0,
+         "displayValue": "0",
+         "period": 3
         }
        ],
        "statistics": [],
@@ -5067,52 +5226,51 @@
      "notes": [],
      "situation": {
       "lastPlay": {
-       "id": "4018731322083",
+       "id": "4018731322480",
        "type": {
-        "id": "24",
-        "text": "Pass Reception",
-        "abbreviation": "REC"
+        "id": "9",
+        "text": "Fumble Recovery (Own)"
        },
-       "text": " (Shotgun) C.Stroud pass short left to N.Collins to HST 35 for 11 yards (T.Hunter).",
+       "text": " B.Tuten right tackle to HST 48 for no gain (H.To'oTo'o). FUMBLES (H.To'oTo'o), and recovers at HST 49.",
        "scoreValue": 0,
        "team": {
-        "id": "34"
+        "id": "30"
        },
        "probability": {
         "tiePercentage": 0.0,
-        "homeWinPercentage": 0.2473,
-        "awayWinPercentage": 0.7527,
+        "homeWinPercentage": 0.2475,
+        "awayWinPercentage": 0.7525,
         "secondsLeft": 0
        },
-       "statYardage": 11,
+       "statYardage": -1,
        "drive": {
-        "description": "1 play, 11 yards, 0:05",
+        "description": "3 plays, 16 yards, 1:22",
         "start": {
-         "yardLine": 24,
-         "text": "HOU 24"
+         "yardLine": 65,
+         "text": "JAX 35"
         },
         "timeElapsed": {
-         "displayValue": "0:05"
+         "displayValue": "1:22"
         }
        },
        "start": {
-        "yardLine": 24,
+        "yardLine": 48,
         "team": {
-         "id": "34"
+         "id": "30"
         }
        },
        "end": {
-        "yardLine": 35,
+        "yardLine": 49,
         "team": {
-         "id": "34"
+         "id": "30"
         }
        },
        "athletesInvolved": [
         {
-         "id": "4258173",
-         "fullName": "Nico Collins",
-         "displayName": "Nico Collins",
-         "shortName": "N. Collins",
+         "id": "4882093",
+         "fullName": "Bhayshul Tuten",
+         "displayName": "Bhayshul Tuten",
+         "shortName": "B. Tuten",
          "links": [
           {
            "rel": [
@@ -5120,41 +5278,41 @@
             "desktop",
             "athlete"
            ],
-           "href": "https://www.espn.com/nfl/player/_/id/4258173/nico-collins"
+           "href": "https://www.espn.com/nfl/player/_/id/4882093/bhayshul-tuten"
           }
          ],
-         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4258173.png",
-         "jersey": "12",
-         "position": "WR",
+         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4882093.png",
+         "jersey": "33",
+         "position": "RB",
          "team": {
-          "id": "34"
+          "id": "30"
          }
         }
        ]
       },
-      "down": 1,
-      "yardLine": 35,
-      "distance": 10,
-      "downDistanceText": "1st & 10 at HOU 35",
-      "shortDownDistanceText": "1st & 10",
-      "possessionText": "HOU 35",
+      "down": 2,
+      "yardLine": 49,
+      "distance": 11,
+      "downDistanceText": "2nd & 11 at HOU 49",
+      "shortDownDistanceText": "2nd & 11",
+      "possessionText": "HOU 49",
       "isRedZone": false,
       "homeTimeouts": 3,
-      "awayTimeouts": 2,
-      "possession": "34"
+      "awayTimeouts": 3,
+      "possession": "30"
      },
      "status": {
-      "clock": 110.0,
-      "displayClock": "1:50",
-      "period": 2,
+      "clock": 818.0,
+      "displayClock": "13:38",
+      "period": 3,
       "type": {
        "id": "2",
        "name": "STATUS_IN_PROGRESS",
        "state": "in",
        "completed": false,
        "description": "In Progress",
-       "detail": "1:50 - 2nd Quarter",
-       "shortDetail": "1:50 - 2nd"
+       "detail": "13:38 - 3rd Quarter",
+       "shortDetail": "13:38 - 3rd"
       },
       "isTBDFlex": false
      },
@@ -5174,8 +5332,8 @@
        "abbreviation": "PYDS",
        "leaders": [
         {
-         "displayValue": "10/17, 56 YDS, 1 INT",
-         "value": 56.0,
+         "displayValue": "13/24, 81 YDS, 1 INT",
+         "value": 81.0,
          "athlete": {
           "id": "4432577",
           "fullName": "C.J. Stroud",
@@ -5214,7 +5372,7 @@
        "abbreviation": "RYDS",
        "leaders": [
         {
-         "displayValue": "10 CAR, 38 YDS, 1 TD",
+         "displayValue": "12 CAR, 38 YDS, 1 TD",
          "value": 38.0,
          "athlete": {
           "id": "4882093",
@@ -5254,13 +5412,13 @@
        "abbreviation": "RECYDS",
        "leaders": [
         {
-         "displayValue": "2 REC, 20 YDS",
-         "value": 20.0,
+         "displayValue": "3 REC, 28 YDS",
+         "value": 28.0,
          "athlete": {
-          "id": "4430539",
-          "fullName": "Brenton Strange",
-          "displayName": "Brenton Strange",
-          "shortName": "B. Strange",
+          "id": "4258173",
+          "fullName": "Nico Collins",
+          "displayName": "Nico Collins",
+          "shortName": "N. Collins",
           "links": [
            {
             "rel": [
@@ -5268,21 +5426,21 @@
              "desktop",
              "athlete"
             ],
-            "href": "https://www.espn.com/nfl/player/_/id/4430539/brenton-strange"
+            "href": "https://www.espn.com/nfl/player/_/id/4258173/nico-collins"
            }
           ],
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430539.png",
-          "jersey": "85",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4258173.png",
+          "jersey": "12",
           "position": {
-           "abbreviation": "TE"
+           "abbreviation": "WR"
           },
           "team": {
-           "id": "30"
+           "id": "34"
           },
           "active": true
          },
          "team": {
-          "id": "30"
+          "id": "34"
          }
         }
        ]
@@ -5361,8 +5519,8 @@
    ],
    "weather": {
     "displayValue": "18",
-    "temperature": 57,
-    "highTemperature": 57,
+    "temperature": 59,
+    "highTemperature": 59,
     "conditionId": "Rain",
     "link": {
      "language": "en-US",
@@ -5377,17 +5535,17 @@
     }
    },
    "status": {
-    "clock": 110.0,
-    "displayClock": "1:50",
-    "period": 2,
+    "clock": 818.0,
+    "displayClock": "13:38",
+    "period": 3,
     "type": {
      "id": "2",
      "name": "STATUS_IN_PROGRESS",
      "state": "in",
      "completed": false,
      "description": "In Progress",
-     "detail": "1:50 - 2nd Quarter",
-     "shortDetail": "1:50 - 2nd"
+     "detail": "13:38 - 3rd Quarter",
+     "shortDetail": "13:38 - 3rd"
     }
    }
   },
@@ -6125,7 +6283,7 @@
       {
        "provider": {
         "id": "100",
-        "name": "DraftKings",
+        "name": "Draft Kings",
         "priority": 1,
         "logos": [
          {
@@ -6141,7 +6299,7 @@
           ]
          }
         ],
-        "displayName": "DraftKings"
+        "displayName": "Draft Kings"
        },
        "details": "NYJ -4.5",
        "overUnder": 43.5,
@@ -6184,7 +6342,7 @@
             "home",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118127%3Foutcomes%3D0ML84695560_1",
            "text": "Home Bet",
@@ -6209,14 +6367,14 @@
         },
         "away": {
          "close": {
-          "odds": "-219",
+          "odds": "-220",
           "link": {
            "language": "en-US",
            "rel": [
             "away",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118127%3Foutcomes%3D0ML84695560_3",
            "text": "Away Bet",
@@ -7206,7 +7364,7 @@
       {
        "provider": {
         "id": "100",
-        "name": "DraftKings",
+        "name": "Draft Kings",
         "priority": 1,
         "logos": [
          {
@@ -7257,14 +7415,14 @@
         "shortDisplayName": "ML",
         "home": {
          "close": {
-          "odds": "+241",
+          "odds": "+240",
           "link": {
            "language": "en-US",
            "rel": [
             "home",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118240%3Foutcomes%3D0ML84695683_1",
            "text": "Home Bet",
@@ -7296,7 +7454,7 @@
             "away",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118240%3Foutcomes%3D0ML84695683_3",
            "text": "Away Bet",
@@ -8252,7 +8410,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $148",
-       "numberAvailable": 2790,
+       "numberAvailable": 2384,
        "links": [
         {
          "href": "https://www.vividseats.com/los-angeles-rams-tickets-inglewood-sofi-stadium-3-4-2026/production/6491606?wsUser=717"
@@ -8286,7 +8444,7 @@
       {
        "provider": {
         "id": "100",
-        "name": "DraftKings",
+        "name": "Draft Kings",
         "priority": 1,
         "logos": [
          {
@@ -8344,7 +8502,7 @@
             "home",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118085%3Foutcomes%3D0ML84695518_1",
            "text": "Home Bet",
@@ -8376,7 +8534,7 @@
             "away",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118085%3Foutcomes%3D0ML84695518_3",
            "text": "Away Bet",
@@ -9366,7 +9524,7 @@
       {
        "provider": {
         "id": "100",
-        "name": "DraftKings",
+        "name": "Draft Kings",
         "priority": 1,
         "logos": [
          {
@@ -9424,7 +9582,7 @@
             "home",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118146%3Foutcomes%3D0ML84695579_1",
            "text": "Home Bet",
@@ -9456,7 +9614,7 @@
             "away",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118146%3Foutcomes%3D0ML84695579_3",
            "text": "Away Bet",
@@ -12725,7 +12883,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $129",
-       "numberAvailable": 2853,
+       "numberAvailable": 2933,
        "links": [
         {
          "href": "https://www.vividseats.com/kansas-city-chiefs-tickets-kansas-city-geha-field-at-arrowhead-stadium-3-5-2026/production/6491112?wsUser=717"
@@ -12778,7 +12936,7 @@
       {
        "provider": {
         "id": "100",
-        "name": "DraftKings",
+        "name": "Draft Kings",
         "priority": 1,
         "logos": [
          {
@@ -12836,7 +12994,7 @@
             "home",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118257%3Foutcomes%3D0ML84695700_1",
            "text": "Home Bet",
@@ -12868,7 +13026,7 @@
             "away",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118257%3Foutcomes%3D0ML84695700_3",
            "text": "Away Bet",
@@ -13127,7 +13285,7 @@
  ],
  "provider": {
   "id": "100",
-  "name": "DraftKings",
+  "name": "Draft Kings",
   "priority": 1,
   "logos": [
    {
@@ -13143,6 +13301,6 @@
     ]
    }
   ],
-  "displayName": "DraftKings"
+  "displayName": "Draft Kings"
  }
 }
