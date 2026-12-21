@@ -441,7 +441,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
         "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/min.png"
        },
-       "score": "7",
+       "score": "10",
        "linescores": [
         {
          "value": 7.0,
@@ -449,8 +449,8 @@
          "period": 1
         },
         {
-         "value": 0.0,
-         "displayValue": "0",
+         "value": 3.0,
+         "displayValue": "3",
          "period": 2
         }
        ],
@@ -622,94 +622,71 @@
      "notes": [],
      "situation": {
       "lastPlay": {
-       "id": "4018731381256",
+       "id": "4018731382121",
        "type": {
-        "id": "8",
-        "text": "Penalty",
-        "abbreviation": "PEN"
+        "id": "65",
+        "text": "End of Half",
+        "abbreviation": "EH"
        },
-       "text": " J.Fox punts 45 yards to MIN 36, Center-H.Hatten. M.Price to MIN 38 for 2 yards (T.Martin).\nPENALTY on MIN-C.White, Roughing the Kicker, 15 yards, enforced at DET 19 - No Play.",
+       "text": "END QUARTER 2",
        "scoreValue": 0,
        "team": {
-        "id": "8"
+        "id": "16"
        },
        "probability": {
         "tiePercentage": 0.0,
-        "homeWinPercentage": 0.3874,
-        "awayWinPercentage": 0.6126,
+        "homeWinPercentage": 0.5049,
+        "awayWinPercentage": 0.4951,
         "secondsLeft": 0
        },
-       "statYardage": 15,
+       "statYardage": 0,
        "drive": {
-        "description": "3 plays, 14 yards, 1:04",
+        "description": "16 plays, 63 yards, 4:15",
         "start": {
-         "yardLine": 80,
-         "text": "DET 20"
+         "yardLine": 6,
+         "text": "MIN 6"
+        },
+        "end": {
+         "yardLine": 69,
+         "text": "DET 31"
         },
         "timeElapsed": {
-         "displayValue": "1:04"
-        }
+         "displayValue": "4:15"
+        },
+        "result": "FG"
        },
        "start": {
-        "yardLine": 81,
+        "yardLine": 35,
         "team": {
-         "id": "8"
+         "id": "16"
         }
        },
        "end": {
-        "yardLine": 66,
+        "yardLine": 35,
         "team": {
-         "id": "8"
+         "id": "16"
         }
-       },
-       "athletesInvolved": [
-        {
-         "id": "3916370",
-         "fullName": "Jack Fox",
-         "displayName": "Jack Fox",
-         "shortName": "J. Fox",
-         "links": [
-          {
-           "rel": [
-            "playercard",
-            "desktop",
-            "athlete"
-           ],
-           "href": "https://www.espn.com/nfl/player/_/id/3916370/jack-fox"
-          }
-         ],
-         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3916370.png",
-         "jersey": "3",
-         "position": "P",
-         "team": {
-          "id": "8"
-         }
-        }
-       ]
+       }
       },
       "down": 1,
-      "yardLine": 66,
+      "yardLine": 35,
       "distance": 10,
-      "downDistanceText": "1st & 10 at DET 34",
-      "shortDownDistanceText": "1st & 10",
-      "possessionText": "DET 34",
       "isRedZone": false,
       "homeTimeouts": 3,
-      "awayTimeouts": 3,
-      "possession": "8"
+      "awayTimeouts": 3
      },
      "status": {
-      "clock": 680.0,
-      "displayClock": "11:20",
+      "clock": 0.0,
+      "displayClock": "0:00",
       "period": 2,
       "type": {
-       "id": "2",
-       "name": "STATUS_IN_PROGRESS",
+       "id": "23",
+       "name": "STATUS_HALFTIME",
        "state": "in",
        "completed": false,
-       "description": "In Progress",
-       "detail": "11:20 - 2nd Quarter",
-       "shortDetail": "11:20 - 2nd"
+       "description": "Halftime",
+       "detail": "Halftime",
+       "shortDetail": "Halftime"
       },
       "isTBDFlex": false
      },
@@ -729,13 +706,13 @@
        "abbreviation": "PYDS",
        "leaders": [
         {
-         "displayValue": "11/14, 92 YDS",
-         "value": 92.0,
+         "displayValue": "16/20, 117 YDS, 1 TD",
+         "value": 117.0,
          "athlete": {
-          "id": "3046779",
-          "fullName": "Jared Goff",
-          "displayName": "Jared Goff",
-          "shortName": "J. Goff",
+          "id": "14880",
+          "fullName": "Kirk Cousins",
+          "displayName": "Kirk Cousins",
+          "shortName": "K. Cousins",
           "links": [
            {
             "rel": [
@@ -743,21 +720,21 @@
              "desktop",
              "athlete"
             ],
-            "href": "https://www.espn.com/nfl/player/_/id/3046779/jared-goff"
+            "href": "https://www.espn.com/nfl/player/_/id/14880/kirk-cousins"
            }
           ],
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3046779.png",
-          "jersey": "16",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/14880.png",
+          "jersey": "8",
           "position": {
            "abbreviation": "QB"
           },
           "team": {
-           "id": "8"
+           "id": "16"
           },
           "active": true
          },
          "team": {
-          "id": "8"
+          "id": "16"
          }
         }
        ]
@@ -769,8 +746,8 @@
        "abbreviation": "RYDS",
        "leaders": [
         {
-         "displayValue": "9 CAR, 32 YDS, 1 TD",
-         "value": 32.0,
+         "displayValue": "12 CAR, 37 YDS, 1 TD",
+         "value": 37.0,
          "athlete": {
           "id": "4429795",
           "fullName": "Jahmyr Gibbs",
@@ -809,13 +786,13 @@
        "abbreviation": "RECYDS",
        "leaders": [
         {
-         "displayValue": "3 REC, 34 YDS",
-         "value": 34.0,
+         "displayValue": "4 REC, 43 YDS, 1 TD",
+         "value": 43.0,
          "athlete": {
-          "id": "4374302",
-          "fullName": "Amon-Ra St. Brown",
-          "displayName": "Amon-Ra St. Brown",
-          "shortName": "A. St. Brown",
+          "id": "4429205",
+          "fullName": "Jordan Addison",
+          "displayName": "Jordan Addison",
+          "shortName": "J. Addison",
           "links": [
            {
             "rel": [
@@ -823,21 +800,21 @@
              "desktop",
              "athlete"
             ],
-            "href": "https://www.espn.com/nfl/player/_/id/4374302/amon-ra-st-brown"
+            "href": "https://www.espn.com/nfl/player/_/id/4429205/jordan-addison"
            }
           ],
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4374302.png",
-          "jersey": "14",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429205.png",
+          "jersey": "3",
           "position": {
            "abbreviation": "WR"
           },
           "team": {
-           "id": "8"
+           "id": "16"
           },
           "active": true
          },
          "team": {
-          "id": "8"
+          "id": "16"
          }
         }
        ]
@@ -916,8 +893,8 @@
    ],
    "weather": {
     "displayValue": "33",
-    "temperature": 32,
-    "highTemperature": 32,
+    "temperature": 34,
+    "highTemperature": 34,
     "conditionId": "Clear",
     "link": {
      "language": "en-US",
@@ -932,17 +909,17 @@
     }
    },
    "status": {
-    "clock": 680.0,
-    "displayClock": "11:20",
+    "clock": 0.0,
+    "displayClock": "0:00",
     "period": 2,
     "type": {
-     "id": "2",
-     "name": "STATUS_IN_PROGRESS",
+     "id": "23",
+     "name": "STATUS_HALFTIME",
      "state": "in",
      "completed": false,
-     "description": "In Progress",
-     "detail": "11:20 - 2nd Quarter",
-     "shortDetail": "11:20 - 2nd"
+     "description": "Halftime",
+     "detail": "Halftime",
+     "shortDetail": "Halftime"
     }
    }
   },
@@ -974,7 +951,7 @@
      "neutralSite": false,
      "conferenceCompetition": false,
      "playByPlayAvailable": true,
-     "recent": true,
+     "recent": false,
      "venue": {
       "id": "3798",
       "fullName": "Lambeau Field",
@@ -1803,7 +1780,7 @@
      "neutralSite": false,
      "conferenceCompetition": false,
      "playByPlayAvailable": true,
-     "recent": true,
+     "recent": false,
      "venue": {
       "id": "3810",
       "fullName": "Nissan Stadium",
@@ -3122,116 +3099,6 @@
        "region": "us"
       }
      ],
-     "headlines": [
-      {
-       "type": "Recap",
-       "description": "\u2014 Down 10 at halftime, John Harbaugh's message was the rest of the game would show who the New York Giants are as a team. Abdul Carter also had something to say.",
-       "shortLinkText": "Abdul Carter and Malik Nabers take over as the Giants rally to beat the Browns 21-13",
-       "video": [
-        {
-         "id": 50841101,
-         "source": "espn",
-         "headline": "Cleveland Browns vs. New York Giants: Game Highlights",
-         "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/f9bd6b41-f448-48b9-9e29-d641747346b1/f9bd6b41-f448-48b9-9e29-d641747346b1.jpg",
-         "duration": 60,
-         "tracking": {
-          "coverageType": "Final Game Highlight",
-          "leagueName": "NFL",
-          "program": "espnnfl",
-          "sportName": "football",
-          "trackingId": "dm_20261220_NFL_cleveland_browns_vs_new_york_giants_game_highlights",
-          "trackingName": "COM_NFL Highlight (Cleveland Browns vs. New York Giants: Game Highlights) 2026/12/20 ESHEET"
-         },
-         "deviceRestrictions": {
-          "devices": [
-           "settop",
-           "tablet",
-           "handset",
-           "ipad",
-           "desktop"
-          ],
-          "type": "whitelist"
-         },
-         "links": {
-          "api": {
-           "artwork": {
-            "href": "https://artwork.api.espn.com/artwork/collections/media/6d491191-9e0c-4431-b49d-f65e1b32ebaf"
-           },
-           "self": {
-            "href": "https://content.core.api.espn.com/v1/video/clips/50841101"
-           }
-          },
-          "mobile": {
-           "href": "https://watch.auth.api.espn.com/video/auth/brightcove/6d491191-9e0c-4431-b49d-f65e1b32ebaf/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50841101/game-highlights",
-           "alert": {
-            "href": "https://m.espn.com/general/video/videoAlert?vid=50841101"
-           },
-           "progressiveDownload": {
-            "href": "https://watch.auth.api.espn.com/video/auth/brightcove/6d491191-9e0c-4431-b49d-f65e1b32ebaf/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50841101/game-highlights"
-           },
-           "source": {
-            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/f9bd6b41-f448-48b9-9e29-d641747346b1/f9bd6b41-f448-48b9-9e29-d641747346b1.mp4"
-           },
-           "streaming": {
-            "href": "https://watch.auth.api.espn.com/video/auth/brightcove/6d491191-9e0c-4431-b49d-f65e1b32ebaf/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50841101/game-highlights"
-           }
-          },
-          "source": {
-           "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/f9bd6b41-f448-48b9-9e29-d641747346b1/f9bd6b41-f448-48b9-9e29-d641747346b1.mp4",
-           "HD": {
-            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/f9bd6b41-f448-48b9-9e29-d641747346b1/f9bd6b41-f448-48b9-9e29-d641747346b1.mp4"
-           },
-           "HLS": {
-            "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1220/f9bd6b41-f448-48b9-9e29-d641747346b1/f9bd6b41-f448-48b9-9e29-d641747346b1/playlist.m3u8",
-            "9x16": {
-             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/f9bd6b41-f448-48b9-9e29-d641747346b1/f9bd6b41-f448-48b9-9e29-d641747346b1/playlist.m3u8"
-            },
-            "HD": {
-             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1220/f9bd6b41-f448-48b9-9e29-d641747346b1/f9bd6b41-f448-48b9-9e29-d641747346b1/playlist.m3u8"
-            },
-            "cmaf": {
-             "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1220/f9bd6b41-f448-48b9-9e29-d641747346b1/f9bd6b41-f448-48b9-9e29-d641747346b1/playlist.m3u8",
-             "9x16": {
-              "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1220/f9bd6b41-f448-48b9-9e29-d641747346b1/f9bd6b41-f448-48b9-9e29-d641747346b1/playlist.m3u8"
-             },
-             "cmb": {
-              "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1220/f9bd6b41-f448-48b9-9e29-d641747346b1/f9bd6b41-f448-48b9-9e29-d641747346b1/playlist.m3u8"
-             }
-            },
-            "cmb": {
-             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1220/f9bd6b41-f448-48b9-9e29-d641747346b1/f9bd6b41-f448-48b9-9e29-d641747346b1/playlist.m3u8"
-            },
-            "shield": {
-             "href": "https://watch.auth.api.espn.com/video/auth/media/6d491191-9e0c-4431-b49d-f65e1b32ebaf/asset"
-            }
-           },
-           "flash": {
-            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/f9bd6b41-f448-48b9-9e29-d641747346b1/f9bd6b41-f448-48b9-9e29-d641747346b1.mp4"
-           },
-           "full": {
-            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/f9bd6b41-f448-48b9-9e29-d641747346b1/f9bd6b41-f448-48b9-9e29-d641747346b1.mp4"
-           },
-           "mezzanine": {
-            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/f9bd6b41-f448-48b9-9e29-d641747346b1/f9bd6b41-f448-48b9-9e29-d641747346b1.mp4"
-           }
-          },
-          "sportscenter": {
-           "href": "sportscenter://x-callback-url/showVideo?videoID=50841101&videoDSI=8c9d1ed66a4cb"
-          },
-          "web": {
-           "href": "https://www.espn.com/video/clip/_/id/50841101/game-highlights",
-           "self": {
-            "href": "https://www.espn.com/video/clip/_/id/50841101/game-highlights",
-            "dsi": {
-             "href": "https://www.espn.com/video/clip?id=8c9d1ed66a4cb"
-            }
-           }
-          }
-         }
-        }
-       ]
-      }
-     ],
      "highlights": [
       {
        "id": 50841101,
@@ -3348,6 +3215,116 @@
         "trackingId": "dm_20261220_NFL_cleveland_browns_vs_new_york_giants_game_highlights",
         "trackingName": "COM_NFL Highlight (Cleveland Browns vs. New York Giants: Game Highlights) 2026/12/20 ESHEET"
        }
+      }
+     ],
+     "headlines": [
+      {
+       "type": "Recap",
+       "description": "\u2014 Down 10 at halftime, John Harbaugh's message was the rest of the game would show who the New York Giants are as a team. Abdul Carter also had something to say.",
+       "shortLinkText": "Abdul Carter and Malik Nabers take over as the Giants rally to beat the Browns 21-13",
+       "video": [
+        {
+         "id": 50841101,
+         "source": "espn",
+         "headline": "Cleveland Browns vs. New York Giants: Game Highlights",
+         "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/f9bd6b41-f448-48b9-9e29-d641747346b1/f9bd6b41-f448-48b9-9e29-d641747346b1.jpg",
+         "duration": 60,
+         "tracking": {
+          "coverageType": "Final Game Highlight",
+          "leagueName": "NFL",
+          "program": "espnnfl",
+          "sportName": "football",
+          "trackingId": "dm_20261220_NFL_cleveland_browns_vs_new_york_giants_game_highlights",
+          "trackingName": "COM_NFL Highlight (Cleveland Browns vs. New York Giants: Game Highlights) 2026/12/20 ESHEET"
+         },
+         "deviceRestrictions": {
+          "devices": [
+           "settop",
+           "tablet",
+           "handset",
+           "ipad",
+           "desktop"
+          ],
+          "type": "whitelist"
+         },
+         "links": {
+          "api": {
+           "artwork": {
+            "href": "https://artwork.api.espn.com/artwork/collections/media/6d491191-9e0c-4431-b49d-f65e1b32ebaf"
+           },
+           "self": {
+            "href": "https://content.core.api.espn.com/v1/video/clips/50841101"
+           }
+          },
+          "mobile": {
+           "href": "https://watch.auth.api.espn.com/video/auth/brightcove/6d491191-9e0c-4431-b49d-f65e1b32ebaf/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50841101/game-highlights",
+           "alert": {
+            "href": "https://m.espn.com/general/video/videoAlert?vid=50841101"
+           },
+           "progressiveDownload": {
+            "href": "https://watch.auth.api.espn.com/video/auth/brightcove/6d491191-9e0c-4431-b49d-f65e1b32ebaf/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50841101/game-highlights"
+           },
+           "source": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/f9bd6b41-f448-48b9-9e29-d641747346b1/f9bd6b41-f448-48b9-9e29-d641747346b1.mp4"
+           },
+           "streaming": {
+            "href": "https://watch.auth.api.espn.com/video/auth/brightcove/6d491191-9e0c-4431-b49d-f65e1b32ebaf/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50841101/game-highlights"
+           }
+          },
+          "source": {
+           "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/f9bd6b41-f448-48b9-9e29-d641747346b1/f9bd6b41-f448-48b9-9e29-d641747346b1.mp4",
+           "HD": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/f9bd6b41-f448-48b9-9e29-d641747346b1/f9bd6b41-f448-48b9-9e29-d641747346b1.mp4"
+           },
+           "HLS": {
+            "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1220/f9bd6b41-f448-48b9-9e29-d641747346b1/f9bd6b41-f448-48b9-9e29-d641747346b1/playlist.m3u8",
+            "9x16": {
+             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/f9bd6b41-f448-48b9-9e29-d641747346b1/f9bd6b41-f448-48b9-9e29-d641747346b1/playlist.m3u8"
+            },
+            "HD": {
+             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1220/f9bd6b41-f448-48b9-9e29-d641747346b1/f9bd6b41-f448-48b9-9e29-d641747346b1/playlist.m3u8"
+            },
+            "cmaf": {
+             "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1220/f9bd6b41-f448-48b9-9e29-d641747346b1/f9bd6b41-f448-48b9-9e29-d641747346b1/playlist.m3u8",
+             "9x16": {
+              "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1220/f9bd6b41-f448-48b9-9e29-d641747346b1/f9bd6b41-f448-48b9-9e29-d641747346b1/playlist.m3u8"
+             },
+             "cmb": {
+              "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1220/f9bd6b41-f448-48b9-9e29-d641747346b1/f9bd6b41-f448-48b9-9e29-d641747346b1/playlist.m3u8"
+             }
+            },
+            "cmb": {
+             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1220/f9bd6b41-f448-48b9-9e29-d641747346b1/f9bd6b41-f448-48b9-9e29-d641747346b1/playlist.m3u8"
+            },
+            "shield": {
+             "href": "https://watch.auth.api.espn.com/video/auth/media/6d491191-9e0c-4431-b49d-f65e1b32ebaf/asset"
+            }
+           },
+           "flash": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/f9bd6b41-f448-48b9-9e29-d641747346b1/f9bd6b41-f448-48b9-9e29-d641747346b1.mp4"
+           },
+           "full": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/f9bd6b41-f448-48b9-9e29-d641747346b1/f9bd6b41-f448-48b9-9e29-d641747346b1.mp4"
+           },
+           "mezzanine": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/f9bd6b41-f448-48b9-9e29-d641747346b1/f9bd6b41-f448-48b9-9e29-d641747346b1.mp4"
+           }
+          },
+          "sportscenter": {
+           "href": "sportscenter://x-callback-url/showVideo?videoID=50841101&videoDSI=8c9d1ed66a4cb"
+          },
+          "web": {
+           "href": "https://www.espn.com/video/clip/_/id/50841101/game-highlights",
+           "self": {
+            "href": "https://www.espn.com/video/clip/_/id/50841101/game-highlights",
+            "dsi": {
+             "href": "https://www.espn.com/video/clip?id=8c9d1ed66a4cb"
+            }
+           }
+          }
+         }
+        }
+       ]
       }
      ]
     }
@@ -4299,7 +4276,7 @@
      "neutralSite": false,
      "conferenceCompetition": false,
      "playByPlayAvailable": true,
-     "recent": true,
+     "recent": false,
      "venue": {
       "id": "3886",
       "fullName": "Raymond James Stadium",
@@ -5954,7 +5931,7 @@
      "neutralSite": false,
      "conferenceCompetition": false,
      "playByPlayAvailable": true,
-     "recent": true,
+     "recent": false,
      "venue": {
       "id": "3628",
       "fullName": "Bank of America Stadium",
@@ -6780,7 +6757,7 @@
      "neutralSite": false,
      "conferenceCompetition": false,
      "playByPlayAvailable": true,
-     "recent": true,
+     "recent": false,
      "venue": {
       "id": "3891",
       "fullName": "Reliant Stadium",
@@ -9040,7 +9017,7 @@
      "headlines": [
       {
        "type": "Recap",
-       "description": "\u2014 Bo Nix, the master of the fourth-quarter comeback, did it again Sunday by leading Denver on an 86-yard winning touchdown drive that he capped with a 14-yard pass to Troy Franklin with 40 seconds left to give the Broncos a 31-30 victory over the Las...",
+       "description": "\u2014 Even Bo Nix is amazed he and his Denver Broncos teammates keep pulling off these comeback victories, but there seems to be almost an inevitably when they get the ball late and down a possession.",
        "shortLinkText": "Bo Nix sparks another late stunner, lifting the Broncos past the Raiders 31-30",
        "video": [
         {
@@ -9748,6 +9725,116 @@
        "region": "us"
       }
      ],
+     "headlines": [
+      {
+       "type": "Recap",
+       "description": "\u2014 Myles Garrett grew up 10 miles from the Dallas Cowboys' stadium, and his mother is among several big Cowboys fans in his family.",
+       "shortLinkText": "Rams eliminate Cowboys from playoff race with 30-23 victory led by Blake Corum, Matthew Stafford",
+       "video": [
+        {
+         "id": 50843267,
+         "source": "espn",
+         "headline": "Rams eliminate Cowboys from playoff contention with win",
+         "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1221/5a5e7428-8983-4103-af9e-b4944dfbcb2d/5a5e7428-8983-4103-af9e-b4944dfbcb2d.jpg",
+         "duration": 89,
+         "tracking": {
+          "coverageType": "Final Game Highlight",
+          "leagueName": "NFL",
+          "program": "espnnfl",
+          "sportName": "football",
+          "trackingId": "dm_20261220_NFL_rams_keep_playoff_hopes_alive_with_win_over_cowboys",
+          "trackingName": "CPM_NFL Highlight (Rams eliminate Cowboys from playoff contention with win) 2026/12/20 ESHEET"
+         },
+         "deviceRestrictions": {
+          "devices": [
+           "settop",
+           "tablet",
+           "handset",
+           "ipad",
+           "desktop"
+          ],
+          "type": "whitelist"
+         },
+         "links": {
+          "api": {
+           "artwork": {
+            "href": "https://artwork.api.espn.com/artwork/collections/media/7f750353-9cc0-4359-8bfa-685f17c633c0"
+           },
+           "self": {
+            "href": "https://content.core.api.espn.com/v1/video/clips/50843267"
+           }
+          },
+          "mobile": {
+           "href": "https://watch.auth.api.espn.com/video/auth/brightcove/7f750353-9cc0-4359-8bfa-685f17c633c0/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50843267/rams-eliminate-cowboys-playoff-contention-win",
+           "alert": {
+            "href": "https://m.espn.com/general/video/videoAlert?vid=50843267"
+           },
+           "progressiveDownload": {
+            "href": "https://watch.auth.api.espn.com/video/auth/brightcove/7f750353-9cc0-4359-8bfa-685f17c633c0/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50843267/rams-eliminate-cowboys-playoff-contention-win"
+           },
+           "source": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/5a5e7428-8983-4103-af9e-b4944dfbcb2d/5a5e7428-8983-4103-af9e-b4944dfbcb2d.mp4"
+           },
+           "streaming": {
+            "href": "https://watch.auth.api.espn.com/video/auth/brightcove/7f750353-9cc0-4359-8bfa-685f17c633c0/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50843267/rams-eliminate-cowboys-playoff-contention-win"
+           }
+          },
+          "source": {
+           "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/5a5e7428-8983-4103-af9e-b4944dfbcb2d/5a5e7428-8983-4103-af9e-b4944dfbcb2d.mp4",
+           "HD": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/5a5e7428-8983-4103-af9e-b4944dfbcb2d/5a5e7428-8983-4103-af9e-b4944dfbcb2d.mp4"
+           },
+           "HLS": {
+            "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1221/5a5e7428-8983-4103-af9e-b4944dfbcb2d/5a5e7428-8983-4103-af9e-b4944dfbcb2d/playlist.m3u8",
+            "9x16": {
+             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1221/5a5e7428-8983-4103-af9e-b4944dfbcb2d/5a5e7428-8983-4103-af9e-b4944dfbcb2d/playlist.m3u8"
+            },
+            "HD": {
+             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1221/5a5e7428-8983-4103-af9e-b4944dfbcb2d/5a5e7428-8983-4103-af9e-b4944dfbcb2d/playlist.m3u8"
+            },
+            "cmaf": {
+             "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1221/5a5e7428-8983-4103-af9e-b4944dfbcb2d/5a5e7428-8983-4103-af9e-b4944dfbcb2d/playlist.m3u8",
+             "9x16": {
+              "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1221/5a5e7428-8983-4103-af9e-b4944dfbcb2d/5a5e7428-8983-4103-af9e-b4944dfbcb2d/playlist.m3u8"
+             },
+             "cmb": {
+              "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1221/5a5e7428-8983-4103-af9e-b4944dfbcb2d/5a5e7428-8983-4103-af9e-b4944dfbcb2d/playlist.m3u8"
+             }
+            },
+            "cmb": {
+             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1221/5a5e7428-8983-4103-af9e-b4944dfbcb2d/5a5e7428-8983-4103-af9e-b4944dfbcb2d/playlist.m3u8"
+            },
+            "shield": {
+             "href": "https://watch.auth.api.espn.com/video/auth/media/7f750353-9cc0-4359-8bfa-685f17c633c0/asset"
+            }
+           },
+           "flash": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/5a5e7428-8983-4103-af9e-b4944dfbcb2d/5a5e7428-8983-4103-af9e-b4944dfbcb2d.mp4"
+           },
+           "full": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/5a5e7428-8983-4103-af9e-b4944dfbcb2d/5a5e7428-8983-4103-af9e-b4944dfbcb2d.mp4"
+           },
+           "mezzanine": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/5a5e7428-8983-4103-af9e-b4944dfbcb2d/5a5e7428-8983-4103-af9e-b4944dfbcb2d.mp4"
+           }
+          },
+          "sportscenter": {
+           "href": "sportscenter://x-callback-url/showVideo?videoID=50843267&videoDSI=47754f8379fa2"
+          },
+          "web": {
+           "href": "https://www.espn.com/video/clip/_/id/50843267/rams-eliminate-cowboys-playoff-contention-win",
+           "self": {
+            "href": "https://www.espn.com/video/clip/_/id/50843267/rams-eliminate-cowboys-playoff-contention-win",
+            "dsi": {
+             "href": "https://www.espn.com/video/clip?id=47754f8379fa2"
+            }
+           }
+          }
+         }
+        }
+       ]
+      }
+     ],
      "highlights": [
       {
        "id": 50843267,
@@ -9864,116 +9951,6 @@
         "trackingId": "dm_20261220_NFL_rams_keep_playoff_hopes_alive_with_win_over_cowboys",
         "trackingName": "CPM_NFL Highlight (Rams eliminate Cowboys from playoff contention with win) 2026/12/20 ESHEET"
        }
-      }
-     ],
-     "headlines": [
-      {
-       "type": "Recap",
-       "description": "\u2014 Blake Corum rushed for 150 yards and a touchdown, Matthew Stafford threw scoring passes to Kyren Williams and Konata Mumpfield in the second half, and the Los Angeles Rams eliminated the Dallas Cowboys from playoff contention with a 30-23 victory...",
-       "shortLinkText": "Rams eliminate Cowboys from playoff race with 30-23 victory led by Blake Corum, Matthew Stafford",
-       "video": [
-        {
-         "id": 50843267,
-         "source": "espn",
-         "headline": "Rams eliminate Cowboys from playoff contention with win",
-         "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1221/5a5e7428-8983-4103-af9e-b4944dfbcb2d/5a5e7428-8983-4103-af9e-b4944dfbcb2d.jpg",
-         "duration": 89,
-         "tracking": {
-          "coverageType": "Final Game Highlight",
-          "leagueName": "NFL",
-          "program": "espnnfl",
-          "sportName": "football",
-          "trackingId": "dm_20261220_NFL_rams_keep_playoff_hopes_alive_with_win_over_cowboys",
-          "trackingName": "CPM_NFL Highlight (Rams eliminate Cowboys from playoff contention with win) 2026/12/20 ESHEET"
-         },
-         "deviceRestrictions": {
-          "devices": [
-           "settop",
-           "tablet",
-           "handset",
-           "ipad",
-           "desktop"
-          ],
-          "type": "whitelist"
-         },
-         "links": {
-          "api": {
-           "artwork": {
-            "href": "https://artwork.api.espn.com/artwork/collections/media/7f750353-9cc0-4359-8bfa-685f17c633c0"
-           },
-           "self": {
-            "href": "https://content.core.api.espn.com/v1/video/clips/50843267"
-           }
-          },
-          "mobile": {
-           "href": "https://watch.auth.api.espn.com/video/auth/brightcove/7f750353-9cc0-4359-8bfa-685f17c633c0/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50843267/rams-eliminate-cowboys-playoff-contention-win",
-           "alert": {
-            "href": "https://m.espn.com/general/video/videoAlert?vid=50843267"
-           },
-           "progressiveDownload": {
-            "href": "https://watch.auth.api.espn.com/video/auth/brightcove/7f750353-9cc0-4359-8bfa-685f17c633c0/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50843267/rams-eliminate-cowboys-playoff-contention-win"
-           },
-           "source": {
-            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/5a5e7428-8983-4103-af9e-b4944dfbcb2d/5a5e7428-8983-4103-af9e-b4944dfbcb2d.mp4"
-           },
-           "streaming": {
-            "href": "https://watch.auth.api.espn.com/video/auth/brightcove/7f750353-9cc0-4359-8bfa-685f17c633c0/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50843267/rams-eliminate-cowboys-playoff-contention-win"
-           }
-          },
-          "source": {
-           "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/5a5e7428-8983-4103-af9e-b4944dfbcb2d/5a5e7428-8983-4103-af9e-b4944dfbcb2d.mp4",
-           "HD": {
-            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/5a5e7428-8983-4103-af9e-b4944dfbcb2d/5a5e7428-8983-4103-af9e-b4944dfbcb2d.mp4"
-           },
-           "HLS": {
-            "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1221/5a5e7428-8983-4103-af9e-b4944dfbcb2d/5a5e7428-8983-4103-af9e-b4944dfbcb2d/playlist.m3u8",
-            "9x16": {
-             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1221/5a5e7428-8983-4103-af9e-b4944dfbcb2d/5a5e7428-8983-4103-af9e-b4944dfbcb2d/playlist.m3u8"
-            },
-            "HD": {
-             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1221/5a5e7428-8983-4103-af9e-b4944dfbcb2d/5a5e7428-8983-4103-af9e-b4944dfbcb2d/playlist.m3u8"
-            },
-            "cmaf": {
-             "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1221/5a5e7428-8983-4103-af9e-b4944dfbcb2d/5a5e7428-8983-4103-af9e-b4944dfbcb2d/playlist.m3u8",
-             "9x16": {
-              "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1221/5a5e7428-8983-4103-af9e-b4944dfbcb2d/5a5e7428-8983-4103-af9e-b4944dfbcb2d/playlist.m3u8"
-             },
-             "cmb": {
-              "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1221/5a5e7428-8983-4103-af9e-b4944dfbcb2d/5a5e7428-8983-4103-af9e-b4944dfbcb2d/playlist.m3u8"
-             }
-            },
-            "cmb": {
-             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1221/5a5e7428-8983-4103-af9e-b4944dfbcb2d/5a5e7428-8983-4103-af9e-b4944dfbcb2d/playlist.m3u8"
-            },
-            "shield": {
-             "href": "https://watch.auth.api.espn.com/video/auth/media/7f750353-9cc0-4359-8bfa-685f17c633c0/asset"
-            }
-           },
-           "flash": {
-            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/5a5e7428-8983-4103-af9e-b4944dfbcb2d/5a5e7428-8983-4103-af9e-b4944dfbcb2d.mp4"
-           },
-           "full": {
-            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/5a5e7428-8983-4103-af9e-b4944dfbcb2d/5a5e7428-8983-4103-af9e-b4944dfbcb2d.mp4"
-           },
-           "mezzanine": {
-            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/5a5e7428-8983-4103-af9e-b4944dfbcb2d/5a5e7428-8983-4103-af9e-b4944dfbcb2d.mp4"
-           }
-          },
-          "sportscenter": {
-           "href": "sportscenter://x-callback-url/showVideo?videoID=50843267&videoDSI=47754f8379fa2"
-          },
-          "web": {
-           "href": "https://www.espn.com/video/clip/_/id/50843267/rams-eliminate-cowboys-playoff-contention-win",
-           "self": {
-            "href": "https://www.espn.com/video/clip/_/id/50843267/rams-eliminate-cowboys-playoff-contention-win",
-            "dsi": {
-             "href": "https://www.espn.com/video/clip?id=47754f8379fa2"
-            }
-           }
-          }
-         }
-        }
-       ]
       }
      ]
     }
@@ -13012,7 +12989,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $137",
-       "numberAvailable": 2474,
+       "numberAvailable": 2373,
        "links": [
         {
          "href": "https://www.vividseats.com/kansas-city-chiefs-tickets-kansas-city-geha-field-at-arrowhead-stadium-3-5-2026/production/6491112?wsUser=717"
@@ -13065,7 +13042,7 @@
       {
        "provider": {
         "id": "100",
-        "name": "Draft Kings",
+        "name": "DraftKings",
         "priority": 1,
         "logos": [
          {
@@ -13081,7 +13058,7 @@
           ]
          }
         ],
-        "displayName": "Draft Kings"
+        "displayName": "DraftKings"
        },
        "details": "KC -10.5",
        "overUnder": 37.5,
@@ -13124,7 +13101,7 @@
             "home",
             "desktop",
             "bets",
-            "draft-kings"
+            "draftkings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118257%3Foutcomes%3D0ML84695700_1",
            "text": "Home Bet",
@@ -13156,7 +13133,7 @@
             "away",
             "desktop",
             "bets",
-            "draft-kings"
+            "draftkings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118257%3Foutcomes%3D0ML84695700_3",
            "text": "Away Bet",
@@ -13415,7 +13392,7 @@
  ],
  "provider": {
   "id": "100",
-  "name": "Draft Kings",
+  "name": "DraftKings",
   "priority": 1,
   "logos": [
    {
@@ -13431,6 +13408,6 @@
     ]
    }
   ],
-  "displayName": "Draft Kings"
+  "displayName": "DraftKings"
  }
 }
