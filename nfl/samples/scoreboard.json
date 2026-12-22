@@ -315,7 +315,7 @@
      "id": "401873139",
      "uid": "s:20~l:28~e:401873139~c:401873139",
      "date": "2026-12-22T01:15Z",
-     "attendance": 0,
+     "attendance": 73418,
      "type": {
       "id": "1",
       "abbreviation": "STD"
@@ -342,6 +342,7 @@
        "type": "team",
        "order": 0,
        "homeAway": "home",
+       "winner": false,
        "team": {
         "id": "12",
         "uid": "s:20~l:28~t:12",
@@ -471,14 +472,14 @@
        "records": [
         {
          "name": "overall",
-         "abbreviation": "Any",
+         "abbreviation": "Game",
          "type": "total",
-         "summary": "9-4"
+         "summary": "9-5"
         },
         {
          "name": "Home",
          "type": "home",
-         "summary": "5-0"
+         "summary": "5-1"
         },
         {
          "name": "Road",
@@ -493,6 +494,7 @@
        "type": "team",
        "order": 1,
        "homeAway": "away",
+       "winner": true,
        "team": {
         "id": "17",
         "uid": "s:20~l:28~t:17",
@@ -592,7 +594,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
         "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/ne.png"
        },
-       "score": "13",
+       "score": "23",
        "linescores": [
         {
          "value": 7.0,
@@ -610,8 +612,8 @@
          "period": 3
         },
         {
-         "value": 0.0,
-         "displayValue": "0",
+         "value": 10.0,
+         "displayValue": "10",
          "period": 4
         }
        ],
@@ -622,9 +624,9 @@
        "records": [
         {
          "name": "overall",
-         "abbreviation": "Any",
+         "abbreviation": "Game",
          "type": "total",
-         "summary": "7-6"
+         "summary": "8-6"
         },
         {
          "name": "Home",
@@ -634,101 +636,24 @@
         {
          "name": "Road",
          "type": "road",
-         "summary": "3-4"
+         "summary": "4-4"
         }
        ]
       }
      ],
      "notes": [],
-     "situation": {
-      "lastPlay": {
-       "id": "4018731393792",
-       "type": {
-        "id": "7",
-        "text": "Sack"
-       },
-       "text": " T.DeVito sacked at KC 38 for -12 yards (D.Tranquill).",
-       "scoreValue": 0,
-       "team": {
-        "id": "17"
-       },
-       "probability": {
-        "tiePercentage": 0.0,
-        "homeWinPercentage": 0.9381,
-        "awayWinPercentage": 0.061899999999999955,
-        "secondsLeft": 0
-       },
-       "statYardage": -12,
-       "drive": {
-        "description": "11 plays, 54 yards, 5:11",
-        "start": {
-         "yardLine": 92,
-         "text": "NE 8"
-        },
-        "timeElapsed": {
-         "displayValue": "5:11"
-        }
-       },
-       "start": {
-        "yardLine": 26,
-        "team": {
-         "id": "17"
-        }
-       },
-       "end": {
-        "yardLine": 38,
-        "team": {
-         "id": "17"
-        }
-       },
-       "athletesInvolved": [
-        {
-         "id": "3129310",
-         "fullName": "Drue Tranquill",
-         "displayName": "Drue Tranquill",
-         "shortName": "D. Tranquill",
-         "links": [
-          {
-           "rel": [
-            "playercard",
-            "desktop",
-            "athlete"
-           ],
-           "href": "https://www.espn.com/nfl/player/_/id/3129310/drue-tranquill"
-          }
-         ],
-         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3129310.png",
-         "jersey": "23",
-         "position": "LB",
-         "team": {
-          "id": "12"
-         }
-        }
-       ]
-      },
-      "down": 3,
-      "yardLine": 38,
-      "distance": 17,
-      "downDistanceText": "3rd & 17 at KC 38",
-      "shortDownDistanceText": "3rd & 17",
-      "possessionText": "KC 38",
-      "isRedZone": false,
-      "homeTimeouts": 3,
-      "awayTimeouts": 2,
-      "possession": "17"
-     },
      "status": {
-      "clock": 183.0,
-      "displayClock": "3:03",
+      "clock": 0.0,
+      "displayClock": "0:00",
       "period": 4,
       "type": {
-       "id": "2",
-       "name": "STATUS_IN_PROGRESS",
-       "state": "in",
-       "completed": false,
-       "description": "In Progress",
-       "detail": "3:03 - 4th Quarter",
-       "shortDetail": "3:03 - 4th"
+       "id": "3",
+       "name": "STATUS_FINAL",
+       "state": "post",
+       "completed": true,
+       "description": "Final",
+       "detail": "Final",
+       "shortDetail": "Final"
       },
       "isTBDFlex": false
      },
@@ -749,8 +674,8 @@
        "abbreviation": "PYDS",
        "leaders": [
         {
-         "displayValue": "18/26, 201 YDS, 1 TD",
-         "value": 201.0,
+         "displayValue": "23/36, 255 YDS, 2 TD",
+         "value": 255.0,
          "athlete": {
           "id": "4240391",
           "fullName": "Tommy DeVito",
@@ -789,7 +714,7 @@
        "abbreviation": "RYDS",
        "leaders": [
         {
-         "displayValue": "24 CAR, 113 YDS, 2 TD",
+         "displayValue": "25 CAR, 113 YDS, 2 TD",
          "value": 113.0,
          "athlete": {
           "id": "4567048",
@@ -916,11 +841,11 @@
     {
      "language": "en-US",
      "rel": [
-      "live",
+      "summary",
       "desktop",
       "event"
      ],
-     "href": "https://www.espn.com/nfl/game?gameId=401873139",
+     "href": "https://www.espn.com/nfl/game/_/gameId/401873139/patriots-chiefs",
      "text": "Gamecast",
      "shortText": "Gamecast",
      "isExternal": false,
@@ -965,35 +890,18 @@
      "isPremium": false
     }
    ],
-   "weather": {
-    "displayValue": "7",
-    "temperature": 58,
-    "highTemperature": 58,
-    "conditionId": "Cloudy",
-    "link": {
-     "language": "en-US",
-     "rel": [
-      "64129"
-     ],
-     "href": "http://www.accuweather.com/en/us/geha-field-at-arrowhead-stadium-mo/64106/current-weather/43032_poi?lang=en-us",
-     "text": "Weather",
-     "shortText": "Weather",
-     "isExternal": true,
-     "isPremium": false
-    }
-   },
    "status": {
-    "clock": 183.0,
-    "displayClock": "3:03",
+    "clock": 0.0,
+    "displayClock": "0:00",
     "period": 4,
     "type": {
-     "id": "2",
-     "name": "STATUS_IN_PROGRESS",
-     "state": "in",
-     "completed": false,
-     "description": "In Progress",
-     "detail": "3:03 - 4th Quarter",
-     "shortDetail": "3:03 - 4th"
+     "id": "3",
+     "name": "STATUS_FINAL",
+     "state": "post",
+     "completed": true,
+     "description": "Final",
+     "detail": "Final",
+     "shortDetail": "Final"
     }
    }
   },
@@ -6863,6 +6771,116 @@
        "region": "us"
       }
      ],
+     "headlines": [
+      {
+       "type": "Recap",
+       "description": "\u2014 The New Orleans Saints aren't content to simply go through the motions to finish up another losing season.",
+       "shortLinkText": "Rattler, Young help Saints rally for 33-20 win to stop 4-game skid and end Buccaneers' playoff hopes",
+       "video": [
+        {
+         "id": 50841103,
+         "source": "espn",
+         "headline": "Saints steal double-digit win in Tampa",
+         "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75.jpg",
+         "duration": 64,
+         "tracking": {
+          "coverageType": "Final Game Highlight",
+          "leagueName": "NFL",
+          "program": "espnnfl",
+          "sportName": "football",
+          "trackingId": "dm_20261220_NFL_saints_steal_doubledigit_win_in_tampa",
+          "trackingName": "COM_NFL Highlight (Saints steal double-digit win in Tampa) 2026/12/20 ESHEET"
+         },
+         "deviceRestrictions": {
+          "devices": [
+           "settop",
+           "tablet",
+           "handset",
+           "ipad",
+           "desktop"
+          ],
+          "type": "whitelist"
+         },
+         "links": {
+          "api": {
+           "artwork": {
+            "href": "https://artwork.api.espn.com/artwork/collections/media/7427ee11-c2cf-46fb-919b-db32903baf4f"
+           },
+           "self": {
+            "href": "https://content.core.api.espn.com/v1/video/clips/50841103"
+           }
+          },
+          "mobile": {
+           "href": "https://watch.auth.api.espn.com/video/auth/brightcove/7427ee11-c2cf-46fb-919b-db32903baf4f/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50841103/saints-steal-double-digit-win-tampa",
+           "alert": {
+            "href": "https://m.espn.com/general/video/videoAlert?vid=50841103"
+           },
+           "progressiveDownload": {
+            "href": "https://watch.auth.api.espn.com/video/auth/brightcove/7427ee11-c2cf-46fb-919b-db32903baf4f/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50841103/saints-steal-double-digit-win-tampa"
+           },
+           "source": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75.mp4"
+           },
+           "streaming": {
+            "href": "https://watch.auth.api.espn.com/video/auth/brightcove/7427ee11-c2cf-46fb-919b-db32903baf4f/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50841103/saints-steal-double-digit-win-tampa"
+           }
+          },
+          "source": {
+           "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75.mp4",
+           "HD": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75.mp4"
+           },
+           "HLS": {
+            "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75/playlist.m3u8",
+            "9x16": {
+             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75/playlist.m3u8"
+            },
+            "HD": {
+             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75/playlist.m3u8"
+            },
+            "cmaf": {
+             "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75/playlist.m3u8",
+             "9x16": {
+              "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75/playlist.m3u8"
+             },
+             "cmb": {
+              "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75/playlist.m3u8"
+             }
+            },
+            "cmb": {
+             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75/playlist.m3u8"
+            },
+            "shield": {
+             "href": "https://watch.auth.api.espn.com/video/auth/media/7427ee11-c2cf-46fb-919b-db32903baf4f/asset"
+            }
+           },
+           "flash": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75.mp4"
+           },
+           "full": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75.mp4"
+           },
+           "mezzanine": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75.mp4"
+           }
+          },
+          "sportscenter": {
+           "href": "sportscenter://x-callback-url/showVideo?videoID=50841103&videoDSI=ccfd8fb30f705"
+          },
+          "web": {
+           "href": "https://www.espn.com/video/clip/_/id/50841103/saints-steal-double-digit-win-tampa",
+           "self": {
+            "href": "https://www.espn.com/video/clip/_/id/50841103/saints-steal-double-digit-win-tampa",
+            "dsi": {
+             "href": "https://www.espn.com/video/clip?id=ccfd8fb30f705"
+            }
+           }
+          }
+         }
+        }
+       ]
+      }
+     ],
      "highlights": [
       {
        "id": 50841103,
@@ -6979,116 +6997,6 @@
         "trackingId": "dm_20261220_NFL_saints_steal_doubledigit_win_in_tampa",
         "trackingName": "COM_NFL Highlight (Saints steal double-digit win in Tampa) 2026/12/20 ESHEET"
        }
-      }
-     ],
-     "headlines": [
-      {
-       "type": "Recap",
-       "description": "\u2014 The New Orleans Saints aren't content to simply go through the motions to finish up another losing season.",
-       "shortLinkText": "Rattler, Young help Saints rally for 33-20 win to stop 4-game skid and end Buccaneers' playoff hopes",
-       "video": [
-        {
-         "id": 50841103,
-         "source": "espn",
-         "headline": "Saints steal double-digit win in Tampa",
-         "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75.jpg",
-         "duration": 64,
-         "tracking": {
-          "coverageType": "Final Game Highlight",
-          "leagueName": "NFL",
-          "program": "espnnfl",
-          "sportName": "football",
-          "trackingId": "dm_20261220_NFL_saints_steal_doubledigit_win_in_tampa",
-          "trackingName": "COM_NFL Highlight (Saints steal double-digit win in Tampa) 2026/12/20 ESHEET"
-         },
-         "deviceRestrictions": {
-          "devices": [
-           "settop",
-           "tablet",
-           "handset",
-           "ipad",
-           "desktop"
-          ],
-          "type": "whitelist"
-         },
-         "links": {
-          "api": {
-           "artwork": {
-            "href": "https://artwork.api.espn.com/artwork/collections/media/7427ee11-c2cf-46fb-919b-db32903baf4f"
-           },
-           "self": {
-            "href": "https://content.core.api.espn.com/v1/video/clips/50841103"
-           }
-          },
-          "mobile": {
-           "href": "https://watch.auth.api.espn.com/video/auth/brightcove/7427ee11-c2cf-46fb-919b-db32903baf4f/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50841103/saints-steal-double-digit-win-tampa",
-           "alert": {
-            "href": "https://m.espn.com/general/video/videoAlert?vid=50841103"
-           },
-           "progressiveDownload": {
-            "href": "https://watch.auth.api.espn.com/video/auth/brightcove/7427ee11-c2cf-46fb-919b-db32903baf4f/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50841103/saints-steal-double-digit-win-tampa"
-           },
-           "source": {
-            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75.mp4"
-           },
-           "streaming": {
-            "href": "https://watch.auth.api.espn.com/video/auth/brightcove/7427ee11-c2cf-46fb-919b-db32903baf4f/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50841103/saints-steal-double-digit-win-tampa"
-           }
-          },
-          "source": {
-           "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75.mp4",
-           "HD": {
-            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75.mp4"
-           },
-           "HLS": {
-            "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75/playlist.m3u8",
-            "9x16": {
-             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75/playlist.m3u8"
-            },
-            "HD": {
-             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75/playlist.m3u8"
-            },
-            "cmaf": {
-             "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75/playlist.m3u8",
-             "9x16": {
-              "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75/playlist.m3u8"
-             },
-             "cmb": {
-              "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75/playlist.m3u8"
-             }
-            },
-            "cmb": {
-             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75/playlist.m3u8"
-            },
-            "shield": {
-             "href": "https://watch.auth.api.espn.com/video/auth/media/7427ee11-c2cf-46fb-919b-db32903baf4f/asset"
-            }
-           },
-           "flash": {
-            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75.mp4"
-           },
-           "full": {
-            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75.mp4"
-           },
-           "mezzanine": {
-            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75.mp4"
-           }
-          },
-          "sportscenter": {
-           "href": "sportscenter://x-callback-url/showVideo?videoID=50841103&videoDSI=ccfd8fb30f705"
-          },
-          "web": {
-           "href": "https://www.espn.com/video/clip/_/id/50841103/saints-steal-double-digit-win-tampa",
-           "self": {
-            "href": "https://www.espn.com/video/clip/_/id/50841103/saints-steal-double-digit-win-tampa",
-            "dsi": {
-             "href": "https://www.espn.com/video/clip?id=ccfd8fb30f705"
-            }
-           }
-          }
-         }
-        }
-       ]
       }
      ]
     }
@@ -10170,6 +10078,116 @@
        "region": "us"
       }
      ],
+     "headlines": [
+      {
+       "type": "Recap",
+       "description": "\u2014 Part of the deal when playing for the Jets is the noise of the New York media market, and the decibel-level was deafening this week after a last-second...",
+       "shortLinkText": "Geno Smith throws 2 TDs and Jets top Cardinals 35-14 in their highest-scoring game of the season",
+       "video": [
+        {
+         "id": 50842986,
+         "source": "espn",
+         "headline": "New York Jets vs. Arizona Cardinals: Game Highlights",
+         "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1221/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/3b784fdb-7d65-41a2-bc23-02cddf8f09a0.jpg",
+         "duration": 75,
+         "tracking": {
+          "coverageType": "Final Game Highlight",
+          "leagueName": "NFL",
+          "program": "espnnfl",
+          "sportName": "football",
+          "trackingId": "dm_20261220_NFL_new_york_jets_vs_arizona_cardinals_game_highlights",
+          "trackingName": "COM_NFL Highlight (New York Jets vs. Arizona Cardinals: Game Highlights) 2026/12/20 ESHEET"
+         },
+         "deviceRestrictions": {
+          "devices": [
+           "settop",
+           "tablet",
+           "handset",
+           "ipad",
+           "desktop"
+          ],
+          "type": "whitelist"
+         },
+         "links": {
+          "api": {
+           "artwork": {
+            "href": "https://artwork.api.espn.com/artwork/collections/media/9487a9f9-1423-4ca5-8362-ce28e13b3f2e"
+           },
+           "self": {
+            "href": "https://content.core.api.espn.com/v1/video/clips/50842986"
+           }
+          },
+          "mobile": {
+           "href": "https://watch.auth.api.espn.com/video/auth/brightcove/9487a9f9-1423-4ca5-8362-ce28e13b3f2e/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50842986/game-highlights",
+           "alert": {
+            "href": "https://m.espn.com/general/video/videoAlert?vid=50842986"
+           },
+           "progressiveDownload": {
+            "href": "https://watch.auth.api.espn.com/video/auth/brightcove/9487a9f9-1423-4ca5-8362-ce28e13b3f2e/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50842986/game-highlights"
+           },
+           "source": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/3b784fdb-7d65-41a2-bc23-02cddf8f09a0.mp4"
+           },
+           "streaming": {
+            "href": "https://watch.auth.api.espn.com/video/auth/brightcove/9487a9f9-1423-4ca5-8362-ce28e13b3f2e/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50842986/game-highlights"
+           }
+          },
+          "source": {
+           "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/3b784fdb-7d65-41a2-bc23-02cddf8f09a0.mp4",
+           "HD": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/3b784fdb-7d65-41a2-bc23-02cddf8f09a0.mp4"
+           },
+           "HLS": {
+            "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1221/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/playlist.m3u8",
+            "9x16": {
+             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1221/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/playlist.m3u8"
+            },
+            "HD": {
+             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1221/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/playlist.m3u8"
+            },
+            "cmaf": {
+             "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1221/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/playlist.m3u8",
+             "9x16": {
+              "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1221/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/playlist.m3u8"
+             },
+             "cmb": {
+              "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1221/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/playlist.m3u8"
+             }
+            },
+            "cmb": {
+             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1221/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/playlist.m3u8"
+            },
+            "shield": {
+             "href": "https://watch.auth.api.espn.com/video/auth/media/9487a9f9-1423-4ca5-8362-ce28e13b3f2e/asset"
+            }
+           },
+           "flash": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/3b784fdb-7d65-41a2-bc23-02cddf8f09a0.mp4"
+           },
+           "full": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/3b784fdb-7d65-41a2-bc23-02cddf8f09a0.mp4"
+           },
+           "mezzanine": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/3b784fdb-7d65-41a2-bc23-02cddf8f09a0.mp4"
+           }
+          },
+          "sportscenter": {
+           "href": "sportscenter://x-callback-url/showVideo?videoID=50842986&videoDSI=b12d99c9828ca"
+          },
+          "web": {
+           "href": "https://www.espn.com/video/clip/_/id/50842986/game-highlights",
+           "self": {
+            "href": "https://www.espn.com/video/clip/_/id/50842986/game-highlights",
+            "dsi": {
+             "href": "https://www.espn.com/video/clip?id=b12d99c9828ca"
+            }
+           }
+          }
+         }
+        }
+       ]
+      }
+     ],
      "highlights": [
       {
        "id": 50842986,
@@ -10283,116 +10301,6 @@
         "trackingId": "dm_20261220_NFL_new_york_jets_vs_arizona_cardinals_game_highlights",
         "trackingName": "COM_NFL Highlight (New York Jets vs. Arizona Cardinals: Game Highlights) 2026/12/20 ESHEET"
        }
-      }
-     ],
-     "headlines": [
-      {
-       "type": "Recap",
-       "description": "\u2014 Part of the deal when playing for the Jets is the noise of the New York media market, and the decibel-level was deafening this week after a last-second...",
-       "shortLinkText": "Geno Smith throws 2 TDs and Jets top Cardinals 35-14 in their highest-scoring game of the season",
-       "video": [
-        {
-         "id": 50842986,
-         "source": "espn",
-         "headline": "New York Jets vs. Arizona Cardinals: Game Highlights",
-         "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1221/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/3b784fdb-7d65-41a2-bc23-02cddf8f09a0.jpg",
-         "duration": 75,
-         "tracking": {
-          "coverageType": "Final Game Highlight",
-          "leagueName": "NFL",
-          "program": "espnnfl",
-          "sportName": "football",
-          "trackingId": "dm_20261220_NFL_new_york_jets_vs_arizona_cardinals_game_highlights",
-          "trackingName": "COM_NFL Highlight (New York Jets vs. Arizona Cardinals: Game Highlights) 2026/12/20 ESHEET"
-         },
-         "deviceRestrictions": {
-          "devices": [
-           "settop",
-           "tablet",
-           "handset",
-           "ipad",
-           "desktop"
-          ],
-          "type": "whitelist"
-         },
-         "links": {
-          "api": {
-           "artwork": {
-            "href": "https://artwork.api.espn.com/artwork/collections/media/9487a9f9-1423-4ca5-8362-ce28e13b3f2e"
-           },
-           "self": {
-            "href": "https://content.core.api.espn.com/v1/video/clips/50842986"
-           }
-          },
-          "mobile": {
-           "href": "https://watch.auth.api.espn.com/video/auth/brightcove/9487a9f9-1423-4ca5-8362-ce28e13b3f2e/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50842986/game-highlights",
-           "alert": {
-            "href": "https://m.espn.com/general/video/videoAlert?vid=50842986"
-           },
-           "progressiveDownload": {
-            "href": "https://watch.auth.api.espn.com/video/auth/brightcove/9487a9f9-1423-4ca5-8362-ce28e13b3f2e/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50842986/game-highlights"
-           },
-           "source": {
-            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/3b784fdb-7d65-41a2-bc23-02cddf8f09a0.mp4"
-           },
-           "streaming": {
-            "href": "https://watch.auth.api.espn.com/video/auth/brightcove/9487a9f9-1423-4ca5-8362-ce28e13b3f2e/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50842986/game-highlights"
-           }
-          },
-          "source": {
-           "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/3b784fdb-7d65-41a2-bc23-02cddf8f09a0.mp4",
-           "HD": {
-            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/3b784fdb-7d65-41a2-bc23-02cddf8f09a0.mp4"
-           },
-           "HLS": {
-            "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1221/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/playlist.m3u8",
-            "9x16": {
-             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1221/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/playlist.m3u8"
-            },
-            "HD": {
-             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1221/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/playlist.m3u8"
-            },
-            "cmaf": {
-             "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1221/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/playlist.m3u8",
-             "9x16": {
-              "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1221/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/playlist.m3u8"
-             },
-             "cmb": {
-              "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1221/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/playlist.m3u8"
-             }
-            },
-            "cmb": {
-             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1221/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/playlist.m3u8"
-            },
-            "shield": {
-             "href": "https://watch.auth.api.espn.com/video/auth/media/9487a9f9-1423-4ca5-8362-ce28e13b3f2e/asset"
-            }
-           },
-           "flash": {
-            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/3b784fdb-7d65-41a2-bc23-02cddf8f09a0.mp4"
-           },
-           "full": {
-            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/3b784fdb-7d65-41a2-bc23-02cddf8f09a0.mp4"
-           },
-           "mezzanine": {
-            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/3b784fdb-7d65-41a2-bc23-02cddf8f09a0.mp4"
-           }
-          },
-          "sportscenter": {
-           "href": "sportscenter://x-callback-url/showVideo?videoID=50842986&videoDSI=b12d99c9828ca"
-          },
-          "web": {
-           "href": "https://www.espn.com/video/clip/_/id/50842986/game-highlights",
-           "self": {
-            "href": "https://www.espn.com/video/clip/_/id/50842986/game-highlights",
-            "dsi": {
-             "href": "https://www.espn.com/video/clip?id=b12d99c9828ca"
-            }
-           }
-          }
-         }
-        }
-       ]
       }
      ]
     }
