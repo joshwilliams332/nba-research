@@ -284,6 +284,8 @@
      "homeShootoutScore": "0",
      "awayShootoutScore": "0",
      "gameResult": "W",
+     "leagueName": "National Football League",
+     "leagueAbbreviation": "NFL",
      "opponent": {
       "id": "23",
       "uid": "s:20~l:28~t:23",
@@ -348,9 +350,7 @@
        }
       ]
      },
-     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
-     "leagueName": "National Football League",
-     "leagueAbbreviation": "NFL"
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png"
     },
     {
      "id": "401873080",
@@ -462,6 +462,8 @@
      "homeShootoutScore": "0",
      "awayShootoutScore": "0",
      "gameResult": "L",
+     "leagueName": "National Football League",
+     "leagueAbbreviation": "NFL",
      "opponent": {
       "id": "22",
       "uid": "s:20~l:28~t:22",
@@ -526,9 +528,7 @@
        }
       ]
      },
-     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
-     "leagueName": "National Football League",
-     "leagueAbbreviation": "NFL"
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png"
     },
     {
      "id": "401873114",
@@ -887,6 +887,8 @@
      "homeShootoutScore": "0",
      "awayShootoutScore": "0",
      "gameResult": "W",
+     "leagueName": "National Football League",
+     "leagueAbbreviation": "NFL",
      "opponent": {
       "id": "33",
       "uid": "s:20~l:28~t:33",
@@ -951,9 +953,7 @@
        }
       ]
      },
-     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
-     "leagueName": "National Football League",
-     "leagueAbbreviation": "NFL"
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png"
     },
     {
      "id": "401873107",
@@ -1398,7 +1398,7 @@
         "status": "Questionable",
         "injuries": {
          "status": "Questionable",
-         "date": "2026-12-22T00:17Z",
+         "date": "2026-12-22T23:29Z",
          "type": {
           "id": "2",
           "name": "INJURY_STATUS_QUESTIONABLE",
@@ -1408,7 +1408,8 @@
          "details": {
           "fantasyStatus": {
            "description": "QUESTIONABLE",
-           "abbreviation": "QUESTIONABLE"
+           "abbreviation": "QUESTIONABLE",
+           "displayDescription": "Questionable"
           },
           "type": "Neck",
           "location": "Head",
@@ -1462,25 +1463,15 @@
          "displayName": "Wide Receiver",
          "abbreviation": "WR"
         },
-        "status": "Questionable",
+        "status": "Active",
         "injuries": {
-         "status": "Questionable",
-         "date": "2026-12-22T00:20Z",
+         "status": "Active",
+         "date": "2026-12-22T23:33Z",
          "type": {
-          "id": "2",
-          "name": "INJURY_STATUS_QUESTIONABLE",
-          "description": "questionable",
-          "abbreviation": "Q"
-         },
-         "details": {
-          "fantasyStatus": {
-           "description": "QUESTIONABLE",
-           "abbreviation": "QUESTIONABLE"
-          },
-          "type": "Lower Body",
-          "detail": "Not Specified",
-          "side": "Not Specified",
-          "returnDate": "2026-12-24"
+          "id": "0",
+          "name": "INJURY_STATUS_ACTIVE",
+          "description": "active",
+          "abbreviation": "A"
          }
         }
        },
@@ -2068,6 +2059,67 @@
    "injuries": [
     {
      "status": "Questionable",
+     "date": "2026-12-22T23:29Z",
+     "athlete": {
+      "id": "3929630",
+      "uid": "s:20~l:28~a:3929630",
+      "guid": "94486c18-dd3e-6081-a3fe-4a26b71ddcdc",
+      "lastName": "Barkley",
+      "fullName": "Saquon Barkley",
+      "displayName": "Saquon Barkley",
+      "shortName": "S. Barkley",
+      "links": [
+       {
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/3929630/saquon-barkley",
+        "text": "Player Card"
+       }
+      ],
+      "headshot": {
+       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/3929630.png",
+       "alt": "Saquon Barkley"
+      },
+      "jersey": "26",
+      "position": {
+       "name": "Running Back",
+       "displayName": "Running Back",
+       "abbreviation": "RB"
+      },
+      "collegeAthlete": {
+       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/3929630?lang=en&region=us"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "type": {
+      "id": "2",
+      "name": "INJURY_STATUS_QUESTIONABLE",
+      "description": "questionable",
+      "abbreviation": "Q"
+     },
+     "details": {
+      "fantasyStatus": {
+       "description": "QUESTIONABLE",
+       "abbreviation": "QUESTIONABLE",
+       "displayDescription": "Questionable"
+      },
+      "type": "Neck",
+      "location": "Head",
+      "detail": "Stinger",
+      "side": "Not Specified",
+      "returnDate": "2026-12-24"
+     }
+    },
+    {
+     "status": "Questionable",
      "date": "2026-12-22T12:23Z",
      "athlete": {
       "id": "4245185",
@@ -2185,67 +2237,6 @@
       "location": "Leg",
       "detail": "Not Specified",
       "side": "Not Specified",
-      "returnDate": "2026-12-24"
-     }
-    },
-    {
-     "status": "Questionable",
-     "date": "2026-12-22T12:23Z",
-     "athlete": {
-      "id": "3121023",
-      "uid": "s:20~l:28~a:3121023",
-      "guid": "de06715d-5216-76ee-f063-dabb342c4225",
-      "lastName": "Goedert",
-      "fullName": "Dallas Goedert",
-      "displayName": "Dallas Goedert",
-      "shortName": "D. Goedert",
-      "links": [
-       {
-        "rel": [
-         "playercard",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/_/id/3121023/dallas-goedert",
-        "text": "Player Card"
-       }
-      ],
-      "headshot": {
-       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/3121023.png",
-       "alt": "Dallas Goedert"
-      },
-      "jersey": "88",
-      "position": {
-       "name": "Tight End",
-       "displayName": "Tight End",
-       "abbreviation": "TE"
-      },
-      "collegeAthlete": {
-       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/3121023?lang=en&region=us"
-      },
-      "status": {
-       "id": "1",
-       "name": "Active",
-       "type": "active",
-       "abbreviation": "Active"
-      }
-     },
-     "type": {
-      "id": "2",
-      "name": "INJURY_STATUS_QUESTIONABLE",
-      "description": "questionable",
-      "abbreviation": "Q"
-     },
-     "details": {
-      "fantasyStatus": {
-       "description": "QUESTIONABLE",
-       "abbreviation": "QUESTIONABLE",
-       "displayDescription": "Questionable"
-      },
-      "type": "Shoulder",
-      "location": "Arm",
-      "detail": "Not Specified",
-      "side": "Right",
       "returnDate": "2026-12-24"
      }
     },
@@ -2799,7 +2790,7 @@
    "awayTeamOdds": {
     "favorite": true,
     "underdog": false,
-    "moneyLine": -362,
+    "moneyLine": -359,
     "spreadOdds": -112.0,
     "team": {
      "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2026/teams/34?lang=en&region=us"
@@ -2810,7 +2801,7 @@
    "homeTeamOdds": {
     "favorite": false,
     "underdog": true,
-    "moneyLine": 289,
+    "moneyLine": 287,
     "spreadOdds": -107.0,
     "team": {
      "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2026/teams/21?lang=en&region=us"
@@ -2982,7 +2973,7 @@
     "shortDisplayName": "ML",
     "home": {
      "close": {
-      "odds": "+289",
+      "odds": "+287",
       "link": {
        "language": "en-US",
        "rel": [
@@ -3014,7 +3005,7 @@
     },
     "away": {
      "close": {
-      "odds": "-362",
+      "odds": "-359",
       "link": {
        "language": "en-US",
        "rel": [
@@ -3365,7 +3356,6 @@
    "gameProjection": "74.3"
   }
  },
- "winprobability": [],
  "news": {
   "header": "NFL News",
   "link": {
@@ -3382,6 +3372,106 @@
    "isPremium": false
   },
   "articles": [
+   {
+    "id": 50862345,
+    "nowId": "1-50862345",
+    "contentKey": "50862345-1-293-1",
+    "dataSourceIdentifier": "33e42e9ab7ad5",
+    "type": "Media",
+    "headline": "Why Saints and Chargers are top Week 16 defense streaming picks",
+    "description": "Why Saints and Chargers are top Week 16 defense streaming picks",
+    "lastModified": "2026-12-22T23:09:14Z",
+    "published": "2026-12-22T23:09:14Z",
+    "images": [
+     {
+      "name": "Why Saints and Chargers are top Week 16 defense streaming picks",
+      "caption": "Why Saints and Chargers are top Week 16 defense streaming picks",
+      "alt": "",
+      "height": 324,
+      "width": 576,
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1222/dm_261222_Why_Saints_and_Chargers_are_top_Week_16_defense_streaming_picks/dm_261222_Why_Saints_and_Chargers_are_top_Week_16_defense_streaming_picks.jpg"
+     }
+    ],
+    "categories": [
+     {
+      "id": 409228,
+      "type": "topic",
+      "guid": "3d170ccb-7b75-54f1-78c4-cfbf3ee3322d",
+      "description": "fantasy",
+      "sportId": 0,
+      "topicId": 785
+     },
+     {
+      "id": 12024,
+      "type": "league",
+      "uid": "s:20~l:3080",
+      "guid": "a472a0eb-d630-3568-bf2a-59572429de6c",
+      "description": "Fantasy NFL",
+      "sportId": 3080,
+      "leagueId": 3080,
+      "league": {
+       "id": 3080,
+       "description": "Fantasy NFL",
+       "abbreviation": "NFLFD"
+      }
+     },
+     {
+      "id": 730035,
+      "type": "editorialindicator",
+      "guid": "765b3968-7a2d-3d80-bded-8ba8b1e1cc03",
+      "description": "Verts - Exclude Content"
+     },
+     {
+      "id": 9572,
+      "type": "league",
+      "uid": "s:20~l:28",
+      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
+      "description": "NFL",
+      "sportId": 28,
+      "leagueId": 28,
+      "league": {
+       "id": 28,
+       "description": "NFL",
+       "abbreviation": "NFL",
+       "links": {
+        "mobile": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        },
+        "web": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        }
+       }
+      }
+     }
+    ],
+    "links": {
+     "api": {
+      "artwork": {
+       "href": "https://artwork.api.espn.com/artwork/collections/media/be961502-2aa0-4abd-ba23-516e5c4faef9"
+      },
+      "self": {
+       "href": "https://content.core.api.espn.com/v1/video/clips/50862345"
+      }
+     },
+     "sportscenter": {
+      "href": "sportscenter://x-callback-url/showVideo?videoID=50862345&videoDSI=33e42e9ab7ad5"
+     },
+     "web": {
+      "href": "https://www.espn.com/video/clip/_/id/50862345/why-saints-chargers-top-week-16-defense-streaming-picks",
+      "self": {
+       "href": "https://www.espn.com/video/clip/_/id/50862345/why-saints-chargers-top-week-16-defense-streaming-picks",
+       "dsi": {
+        "href": "https://www.espn.com/video/clip?id=33e42e9ab7ad5"
+       }
+      }
+     }
+    },
+    "premium": false
+   },
    {
     "id": 50664996,
     "nowId": "1-50664996",
@@ -3894,8 +3984,8 @@
     "type": "HeadlineNews",
     "headline": "Taylor defends leaving Bengals starters in blowout despite RB Brown's injury",
     "description": "Bengals coach Zac Taylor defended his decision to leave his starters in the lopsided loss to the Panthers, during which Chase Brown sustained an ankle injury.",
-    "lastModified": "2026-12-22T21:08:18Z",
-    "published": "2026-12-22T21:08:18Z",
+    "lastModified": "2026-12-22T23:25:08Z",
+    "published": "2026-12-22T23:25:08Z",
     "images": [
      {
       "dataSourceIdentifier": "b790d521a7d7a",
@@ -4052,117 +4142,10 @@
      }
     },
     "premium": false
-   },
-   {
-    "id": 50861198,
-    "nowId": "1-50861198",
-    "contentKey": "50861198-1-5-1",
-    "dataSourceIdentifier": "f5c9c1998aeb0",
-    "type": "HeadlineNews",
-    "headline": "Annabel Bowlen, wife of late Broncos owner Pat, dies at 74",
-    "description": "Annabel Bowlen, wife of the late Denver Broncos owner Pat Bowlen, died Monday at age 74.",
-    "lastModified": "2026-12-22T21:31:30Z",
-    "published": "2026-12-22T21:31:30Z",
-    "images": [
-     {
-      "dataSourceIdentifier": "4e0b3fb3b06da",
-      "id": 23923851,
-      "type": "header",
-      "name": "Annabel Bowlen [600x400] - Copy",
-      "caption": "Annabel Bowlen, left, wife of late Broncos owner Pat Bowlen, directed many of the Broncos' charitable efforts from the time Pat Bowlen purchased the team in 1984.",
-      "alt": "Annabel Bowlen",
-      "credit": "AP Photo/Jeff Chiu",
-      "height": 400,
-      "width": 600,
-      "url": "https://a.espncdn.com/photo/2018/0627/r392673_600x400_3-2.jpg"
-     }
-    ],
-    "categories": [
-     {
-      "id": 409224,
-      "type": "topic",
-      "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
-      "description": "news",
-      "sportId": 0,
-      "topicId": 781
-     },
-     {
-      "id": 9572,
-      "type": "league",
-      "uid": "s:20~l:28",
-      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
-      "description": "NFL",
-      "sportId": 28,
-      "leagueId": 28,
-      "league": {
-       "id": 28,
-       "description": "NFL",
-       "abbreviation": "NFL",
-       "links": {
-        "mobile": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        },
-        "web": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 2432,
-      "type": "team",
-      "uid": "s:20~l:28~t:7",
-      "guid": "51042145-e3c1-0694-ae0d-f720342ff8fc",
-      "description": "Denver Broncos",
-      "sportId": 28,
-      "teamId": 7,
-      "team": {
-       "id": 7,
-       "description": "Denver Broncos",
-       "abbreviation": "DEN",
-       "shortDisplayName": "Broncos",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/den/denver-broncos"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/den/denver-broncos"
-         }
-        }
-       }
-      }
-     }
-    ],
-    "byline": "Jeff Legwold",
-    "links": {
-     "api": {
-      "self": {
-       "href": "https://content.core.api.espn.com/v1/sports/news/50861198"
-      }
-     },
-     "app": {
-      "sportscenter": {
-       "href": "sportscenter://x-callback-url/showStory?uid=50861198"
-      }
-     },
-     "mobile": {
-      "href": "http://m.espn.go.com/nfl/story?storyId=50861198"
-     },
-     "web": {
-      "href": "https://www.espn.com/nfl/story/_/id/50861198/annabel-bowlen-wife-late-broncos-owner-pat-dies-74"
-     }
-    },
-    "premium": false
    }
   ]
  },
+ "winprobability": [],
  "header": {
   "id": "401873140",
   "uid": "s:20~l:28~e:401873140",
@@ -4682,7 +4665,7 @@
       "awayTeamOdds": {
        "favorite": true,
        "underdog": false,
-       "moneyLine": -362,
+       "moneyLine": -359,
        "spreadOdds": -112.0,
        "open": {
         "favorite": false,
@@ -4722,11 +4705,11 @@
         },
         "moneyLine": {
          "value": 1.27,
-         "displayValue": "50/181",
-         "alternateDisplayValue": "-362",
+         "displayValue": "100/359",
+         "alternateDisplayValue": "-359",
          "decimal": 1.27,
-         "fraction": "50/181",
-         "american": "-362"
+         "fraction": "100/359",
+         "american": "-359"
         }
        },
        "team": {
@@ -4736,7 +4719,7 @@
       "homeTeamOdds": {
        "favorite": false,
        "underdog": true,
-       "moneyLine": 289,
+       "moneyLine": 287,
        "spreadOdds": -107.0,
        "open": {
         "favorite": true,
@@ -4775,12 +4758,12 @@
          "american": "-107"
         },
         "moneyLine": {
-         "value": 3.89,
-         "displayValue": "289/100",
-         "alternateDisplayValue": "+289",
-         "decimal": 3.89,
-         "fraction": "289/100",
-         "american": "+289"
+         "value": 3.87,
+         "displayValue": "287/100",
+         "alternateDisplayValue": "+287",
+         "decimal": 3.87,
+         "fraction": "287/100",
+         "american": "+287"
         }
        },
        "team": {
@@ -5378,17 +5361,17 @@
     "type": "team"
    },
    {
-    "ticketName": "12/24 vs Texans 2894 tickets left",
+    "ticketName": "12/24 vs Texans 2848 tickets left",
     "ticketLink": "https://www.vividseats.com/philadelphia-eagles-tickets-philadelphia-lincoln-financial-field-3-6-2027/production/6495008?wsUser=717",
     "type": "event"
    },
    {
-    "ticketName": "1/3 @ 49ers 4214 tickets left",
+    "ticketName": "1/3 @ 49ers 4212 tickets left",
     "ticketLink": "https://www.vividseats.com/san-francisco-49ers-tickets-santa-clara-levis-stadium-3-6-2027/production/6495887?wsUser=717",
     "type": "event"
    },
    {
-    "ticketName": "1/10 @ Giants 5688 tickets left",
+    "ticketName": "1/10 @ Giants 5676 tickets left",
     "ticketLink": "https://www.vividseats.com/new-york-giants-tickets-east-rutherford-metlife-stadium-3-2-2027/production/6494174?wsUser=717",
     "type": "event"
    }
