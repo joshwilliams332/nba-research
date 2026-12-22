@@ -441,7 +441,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
         "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/kc.png"
        },
-       "score": "14",
+       "score": "17",
        "linescores": [
         {
          "value": 7.0,
@@ -452,6 +452,11 @@
          "value": 7.0,
          "displayValue": "7",
          "period": 2
+        },
+        {
+         "value": 3.0,
+         "displayValue": "3",
+         "period": 3
         }
        ],
        "statistics": [],
@@ -593,6 +598,11 @@
          "value": 6.0,
          "displayValue": "6",
          "period": 2
+        },
+        {
+         "value": 0.0,
+         "displayValue": "0",
+         "period": 3
         }
        ],
        "statistics": [],
@@ -622,71 +632,75 @@
      "notes": [],
      "situation": {
       "lastPlay": {
-       "id": "4018731392251",
+       "id": "4018731392873",
        "type": {
-        "id": "65",
-        "text": "End of Half",
-        "abbreviation": "EH"
+        "id": "74",
+        "text": "Official Timeout",
+        "abbreviation": "Off TO"
        },
-       "text": "END QUARTER 2",
+       "text": "Official Timeout at 04:33.",
        "scoreValue": 0,
        "team": {
         "id": "12"
        },
        "probability": {
         "tiePercentage": 0.0,
-        "homeWinPercentage": 0.7987,
-        "awayWinPercentage": 0.20130000000000003,
+        "homeWinPercentage": 0.896,
+        "awayWinPercentage": 0.10399999999999998,
         "secondsLeft": 0
        },
        "statYardage": 0,
        "drive": {
-        "description": "0 plays, 0 yards, 0:02",
+        "description": "4 plays, -4 yards, 1:36",
         "start": {
-         "yardLine": 0,
-         "text": "KC 0"
+         "yardLine": 61,
+         "text": "NE 39"
         },
         "end": {
-         "yardLine": 0,
-         "text": "KC 0"
+         "yardLine": 52,
+         "text": "NE 48"
         },
         "timeElapsed": {
-         "displayValue": "0:02"
+         "displayValue": "1:36"
         },
-        "result": "END OF HALF"
+        "result": "DOWNS"
        },
        "start": {
-        "yardLine": 22,
+        "yardLine": 65,
         "team": {
          "id": "12"
         }
        },
        "end": {
-        "yardLine": 22,
+        "yardLine": 65,
         "team": {
          "id": "12"
         }
        }
       },
       "down": 1,
-      "yardLine": 22,
+      "yardLine": 65,
       "distance": 10,
+      "downDistanceText": "1st & 10 at NE 35",
+      "shortDownDistanceText": "1st & 10",
+      "possessionText": "NE 35",
       "isRedZone": false,
       "homeTimeouts": 3,
-      "awayTimeouts": 3
+      "awayTimeouts": 2,
+      "possession": "12"
      },
      "status": {
-      "clock": 0.0,
-      "displayClock": "0:00",
-      "period": 2,
+      "clock": 273.0,
+      "displayClock": "4:33",
+      "period": 3,
       "type": {
-       "id": "23",
-       "name": "STATUS_HALFTIME",
+       "id": "2",
+       "name": "STATUS_IN_PROGRESS",
        "state": "in",
        "completed": false,
-       "description": "Halftime",
-       "detail": "Halftime",
-       "shortDetail": "Halftime"
+       "description": "In Progress",
+       "detail": "4:33 - 3rd Quarter",
+       "shortDetail": "4:33 - 3rd"
       },
       "isTBDFlex": false
      },
@@ -707,8 +721,8 @@
        "abbreviation": "PYDS",
        "leaders": [
         {
-         "displayValue": "10/16, 130 YDS, 1 TD",
-         "value": 130.0,
+         "displayValue": "12/19, 139 YDS, 1 TD",
+         "value": 139.0,
          "athlete": {
           "id": "4240391",
           "fullName": "Tommy DeVito",
@@ -747,8 +761,8 @@
        "abbreviation": "RYDS",
        "leaders": [
         {
-         "displayValue": "14 CAR, 74 YDS, 2 TD",
-         "value": 74.0,
+         "displayValue": "21 CAR, 109 YDS, 2 TD",
+         "value": 109.0,
          "athlete": {
           "id": "4567048",
           "fullName": "Kenneth Walker III",
@@ -924,10 +938,10 @@
     }
    ],
    "weather": {
-    "displayValue": "38",
+    "displayValue": "35",
     "temperature": 57,
     "highTemperature": 57,
-    "conditionId": "Mostly cloudy",
+    "conditionId": "Partly cloudy",
     "link": {
      "language": "en-US",
      "rel": [
@@ -941,17 +955,17 @@
     }
    },
    "status": {
-    "clock": 0.0,
-    "displayClock": "0:00",
-    "period": 2,
+    "clock": 273.0,
+    "displayClock": "4:33",
+    "period": 3,
     "type": {
-     "id": "23",
-     "name": "STATUS_HALFTIME",
+     "id": "2",
+     "name": "STATUS_IN_PROGRESS",
      "state": "in",
      "completed": false,
-     "description": "Halftime",
-     "detail": "Halftime",
-     "shortDetail": "Halftime"
+     "description": "In Progress",
+     "detail": "4:33 - 3rd Quarter",
+     "shortDetail": "4:33 - 3rd"
     }
    }
   },
@@ -6821,6 +6835,116 @@
        "region": "us"
       }
      ],
+     "headlines": [
+      {
+       "type": "Recap",
+       "description": "\u2014 The New Orleans Saints aren't content to simply go through the motions to finish up another losing season.",
+       "shortLinkText": "Rattler, Young help Saints rally for 33-20 win to stop 4-game skid and end Buccaneers' playoff hopes",
+       "video": [
+        {
+         "id": 50841103,
+         "source": "espn",
+         "headline": "Saints steal double-digit win in Tampa",
+         "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75.jpg",
+         "duration": 64,
+         "tracking": {
+          "coverageType": "Final Game Highlight",
+          "leagueName": "NFL",
+          "program": "espnnfl",
+          "sportName": "football",
+          "trackingId": "dm_20261220_NFL_saints_steal_doubledigit_win_in_tampa",
+          "trackingName": "COM_NFL Highlight (Saints steal double-digit win in Tampa) 2026/12/20 ESHEET"
+         },
+         "deviceRestrictions": {
+          "devices": [
+           "settop",
+           "tablet",
+           "handset",
+           "ipad",
+           "desktop"
+          ],
+          "type": "whitelist"
+         },
+         "links": {
+          "api": {
+           "artwork": {
+            "href": "https://artwork.api.espn.com/artwork/collections/media/7427ee11-c2cf-46fb-919b-db32903baf4f"
+           },
+           "self": {
+            "href": "https://content.core.api.espn.com/v1/video/clips/50841103"
+           }
+          },
+          "mobile": {
+           "href": "https://watch.auth.api.espn.com/video/auth/brightcove/7427ee11-c2cf-46fb-919b-db32903baf4f/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50841103/saints-steal-double-digit-win-tampa",
+           "alert": {
+            "href": "https://m.espn.com/general/video/videoAlert?vid=50841103"
+           },
+           "progressiveDownload": {
+            "href": "https://watch.auth.api.espn.com/video/auth/brightcove/7427ee11-c2cf-46fb-919b-db32903baf4f/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50841103/saints-steal-double-digit-win-tampa"
+           },
+           "source": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75.mp4"
+           },
+           "streaming": {
+            "href": "https://watch.auth.api.espn.com/video/auth/brightcove/7427ee11-c2cf-46fb-919b-db32903baf4f/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50841103/saints-steal-double-digit-win-tampa"
+           }
+          },
+          "source": {
+           "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75.mp4",
+           "HD": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75.mp4"
+           },
+           "HLS": {
+            "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75/playlist.m3u8",
+            "9x16": {
+             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75/playlist.m3u8"
+            },
+            "HD": {
+             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75/playlist.m3u8"
+            },
+            "cmaf": {
+             "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75/playlist.m3u8",
+             "9x16": {
+              "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75/playlist.m3u8"
+             },
+             "cmb": {
+              "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75/playlist.m3u8"
+             }
+            },
+            "cmb": {
+             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75/playlist.m3u8"
+            },
+            "shield": {
+             "href": "https://watch.auth.api.espn.com/video/auth/media/7427ee11-c2cf-46fb-919b-db32903baf4f/asset"
+            }
+           },
+           "flash": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75.mp4"
+           },
+           "full": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75.mp4"
+           },
+           "mezzanine": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75.mp4"
+           }
+          },
+          "sportscenter": {
+           "href": "sportscenter://x-callback-url/showVideo?videoID=50841103&videoDSI=ccfd8fb30f705"
+          },
+          "web": {
+           "href": "https://www.espn.com/video/clip/_/id/50841103/saints-steal-double-digit-win-tampa",
+           "self": {
+            "href": "https://www.espn.com/video/clip/_/id/50841103/saints-steal-double-digit-win-tampa",
+            "dsi": {
+             "href": "https://www.espn.com/video/clip?id=ccfd8fb30f705"
+            }
+           }
+          }
+         }
+        }
+       ]
+      }
+     ],
      "highlights": [
       {
        "id": 50841103,
@@ -6937,116 +7061,6 @@
         "trackingId": "dm_20261220_NFL_saints_steal_doubledigit_win_in_tampa",
         "trackingName": "COM_NFL Highlight (Saints steal double-digit win in Tampa) 2026/12/20 ESHEET"
        }
-      }
-     ],
-     "headlines": [
-      {
-       "type": "Recap",
-       "description": "\u2014 The New Orleans Saints aren't content to simply go through the motions to finish up another losing season.",
-       "shortLinkText": "Rattler, Young help Saints rally for 33-20 win to stop 4-game skid and end Buccaneers' playoff hopes",
-       "video": [
-        {
-         "id": 50841103,
-         "source": "espn",
-         "headline": "Saints steal double-digit win in Tampa",
-         "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75.jpg",
-         "duration": 64,
-         "tracking": {
-          "coverageType": "Final Game Highlight",
-          "leagueName": "NFL",
-          "program": "espnnfl",
-          "sportName": "football",
-          "trackingId": "dm_20261220_NFL_saints_steal_doubledigit_win_in_tampa",
-          "trackingName": "COM_NFL Highlight (Saints steal double-digit win in Tampa) 2026/12/20 ESHEET"
-         },
-         "deviceRestrictions": {
-          "devices": [
-           "settop",
-           "tablet",
-           "handset",
-           "ipad",
-           "desktop"
-          ],
-          "type": "whitelist"
-         },
-         "links": {
-          "api": {
-           "artwork": {
-            "href": "https://artwork.api.espn.com/artwork/collections/media/7427ee11-c2cf-46fb-919b-db32903baf4f"
-           },
-           "self": {
-            "href": "https://content.core.api.espn.com/v1/video/clips/50841103"
-           }
-          },
-          "mobile": {
-           "href": "https://watch.auth.api.espn.com/video/auth/brightcove/7427ee11-c2cf-46fb-919b-db32903baf4f/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50841103/saints-steal-double-digit-win-tampa",
-           "alert": {
-            "href": "https://m.espn.com/general/video/videoAlert?vid=50841103"
-           },
-           "progressiveDownload": {
-            "href": "https://watch.auth.api.espn.com/video/auth/brightcove/7427ee11-c2cf-46fb-919b-db32903baf4f/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50841103/saints-steal-double-digit-win-tampa"
-           },
-           "source": {
-            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75.mp4"
-           },
-           "streaming": {
-            "href": "https://watch.auth.api.espn.com/video/auth/brightcove/7427ee11-c2cf-46fb-919b-db32903baf4f/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50841103/saints-steal-double-digit-win-tampa"
-           }
-          },
-          "source": {
-           "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75.mp4",
-           "HD": {
-            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75.mp4"
-           },
-           "HLS": {
-            "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75/playlist.m3u8",
-            "9x16": {
-             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75/playlist.m3u8"
-            },
-            "HD": {
-             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75/playlist.m3u8"
-            },
-            "cmaf": {
-             "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75/playlist.m3u8",
-             "9x16": {
-              "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75/playlist.m3u8"
-             },
-             "cmb": {
-              "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75/playlist.m3u8"
-             }
-            },
-            "cmb": {
-             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75/playlist.m3u8"
-            },
-            "shield": {
-             "href": "https://watch.auth.api.espn.com/video/auth/media/7427ee11-c2cf-46fb-919b-db32903baf4f/asset"
-            }
-           },
-           "flash": {
-            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75.mp4"
-           },
-           "full": {
-            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75.mp4"
-           },
-           "mezzanine": {
-            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75.mp4"
-           }
-          },
-          "sportscenter": {
-           "href": "sportscenter://x-callback-url/showVideo?videoID=50841103&videoDSI=ccfd8fb30f705"
-          },
-          "web": {
-           "href": "https://www.espn.com/video/clip/_/id/50841103/saints-steal-double-digit-win-tampa",
-           "self": {
-            "href": "https://www.espn.com/video/clip/_/id/50841103/saints-steal-double-digit-win-tampa",
-            "dsi": {
-             "href": "https://www.espn.com/video/clip?id=ccfd8fb30f705"
-            }
-           }
-          }
-         }
-        }
-       ]
       }
      ]
     }
