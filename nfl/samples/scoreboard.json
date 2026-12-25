@@ -582,7 +582,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
         "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/hou.png"
        },
-       "score": "7",
+       "score": "10",
        "linescores": [
         {
          "value": 7.0,
@@ -590,8 +590,8 @@
          "period": 1
         },
         {
-         "value": 0.0,
-         "displayValue": "0",
+         "value": 3.0,
+         "displayValue": "3",
          "period": 2
         }
        ],
@@ -622,94 +622,71 @@
      "notes": [],
      "situation": {
       "lastPlay": {
-       "id": "4018731401999",
+       "id": "4018731402135",
        "type": {
-        "id": "24",
-        "text": "Pass Reception",
-        "abbreviation": "REC"
+        "id": "65",
+        "text": "End of Half",
+        "abbreviation": "EH"
        },
-       "text": " (Shotgun) C.Stroud pass short right to W.Marks to PHI 40 for 9 yards (M.Epps).",
+       "text": "END QUARTER 2",
        "scoreValue": 0,
        "team": {
         "id": "34"
        },
        "probability": {
         "tiePercentage": 0.0,
-        "homeWinPercentage": 0.2648,
-        "awayWinPercentage": 0.7352000000000001,
+        "homeWinPercentage": 0.2404,
+        "awayWinPercentage": 0.7596,
         "secondsLeft": 0
        },
-       "statYardage": 9,
+       "statYardage": 0,
        "drive": {
-        "description": "2 plays, 2 yards, 0:19",
+        "description": "7 plays, 27 yards, 1:06",
         "start": {
          "yardLine": 51,
          "text": "HOU 49"
         },
+        "end": {
+         "yardLine": 24,
+         "text": "PHI 24"
+        },
         "timeElapsed": {
-         "displayValue": "0:19"
-        }
+         "displayValue": "1:06"
+        },
+        "result": "FG"
        },
        "start": {
-        "yardLine": 49,
+        "yardLine": 65,
         "team": {
          "id": "34"
         }
        },
        "end": {
-        "yardLine": 40,
+        "yardLine": 65,
         "team": {
          "id": "34"
         }
-       },
-       "athletesInvolved": [
-        {
-         "id": "4429059",
-         "fullName": "Woody Marks",
-         "displayName": "Woody Marks",
-         "shortName": "W. Marks",
-         "links": [
-          {
-           "rel": [
-            "playercard",
-            "desktop",
-            "athlete"
-           ],
-           "href": "https://www.espn.com/nfl/player/_/id/4429059/woody-marks"
-          }
-         ],
-         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429059.png",
-         "jersey": "4",
-         "position": "RB",
-         "team": {
-          "id": "34"
-         }
-        }
-       ]
+       }
       },
       "down": 1,
-      "yardLine": 40,
+      "yardLine": 65,
       "distance": 10,
-      "downDistanceText": "1st & 10 at PHI 40",
-      "shortDownDistanceText": "1st & 10",
-      "possessionText": "PHI 40",
       "isRedZone": false,
-      "homeTimeouts": 1,
-      "awayTimeouts": 1,
-      "possession": "34"
+      "homeTimeouts": 3,
+      "awayTimeouts": 3
      },
      "status": {
-      "clock": 43.0,
-      "displayClock": "0:43",
+      "clock": 0.0,
+      "displayClock": "0:00",
       "period": 2,
       "type": {
-       "id": "2",
-       "name": "STATUS_IN_PROGRESS",
+       "id": "23",
+       "name": "STATUS_HALFTIME",
        "state": "in",
        "completed": false,
-       "description": "In Progress",
-       "detail": "0:43 - 2nd Quarter",
-       "shortDetail": "0:43 - 2nd"
+       "description": "Halftime",
+       "detail": "Halftime",
+       "shortDetail": "Halftime"
       },
       "isTBDFlex": false
      },
@@ -729,7 +706,7 @@
        "abbreviation": "PYDS",
        "leaders": [
         {
-         "displayValue": "8/13, 43 YDS, 1 TD",
+         "displayValue": "9/15, 52 YDS, 1 TD",
          "value": 52.0,
          "athlete": {
           "id": "4432577",
@@ -932,17 +909,17 @@
     }
    },
    "status": {
-    "clock": 43.0,
-    "displayClock": "0:43",
+    "clock": 0.0,
+    "displayClock": "0:00",
     "period": 2,
     "type": {
-     "id": "2",
-     "name": "STATUS_IN_PROGRESS",
+     "id": "23",
+     "name": "STATUS_HALFTIME",
      "state": "in",
      "completed": false,
-     "description": "In Progress",
-     "detail": "0:43 - 2nd Quarter",
-     "shortDetail": "0:43 - 2nd"
+     "description": "Halftime",
+     "detail": "Halftime",
+     "shortDetail": "Halftime"
     }
    }
   },
@@ -1764,7 +1741,7 @@
         },
         "away": {
          "close": {
-          "odds": "+145",
+          "odds": "+146",
           "link": {
            "language": "en-US",
            "rel": [
