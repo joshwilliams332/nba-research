@@ -445,8 +445,6 @@
      "homeShootoutScore": "0",
      "awayShootoutScore": "0",
      "gameResult": "L",
-     "leagueName": "National Football League",
-     "leagueAbbreviation": "NFL",
      "opponent": {
       "id": "34",
       "uid": "s:20~l:28~t:34",
@@ -511,7 +509,9 @@
        }
       ]
      },
-     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png"
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
+     "leagueName": "National Football League",
+     "leagueAbbreviation": "NFL"
     },
     {
      "id": "401873088",
@@ -534,8 +534,6 @@
      "homeShootoutScore": "0",
      "awayShootoutScore": "0",
      "gameResult": "L",
-     "leagueName": "National Football League",
-     "leagueAbbreviation": "NFL",
      "opponent": {
       "id": "19",
       "uid": "s:20~l:28~t:19",
@@ -600,7 +598,9 @@
        }
       ]
      },
-     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png"
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
+     "leagueName": "National Football League",
+     "leagueAbbreviation": "NFL"
     },
     {
      "id": "401873114",
@@ -712,8 +712,6 @@
      "homeShootoutScore": "0",
      "awayShootoutScore": "0",
      "gameResult": "L",
-     "leagueName": "National Football League",
-     "leagueAbbreviation": "NFL",
      "opponent": {
       "id": "10",
       "uid": "s:20~l:28~t:10",
@@ -778,7 +776,9 @@
        }
       ]
      },
-     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png"
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
+     "leagueName": "National Football League",
+     "leagueAbbreviation": "NFL"
     }
    ]
   },
@@ -959,8 +959,6 @@
      "homeShootoutScore": "0",
      "awayShootoutScore": "0",
      "gameResult": "W",
-     "leagueName": "National Football League",
-     "leagueAbbreviation": "NFL",
      "opponent": {
       "id": "18",
       "uid": "s:20~l:28~t:18",
@@ -1025,7 +1023,9 @@
        }
       ]
      },
-     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png"
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
+     "leagueName": "National Football League",
+     "leagueAbbreviation": "NFL"
     },
     {
      "id": "401873097",
@@ -1048,8 +1048,6 @@
      "homeShootoutScore": "0",
      "awayShootoutScore": "0",
      "gameResult": "L",
-     "leagueName": "National Football League",
-     "leagueAbbreviation": "NFL",
      "opponent": {
       "id": "5",
       "uid": "s:20~l:28~t:5",
@@ -1114,7 +1112,9 @@
        }
       ]
      },
-     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png"
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
+     "leagueName": "National Football League",
+     "leagueAbbreviation": "NFL"
     },
     {
      "id": "401873119",
@@ -1226,8 +1226,6 @@
      "homeShootoutScore": "0",
      "awayShootoutScore": "0",
      "gameResult": "L",
-     "leagueName": "National Football League",
-     "leagueAbbreviation": "NFL",
      "opponent": {
       "id": "29",
       "uid": "s:20~l:28~t:29",
@@ -1292,7 +1290,9 @@
        }
       ]
      },
-     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png"
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
+     "leagueName": "National Football League",
+     "leagueAbbreviation": "NFL"
     }
    ]
   }
@@ -1804,27 +1804,27 @@
          "displayName": "Running Back",
          "abbreviation": "RB"
         },
-        "status": "Questionable",
+        "status": "Out",
         "injuries": {
-         "status": "Questionable",
-         "date": "2026-12-26T19:10Z",
+         "status": "Out",
+         "date": "2026-12-26T20:08Z",
          "type": {
-          "id": "2",
-          "name": "INJURY_STATUS_QUESTIONABLE",
-          "description": "questionable",
-          "abbreviation": "Q"
+          "id": "4",
+          "name": "INJURY_STATUS_OUT",
+          "description": "out",
+          "abbreviation": "O"
          },
          "details": {
           "fantasyStatus": {
-           "description": "QUESTIONABLE",
-           "abbreviation": "QUESTIONABLE",
-           "displayDescription": "Questionable"
+           "description": "INACTIVE",
+           "abbreviation": "INACTIVE",
+           "displayDescription": "Inactive"
           },
           "type": "Ankle",
           "location": "Leg",
           "detail": "Sprain",
           "side": "Left",
-          "returnDate": "2026-12-26"
+          "returnDate": "2026-12-31"
          }
         }
        },
@@ -2076,7 +2076,7 @@
    "injuries": [
     {
      "status": "Out",
-     "date": "2026-12-24T18:09Z",
+     "date": "2026-12-26T20:04Z",
      "athlete": {
       "id": "4682909",
       "uid": "s:20~l:28~a:4682909",
@@ -2124,9 +2124,9 @@
      },
      "details": {
       "fantasyStatus": {
-       "description": "OUT",
-       "abbreviation": "OUT",
-       "displayDescription": "Out"
+       "description": "INACTIVE",
+       "abbreviation": "INACTIVE",
+       "displayDescription": "Inactive"
       },
       "type": "Concussion",
       "location": "Head",
@@ -2136,16 +2136,16 @@
      }
     },
     {
-     "status": "Injured Reserve",
-     "date": "2026-12-22T19:32Z",
+     "status": "Out",
+     "date": "2026-12-26T20:04Z",
      "athlete": {
-      "id": "4870598",
-      "uid": "s:20~l:28~a:4870598",
-      "guid": "5b74a91a-8f9e-38df-a824-8e475b5a9ca8",
-      "lastName": "Allen",
-      "fullName": "CJ Allen",
-      "displayName": "CJ Allen",
-      "shortName": "C. Allen",
+      "id": "4700676",
+      "uid": "s:20~l:28~a:4700676",
+      "guid": "1a25dafd-34f3-3ddc-86a5-c57b013d26d3",
+      "lastName": "Ravenell",
+      "fullName": "C.J. Ravenell",
+      "displayName": "C.J. Ravenell",
+      "shortName": "C.J. Ravenell",
       "links": [
        {
         "rel": [
@@ -2153,60 +2153,57 @@
          "desktop",
          "athlete"
         ],
-        "href": "https://www.espn.com/nfl/player/_/id/4870598/cj-allen",
+        "href": "https://www.espn.com/nfl/player/_/id/4700676/cj-ravenell",
         "text": "Player Card"
        }
       ],
       "headshot": {
-       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4870598.png",
-       "alt": "CJ Allen"
+       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4700676.png",
+       "alt": "C.J. Ravenell"
       },
-      "jersey": "53",
+      "jersey": "99",
       "position": {
-       "name": "Linebacker",
-       "displayName": "Linebacker",
-       "abbreviation": "LB"
+       "name": "Defensive End",
+       "displayName": "Defensive End",
+       "abbreviation": "DE"
       },
       "collegeAthlete": {
-       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/4870598?lang=en&region=us"
+       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/4700676?lang=en&region=us"
       },
       "status": {
-       "id": "13",
-       "name": "Day-To-Day",
-       "type": "day-to-day",
-       "abbreviation": "Day-To-Day"
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
       }
      },
      "type": {
-      "id": "5",
-      "name": "INJURY_STATUS_IR",
-      "description": "Injured Reserve",
-      "abbreviation": "IR"
+      "id": "4",
+      "name": "INJURY_STATUS_OUT",
+      "description": "out",
+      "abbreviation": "O"
      },
      "details": {
       "fantasyStatus": {
-       "description": "IR",
-       "abbreviation": "IR",
-       "displayDescription": "IR"
+       "description": "INACTIVE",
+       "abbreviation": "INACTIVE",
+       "displayDescription": "Inactive"
       },
-      "type": "Hamstring",
-      "location": "Leg",
-      "detail": "Not Specified",
-      "side": "Right",
-      "returnDate": "2027-02-15"
+      "type": "Coach's Decision",
+      "location": "Other"
      }
     },
     {
-     "status": "Injured Reserve",
-     "date": "2026-12-22T19:24Z",
+     "status": "Out",
+     "date": "2026-12-26T20:04Z",
      "athlete": {
-      "id": "4058825",
-      "uid": "s:20~l:28~a:4058825",
-      "guid": "f428c5d7-943a-6fa1-1452-8aaa6bb1f072",
-      "lastName": "Stewart",
-      "fullName": "Grover Stewart",
-      "displayName": "Grover Stewart",
-      "shortName": "G. Stewart",
+      "id": "4696488",
+      "uid": "s:20~l:28~a:4696488",
+      "guid": "9f780b21-90bc-31c8-b438-84c8a89b0716",
+      "lastName": "Kilty",
+      "fullName": "Easton Kilty",
+      "displayName": "Easton Kilty",
+      "shortName": "E. Kilty",
       "links": [
        {
         "rel": [
@@ -2214,60 +2211,57 @@
          "desktop",
          "athlete"
         ],
-        "href": "https://www.espn.com/nfl/player/_/id/4058825/grover-stewart",
+        "href": "https://www.espn.com/nfl/player/_/id/4696488/easton-kilty",
         "text": "Player Card"
        }
       ],
       "headshot": {
-       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4058825.png",
-       "alt": "Grover Stewart"
+       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4696488.png",
+       "alt": "Easton Kilty"
       },
-      "jersey": "90",
+      "jersey": "64",
       "position": {
-       "name": "Defensive Tackle",
-       "displayName": "Defensive Tackle",
-       "abbreviation": "DT"
+       "name": "Guard",
+       "displayName": "Guard",
+       "abbreviation": "G"
       },
       "collegeAthlete": {
-       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/4058825?lang=en&region=us"
+       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/4696488?lang=en&region=us"
       },
       "status": {
-       "id": "13",
-       "name": "Day-To-Day",
-       "type": "day-to-day",
-       "abbreviation": "Day-To-Day"
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
       }
      },
      "type": {
-      "id": "5",
-      "name": "INJURY_STATUS_IR",
-      "description": "Injured Reserve",
-      "abbreviation": "IR"
+      "id": "4",
+      "name": "INJURY_STATUS_OUT",
+      "description": "out",
+      "abbreviation": "O"
      },
      "details": {
       "fantasyStatus": {
-       "description": "IR",
-       "abbreviation": "IR",
-       "displayDescription": "IR"
+       "description": "INACTIVE",
+       "abbreviation": "INACTIVE",
+       "displayDescription": "Inactive"
       },
-      "type": "Calf",
-      "location": "Leg",
-      "detail": "Not Specified",
-      "side": "Not Specified",
-      "returnDate": "2027-02-15"
+      "type": "Coach's Decision",
+      "location": "Other"
      }
     },
     {
-     "status": "Injured Reserve",
-     "date": "2026-12-22T16:45Z",
+     "status": "Out",
+     "date": "2026-12-26T20:04Z",
      "athlete": {
-      "id": "4360078",
-      "uid": "s:20~l:28~a:4360078",
-      "guid": "b6d37bf2-1fa1-1415-1323-5506b68a7206",
-      "lastName": "Pierce",
-      "fullName": "Alec Pierce",
-      "displayName": "Alec Pierce",
-      "shortName": "A. Pierce",
+      "id": "4570577",
+      "uid": "s:20~l:28~a:4570577",
+      "guid": "9f95d76a-0ded-e6aa-3bbd-16efda94fbcf",
+      "lastName": "Morris",
+      "fullName": "Wanya Morris",
+      "displayName": "Wanya Morris",
+      "shortName": "W. Morris",
       "links": [
        {
         "rel": [
@@ -2275,108 +2269,103 @@
          "desktop",
          "athlete"
         ],
-        "href": "https://www.espn.com/nfl/player/_/id/4360078/alec-pierce",
+        "href": "https://www.espn.com/nfl/player/_/id/4570577/wanya-morris",
         "text": "Player Card"
        }
       ],
       "headshot": {
-       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4360078.png",
-       "alt": "Alec Pierce"
+       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4570577.png",
+       "alt": "Wanya Morris"
       },
-      "jersey": "14",
+      "jersey": "73",
       "position": {
-       "name": "Wide Receiver",
-       "displayName": "Wide Receiver",
-       "abbreviation": "WR"
+       "name": "Offensive Tackle",
+       "displayName": "Offensive Tackle",
+       "abbreviation": "OT"
       },
       "collegeAthlete": {
-       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/4360078?lang=en&region=us"
+       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/4570577?lang=en&region=us"
       },
       "status": {
-       "id": "13",
-       "name": "Day-To-Day",
-       "type": "day-to-day",
-       "abbreviation": "Day-To-Day"
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
       }
      },
      "type": {
-      "id": "5",
-      "name": "INJURY_STATUS_IR",
-      "description": "Injured Reserve",
-      "abbreviation": "IR"
+      "id": "4",
+      "name": "INJURY_STATUS_OUT",
+      "description": "out",
+      "abbreviation": "O"
      },
      "details": {
       "fantasyStatus": {
-       "description": "IR",
-       "abbreviation": "IR",
-       "displayDescription": "IR"
+       "description": "INACTIVE",
+       "abbreviation": "INACTIVE",
+       "displayDescription": "Inactive"
       },
-      "type": "Heel",
-      "location": "Leg",
-      "detail": "Not Specified",
-      "side": "Left",
+      "type": "Coach's Decision",
+      "location": "Other"
+     }
+    },
+    {
+     "status": "Out",
+     "date": "2026-12-26T20:04Z",
+     "athlete": {
+      "id": "4039034",
+      "uid": "s:20~l:28~a:4039034",
+      "guid": "9a0bbaa8-fa55-fd5f-49b9-be229fb0f9a9",
+      "lastName": "Buechele",
+      "fullName": "Shane Buechele",
+      "displayName": "Shane Buechele",
+      "shortName": "S. Buechele",
+      "links": [
+       {
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4039034/shane-buechele",
+        "text": "Player Card"
+       }
+      ],
+      "headshot": {
+       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4039034.png",
+       "alt": "Shane Buechele"
+      },
+      "jersey": "4",
+      "position": {
+       "name": "Quarterback",
+       "displayName": "Quarterback",
+       "abbreviation": "QB"
+      },
+      "collegeAthlete": {
+       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/4039034?lang=en&region=us"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "type": {
+      "id": "4",
+      "name": "INJURY_STATUS_OUT",
+      "description": "out",
+      "abbreviation": "O"
+     },
+     "details": {
+      "fantasyStatus": {
+       "description": "INACTIVE",
+       "abbreviation": "INACTIVE",
+       "displayDescription": "Inactive"
+      },
+      "type": "Coach's Decision",
+      "location": "Other",
       "returnDate": "2027-01-03"
-     }
-    },
-    {
-     "status": "Injured Reserve",
-     "date": "2026-12-19T22:35Z",
-     "athlete": {
-      "id": "4362523",
-      "uid": "s:20~l:28~a:4362523",
-      "guid": "4933a44a-e199-f80a-4add-35eb73d39175",
-      "lastName": "Mallory",
-      "fullName": "Will Mallory",
-      "displayName": "Will Mallory",
-      "shortName": "W. Mallory",
-      "links": [
-       {
-        "rel": [
-         "playercard",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/_/id/4362523/will-mallory",
-        "text": "Player Card"
-       }
-      ],
-      "headshot": {
-       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4362523.png",
-       "alt": "Will Mallory"
-      },
-      "jersey": "86",
-      "position": {
-       "name": "Tight End",
-       "displayName": "Tight End",
-       "abbreviation": "TE"
-      },
-      "collegeAthlete": {
-       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/4362523?lang=en&region=us"
-      },
-      "status": {
-       "id": "13",
-       "name": "Day-To-Day",
-       "type": "day-to-day",
-       "abbreviation": "Day-To-Day"
-      }
-     },
-     "type": {
-      "id": "5",
-      "name": "INJURY_STATUS_IR",
-      "description": "Injured Reserve",
-      "abbreviation": "IR"
-     },
-     "details": {
-      "fantasyStatus": {
-       "description": "IR",
-       "abbreviation": "IR",
-       "displayDescription": "IR"
-      },
-      "type": "Hamstring",
-      "location": "Leg",
-      "detail": "Not Specified",
-      "side": "Not Specified",
-      "returnDate": "2027-02-15"
      }
     }
    ]
@@ -2448,191 +2437,8 @@
    },
    "injuries": [
     {
-     "status": "Questionable",
-     "date": "2026-12-26T19:10Z",
-     "athlete": {
-      "id": "4362238",
-      "uid": "s:20~l:28~a:4362238",
-      "guid": "07049770-8e6a-c054-e9f3-0a204d623b57",
-      "lastName": "Brown",
-      "fullName": "Chase Brown",
-      "displayName": "Chase Brown",
-      "shortName": "C. Brown",
-      "links": [
-       {
-        "rel": [
-         "playercard",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/_/id/4362238/chase-brown",
-        "text": "Player Card"
-       }
-      ],
-      "headshot": {
-       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4362238.png",
-       "alt": "Chase Brown"
-      },
-      "jersey": "30",
-      "position": {
-       "name": "Running Back",
-       "displayName": "Running Back",
-       "abbreviation": "RB"
-      },
-      "collegeAthlete": {
-       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/4362238?lang=en&region=us"
-      },
-      "status": {
-       "id": "1",
-       "name": "Active",
-       "type": "active",
-       "abbreviation": "Active"
-      }
-     },
-     "type": {
-      "id": "2",
-      "name": "INJURY_STATUS_QUESTIONABLE",
-      "description": "questionable",
-      "abbreviation": "Q"
-     },
-     "details": {
-      "fantasyStatus": {
-       "description": "QUESTIONABLE",
-       "abbreviation": "QUESTIONABLE",
-       "displayDescription": "Questionable"
-      },
-      "type": "Ankle",
-      "location": "Leg",
-      "detail": "Sprain",
-      "side": "Left",
-      "returnDate": "2026-12-26"
-     }
-    },
-    {
-     "status": "Injured Reserve",
-     "date": "2026-12-26T05:11Z",
-     "athlete": {
-      "id": "4401811",
-      "uid": "s:20~l:28~a:4401811",
-      "guid": "43c92111-cea3-95ca-e8dd-e53a8904a622",
-      "lastName": "Dugger",
-      "fullName": "Kyle Dugger",
-      "displayName": "Kyle Dugger",
-      "shortName": "K. Dugger",
-      "links": [
-       {
-        "rel": [
-         "playercard",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/_/id/4401811/kyle-dugger",
-        "text": "Player Card"
-       }
-      ],
-      "headshot": {
-       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4401811.png",
-       "alt": "Kyle Dugger"
-      },
-      "jersey": "29",
-      "position": {
-       "name": "Safety",
-       "displayName": "Safety",
-       "abbreviation": "S"
-      },
-      "collegeAthlete": {
-       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/4401811?lang=en&region=us"
-      },
-      "status": {
-       "id": "13",
-       "name": "Day-To-Day",
-       "type": "day-to-day",
-       "abbreviation": "Day-To-Day"
-      }
-     },
-     "type": {
-      "id": "5",
-      "name": "INJURY_STATUS_IR",
-      "description": "Injured Reserve",
-      "abbreviation": "IR"
-     },
-     "details": {
-      "fantasyStatus": {
-       "description": "IR",
-       "abbreviation": "IR",
-       "displayDescription": "IR"
-      },
-      "type": "Ankle",
-      "location": "Leg",
-      "detail": "Not Specified",
-      "side": "Not Specified",
-      "returnDate": "2027-01-23"
-     }
-    },
-    {
-     "status": "Questionable",
-     "date": "2026-12-26T05:08Z",
-     "athlete": {
-      "id": "3051746",
-      "uid": "s:20~l:28~a:3051746",
-      "guid": "1c609219-3fa9-8d64-ee51-38b71cea7a0f",
-      "lastName": "Burks",
-      "fullName": "Oren Burks",
-      "displayName": "Oren Burks",
-      "shortName": "O. Burks",
-      "links": [
-       {
-        "rel": [
-         "playercard",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/_/id/3051746/oren-burks",
-        "text": "Player Card"
-       }
-      ],
-      "headshot": {
-       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/3051746.png",
-       "alt": "Oren Burks"
-      },
-      "jersey": "42",
-      "position": {
-       "name": "Linebacker",
-       "displayName": "Linebacker",
-       "abbreviation": "LB"
-      },
-      "collegeAthlete": {
-       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/549968?lang=en&region=us"
-      },
-      "status": {
-       "id": "1",
-       "name": "Active",
-       "type": "active",
-       "abbreviation": "Active"
-      }
-     },
-     "type": {
-      "id": "2",
-      "name": "INJURY_STATUS_QUESTIONABLE",
-      "description": "questionable",
-      "abbreviation": "Q"
-     },
-     "details": {
-      "fantasyStatus": {
-       "description": "QUESTIONABLE",
-       "abbreviation": "QUESTIONABLE",
-       "displayDescription": "Questionable"
-      },
-      "type": "Groin",
-      "location": "Groin",
-      "detail": "Not Specified",
-      "side": "Not Specified",
-      "returnDate": "2026-12-26"
-     }
-    },
-    {
-     "status": "Questionable",
-     "date": "2026-12-24T20:31Z",
+     "status": "Out",
+     "date": "2026-12-26T20:17Z",
      "athlete": {
       "id": "5092508",
       "uid": "s:20~l:28~a:5092508",
@@ -2673,16 +2479,16 @@
       }
      },
      "type": {
-      "id": "2",
-      "name": "INJURY_STATUS_QUESTIONABLE",
-      "description": "questionable",
-      "abbreviation": "Q"
+      "id": "4",
+      "name": "INJURY_STATUS_OUT",
+      "description": "out",
+      "abbreviation": "O"
      },
      "details": {
       "fantasyStatus": {
-       "description": "QUESTIONABLE",
-       "abbreviation": "QUESTIONABLE",
-       "displayDescription": "Questionable"
+       "description": "INACTIVE",
+       "abbreviation": "INACTIVE",
+       "displayDescription": "Inactive"
       },
       "type": "Ribs",
       "location": "Torso",
@@ -2692,16 +2498,16 @@
      }
     },
     {
-     "status": "Questionable",
-     "date": "2026-12-24T20:07Z",
+     "status": "Out",
+     "date": "2026-12-26T20:08Z",
      "athlete": {
-      "id": "3054840",
-      "uid": "s:20~l:28~a:3054840",
-      "guid": "2ae24478-555a-120e-32f7-8408a43a24d6",
-      "lastName": "Allen",
-      "fullName": "Jonathan Allen",
-      "displayName": "Jonathan Allen",
-      "shortName": "J. Allen",
+      "id": "4362238",
+      "uid": "s:20~l:28~a:4362238",
+      "guid": "07049770-8e6a-c054-e9f3-0a204d623b57",
+      "lastName": "Brown",
+      "fullName": "Chase Brown",
+      "displayName": "Chase Brown",
+      "shortName": "C. Brown",
       "links": [
        {
         "rel": [
@@ -2709,22 +2515,22 @@
          "desktop",
          "athlete"
         ],
-        "href": "https://www.espn.com/nfl/player/_/id/3054840/jonathan-allen",
+        "href": "https://www.espn.com/nfl/player/_/id/4362238/chase-brown",
         "text": "Player Card"
        }
       ],
       "headshot": {
-       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/3054840.png",
-       "alt": "Jonathan Allen"
+       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4362238.png",
+       "alt": "Chase Brown"
       },
-      "jersey": "93",
+      "jersey": "30",
       "position": {
-       "name": "Defensive Tackle",
-       "displayName": "Defensive Tackle",
-       "abbreviation": "DT"
+       "name": "Running Back",
+       "displayName": "Running Back",
+       "abbreviation": "RB"
       },
       "collegeAthlete": {
-       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/551288?lang=en&region=us"
+       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/4362238?lang=en&region=us"
       },
       "status": {
        "id": "1",
@@ -2734,20 +2540,199 @@
       }
      },
      "type": {
-      "id": "2",
-      "name": "INJURY_STATUS_QUESTIONABLE",
-      "description": "questionable",
-      "abbreviation": "Q"
+      "id": "4",
+      "name": "INJURY_STATUS_OUT",
+      "description": "out",
+      "abbreviation": "O"
      },
      "details": {
       "fantasyStatus": {
-       "description": "QUESTIONABLE",
-       "abbreviation": "QUESTIONABLE",
-       "displayDescription": "Questionable"
+       "description": "INACTIVE",
+       "abbreviation": "INACTIVE",
+       "displayDescription": "Inactive"
       },
-      "type": "Personal",
-      "location": "Other",
-      "returnDate": "2026-12-26"
+      "type": "Ankle",
+      "location": "Leg",
+      "detail": "Sprain",
+      "side": "Left",
+      "returnDate": "2026-12-31"
+     }
+    },
+    {
+     "status": "Out",
+     "date": "2026-12-26T20:06Z",
+     "athlete": {
+      "id": "5081542",
+      "uid": "s:20~l:28~a:5081542",
+      "guid": "3bef4e8e-0c19-371f-a5e5-88040e1b94ab",
+      "lastName": "Robinson",
+      "fullName": "Landon Robinson",
+      "displayName": "Landon Robinson",
+      "shortName": "L. Robinson",
+      "links": [
+       {
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/5081542/landon-robinson",
+        "text": "Player Card"
+       }
+      ],
+      "headshot": {
+       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/5081542.png",
+       "alt": "Landon Robinson"
+      },
+      "jersey": "96",
+      "position": {
+       "name": "Defensive Tackle",
+       "displayName": "Defensive Tackle",
+       "abbreviation": "DT"
+      },
+      "collegeAthlete": {
+       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/5081542?lang=en&region=us"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "type": {
+      "id": "4",
+      "name": "INJURY_STATUS_OUT",
+      "description": "out",
+      "abbreviation": "O"
+     },
+     "details": {
+      "fantasyStatus": {
+       "description": "INACTIVE",
+       "abbreviation": "INACTIVE",
+       "displayDescription": "Inactive"
+      },
+      "type": "Coach's Decision",
+      "location": "Other"
+     }
+    },
+    {
+     "status": "Out",
+     "date": "2026-12-26T20:06Z",
+     "athlete": {
+      "id": "4689117",
+      "uid": "s:20~l:28~a:4689117",
+      "guid": "b1de4276-e392-34ce-9271-b3312eaeebe0",
+      "lastName": "Parker II",
+      "fullName": "Brian Parker II",
+      "displayName": "Brian Parker II",
+      "shortName": "B. Parker II",
+      "links": [
+       {
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4689117/brian-parker-ii",
+        "text": "Player Card"
+       }
+      ],
+      "headshot": {
+       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4689117.png",
+       "alt": "Brian Parker II"
+      },
+      "jersey": "62",
+      "position": {
+       "name": "Offensive Tackle",
+       "displayName": "Offensive Tackle",
+       "abbreviation": "OT"
+      },
+      "collegeAthlete": {
+       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/4689117?lang=en&region=us"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "type": {
+      "id": "4",
+      "name": "INJURY_STATUS_OUT",
+      "description": "out",
+      "abbreviation": "O"
+     },
+     "details": {
+      "fantasyStatus": {
+       "description": "INACTIVE",
+       "abbreviation": "INACTIVE",
+       "displayDescription": "Inactive"
+      },
+      "type": "Coach's Decision",
+      "location": "Other"
+     }
+    },
+    {
+     "status": "Out",
+     "date": "2026-12-26T20:06Z",
+     "athlete": {
+      "id": "4430065",
+      "uid": "s:20~l:28~a:4430065",
+      "guid": "dc16214a-c672-34f1-a61a-b8d27c9fd560",
+      "lastName": "Johnson",
+      "fullName": "Cedric Johnson",
+      "displayName": "Cedric Johnson",
+      "shortName": "C. Johnson",
+      "links": [
+       {
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4430065/cedric-johnson",
+        "text": "Player Card"
+       }
+      ],
+      "headshot": {
+       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4430065.png",
+       "alt": "Cedric Johnson"
+      },
+      "jersey": "52",
+      "position": {
+       "name": "Defensive End",
+       "displayName": "Defensive End",
+       "abbreviation": "DE"
+      },
+      "collegeAthlete": {
+       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/4430065?lang=en&region=us"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "type": {
+      "id": "4",
+      "name": "INJURY_STATUS_OUT",
+      "description": "out",
+      "abbreviation": "O"
+     },
+     "details": {
+      "fantasyStatus": {
+       "description": "INACTIVE",
+       "abbreviation": "INACTIVE",
+       "displayDescription": "Inactive"
+      },
+      "type": "Shoulder",
+      "location": "Arm",
+      "detail": "Not Specified",
+      "side": "Not Specified",
+      "returnDate": "2026-12-31"
      }
     }
    ]
@@ -2783,7 +2768,7 @@
    "awayTeamOdds": {
     "favorite": true,
     "underdog": false,
-    "moneyLine": -459,
+    "moneyLine": -471,
     "spreadOdds": -111.0,
     "team": {
      "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2026/teams/4?lang=en&region=us"
@@ -2794,7 +2779,7 @@
    "homeTeamOdds": {
     "favorite": false,
     "underdog": true,
-    "moneyLine": 356,
+    "moneyLine": 364,
     "spreadOdds": -108.0,
     "team": {
      "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2026/teams/11?lang=en&region=us"
@@ -2966,7 +2951,7 @@
     "shortDisplayName": "ML",
     "home": {
      "close": {
-      "odds": "+356",
+      "odds": "+364",
       "link": {
        "language": "en-US",
        "rel": [
@@ -2998,7 +2983,7 @@
     },
     "away": {
      "close": {
-      "odds": "-459",
+      "odds": "-471",
       "link": {
        "language": "en-US",
        "rel": [
@@ -3338,7 +3323,6 @@
    "records": []
   }
  ],
- "winprobability": [],
  "predictor": {
   "header": "Matchup Predictor",
   "homeTeam": {
@@ -3350,6 +3334,7 @@
    "gameProjection": "67.1"
   }
  },
+ "winprobability": [],
  "news": {
   "header": "NFL News",
   "link": {
@@ -4321,8 +4306,8 @@
     "type": "Story",
     "headline": "Fantasy football Week 16 inactives: Who is playing, who is out for Saturday's games",
     "description": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-    "lastModified": "2026-12-26T19:46:24Z",
-    "published": "2026-12-26T19:46:24Z",
+    "lastModified": "2026-12-26T20:23:43Z",
+    "published": "2026-12-26T20:23:43Z",
     "images": [
      {
       "dataSourceIdentifier": "581316f8803bb",
@@ -4474,8 +4459,8 @@
     "type": "HeadlineNews",
     "headline": "Panthers activate veteran lineman Ickey Ekwonu from PUP list",
     "description": "Panthers left tackle Ickey Ekwonu has made his long-awaited return to the 53-man roster in time for Sunday's road matchup against the Steelers.",
-    "lastModified": "2026-12-26T20:03:58Z",
-    "published": "2026-12-26T20:03:58Z",
+    "lastModified": "2026-12-26T20:21:14Z",
+    "published": "2026-12-26T20:21:14Z",
     "images": [
      {
       "dataSourceIdentifier": "7fbd7ed819e48",
@@ -6381,7 +6366,7 @@
       "awayTeamOdds": {
        "favorite": true,
        "underdog": false,
-       "moneyLine": -459,
+       "moneyLine": -471,
        "spreadOdds": -111.0,
        "open": {
         "favorite": true,
@@ -6421,11 +6406,11 @@
         },
         "moneyLine": {
          "value": 1.21,
-         "displayValue": "100/459",
-         "alternateDisplayValue": "-459",
+         "displayValue": "100/471",
+         "alternateDisplayValue": "-471",
          "decimal": 1.21,
-         "fraction": "100/459",
-         "american": "-459"
+         "fraction": "100/471",
+         "american": "-471"
         }
        },
        "team": {
@@ -6435,7 +6420,7 @@
       "homeTeamOdds": {
        "favorite": false,
        "underdog": true,
-       "moneyLine": 356,
+       "moneyLine": 364,
        "spreadOdds": -108.0,
        "open": {
         "favorite": false,
@@ -6474,12 +6459,12 @@
          "american": "-108"
         },
         "moneyLine": {
-         "value": 4.56,
-         "displayValue": "89/25",
-         "alternateDisplayValue": "+356",
-         "decimal": 4.56,
-         "fraction": "89/25",
-         "american": "+356"
+         "value": 4.64,
+         "displayValue": "91/25",
+         "alternateDisplayValue": "+364",
+         "decimal": 4.64,
+         "fraction": "91/25",
+         "american": "+364"
         }
        },
        "team": {
@@ -6631,14 +6616,14 @@
        },
        {
         "type": {
-         "id": "11",
-         "name": "Total Carries (incl. overtime)"
+         "id": "12",
+         "name": "Total Rushing Yards (incl. overtime)"
         }
        },
        {
         "type": {
-         "id": "11",
-         "name": "Total Carries (incl. overtime)"
+         "id": "12",
+         "name": "Total Rushing Yards (incl. overtime)"
         }
        },
        {
@@ -6937,6 +6922,49 @@
      ]
     }
    ]
+  }
+ },
+ "ticketsInfo": {
+  "tickets": [
+   {
+    "ticketName": "All NFL Tickets",
+    "ticketLink": "https://www.vividseats.com/nfl/?wsUser=717",
+    "type": "league"
+   },
+   {
+    "ticketName": "All Colts Tickets",
+    "ticketLink": "https://www.vividseats.com/indianapolis-colts-tickets--sports-nfl-football/performer/370?wsUser=717",
+    "type": "team"
+   },
+   {
+    "ticketName": "12/26 vs Bengals 182 tickets left",
+    "ticketLink": "https://www.vividseats.com/indianapolis-colts-tickets-indianapolis-lucas-oil-stadium-3-5-2026/production/6490117?wsUser=717",
+    "type": "event"
+   },
+   {
+    "ticketName": "1/3 @ Browns 7503 tickets left",
+    "ticketLink": "https://www.vividseats.com/cleveland-browns-tickets-cleveland-huntington-bank-field-3-5-2026/production/6489430?wsUser=717",
+    "type": "event"
+   },
+   {
+    "ticketName": "1/10 vs Jaguars 4464 tickets left",
+    "ticketLink": "https://www.vividseats.com/indianapolis-colts-tickets-indianapolis-lucas-oil-stadium-3-2-2026/production/6490111?wsUser=717",
+    "type": "event"
+   }
+  ],
+  "seatSituation": {
+   "opponentTeamName": "Bengals",
+   "currentTeamName": "Colts",
+   "venueName": "Lucas Oil Stadium",
+   "summary": "Tickets as low as $264",
+   "date": "2026-12-26T21:30Z",
+   "dateDay": "Sat",
+   "homeAway": "home",
+   "eventLink": "https://www.vividseats.com/indianapolis-colts-tickets-indianapolis-lucas-oil-stadium-3-5-2026/production/6490117?wsUser=717",
+   "venueLink": "https://www.vividseats.com/lucas-oil-stadium-tickets/venue/5647?wsUser=717",
+   "genericLink": "https://www.vividseats.com/?wsUser=717",
+   "teamLink": "https://www.vividseats.com/indianapolis-colts-tickets--sports-nfl-football/performer/370?wsUser=717",
+   "timeValid": true
   }
  },
  "article": {
@@ -7382,49 +7410,6 @@
   "premium": false
  },
  "wallclockAvailable": false,
- "ticketsInfo": {
-  "tickets": [
-   {
-    "ticketName": "All NFL Tickets",
-    "ticketLink": "https://www.vividseats.com/nfl/?wsUser=717",
-    "type": "league"
-   },
-   {
-    "ticketName": "All Colts Tickets",
-    "ticketLink": "https://www.vividseats.com/indianapolis-colts-tickets--sports-nfl-football/performer/370?wsUser=717",
-    "type": "team"
-   },
-   {
-    "ticketName": "12/26 vs Bengals 290 tickets left",
-    "ticketLink": "https://www.vividseats.com/indianapolis-colts-tickets-indianapolis-lucas-oil-stadium-3-5-2026/production/6490117?wsUser=717",
-    "type": "event"
-   },
-   {
-    "ticketName": "1/3 @ Browns 7503 tickets left",
-    "ticketLink": "https://www.vividseats.com/cleveland-browns-tickets-cleveland-huntington-bank-field-3-5-2026/production/6489430?wsUser=717",
-    "type": "event"
-   },
-   {
-    "ticketName": "1/10 vs Jaguars 4464 tickets left",
-    "ticketLink": "https://www.vividseats.com/indianapolis-colts-tickets-indianapolis-lucas-oil-stadium-3-2-2026/production/6490111?wsUser=717",
-    "type": "event"
-   }
-  ],
-  "seatSituation": {
-   "opponentTeamName": "Bengals",
-   "currentTeamName": "Colts",
-   "venueName": "Lucas Oil Stadium",
-   "summary": "Tickets as low as $235",
-   "date": "2026-12-26T21:30Z",
-   "dateDay": "Sat",
-   "homeAway": "home",
-   "eventLink": "https://www.vividseats.com/indianapolis-colts-tickets-indianapolis-lucas-oil-stadium-3-5-2026/production/6490117?wsUser=717",
-   "venueLink": "https://www.vividseats.com/lucas-oil-stadium-tickets/venue/5647?wsUser=717",
-   "genericLink": "https://www.vividseats.com/?wsUser=717",
-   "teamLink": "https://www.vividseats.com/indianapolis-colts-tickets--sports-nfl-football/performer/370?wsUser=717",
-   "timeValid": true
-  }
- },
  "meta": {
   "gp_topic": "gp-football-nfl-401873145",
   "gameSwitcherEnabled": true,
