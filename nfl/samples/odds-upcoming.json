@@ -5,25 +5,433 @@
  "pageCount": 1,
  "items": [
   {
-   "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873142/competitions/401873142/odds/100?lang=en&region=us",
+   "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873143/competitions/401873143/odds/100?lang=en&region=us",
    "provider": {
     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/providers/100?lang=en&region=us",
     "id": "100",
     "name": "DraftKings",
     "priority": 1
    },
-   "details": "BUF -3",
-   "overUnder": 53.5,
-   "spread": 3.0,
-   "overOdds": -105.0,
-   "underOdds": -114.0,
+   "details": "SEA -3.5",
+   "overUnder": 37.5,
+   "spread": -3.5,
+   "overOdds": -115.0,
+   "underOdds": -105.0,
    "awayTeamOdds": {
+    "favorite": false,
+    "underdog": true,
+    "moneyLine": 168,
+    "spreadOdds": -106.0,
+    "open": {
+     "favorite": false,
+     "pointSpread": {
+      "alternateDisplayValue": "+1.5",
+      "american": "+1.5"
+     },
+     "spread": {
+      "value": 1.86,
+      "displayValue": "20/23",
+      "alternateDisplayValue": "-115",
+      "decimal": 1.86,
+      "fraction": "20/23",
+      "american": "-115"
+     },
+     "moneyLine": {
+      "value": 2.0,
+      "displayValue": "1/1",
+      "alternateDisplayValue": "+100",
+      "decimal": 2.0,
+      "fraction": "1/1",
+      "american": "+100"
+     }
+    },
+    "close": {
+     "pointSpread": {
+      "alternateDisplayValue": "+3.5",
+      "american": "+3.5"
+     },
+     "spread": {
+      "value": 1.94,
+      "displayValue": "50/53",
+      "alternateDisplayValue": "-106",
+      "decimal": 1.94,
+      "fraction": "50/53",
+      "american": "-106"
+     },
+     "moneyLine": {
+      "value": 2.68,
+      "displayValue": "42/25",
+      "alternateDisplayValue": "+168",
+      "decimal": 2.68,
+      "fraction": "42/25",
+      "american": "+168"
+     }
+    },
+    "current": {
+     "pointSpread": {
+      "alternateDisplayValue": "+3.5",
+      "american": "+3.5"
+     },
+     "spread": {
+      "value": 1.94,
+      "displayValue": "50/53",
+      "alternateDisplayValue": "-106",
+      "decimal": 1.94,
+      "fraction": "50/53",
+      "american": "-106"
+     },
+     "moneyLine": {
+      "value": 2.68,
+      "displayValue": "42/25",
+      "alternateDisplayValue": "+168",
+      "decimal": 2.68,
+      "fraction": "42/25",
+      "american": "+168"
+     }
+    },
+    "team": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/teams/14?lang=en&region=us"
+    }
+   },
+   "homeTeamOdds": {
     "favorite": true,
     "underdog": false,
-    "moneyLine": -171,
-    "spreadOdds": -116.0,
+    "moneyLine": -201,
+    "spreadOdds": -113.0,
     "open": {
      "favorite": true,
+     "pointSpread": {
+      "alternateDisplayValue": "-1.5",
+      "american": "-1.5"
+     },
+     "spread": {
+      "value": 1.95,
+      "displayValue": "20/21",
+      "alternateDisplayValue": "-105",
+      "decimal": 1.95,
+      "fraction": "20/21",
+      "american": "-105"
+     },
+     "moneyLine": {
+      "value": 1.83,
+      "displayValue": "5/6",
+      "alternateDisplayValue": "-120",
+      "decimal": 1.83,
+      "fraction": "5/6",
+      "american": "-120"
+     }
+    },
+    "close": {
+     "pointSpread": {
+      "alternateDisplayValue": "-3.5",
+      "american": "-3.5"
+     },
+     "spread": {
+      "value": 1.88,
+      "displayValue": "100/113",
+      "alternateDisplayValue": "-113",
+      "decimal": 1.88,
+      "fraction": "100/113",
+      "american": "-113"
+     },
+     "moneyLine": {
+      "value": 1.49,
+      "displayValue": "100/201",
+      "alternateDisplayValue": "-201",
+      "decimal": 1.49,
+      "fraction": "100/201",
+      "american": "-201"
+     }
+    },
+    "current": {
+     "pointSpread": {
+      "alternateDisplayValue": "-3.5",
+      "american": "-3.5"
+     },
+     "spread": {
+      "value": 1.88,
+      "displayValue": "100/113",
+      "alternateDisplayValue": "-113",
+      "decimal": 1.88,
+      "fraction": "100/113",
+      "american": "-113"
+     },
+     "moneyLine": {
+      "value": 1.49,
+      "displayValue": "100/201",
+      "alternateDisplayValue": "-201",
+      "decimal": 1.49,
+      "fraction": "100/201",
+      "american": "-201"
+     }
+    },
+    "team": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/teams/26?lang=en&region=us"
+    }
+   },
+   "links": [
+    {
+     "language": "en-US",
+     "rel": [
+      "home",
+      "desktop",
+      "bets",
+      "draftkings"
+     ],
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118010%3Foutcomes%3D0ML84695443_1",
+     "text": "Home Bet",
+     "shortText": "Home Bet",
+     "isExternal": true,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "away",
+      "desktop",
+      "bets",
+      "draftkings"
+     ],
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118010%3Foutcomes%3D0ML84695443_3",
+     "text": "Away Bet",
+     "shortText": "Away Bet",
+     "isExternal": true,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "homeSpread",
+      "desktop",
+      "bets"
+     ],
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118010%3Foutcomes%3D0HC84695443N350_1",
+     "text": "Home Point Spread",
+     "shortText": "Home Point Spread",
+     "isExternal": true,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "awaySpread",
+      "desktop",
+      "bets"
+     ],
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118010%3Foutcomes%3D0HC84695443P350_3",
+     "text": "Away Point Spread",
+     "shortText": "Away Point Spread",
+     "isExternal": true,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "over",
+      "desktop",
+      "bets"
+     ],
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118010%3Foutcomes%3D0OU84695443O3750_1",
+     "text": "Over Odds",
+     "shortText": "Over Odds",
+     "isExternal": true,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "under",
+      "desktop",
+      "bets"
+     ],
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118010%3Foutcomes%3D0OU84695443U3750_3",
+     "text": "Under Odds",
+     "shortText": "Under Odds",
+     "isExternal": true,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "game",
+      "desktop",
+      "bets"
+     ],
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118010",
+     "text": "Game",
+     "shortText": "Game",
+     "isExternal": true,
+     "isPremium": false
+    }
+   ],
+   "moneylineWinner": false,
+   "spreadWinner": false,
+   "open": {
+    "over": {
+     "value": 1.9,
+     "displayValue": "10/11",
+     "alternateDisplayValue": "-110",
+     "decimal": 1.9,
+     "fraction": "10/11",
+     "american": "-110"
+    },
+    "under": {
+     "value": 1.9,
+     "displayValue": "10/11",
+     "alternateDisplayValue": "-110",
+     "decimal": 1.9,
+     "fraction": "10/11",
+     "american": "-110"
+    },
+    "total": {
+     "alternateDisplayValue": "47.5",
+     "american": "47.5"
+    }
+   },
+   "close": {
+    "over": {
+     "value": 1.86,
+     "displayValue": "20/23",
+     "alternateDisplayValue": "-115",
+     "decimal": 1.86,
+     "fraction": "20/23",
+     "american": "-115"
+    },
+    "under": {
+     "value": 1.95,
+     "displayValue": "20/21",
+     "alternateDisplayValue": "-105",
+     "decimal": 1.95,
+     "fraction": "20/21",
+     "american": "-105"
+    },
+    "total": {
+     "alternateDisplayValue": "37.5",
+     "american": "37.5"
+    }
+   },
+   "current": {
+    "over": {
+     "value": 1.86,
+     "displayValue": "20/23",
+     "alternateDisplayValue": "-115",
+     "decimal": 1.86,
+     "fraction": "20/23",
+     "american": "-115"
+    },
+    "under": {
+     "value": 1.95,
+     "displayValue": "20/21",
+     "alternateDisplayValue": "-105",
+     "decimal": 1.95,
+     "fraction": "20/21",
+     "american": "-105"
+    },
+    "total": {
+     "alternateDisplayValue": "37.5",
+     "american": "37.5"
+    }
+   },
+   "propBets": {
+    "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873143/competitions/401873143/odds/100/propBets?lang=en&region=us"
+   }
+  },
+  {
+   "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873143/competitions/401873143/odds/200?lang=en&region=us",
+   "provider": {
+    "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/providers/200?lang=en&region=us",
+    "id": "200",
+    "name": "DraftKings - Live Odds",
+    "priority": 0
+   },
+   "details": "SEA -1.5",
+   "overUnder": 42.5,
+   "spread": -1.5,
+   "overOdds": -116.0,
+   "underOdds": -113.0,
+   "awayTeamOdds": {
+    "favorite": false,
+    "underdog": true,
+    "moneyLine": -106,
+    "spreadOdds": -119.0,
+    "open": {
+     "favorite": false,
+     "pointSpread": {
+      "alternateDisplayValue": "+4.5",
+      "american": "+4.5"
+     },
+     "spread": {
+      "value": 1.81,
+      "displayValue": "100/123",
+      "alternateDisplayValue": "-123",
+      "decimal": 1.81,
+      "fraction": "100/123",
+      "american": "-123"
+     },
+     "moneyLine": {
+      "value": 2.69,
+      "displayValue": "169/100",
+      "alternateDisplayValue": "+169",
+      "decimal": 2.69,
+      "fraction": "169/100",
+      "american": "+169"
+     }
+    },
+    "current": {
+     "pointSpread": {
+      "alternateDisplayValue": "+1.5",
+      "american": "+1.5"
+     },
+     "spread": {
+      "value": 1.84,
+      "displayValue": "100/119",
+      "alternateDisplayValue": "-119",
+      "decimal": 1.84,
+      "fraction": "100/119",
+      "american": "-119"
+     },
+     "moneyLine": {
+      "value": 1.94,
+      "displayValue": "50/53",
+      "alternateDisplayValue": "-106",
+      "decimal": 1.94,
+      "fraction": "50/53",
+      "american": "-106"
+     }
+    },
+    "team": {
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/teams/14?lang=en&region=us"
+    }
+   },
+   "homeTeamOdds": {
+    "favorite": true,
+    "underdog": false,
+    "moneyLine": -124,
+    "spreadOdds": -110.0,
+    "open": {
+     "favorite": true,
+     "pointSpread": {
+      "alternateDisplayValue": "-4.5",
+      "american": "-4.5"
+     },
+     "spread": {
+      "value": 1.93,
+      "displayValue": "100/107",
+      "alternateDisplayValue": "-107",
+      "decimal": 1.93,
+      "fraction": "100/107",
+      "american": "-107"
+     },
+     "moneyLine": {
+      "value": 1.43,
+      "displayValue": "25/57",
+      "alternateDisplayValue": "-228",
+      "decimal": 1.43,
+      "fraction": "25/57",
+      "american": "-228"
+     }
+    },
+    "current": {
      "pointSpread": {
       "alternateDisplayValue": "-1.5",
       "american": "-1.5"
@@ -38,423 +446,15 @@
      },
      "moneyLine": {
       "value": 1.8,
-      "displayValue": "4/5",
-      "alternateDisplayValue": "-125",
+      "displayValue": "25/31",
+      "alternateDisplayValue": "-124",
       "decimal": 1.8,
-      "fraction": "4/5",
-      "american": "-125"
-     }
-    },
-    "close": {
-     "pointSpread": {
-      "alternateDisplayValue": "-3",
-      "american": "-3"
-     },
-     "spread": {
-      "value": 1.86,
-      "displayValue": "25/29",
-      "alternateDisplayValue": "-116",
-      "decimal": 1.86,
-      "fraction": "25/29",
-      "american": "-116"
-     },
-     "moneyLine": {
-      "value": 1.58,
-      "displayValue": "100/171",
-      "alternateDisplayValue": "-171",
-      "decimal": 1.58,
-      "fraction": "100/171",
-      "american": "-171"
-     }
-    },
-    "current": {
-     "pointSpread": {
-      "alternateDisplayValue": "-3",
-      "american": "-3"
-     },
-     "spread": {
-      "value": 1.86,
-      "displayValue": "25/29",
-      "alternateDisplayValue": "-116",
-      "decimal": 1.86,
-      "fraction": "25/29",
-      "american": "-116"
-     },
-     "moneyLine": {
-      "value": 1.58,
-      "displayValue": "100/171",
-      "alternateDisplayValue": "-171",
-      "decimal": 1.58,
-      "fraction": "100/171",
-      "american": "-171"
+      "fraction": "25/31",
+      "american": "-124"
      }
     },
     "team": {
-     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/teams/2?lang=en&region=us"
-    }
-   },
-   "homeTeamOdds": {
-    "favorite": false,
-    "underdog": true,
-    "moneyLine": 144,
-    "spreadOdds": -103.0,
-    "open": {
-     "favorite": false,
-     "pointSpread": {
-      "alternateDisplayValue": "+1.5",
-      "american": "+1.5"
-     },
-     "spread": {
-      "value": 1.9,
-      "displayValue": "10/11",
-      "alternateDisplayValue": "-110",
-      "decimal": 1.9,
-      "fraction": "10/11",
-      "american": "-110"
-     },
-     "moneyLine": {
-      "value": 2.05,
-      "displayValue": "21/20",
-      "alternateDisplayValue": "+105",
-      "decimal": 2.05,
-      "fraction": "21/20",
-      "american": "+105"
-     }
-    },
-    "close": {
-     "pointSpread": {
-      "alternateDisplayValue": "+3",
-      "american": "+3"
-     },
-     "spread": {
-      "value": 1.97,
-      "displayValue": "100/103",
-      "alternateDisplayValue": "-103",
-      "decimal": 1.97,
-      "fraction": "100/103",
-      "american": "-103"
-     },
-     "moneyLine": {
-      "value": 2.44,
-      "displayValue": "36/25",
-      "alternateDisplayValue": "+144",
-      "decimal": 2.44,
-      "fraction": "36/25",
-      "american": "+144"
-     }
-    },
-    "current": {
-     "pointSpread": {
-      "alternateDisplayValue": "+3",
-      "american": "+3"
-     },
-     "spread": {
-      "value": 1.97,
-      "displayValue": "100/103",
-      "alternateDisplayValue": "-103",
-      "decimal": 1.97,
-      "fraction": "100/103",
-      "american": "-103"
-     },
-     "moneyLine": {
-      "value": 2.44,
-      "displayValue": "36/25",
-      "alternateDisplayValue": "+144",
-      "decimal": 2.44,
-      "fraction": "36/25",
-      "american": "+144"
-     }
-    },
-    "team": {
-     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/teams/7?lang=en&region=us"
-    }
-   },
-   "links": [
-    {
-     "language": "en-US",
-     "rel": [
-      "home",
-      "desktop",
-      "bets",
-      "draftkings"
-     ],
-     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118273%3Foutcomes%3D0ML84695716_1",
-     "text": "Home Bet",
-     "shortText": "Home Bet",
-     "isExternal": true,
-     "isPremium": false
-    },
-    {
-     "language": "en-US",
-     "rel": [
-      "away",
-      "desktop",
-      "bets",
-      "draftkings"
-     ],
-     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118273%3Foutcomes%3D0ML84695716_3",
-     "text": "Away Bet",
-     "shortText": "Away Bet",
-     "isExternal": true,
-     "isPremium": false
-    },
-    {
-     "language": "en-US",
-     "rel": [
-      "homeSpread",
-      "desktop",
-      "bets"
-     ],
-     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118273%3Foutcomes%3D0HC84695716P300_1",
-     "text": "Home Point Spread",
-     "shortText": "Home Point Spread",
-     "isExternal": true,
-     "isPremium": false
-    },
-    {
-     "language": "en-US",
-     "rel": [
-      "awaySpread",
-      "desktop",
-      "bets"
-     ],
-     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118273%3Foutcomes%3D0HC84695716N300_3",
-     "text": "Away Point Spread",
-     "shortText": "Away Point Spread",
-     "isExternal": true,
-     "isPremium": false
-    },
-    {
-     "language": "en-US",
-     "rel": [
-      "over",
-      "desktop",
-      "bets"
-     ],
-     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118273%3Foutcomes%3D0OU84695716O5350_1",
-     "text": "Over Odds",
-     "shortText": "Over Odds",
-     "isExternal": true,
-     "isPremium": false
-    },
-    {
-     "language": "en-US",
-     "rel": [
-      "under",
-      "desktop",
-      "bets"
-     ],
-     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118273%3Foutcomes%3D0OU84695716U5350_3",
-     "text": "Under Odds",
-     "shortText": "Under Odds",
-     "isExternal": true,
-     "isPremium": false
-    },
-    {
-     "language": "en-US",
-     "rel": [
-      "game",
-      "desktop",
-      "bets"
-     ],
-     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118273",
-     "text": "Game",
-     "shortText": "Game",
-     "isExternal": true,
-     "isPremium": false
-    }
-   ],
-   "moneylineWinner": false,
-   "spreadWinner": false,
-   "open": {
-    "over": {
-     "value": 1.9,
-     "displayValue": "10/11",
-     "alternateDisplayValue": "-110",
-     "decimal": 1.9,
-     "fraction": "10/11",
-     "american": "-110"
-    },
-    "under": {
-     "value": 1.9,
-     "displayValue": "10/11",
-     "alternateDisplayValue": "-110",
-     "decimal": 1.9,
-     "fraction": "10/11",
-     "american": "-110"
-    },
-    "total": {
-     "alternateDisplayValue": "46.5",
-     "american": "46.5"
-    }
-   },
-   "close": {
-    "over": {
-     "value": 1.95,
-     "displayValue": "20/21",
-     "alternateDisplayValue": "-105",
-     "decimal": 1.95,
-     "fraction": "20/21",
-     "american": "-105"
-    },
-    "under": {
-     "value": 1.87,
-     "displayValue": "50/57",
-     "alternateDisplayValue": "-114",
-     "decimal": 1.87,
-     "fraction": "50/57",
-     "american": "-114"
-    },
-    "total": {
-     "alternateDisplayValue": "53.5",
-     "american": "53.5"
-    }
-   },
-   "current": {
-    "over": {
-     "value": 1.95,
-     "displayValue": "20/21",
-     "alternateDisplayValue": "-105",
-     "decimal": 1.95,
-     "fraction": "20/21",
-     "american": "-105"
-    },
-    "under": {
-     "value": 1.87,
-     "displayValue": "50/57",
-     "alternateDisplayValue": "-114",
-     "decimal": 1.87,
-     "fraction": "50/57",
-     "american": "-114"
-    },
-    "total": {
-     "alternateDisplayValue": "53.5",
-     "american": "53.5"
-    }
-   },
-   "propBets": {
-    "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873142/competitions/401873142/odds/100/propBets?lang=en&region=us"
-   }
-  },
-  {
-   "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873142/competitions/401873142/odds/200?lang=en&region=us",
-   "provider": {
-    "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/providers/200?lang=en&region=us",
-    "id": "200",
-    "name": "DraftKings - Live Odds",
-    "priority": 0
-   },
-   "details": "BUF -4.5",
-   "overUnder": 43.5,
-   "spread": 4.5,
-   "overOdds": -112.0,
-   "underOdds": -118.0,
-   "awayTeamOdds": {
-    "favorite": true,
-    "underdog": false,
-    "moneyLine": -303,
-    "spreadOdds": -112.0,
-    "open": {
-     "favorite": true,
-     "pointSpread": {
-      "alternateDisplayValue": "-3.5",
-      "american": "-3.5"
-     },
-     "spread": {
-      "value": 2.01,
-      "displayValue": "101/100",
-      "alternateDisplayValue": "+101",
-      "decimal": 2.01,
-      "fraction": "101/100",
-      "american": "+101"
-     },
-     "moneyLine": {
-      "value": 1.56,
-      "displayValue": "100/177",
-      "alternateDisplayValue": "-177",
-      "decimal": 1.56,
-      "fraction": "100/177",
-      "american": "-177"
-     }
-    },
-    "current": {
-     "pointSpread": {
-      "alternateDisplayValue": "-4.5",
-      "american": "-4.5"
-     },
-     "spread": {
-      "value": 1.89,
-      "displayValue": "25/28",
-      "alternateDisplayValue": "-112",
-      "decimal": 1.89,
-      "fraction": "25/28",
-      "american": "-112"
-     },
-     "moneyLine": {
-      "value": 1.33,
-      "displayValue": "100/303",
-      "alternateDisplayValue": "-303",
-      "decimal": 1.33,
-      "fraction": "100/303",
-      "american": "-303"
-     }
-    },
-    "team": {
-     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/teams/2?lang=en&region=us"
-    }
-   },
-   "homeTeamOdds": {
-    "favorite": false,
-    "underdog": true,
-    "moneyLine": 219,
-    "spreadOdds": -118.0,
-    "open": {
-     "favorite": false,
-     "pointSpread": {
-      "alternateDisplayValue": "+3.5",
-      "american": "+3.5"
-     },
-     "spread": {
-      "value": 1.75,
-      "displayValue": "100/133",
-      "alternateDisplayValue": "-133",
-      "decimal": 1.75,
-      "fraction": "100/133",
-      "american": "-133"
-     },
-     "moneyLine": {
-      "value": 2.33,
-      "displayValue": "133/100",
-      "alternateDisplayValue": "+133",
-      "decimal": 2.33,
-      "fraction": "133/100",
-      "american": "+133"
-     }
-    },
-    "current": {
-     "pointSpread": {
-      "alternateDisplayValue": "+4.5",
-      "american": "+4.5"
-     },
-     "spread": {
-      "value": 1.84,
-      "displayValue": "50/59",
-      "alternateDisplayValue": "-118",
-      "decimal": 1.84,
-      "fraction": "50/59",
-      "american": "-118"
-     },
-     "moneyLine": {
-      "value": 3.19,
-      "displayValue": "219/100",
-      "alternateDisplayValue": "+219",
-      "decimal": 3.19,
-      "fraction": "219/100",
-      "american": "+219"
-     }
-    },
-    "team": {
-     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/teams/7?lang=en&region=us"
+     "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/teams/26?lang=en&region=us"
     }
    },
    "links": [
@@ -466,7 +466,7 @@
       "bets",
       "draftkings---live-odds"
      ],
-     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118273%3Foutcomes%3D0ML87813335_1",
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118010%3Foutcomes%3D0ML87813336_1",
      "text": "Home Bet",
      "shortText": "Home Bet",
      "isExternal": true,
@@ -480,7 +480,7 @@
       "bets",
       "draftkings---live-odds"
      ],
-     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118273%3Foutcomes%3D0ML87813335_3",
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118010%3Foutcomes%3D0ML87813336_3",
      "text": "Away Bet",
      "shortText": "Away Bet",
      "isExternal": true,
@@ -493,7 +493,7 @@
       "desktop",
       "bets"
      ],
-     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118273%3Foutcomes%3D0HC87813335P450_1",
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118010%3Foutcomes%3D0HC87813336N150_1",
      "text": "Home Point Spread",
      "shortText": "Home Point Spread",
      "isExternal": true,
@@ -506,7 +506,7 @@
       "desktop",
       "bets"
      ],
-     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118273%3Foutcomes%3D0HC87813335N450_3",
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118010%3Foutcomes%3D0HC87813336P150_3",
      "text": "Away Point Spread",
      "shortText": "Away Point Spread",
      "isExternal": true,
@@ -519,7 +519,7 @@
       "desktop",
       "bets"
      ],
-     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118273%3Foutcomes%3D0OU87813335O4350_1",
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118010%3Foutcomes%3D0OU87813336O4250_1",
      "text": "Over Odds",
      "shortText": "Over Odds",
      "isExternal": true,
@@ -532,7 +532,7 @@
       "desktop",
       "bets"
      ],
-     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118273%3Foutcomes%3D0OU87813335U4350_3",
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118010%3Foutcomes%3D0OU87813336U4250_3",
      "text": "Under Odds",
      "shortText": "Under Odds",
      "isExternal": true,
@@ -545,7 +545,7 @@
       "desktop",
       "bets"
      ],
-     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118273",
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118010",
      "text": "Game",
      "shortText": "Game",
      "isExternal": true,
@@ -556,50 +556,50 @@
    "spreadWinner": false,
    "open": {
     "over": {
-     "value": 1.84,
-     "displayValue": "100/119",
-     "alternateDisplayValue": "-119",
-     "decimal": 1.84,
-     "fraction": "100/119",
-     "american": "-119"
+     "value": 1.85,
+     "displayValue": "100/117",
+     "alternateDisplayValue": "-117",
+     "decimal": 1.85,
+     "fraction": "100/117",
+     "american": "-117"
     },
     "under": {
-     "value": 1.9,
-     "displayValue": "10/11",
-     "alternateDisplayValue": "-110",
-     "decimal": 1.9,
-     "fraction": "10/11",
-     "american": "-110"
+     "value": 1.88,
+     "displayValue": "100/113",
+     "alternateDisplayValue": "-113",
+     "decimal": 1.88,
+     "fraction": "100/113",
+     "american": "-113"
     },
     "total": {
-     "alternateDisplayValue": "53.5",
-     "american": "53.5"
+     "alternateDisplayValue": "37.5",
+     "american": "37.5"
     }
    },
    "current": {
     "over": {
-     "value": 1.89,
-     "displayValue": "25/28",
-     "alternateDisplayValue": "-112",
-     "decimal": 1.89,
-     "fraction": "25/28",
-     "american": "-112"
+     "value": 1.86,
+     "displayValue": "25/29",
+     "alternateDisplayValue": "-116",
+     "decimal": 1.86,
+     "fraction": "25/29",
+     "american": "-116"
     },
     "under": {
-     "value": 1.84,
-     "displayValue": "50/59",
-     "alternateDisplayValue": "-118",
-     "decimal": 1.84,
-     "fraction": "50/59",
-     "american": "-118"
+     "value": 1.88,
+     "displayValue": "100/113",
+     "alternateDisplayValue": "-113",
+     "decimal": 1.88,
+     "fraction": "100/113",
+     "american": "-113"
     },
     "total": {
-     "alternateDisplayValue": "43.5",
-     "american": "43.5"
+     "alternateDisplayValue": "42.5",
+     "american": "42.5"
     }
    },
    "propBets": {
-    "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873142/competitions/401873142/odds/200/propBets?lang=en&region=us"
+    "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873143/competitions/401873143/odds/200/propBets?lang=en&region=us"
    }
   }
  ]
