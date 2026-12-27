@@ -582,7 +582,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
         "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/wsh.png"
        },
-       "score": "0",
+       "score": "3",
        "linescores": [
         {
          "value": 0.0,
@@ -590,8 +590,8 @@
          "period": 1
         },
         {
-         "value": 0.0,
-         "displayValue": "0",
+         "value": 3.0,
+         "displayValue": "3",
          "period": 2
         }
        ],
@@ -622,72 +622,71 @@
      "notes": [],
      "situation": {
       "lastPlay": {
-       "id": "4018731471275",
+       "id": "4018731471959",
        "type": {
-        "id": "74",
-        "text": "Official Timeout",
-        "abbreviation": "Off TO"
+        "id": "65",
+        "text": "End of Half",
+        "abbreviation": "EH"
        },
-       "text": "Official Timeout at 08:10.",
+       "text": "END QUARTER 2",
        "scoreValue": 0,
        "team": {
-        "id": "16"
+        "id": "28"
        },
        "probability": {
         "tiePercentage": 0.0,
-        "homeWinPercentage": 0.8694,
-        "awayWinPercentage": 0.13060000000000005,
+        "homeWinPercentage": 0.8298,
+        "awayWinPercentage": 0.17020000000000002,
         "secondsLeft": 0
        },
        "statYardage": 0,
        "drive": {
-        "description": "9 plays, 30 yards, 4:51",
+        "description": "1 play, 12 yards, 0:29",
         "start": {
-         "yardLine": 33,
-         "text": "MIN 33"
+         "yardLine": 90,
+         "text": "WSH 10"
         },
         "end": {
-         "yardLine": 63,
-         "text": "WSH 37"
+         "yardLine": 90,
+         "text": "WSH 10"
         },
         "timeElapsed": {
-         "displayValue": "4:51"
+         "displayValue": "0:29"
         },
-        "result": "FG"
+        "result": "END OF HALF"
        },
        "start": {
-        "yardLine": 35,
+        "yardLine": 78,
         "team": {
-         "id": "16"
+         "id": "28"
         }
        },
        "end": {
-        "yardLine": 35,
+        "yardLine": 78,
         "team": {
-         "id": "16"
+         "id": "28"
         }
        }
       },
-      "down": -1,
-      "yardLine": 35,
-      "distance": 0,
-      "isRedZone": true,
+      "down": 1,
+      "yardLine": 78,
+      "distance": 10,
+      "isRedZone": false,
       "homeTimeouts": 3,
-      "awayTimeouts": 3,
-      "possession": "16"
+      "awayTimeouts": 3
      },
      "status": {
-      "clock": 490.0,
-      "displayClock": "8:10",
+      "clock": 0.0,
+      "displayClock": "0:00",
       "period": 2,
       "type": {
-       "id": "2",
-       "name": "STATUS_IN_PROGRESS",
+       "id": "23",
+       "name": "STATUS_HALFTIME",
        "state": "in",
        "completed": false,
-       "description": "In Progress",
-       "detail": "8:10 - 2nd Quarter",
-       "shortDetail": "8:10 - 2nd"
+       "description": "Halftime",
+       "detail": "Halftime",
+       "shortDetail": "Halftime"
       },
       "isTBDFlex": false
      },
@@ -707,13 +706,13 @@
        "abbreviation": "PYDS",
        "leaders": [
         {
-         "displayValue": "8/9, 64 YDS",
-         "value": 64.0,
+         "displayValue": "8/10, 137 YDS",
+         "value": 137.0,
          "athlete": {
-          "id": "14880",
-          "fullName": "Kirk Cousins",
-          "displayName": "Kirk Cousins",
-          "shortName": "K. Cousins",
+          "id": "4426348",
+          "fullName": "Jayden Daniels",
+          "displayName": "Jayden Daniels",
+          "shortName": "J. Daniels",
           "links": [
            {
             "rel": [
@@ -721,21 +720,21 @@
              "desktop",
              "athlete"
             ],
-            "href": "https://www.espn.com/nfl/player/_/id/14880/kirk-cousins"
+            "href": "https://www.espn.com/nfl/player/_/id/4426348/jayden-daniels"
            }
           ],
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/14880.png",
-          "jersey": "8",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426348.png",
+          "jersey": "5",
           "position": {
            "abbreviation": "QB"
           },
           "team": {
-           "id": "16"
+           "id": "28"
           },
           "active": true
          },
          "team": {
-          "id": "16"
+          "id": "28"
          }
         }
        ]
@@ -747,8 +746,8 @@
        "abbreviation": "RYDS",
        "leaders": [
         {
-         "displayValue": "7 CAR, 45 YDS",
-         "value": 45.0,
+         "displayValue": "9 CAR, 59 YDS",
+         "value": 59.0,
          "athlete": {
           "id": "3042519",
           "fullName": "Aaron Jones Sr.",
@@ -787,13 +786,13 @@
        "abbreviation": "RECYDS",
        "leaders": [
         {
-         "displayValue": "2 REC, 24 YDS",
-         "value": 24.0,
+         "displayValue": "3 REC, 69 YDS",
+         "value": 69.0,
          "athlete": {
-          "id": "4262921",
-          "fullName": "Justin Jefferson",
-          "displayName": "Justin Jefferson",
-          "shortName": "J. Jefferson",
+          "id": "5081432",
+          "fullName": "Antonio Williams",
+          "displayName": "Antonio Williams",
+          "shortName": "A. Williams",
           "links": [
            {
             "rel": [
@@ -801,21 +800,21 @@
              "desktop",
              "athlete"
             ],
-            "href": "https://www.espn.com/nfl/player/_/id/4262921/justin-jefferson"
+            "href": "https://www.espn.com/nfl/player/_/id/5081432/antonio-williams"
            }
           ],
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4262921.png",
-          "jersey": "18",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5081432.png",
+          "jersey": "14",
           "position": {
            "abbreviation": "WR"
           },
           "team": {
-           "id": "16"
+           "id": "28"
           },
           "active": true
          },
          "team": {
-          "id": "16"
+          "id": "28"
          }
         }
        ]
@@ -907,10 +906,10 @@
     }
    ],
    "weather": {
-    "displayValue": "35",
-    "temperature": 29,
-    "highTemperature": 29,
-    "conditionId": "Partly cloudy",
+    "displayValue": "38",
+    "temperature": 28,
+    "highTemperature": 28,
+    "conditionId": "Mostly cloudy",
     "link": {
      "language": "en-US",
      "rel": [
@@ -924,17 +923,17 @@
     }
    },
    "status": {
-    "clock": 490.0,
-    "displayClock": "8:10",
+    "clock": 0.0,
+    "displayClock": "0:00",
     "period": 2,
     "type": {
-     "id": "2",
-     "name": "STATUS_IN_PROGRESS",
+     "id": "23",
+     "name": "STATUS_HALFTIME",
      "state": "in",
      "completed": false,
-     "description": "In Progress",
-     "detail": "8:10 - 2nd Quarter",
-     "shortDetail": "8:10 - 2nd"
+     "description": "Halftime",
+     "detail": "Halftime",
+     "shortDetail": "Halftime"
     }
    }
   },
@@ -5772,8 +5771,8 @@
      },
      "tickets": [
       {
-       "summary": "Tickets as low as $27",
-       "numberAvailable": 2844,
+       "summary": "Tickets as low as $24",
+       "numberAvailable": 2731,
        "links": [
         {
          "href": "https://www.vividseats.com/atlanta-falcons-tickets-atlanta-mercedes-benz-stadium-3-3-2026/production/6487139?wsUser=717"
@@ -5859,7 +5858,7 @@
         "shortDisplayName": "ML",
         "home": {
          "close": {
-          "odds": "+150",
+          "odds": "+149",
           "link": {
            "language": "en-US",
            "rel": [
@@ -5891,7 +5890,7 @@
         },
         "away": {
          "close": {
-          "odds": "-179",
+          "odds": "-177",
           "link": {
            "language": "en-US",
            "rel": [
@@ -6853,8 +6852,8 @@
      },
      "tickets": [
       {
-       "summary": "Tickets as low as $51",
-       "numberAvailable": 1537,
+       "summary": "Tickets as low as $49",
+       "numberAvailable": 1512,
        "links": [
         {
          "href": "https://www.vividseats.com/miami-dolphins-tickets-miami-gardens-hard-rock-stadium-3-5-2026/production/6492070?wsUser=717"
@@ -7934,7 +7933,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $25",
-       "numberAvailable": 1660,
+       "numberAvailable": 1675,
        "links": [
         {
          "href": "https://www.vividseats.com/new-orleans-saints-tickets-new-orleans-caesars-superdome-3-2-2027/production/6493121?wsUser=717"
@@ -8019,7 +8018,7 @@
         "shortDisplayName": "ML",
         "home": {
          "close": {
-          "odds": "-326",
+          "odds": "-327",
           "link": {
            "language": "en-US",
            "rel": [
@@ -8051,7 +8050,7 @@
         },
         "away": {
          "close": {
-          "odds": "+263",
+          "odds": "+264",
           "link": {
            "language": "en-US",
            "rel": [
@@ -9013,8 +9012,8 @@
      },
      "tickets": [
       {
-       "summary": "Tickets as low as $82",
-       "numberAvailable": 1719,
+       "summary": "Tickets as low as $85",
+       "numberAvailable": 1670,
        "links": [
         {
          "href": "https://www.vividseats.com/new-york-jets-tickets-east-rutherford-metlife-stadium-3-8-2027/production/6494617?wsUser=717"
@@ -9131,7 +9130,7 @@
         },
         "away": {
          "close": {
-          "odds": "+117",
+          "odds": "+118",
           "link": {
            "language": "en-US",
            "rel": [
@@ -10093,8 +10092,8 @@
      },
      "tickets": [
       {
-       "summary": "Tickets as low as $68",
-       "numberAvailable": 1031,
+       "summary": "Tickets as low as $67",
+       "numberAvailable": 1028,
        "links": [
         {
          "href": "https://www.vividseats.com/pittsburgh-steelers-tickets-pittsburgh-acrisure-stadium-3-5-2027/production/6495149?wsUser=717"
@@ -10624,6 +10623,24 @@
         "current": 99
        },
        "statistics": [],
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "Any",
+         "type": "total",
+         "summary": "4-9-1"
+        },
+        {
+         "name": "Home",
+         "type": "home",
+         "summary": "1-5"
+        },
+        {
+         "name": "Road",
+         "type": "road",
+         "summary": "3-4-1"
+        }
+       ],
        "leaders": [
         {
          "name": "passingLeader",
@@ -10744,24 +10761,6 @@
            }
           }
          ]
-        }
-       ],
-       "records": [
-        {
-         "name": "overall",
-         "abbreviation": "Any",
-         "type": "total",
-         "summary": "4-9-1"
-        },
-        {
-         "name": "Home",
-         "type": "home",
-         "summary": "1-5"
-        },
-        {
-         "name": "Road",
-         "type": "road",
-         "summary": "3-4-1"
         }
        ]
       },
@@ -11174,7 +11173,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $31",
-       "numberAvailable": 4129,
+       "numberAvailable": 4109,
        "links": [
         {
          "href": "https://www.vividseats.com/baltimore-ravens-tickets-baltimore-mt-bank-stadium-3-2-2026/production/6487385?wsUser=717"
@@ -11259,7 +11258,7 @@
         "shortDisplayName": "ML",
         "home": {
          "close": {
-          "odds": "-157",
+          "odds": "-158",
           "link": {
            "language": "en-US",
            "rel": [
@@ -11291,7 +11290,7 @@
         },
         "away": {
          "close": {
-          "odds": "+132",
+          "odds": "+133",
           "link": {
            "language": "en-US",
            "rel": [
@@ -12253,8 +12252,8 @@
      },
      "tickets": [
       {
-       "summary": "Tickets as low as $104",
-       "numberAvailable": 1207,
+       "summary": "Tickets as low as $113",
+       "numberAvailable": 1234,
        "links": [
         {
          "href": "https://www.vividseats.com/las-vegas-raiders-tickets-las-vegas-allegiant-stadium-3-8-2026/production/6491260?wsUser=717"
@@ -12339,7 +12338,7 @@
         "shortDisplayName": "ML",
         "home": {
          "close": {
-          "odds": "-156",
+          "odds": "-158",
           "link": {
            "language": "en-US",
            "rel": [
@@ -12371,7 +12370,7 @@
         },
         "away": {
          "close": {
-          "odds": "+132",
+          "odds": "+134",
           "link": {
            "language": "en-US",
            "rel": [
@@ -12408,7 +12407,7 @@
         "home": {
          "close": {
           "line": "-3",
-          "odds": "-105",
+          "odds": "-107",
           "link": {
            "language": "en-US",
            "rel": [
@@ -12442,7 +12441,7 @@
         "away": {
          "close": {
           "line": "+3",
-          "odds": "-114",
+          "odds": "-112",
           "link": {
            "language": "en-US",
            "rel": [
@@ -13334,7 +13333,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $208",
-       "numberAvailable": 1087,
+       "numberAvailable": 1061,
        "links": [
         {
          "href": "https://www.vividseats.com/kansas-city-chiefs-tickets-kansas-city-geha-field-at-arrowhead-stadium-3-8-2026/production/6491132?wsUser=717"
@@ -14414,7 +14413,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $23",
-       "numberAvailable": 2897,
+       "numberAvailable": 2124,
        "links": [
         {
          "href": "https://www.vividseats.com/dallas-cowboys-tickets-arlington-att-stadium-3-4-2026/production/6489520?wsUser=717"
@@ -14465,9 +14464,9 @@
          }
         ]
        },
-       "details": "JAX -3.5",
+       "details": "JAX -3",
        "overUnder": 54.5,
-       "spread": 3.5,
+       "spread": 3.0,
        "awayTeamOdds": {
         "favorite": true,
         "underdog": false,
@@ -14499,7 +14498,7 @@
         "shortDisplayName": "ML",
         "home": {
          "close": {
-          "odds": "+169",
+          "odds": "+151",
           "link": {
            "language": "en-US",
            "rel": [
@@ -14531,7 +14530,7 @@
         },
         "away": {
          "close": {
-          "odds": "-202",
+          "odds": "-179",
           "link": {
            "language": "en-US",
            "rel": [
@@ -14567,8 +14566,8 @@
         "shortDisplayName": "Spread",
         "home": {
          "close": {
-          "line": "+3.5",
-          "odds": "-105",
+          "line": "+3",
+          "odds": "-101",
           "link": {
            "language": "en-US",
            "rel": [
@@ -14576,7 +14575,7 @@
             "desktop",
             "bets"
            ],
-           "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118139%3Foutcomes%3D0HC84695572P350_1",
+           "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118139%3Foutcomes%3D0HC84695572P300_1",
            "text": "Home Point Spread",
            "shortText": "Home Point Spread",
            "isExternal": true,
@@ -14589,7 +14588,7 @@
              "gameId": 401873154,
              "betSide": "none",
              "betType": "straight",
-             "betDetails": "Spread:DAL+3.5"
+             "betDetails": "Spread:DAL+3"
             }
            }
           }
@@ -14601,8 +14600,8 @@
         },
         "away": {
          "close": {
-          "line": "-3.5",
-          "odds": "-114",
+          "line": "-3",
+          "odds": "-119",
           "link": {
            "language": "en-US",
            "rel": [
@@ -14610,7 +14609,7 @@
             "desktop",
             "bets"
            ],
-           "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118139%3Foutcomes%3D0HC84695572N350_3",
+           "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118139%3Foutcomes%3D0HC84695572N300_3",
            "text": "Away Point Spread",
            "shortText": "Away Point Spread",
            "isExternal": true,
@@ -14623,7 +14622,7 @@
              "gameId": 401873154,
              "betSide": "none",
              "betType": "straight",
-             "betDetails": "Spread:JAX-3.5"
+             "betDetails": "Spread:JAX-3"
             }
            }
           }
@@ -14640,7 +14639,7 @@
         "over": {
          "close": {
           "line": "o54.5",
-          "odds": "-115",
+          "odds": "-111",
           "link": {
            "language": "en-US",
            "rel": [
@@ -14674,7 +14673,7 @@
         "under": {
          "close": {
           "line": "u54.5",
-          "odds": "-105",
+          "odds": "-108",
           "link": {
            "language": "en-US",
            "rel": [
@@ -15495,7 +15494,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $357",
-       "numberAvailable": 1109,
+       "numberAvailable": 1110,
        "links": [
         {
          "href": "https://www.vividseats.com/detroit-lions-tickets-detroit-ford-field-3-8-2026/production/6489904?wsUser=717"
