@@ -25863,6 +25863,65 @@
    },
    "injuries": [
     {
+     "status": "Questionable",
+     "date": "2026-12-27T20:32Z",
+     "athlete": {
+      "id": "4374269",
+      "uid": "s:20~l:28~a:4374269",
+      "guid": "3724a40d-0223-4ae1-2c01-a0e470d6a15d",
+      "lastName": "Tart",
+      "fullName": "Teair Tart",
+      "displayName": "Teair Tart",
+      "shortName": "T. Tart",
+      "links": [
+       {
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4374269/teair-tart",
+        "text": "Player Card"
+       }
+      ],
+      "headshot": {
+       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4374269.png",
+       "alt": "Teair Tart"
+      },
+      "jersey": "93",
+      "position": {
+       "name": "Defensive Tackle",
+       "displayName": "Defensive Tackle",
+       "abbreviation": "DT"
+      },
+      "collegeAthlete": {
+       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/4374269?lang=en&region=us"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "type": {
+      "id": "2",
+      "name": "INJURY_STATUS_QUESTIONABLE",
+      "description": "questionable",
+      "abbreviation": "Q"
+     },
+     "details": {
+      "fantasyStatus": {
+       "description": "QUESTIONABLE",
+       "abbreviation": "QUESTIONABLE",
+       "displayDescription": "Questionable"
+      },
+      "type": "Hamstring",
+      "location": "Leg",
+      "returnDate": "2026-12-27"
+     }
+    },
+    {
      "status": "Out",
      "date": "2026-12-27T16:54Z",
      "athlete": {
@@ -26104,67 +26163,6 @@
       "side": "Not Specified",
       "returnDate": "2027-01-02"
      }
-    },
-    {
-     "status": "Out",
-     "date": "2026-12-27T16:39Z",
-     "athlete": {
-      "id": "5082660",
-      "uid": "s:20~l:28~a:5082660",
-      "guid": "b71a0482-77cb-3b72-ad84-e2d51a031c94",
-      "lastName": "Harkey",
-      "fullName": "Alex Harkey",
-      "displayName": "Alex Harkey",
-      "shortName": "A. Harkey",
-      "links": [
-       {
-        "rel": [
-         "playercard",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/_/id/5082660/alex-harkey",
-        "text": "Player Card"
-       }
-      ],
-      "headshot": {
-       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/5082660.png",
-       "alt": "Alex Harkey"
-      },
-      "jersey": "73",
-      "position": {
-       "name": "Guard",
-       "displayName": "Guard",
-       "abbreviation": "G"
-      },
-      "collegeAthlete": {
-       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/5082660?lang=en&region=us"
-      },
-      "status": {
-       "id": "1",
-       "name": "Active",
-       "type": "active",
-       "abbreviation": "Active"
-      }
-     },
-     "type": {
-      "id": "4",
-      "name": "INJURY_STATUS_OUT",
-      "description": "out",
-      "abbreviation": "O"
-     },
-     "details": {
-      "fantasyStatus": {
-       "description": "INACTIVE",
-       "abbreviation": "INACTIVE",
-       "displayDescription": "Inactive"
-      },
-      "type": "Coach's Decision",
-      "location": "Other",
-      "detail": "Not Specified",
-      "side": "Not Specified",
-      "returnDate": "2027-01-02"
-     }
     }
    ]
   },
@@ -26236,68 +26234,7 @@
    "injuries": [
     {
      "status": "Out",
-     "date": "2026-12-26T23:40Z",
-     "athlete": {
-      "id": "4372561",
-      "uid": "s:20~l:28~a:4372561",
-      "guid": "9350184d-00a7-f09f-14db-34979160c5a2",
-      "lastName": "Guerendo",
-      "fullName": "Isaac Guerendo",
-      "displayName": "Isaac Guerendo",
-      "shortName": "I. Guerendo",
-      "links": [
-       {
-        "rel": [
-         "playercard",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/_/id/4372561/isaac-guerendo",
-        "text": "Player Card"
-       }
-      ],
-      "headshot": {
-       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4372561.png",
-       "alt": "Isaac Guerendo"
-      },
-      "jersey": "31",
-      "position": {
-       "name": "Running Back",
-       "displayName": "Running Back",
-       "abbreviation": "RB"
-      },
-      "collegeAthlete": {
-       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/4372561?lang=en&region=us"
-      },
-      "status": {
-       "id": "13",
-       "name": "Day-To-Day",
-       "type": "day-to-day",
-       "abbreviation": "Day-To-Day"
-      }
-     },
-     "type": {
-      "id": "4",
-      "name": "INJURY_STATUS_OUT",
-      "description": "out",
-      "abbreviation": "O"
-     },
-     "details": {
-      "fantasyStatus": {
-       "description": "PUP-R",
-       "abbreviation": "PUP-R",
-       "displayDescription": "PUP-R"
-      },
-      "type": "Pectoral",
-      "location": "Torso",
-      "detail": "Surgery",
-      "side": "Not Specified",
-      "returnDate": "2027-01-03"
-     }
-    },
-    {
-     "status": "Out",
-     "date": "2026-12-26T04:46Z",
+     "date": "2026-12-27T20:02Z",
      "athlete": {
       "id": "5092959",
       "uid": "s:20~l:28~a:5092959",
@@ -26345,9 +26282,9 @@
      },
      "details": {
       "fantasyStatus": {
-       "description": "OUT",
-       "abbreviation": "OUT",
-       "displayDescription": "Out"
+       "description": "INACTIVE",
+       "abbreviation": "INACTIVE",
+       "displayDescription": "Inactive"
       },
       "type": "Knee",
       "location": "Leg",
@@ -26358,15 +26295,15 @@
     },
     {
      "status": "Out",
-     "date": "2026-12-25T23:20Z",
+     "date": "2026-12-27T20:02Z",
      "athlete": {
-      "id": "4242488",
-      "uid": "s:20~l:28~a:4242488",
-      "guid": "d7f3e9e8-9446-badf-6511-9d4332bb56b2",
-      "lastName": "Lenoir",
-      "fullName": "Deommodore Lenoir",
-      "displayName": "Deommodore Lenoir",
-      "shortName": "D. Lenoir",
+      "id": "4430431",
+      "uid": "s:20~l:28~a:4430431",
+      "guid": "90eff2c3-0547-4ce3-bfc4-41777479b5c8",
+      "lastName": "Rourke",
+      "fullName": "Kurtis Rourke",
+      "displayName": "Kurtis Rourke",
+      "shortName": "K. Rourke",
       "links": [
        {
         "rel": [
@@ -26374,22 +26311,22 @@
          "desktop",
          "athlete"
         ],
-        "href": "https://www.espn.com/nfl/player/_/id/4242488/deommodore-lenoir",
+        "href": "https://www.espn.com/nfl/player/_/id/4430431/kurtis-rourke",
         "text": "Player Card"
        }
       ],
       "headshot": {
-       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4242488.png",
-       "alt": "Deommodore Lenoir"
+       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4430431.png",
+       "alt": "Kurtis Rourke"
       },
-      "jersey": "2",
+      "jersey": "14",
       "position": {
-       "name": "Cornerback",
-       "displayName": "Cornerback",
-       "abbreviation": "CB"
+       "name": "Quarterback",
+       "displayName": "Quarterback",
+       "abbreviation": "QB"
       },
       "collegeAthlete": {
-       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/4242488?lang=en&region=us"
+       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/4430431?lang=en&region=us"
       },
       "status": {
        "id": "1",
@@ -26406,81 +26343,20 @@
      },
      "details": {
       "fantasyStatus": {
-       "description": "OUT",
-       "abbreviation": "OUT",
-       "displayDescription": "Out"
+       "description": "INACTIVE",
+       "abbreviation": "INACTIVE",
+       "displayDescription": "Inactive"
       },
-      "type": "Knee - MCL",
-      "location": "Leg",
-      "detail": "Sprain",
-      "side": "Right",
+      "type": "Coach's Decision",
+      "location": "Other",
+      "detail": "Not Specified",
+      "side": "Not Specified",
       "returnDate": "2027-01-03"
      }
     },
     {
-     "status": "Questionable",
-     "date": "2026-12-25T23:18Z",
-     "athlete": {
-      "id": "3916903",
-      "uid": "s:20~l:28~a:3916903",
-      "guid": "22bed4b5-a5ad-ccac-e96e-4ba5bd7d1173",
-      "lastName": "Greenlaw",
-      "fullName": "Dre Greenlaw",
-      "displayName": "Dre Greenlaw",
-      "shortName": "D. Greenlaw",
-      "links": [
-       {
-        "rel": [
-         "playercard",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/_/id/3916903/dre-greenlaw",
-        "text": "Player Card"
-       }
-      ],
-      "headshot": {
-       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/3916903.png",
-       "alt": "Dre Greenlaw"
-      },
-      "jersey": "57",
-      "position": {
-       "name": "Linebacker",
-       "displayName": "Linebacker",
-       "abbreviation": "LB"
-      },
-      "collegeAthlete": {
-       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/3916903?lang=en&region=us"
-      },
-      "status": {
-       "id": "15",
-       "name": "News",
-       "type": "news",
-       "abbreviation": "News"
-      }
-     },
-     "type": {
-      "id": "2",
-      "name": "INJURY_STATUS_QUESTIONABLE",
-      "description": "questionable",
-      "abbreviation": "Q"
-     },
-     "details": {
-      "fantasyStatus": {
-       "description": "QUESTIONABLE",
-       "abbreviation": "QUESTIONABLE",
-       "displayDescription": "Questionable"
-      },
-      "type": "Neck",
-      "location": "Head",
-      "detail": "Not Specified",
-      "side": "Not Specified",
-      "returnDate": "2026-12-27"
-     }
-    },
-    {
      "status": "Out",
-     "date": "2026-12-25T21:18Z",
+     "date": "2026-12-27T20:02Z",
      "athlete": {
       "id": "3126486",
       "uid": "s:20~l:28~a:3126486",
@@ -26528,13 +26404,135 @@
      },
      "details": {
       "fantasyStatus": {
-       "description": "OUT",
-       "abbreviation": "OUT",
-       "displayDescription": "Out"
+       "description": "INACTIVE",
+       "abbreviation": "INACTIVE",
+       "displayDescription": "Inactive"
       },
       "type": "Shoulder",
       "location": "Arm",
       "detail": "Not Specified",
+      "side": "Right",
+      "returnDate": "2027-01-03"
+     }
+    },
+    {
+     "status": "Out",
+     "date": "2026-12-27T20:02Z",
+     "athlete": {
+      "id": "4039029",
+      "uid": "s:20~l:28~a:4039029",
+      "guid": "35d2f8c1-9a14-b5ee-0e22-3b7da442d126",
+      "lastName": "Kareem",
+      "fullName": "Khalid Kareem",
+      "displayName": "Khalid Kareem",
+      "shortName": "K. Kareem",
+      "links": [
+       {
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4039029/khalid-kareem",
+        "text": "Player Card"
+       }
+      ],
+      "headshot": {
+       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4039029.png",
+       "alt": "Khalid Kareem"
+      },
+      "jersey": "47",
+      "position": {
+       "name": "Defensive End",
+       "displayName": "Defensive End",
+       "abbreviation": "DE"
+      },
+      "collegeAthlete": {
+       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/4039029?lang=en&region=us"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "type": {
+      "id": "4",
+      "name": "INJURY_STATUS_OUT",
+      "description": "out",
+      "abbreviation": "O"
+     },
+     "details": {
+      "fantasyStatus": {
+       "description": "INACTIVE",
+       "abbreviation": "INACTIVE",
+       "displayDescription": "Inactive"
+      },
+      "type": "Coach's Decision",
+      "location": "Other",
+      "detail": "Not Specified",
+      "side": "Not Specified",
+      "returnDate": "2027-01-03"
+     }
+    },
+    {
+     "status": "Out",
+     "date": "2026-12-27T20:02Z",
+     "athlete": {
+      "id": "4242488",
+      "uid": "s:20~l:28~a:4242488",
+      "guid": "d7f3e9e8-9446-badf-6511-9d4332bb56b2",
+      "lastName": "Lenoir",
+      "fullName": "Deommodore Lenoir",
+      "displayName": "Deommodore Lenoir",
+      "shortName": "D. Lenoir",
+      "links": [
+       {
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4242488/deommodore-lenoir",
+        "text": "Player Card"
+       }
+      ],
+      "headshot": {
+       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4242488.png",
+       "alt": "Deommodore Lenoir"
+      },
+      "jersey": "2",
+      "position": {
+       "name": "Cornerback",
+       "displayName": "Cornerback",
+       "abbreviation": "CB"
+      },
+      "collegeAthlete": {
+       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/4242488?lang=en&region=us"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "type": {
+      "id": "4",
+      "name": "INJURY_STATUS_OUT",
+      "description": "out",
+      "abbreviation": "O"
+     },
+     "details": {
+      "fantasyStatus": {
+       "description": "INACTIVE",
+       "abbreviation": "INACTIVE",
+       "displayDescription": "Inactive"
+      },
+      "type": "Knee - MCL",
+      "location": "Leg",
+      "detail": "Sprain",
       "side": "Right",
       "returnDate": "2027-01-03"
      }
@@ -26940,704 +26938,6 @@
    "records": []
   }
  ],
- "scoringPlays": [
-  {
-   "id": "401873124331",
-   "type": {
-    "id": "67",
-    "text": "Passing Touchdown",
-    "abbreviation": "TD"
-   },
-   "text": "Christian McCaffrey 50 Yd pass from Brock Purdy (Eddy Pineiro Kick)",
-   "awayScore": 7,
-   "homeScore": 0,
-   "period": {
-    "number": 1
-   },
-   "clock": {
-    "value": 636.0,
-    "displayValue": "10:36"
-   },
-   "team": {
-    "id": "25",
-    "uid": "s:20~l:28~t:25",
-    "displayName": "San Francisco 49ers",
-    "abbreviation": "SF",
-    "links": [
-     {
-      "href": "https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers",
-      "text": "Clubhouse"
-     },
-     {
-      "href": "https://www.espn.com/nfl/team/schedule/_/name/sf",
-      "text": "Schedule"
-     }
-    ],
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
-    "logos": [
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "default"
-      ],
-      "lastUpdated": "2024-06-25T18:56Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/sf.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "dark"
-      ],
-      "lastUpdated": "2024-06-25T18:56Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "scoreboard"
-      ],
-      "lastUpdated": "2024-06-25T18:56Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/sf.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "scoreboard",
-       "dark"
-      ],
-      "lastUpdated": "2024-06-25T18:57Z"
-     }
-    ]
-   },
-   "scoringType": {
-    "name": "touchdown",
-    "displayName": "Touchdown",
-    "abbreviation": "TD"
-   }
-  },
-  {
-   "id": "401873124649",
-   "type": {
-    "id": "67",
-    "text": "Passing Touchdown",
-    "abbreviation": "TD"
-   },
-   "text": "Charlie Kolar 1 Yd pass from Justin Herbert (Cameron Dicker Kick)",
-   "awayScore": 7,
-   "homeScore": 7,
-   "period": {
-    "number": 1
-   },
-   "clock": {
-    "value": 309.0,
-    "displayValue": "5:09"
-   },
-   "team": {
-    "id": "24",
-    "uid": "s:20~l:28~t:24",
-    "displayName": "Los Angeles Chargers",
-    "abbreviation": "LAC",
-    "links": [
-     {
-      "href": "https://www.espn.com/nfl/team/_/name/lac/los-angeles-chargers",
-      "text": "Clubhouse"
-     },
-     {
-      "href": "https://www.espn.com/nfl/team/schedule/_/name/lac",
-      "text": "Schedule"
-     }
-    ],
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
-    "logos": [
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "default"
-      ],
-      "lastUpdated": "2024-06-25T18:52Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/lac.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "dark"
-      ],
-      "lastUpdated": "2024-06-25T18:52Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "scoreboard"
-      ],
-      "lastUpdated": "2024-06-25T18:51Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/lac.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "scoreboard",
-       "dark"
-      ],
-      "lastUpdated": "2024-06-25T18:52Z"
-     }
-    ]
-   },
-   "scoringType": {
-    "name": "touchdown",
-    "displayName": "Touchdown",
-    "abbreviation": "TD"
-   }
-  },
-  {
-   "id": "401873124864",
-   "type": {
-    "id": "68",
-    "text": "Rushing Touchdown",
-    "abbreviation": "TD"
-   },
-   "text": "Kaelon Black 8 Yd Rush (Eddy Pineiro Kick)",
-   "awayScore": 14,
-   "homeScore": 7,
-   "period": {
-    "number": 1
-   },
-   "clock": {
-    "value": 100.0,
-    "displayValue": "1:40"
-   },
-   "team": {
-    "id": "25",
-    "uid": "s:20~l:28~t:25",
-    "displayName": "San Francisco 49ers",
-    "abbreviation": "SF",
-    "links": [
-     {
-      "href": "https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers",
-      "text": "Clubhouse"
-     },
-     {
-      "href": "https://www.espn.com/nfl/team/schedule/_/name/sf",
-      "text": "Schedule"
-     }
-    ],
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
-    "logos": [
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "default"
-      ],
-      "lastUpdated": "2024-06-25T18:56Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/sf.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "dark"
-      ],
-      "lastUpdated": "2024-06-25T18:56Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "scoreboard"
-      ],
-      "lastUpdated": "2024-06-25T18:56Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/sf.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "scoreboard",
-       "dark"
-      ],
-      "lastUpdated": "2024-06-25T18:57Z"
-     }
-    ]
-   },
-   "scoringType": {
-    "name": "touchdown",
-    "displayName": "Touchdown",
-    "abbreviation": "TD"
-   }
-  },
-  {
-   "id": "4018731241249",
-   "type": {
-    "id": "67",
-    "text": "Passing Touchdown",
-    "abbreviation": "TD"
-   },
-   "text": "George Kittle 6 Yd pass from Brock Purdy (Eddy Pineiro Kick)",
-   "awayScore": 21,
-   "homeScore": 7,
-   "period": {
-    "number": 2
-   },
-   "clock": {
-    "value": 597.0,
-    "displayValue": "9:57"
-   },
-   "team": {
-    "id": "25",
-    "uid": "s:20~l:28~t:25",
-    "displayName": "San Francisco 49ers",
-    "abbreviation": "SF",
-    "links": [
-     {
-      "href": "https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers",
-      "text": "Clubhouse"
-     },
-     {
-      "href": "https://www.espn.com/nfl/team/schedule/_/name/sf",
-      "text": "Schedule"
-     }
-    ],
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
-    "logos": [
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "default"
-      ],
-      "lastUpdated": "2024-06-25T18:56Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/sf.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "dark"
-      ],
-      "lastUpdated": "2024-06-25T18:56Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "scoreboard"
-      ],
-      "lastUpdated": "2024-06-25T18:56Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/sf.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "scoreboard",
-       "dark"
-      ],
-      "lastUpdated": "2024-06-25T18:57Z"
-     }
-    ]
-   },
-   "scoringType": {
-    "name": "touchdown",
-    "displayName": "Touchdown",
-    "abbreviation": "TD"
-   }
-  },
-  {
-   "id": "4018731242468",
-   "type": {
-    "id": "67",
-    "text": "Passing Touchdown",
-    "abbreviation": "TD"
-   },
-   "text": "Kyle Juszczyk 6 Yd pass from Brock Purdy (Eddy Pineiro Kick)",
-   "awayScore": 28,
-   "homeScore": 7,
-   "period": {
-    "number": 3
-   },
-   "clock": {
-    "value": 693.0,
-    "displayValue": "11:33"
-   },
-   "team": {
-    "id": "25",
-    "uid": "s:20~l:28~t:25",
-    "displayName": "San Francisco 49ers",
-    "abbreviation": "SF",
-    "links": [
-     {
-      "href": "https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers",
-      "text": "Clubhouse"
-     },
-     {
-      "href": "https://www.espn.com/nfl/team/schedule/_/name/sf",
-      "text": "Schedule"
-     }
-    ],
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
-    "logos": [
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "default"
-      ],
-      "lastUpdated": "2024-06-25T18:56Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/sf.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "dark"
-      ],
-      "lastUpdated": "2024-06-25T18:56Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "scoreboard"
-      ],
-      "lastUpdated": "2024-06-25T18:56Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/sf.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "scoreboard",
-       "dark"
-      ],
-      "lastUpdated": "2024-06-25T18:57Z"
-     }
-    ]
-   },
-   "scoringType": {
-    "name": "touchdown",
-    "displayName": "Touchdown",
-    "abbreviation": "TD"
-   }
-  },
-  {
-   "id": "4018731243907",
-   "type": {
-    "id": "59",
-    "text": "Field Goal Good",
-    "abbreviation": "FG"
-   },
-   "text": "Eddy Pineiro 25 Yd Field Goal",
-   "awayScore": 31,
-   "homeScore": 7,
-   "period": {
-    "number": 4
-   },
-   "clock": {
-    "value": 293.0,
-    "displayValue": "4:53"
-   },
-   "team": {
-    "id": "25",
-    "uid": "s:20~l:28~t:25",
-    "displayName": "San Francisco 49ers",
-    "abbreviation": "SF",
-    "links": [
-     {
-      "href": "https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers",
-      "text": "Clubhouse"
-     },
-     {
-      "href": "https://www.espn.com/nfl/team/schedule/_/name/sf",
-      "text": "Schedule"
-     }
-    ],
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
-    "logos": [
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "default"
-      ],
-      "lastUpdated": "2024-06-25T18:56Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/sf.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "dark"
-      ],
-      "lastUpdated": "2024-06-25T18:56Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "scoreboard"
-      ],
-      "lastUpdated": "2024-06-25T18:56Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/sf.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "scoreboard",
-       "dark"
-      ],
-      "lastUpdated": "2024-06-25T18:57Z"
-     }
-    ]
-   },
-   "scoringType": {
-    "name": "field-goal",
-    "displayName": "Field Goal",
-    "abbreviation": "FG"
-   }
-  },
-  {
-   "id": "4018731244277",
-   "type": {
-    "id": "67",
-    "text": "Passing Touchdown",
-    "abbreviation": "TD"
-   },
-   "text": "Derius Davis 14 Yd pass from Justin Herbert (Justin Herbert Pass to David Njoku for Two-Point Conversion)",
-   "awayScore": 31,
-   "homeScore": 15,
-   "period": {
-    "number": 4
-   },
-   "clock": {
-    "value": 108.0,
-    "displayValue": "1:48"
-   },
-   "team": {
-    "id": "24",
-    "uid": "s:20~l:28~t:24",
-    "displayName": "Los Angeles Chargers",
-    "abbreviation": "LAC",
-    "links": [
-     {
-      "href": "https://www.espn.com/nfl/team/_/name/lac/los-angeles-chargers",
-      "text": "Clubhouse"
-     },
-     {
-      "href": "https://www.espn.com/nfl/team/schedule/_/name/lac",
-      "text": "Schedule"
-     }
-    ],
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
-    "logos": [
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "default"
-      ],
-      "lastUpdated": "2024-06-25T18:52Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/lac.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "dark"
-      ],
-      "lastUpdated": "2024-06-25T18:52Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "scoreboard"
-      ],
-      "lastUpdated": "2024-06-25T18:51Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/lac.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "scoreboard",
-       "dark"
-      ],
-      "lastUpdated": "2024-06-25T18:52Z"
-     }
-    ]
-   },
-   "scoringType": {
-    "name": "touchdown",
-    "displayName": "Touchdown",
-    "abbreviation": "TD"
-   }
-  },
-  {
-   "id": "4018731244436",
-   "type": {
-    "id": "38",
-    "text": "Blocked Field Goal Touchdown",
-    "abbreviation": "TD"
-   },
-   "text": "Donte Jackson 54 Yd Return of Blocked Field Goal (Two-Point Pass Conversion Failed)",
-   "awayScore": 31,
-   "homeScore": 21,
-   "period": {
-    "number": 4
-   },
-   "clock": {
-    "value": 78.0,
-    "displayValue": "1:18"
-   },
-   "team": {
-    "id": "24",
-    "uid": "s:20~l:28~t:24",
-    "displayName": "Los Angeles Chargers",
-    "abbreviation": "LAC",
-    "links": [
-     {
-      "href": "https://www.espn.com/nfl/team/_/name/lac/los-angeles-chargers",
-      "text": "Clubhouse"
-     },
-     {
-      "href": "https://www.espn.com/nfl/team/schedule/_/name/lac",
-      "text": "Schedule"
-     }
-    ],
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
-    "logos": [
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "default"
-      ],
-      "lastUpdated": "2024-06-25T18:52Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/lac.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "dark"
-      ],
-      "lastUpdated": "2024-06-25T18:52Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "scoreboard"
-      ],
-      "lastUpdated": "2024-06-25T18:51Z"
-     },
-     {
-      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/lac.png",
-      "width": 500,
-      "height": 500,
-      "alt": "",
-      "rel": [
-       "full",
-       "scoreboard",
-       "dark"
-      ],
-      "lastUpdated": "2024-06-25T18:52Z"
-     }
-    ]
-   },
-   "scoringType": {
-    "name": "touchdown",
-    "displayName": "Touchdown",
-    "abbreviation": "TD"
-   }
-  }
- ],
  "news": {
   "header": "NFL News",
   "link": {
@@ -27655,138 +26955,6 @@
   },
   "articles": [
    {
-    "id": 50893247,
-    "nowId": "1-50893247",
-    "contentKey": "50893247-1-5-1",
-    "dataSourceIdentifier": "ed83842de297e",
-    "type": "HeadlineNews",
-    "headline": "Panthers lose LG Damien Lewis to knee injury vs. Steelers",
-    "description": "Panthers starting left guard Damien Lewis was bent backward awkwardly in the second quarter and immediately grabbed his right leg on the ground before being ruled out with a knee injury.",
-    "lastModified": "2026-12-27T19:55:08Z",
-    "published": "2026-12-27T19:55:08Z",
-    "images": [
-     {
-      "dataSourceIdentifier": "a392e8851ddff",
-      "id": 50893229,
-      "type": "header",
-      "name": "Damien Lewis [1296x729]",
-      "caption": "Panthers guard Damien Lewis was carted off the field after suffering a knee injury against the Steelers.",
-      "credit": "AP Photo/David Dermer",
-      "height": 729,
-      "width": 1296,
-      "url": "https://a.espncdn.com/photo/2026/1227/r1764672_1296x729_16-9.jpg"
-     }
-    ],
-    "categories": [
-     {
-      "id": 435168,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:4362647",
-      "guid": "5fad68ec-cc68-6b5d-7d35-d727ad902598",
-      "description": "Damien Lewis",
-      "sportId": 28,
-      "athleteId": 4362647,
-      "athlete": {
-       "id": 4362647,
-       "description": "Damien Lewis",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4362647/damien-lewis"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4362647/damien-lewis"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 2146,
-      "type": "team",
-      "uid": "s:20~l:28~t:29",
-      "guid": "647c27bf-ab86-550e-5b83-91c29e73e4a9",
-      "description": "Carolina Panthers",
-      "sportId": 28,
-      "teamId": 29,
-      "team": {
-       "id": 29,
-       "description": "Carolina Panthers",
-       "abbreviation": "CAR",
-       "shortDisplayName": "Panthers",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/car/carolina-panthers"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/car/carolina-panthers"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 9572,
-      "type": "league",
-      "uid": "s:20~l:28",
-      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
-      "description": "NFL",
-      "sportId": 28,
-      "leagueId": 28,
-      "league": {
-       "id": 28,
-       "description": "NFL",
-       "abbreviation": "NFL",
-       "links": {
-        "mobile": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        },
-        "web": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 409224,
-      "type": "topic",
-      "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
-      "description": "news",
-      "sportId": 0,
-      "topicId": 781
-     }
-    ],
-    "byline": "Mike Kaye",
-    "links": {
-     "api": {
-      "self": {
-       "href": "https://content.core.api.espn.com/v1/sports/news/50893247"
-      }
-     },
-     "app": {
-      "sportscenter": {
-       "href": "sportscenter://x-callback-url/showStory?uid=50893247"
-      }
-     },
-     "mobile": {
-      "href": "http://m.espn.go.com/nfl/story?storyId=50893247"
-     },
-     "web": {
-      "href": "https://www.espn.com/nfl/story/_/id/50893247/panthers-g-damien-lewis-injures-knee-vs-steelers-ruled-out"
-     }
-    },
-    "premium": false
-   },
-   {
     "id": 50858086,
     "nowId": "1-50858086",
     "contentKey": "50858086-1-6-1",
@@ -27794,8 +26962,8 @@
     "type": "Story",
     "headline": "Fantasy football Week 16 inactives: Who is playing, who is out?",
     "description": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-    "lastModified": "2026-12-27T19:37:17Z",
-    "published": "2026-12-27T19:37:17Z",
+    "lastModified": "2026-12-27T20:15:45Z",
+    "published": "2026-12-27T20:15:45Z",
     "images": [
      {
       "dataSourceIdentifier": "aac3539153d2e",
@@ -27935,6 +27103,333 @@
      },
      "web": {
       "href": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active"
+     }
+    },
+    "premium": false
+   },
+   {
+    "id": 50893338,
+    "nowId": "1-50893338",
+    "contentKey": "50893338-1-5-1",
+    "dataSourceIdentifier": "6d58dfd3db5c1",
+    "type": "HeadlineNews",
+    "headline": "Jets QB Geno Smith suffers knee injury on low hit by Patriots' Milton Williams",
+    "description": "Jets quarterback Geno Smith injured his left knee on a low hit late in the first quarter against the Patriots and was ruled out for the second half.",
+    "lastModified": "2026-12-27T20:10:44Z",
+    "published": "2026-12-27T20:10:44Z",
+    "images": [
+     {
+      "dataSourceIdentifier": "efcd2d4adda3f",
+      "id": 50892814,
+      "type": "header",
+      "name": "Geno Smith [1296x729]",
+      "caption": "Jets quarterback Geno Smith screamed at the Patriots' defense after he suffered a knee injury when New England defensive tackle Milton Williams rolled into Smith's knees.",
+      "credit": "Vincent Carchietta/Imagn Images",
+      "height": 729,
+      "width": 1296,
+      "url": "https://a.espncdn.com/photo/2026/1227/r1764652_1296x729_16-9.jpg"
+     }
+    ],
+    "categories": [
+     {
+      "id": 409224,
+      "type": "topic",
+      "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
+      "description": "news",
+      "sportId": 0,
+      "topicId": 781
+     },
+     {
+      "id": 9572,
+      "type": "league",
+      "uid": "s:20~l:28",
+      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
+      "description": "NFL",
+      "sportId": 28,
+      "leagueId": 28,
+      "league": {
+       "id": 28,
+       "description": "NFL",
+       "abbreviation": "NFL",
+       "links": {
+        "mobile": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        },
+        "web": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 2378,
+      "type": "team",
+      "uid": "s:20~l:28~t:20",
+      "guid": "732d3caf-b350-1e34-48c6-b7cebb4a0d88",
+      "description": "New York Jets",
+      "sportId": 28,
+      "teamId": 20,
+      "team": {
+       "id": 20,
+       "description": "New York Jets",
+       "abbreviation": "NYJ",
+       "shortDisplayName": "Jets",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/nyj/new-york-jets"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/nyj/new-york-jets"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 115570,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:15864",
+      "guid": "593e3c58-2b92-e0f1-f4a8-84215e27f023",
+      "description": "Geno Smith",
+      "sportId": 28,
+      "athleteId": 15864,
+      "athlete": {
+       "id": 15864,
+       "description": "Geno Smith",
+       "links": {
+        "mobile": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/15864/geno-smith"
+         }
+        },
+        "web": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/15864/geno-smith"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 2321,
+      "type": "team",
+      "uid": "s:20~l:28~t:17",
+      "guid": "0078f353-fe3e-67ed-a42c-43cca0568e21",
+      "description": "New England Patriots",
+      "sportId": 28,
+      "teamId": 17,
+      "team": {
+       "id": 17,
+       "description": "New England Patriots",
+       "abbreviation": "NE",
+       "shortDisplayName": "Patriots",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/ne/new-england-patriots"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/ne/new-england-patriots"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 470142,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:4239699",
+      "guid": "b723c7a2-93cd-295c-ea06-cbf0b55d61e0",
+      "description": "Milton Williams",
+      "sportId": 28,
+      "athleteId": 4239699,
+      "athlete": {
+       "id": 4239699,
+       "description": "Milton Williams",
+       "links": {
+        "mobile": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4239699/milton-williams"
+         }
+        },
+        "web": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4239699/milton-williams"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 696437,
+      "type": "contributor",
+      "guid": "2f2acd9c-9576-37d0-bec4-acb019376e84",
+      "description": "Rich Cimini",
+      "slug": "rich-cimini",
+      "contributor": {
+       "id": 1872,
+       "description": "Rich Cimini"
+      }
+     }
+    ],
+    "byline": "Rich Cimini",
+    "links": {
+     "api": {
+      "self": {
+       "href": "https://content.core.api.espn.com/v1/sports/news/50893338"
+      }
+     },
+     "app": {
+      "sportscenter": {
+       "href": "sportscenter://x-callback-url/showStory?uid=50893338"
+      }
+     },
+     "mobile": {
+      "href": "http://m.espn.go.com/nfl/story?storyId=50893338"
+     },
+     "web": {
+      "href": "https://www.espn.com/nfl/story/_/id/50893338/jets-qb-geno-smith-suffers-knee-injury-ruled-out"
+     }
+    },
+    "premium": false
+   },
+   {
+    "id": 50893247,
+    "nowId": "1-50893247",
+    "contentKey": "50893247-1-5-1",
+    "dataSourceIdentifier": "ed83842de297e",
+    "type": "HeadlineNews",
+    "headline": "Panthers lose LG Damien Lewis to knee injury vs. Steelers",
+    "description": "Panthers starting left guard Damien Lewis was bent backward awkwardly in the second quarter and immediately grabbed his right leg on the ground before being ruled out with a knee injury.",
+    "lastModified": "2026-12-27T20:02:44Z",
+    "published": "2026-12-27T20:02:44Z",
+    "images": [
+     {
+      "dataSourceIdentifier": "a392e8851ddff",
+      "id": 50893229,
+      "type": "header",
+      "name": "Damien Lewis [1296x729]",
+      "caption": "Panthers guard Damien Lewis was carted off the field after suffering a knee injury against the Steelers.",
+      "credit": "AP Photo/David Dermer",
+      "height": 729,
+      "width": 1296,
+      "url": "https://a.espncdn.com/photo/2026/1227/r1764672_1296x729_16-9.jpg"
+     }
+    ],
+    "categories": [
+     {
+      "id": 435168,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:4362647",
+      "guid": "5fad68ec-cc68-6b5d-7d35-d727ad902598",
+      "description": "Damien Lewis",
+      "sportId": 28,
+      "athleteId": 4362647,
+      "athlete": {
+       "id": 4362647,
+       "description": "Damien Lewis",
+       "links": {
+        "mobile": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4362647/damien-lewis"
+         }
+        },
+        "web": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4362647/damien-lewis"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 2146,
+      "type": "team",
+      "uid": "s:20~l:28~t:29",
+      "guid": "647c27bf-ab86-550e-5b83-91c29e73e4a9",
+      "description": "Carolina Panthers",
+      "sportId": 28,
+      "teamId": 29,
+      "team": {
+       "id": 29,
+       "description": "Carolina Panthers",
+       "abbreviation": "CAR",
+       "shortDisplayName": "Panthers",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/car/carolina-panthers"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/car/carolina-panthers"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 9572,
+      "type": "league",
+      "uid": "s:20~l:28",
+      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
+      "description": "NFL",
+      "sportId": 28,
+      "leagueId": 28,
+      "league": {
+       "id": 28,
+       "description": "NFL",
+       "abbreviation": "NFL",
+       "links": {
+        "mobile": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        },
+        "web": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 409224,
+      "type": "topic",
+      "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
+      "description": "news",
+      "sportId": 0,
+      "topicId": 781
+     }
+    ],
+    "byline": "Mike Kaye",
+    "links": {
+     "api": {
+      "self": {
+       "href": "https://content.core.api.espn.com/v1/sports/news/50893247"
+      }
+     },
+     "app": {
+      "sportscenter": {
+       "href": "sportscenter://x-callback-url/showStory?uid=50893247"
+      }
+     },
+     "mobile": {
+      "href": "http://m.espn.go.com/nfl/story?storyId=50893247"
+     },
+     "web": {
+      "href": "https://www.espn.com/nfl/story/_/id/50893247/panthers-g-damien-lewis-injures-knee-vs-steelers-ruled-out"
      }
     },
     "premium": false
@@ -29146,667 +28641,1669 @@
      }
     },
     "premium": false
-   },
-   {
-    "id": 50725352,
-    "nowId": "1-50725352",
-    "contentKey": "50725352-1-584-1",
-    "dataSourceIdentifier": "c1521700cdd8c",
-    "type": "Eticket",
-    "headline": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
-    "description": "We're following the NFL playoff picture and tight races in Weeks 16-18, plus the projected draft order. Which teams will make the postseason field?",
-    "lastModified": "2026-12-27T19:26:22Z",
-    "published": "2026-12-27T19:26:22Z",
-    "images": [
-     {
-      "dataSourceIdentifier": "b5438b93500d0",
-      "id": 50809935,
-      "type": "header",
-      "name": "INLINE-INDEX: NFL Playoff Probabilities [1296x729]",
-      "caption": "NFL Playoff Probabilities",
-      "alt": "A photo collage of four NFL players, including Christian McCaffrey, Ja'Marr Chase, Josh Allen and Jeffrey Simmons",
-      "credit": "Illustration by MASA",
-      "height": 729,
-      "width": 1296,
-      "url": "https://a.espncdn.com/photo/2026/1217/nfl_playoffprobabilities_tt_1296x729.jpg"
-     }
-    ],
-    "categories": [
-     {
-      "id": 9572,
-      "type": "league",
-      "uid": "s:20~l:28",
-      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
-      "description": "NFL",
-      "sportId": 28,
-      "leagueId": 28,
-      "league": {
-       "id": 28,
-       "description": "NFL",
-       "abbreviation": "NFL",
-       "links": {
-        "mobile": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        },
-        "web": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 112926,
-      "type": "topic",
-      "guid": "f123f941-21b0-b3d9-7a2b-25c6029f605b",
-      "description": "super bowl",
-      "sportId": 0,
-      "topicId": 4
-     },
-     {
-      "id": 30937,
-      "type": "league",
-      "guid": "4509a056-5f02-4fb8-b6bb-de7cc5a923ec",
-      "description": "NFL Draft",
-      "sportId": 0,
-      "leagueId": 3400,
-      "league": {
-       "id": 3400,
-       "description": "NFL Draft"
-      }
-     },
-     {
-      "id": 2203,
-      "type": "team",
-      "uid": "s:20~l:28~t:2",
-      "guid": "232afaf2-01ac-fcc2-8bd6-66550df1703a",
-      "description": "Buffalo Bills",
-      "sportId": 28,
-      "teamId": 2,
-      "team": {
-       "id": 2,
-       "description": "Buffalo Bills",
-       "abbreviation": "BUF",
-       "shortDisplayName": "Bills",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/buf/buffalo-bills"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/buf/buffalo-bills"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 2146,
-      "type": "team",
-      "uid": "s:20~l:28~t:29",
-      "guid": "647c27bf-ab86-550e-5b83-91c29e73e4a9",
-      "description": "Carolina Panthers",
-      "sportId": 28,
-      "teamId": 29,
-      "team": {
-       "id": 29,
-       "description": "Carolina Panthers",
-       "abbreviation": "CAR",
-       "shortDisplayName": "Panthers",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/car/carolina-panthers"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/car/carolina-panthers"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 1750,
-      "type": "team",
-      "uid": "s:20~l:28~t:3",
-      "guid": "19d73366-b5a5-cca2-a176-a2c024ce0bb3",
-      "description": "Chicago Bears",
-      "sportId": 28,
-      "teamId": 3,
-      "team": {
-       "id": 3,
-       "description": "Chicago Bears",
-       "abbreviation": "CHI",
-       "shortDisplayName": "Bears",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/chi/chicago-bears"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/chi/chicago-bears"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 2664,
-      "type": "team",
-      "uid": "s:20~l:28~t:4",
-      "guid": "75b8623b-8926-b411-0476-3d3602b78523",
-      "description": "Cincinnati Bengals",
-      "sportId": 28,
-      "teamId": 4,
-      "team": {
-       "id": 4,
-       "description": "Cincinnati Bengals",
-       "abbreviation": "CIN",
-       "shortDisplayName": "Bengals",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 2719,
-      "type": "team",
-      "uid": "s:20~l:28~t:5",
-      "guid": "539babc5-e5fb-753b-8ae1-c15032a91ef4",
-      "description": "Cleveland Browns",
-      "sportId": 28,
-      "teamId": 5,
-      "team": {
-       "id": 5,
-       "description": "Cleveland Browns",
-       "abbreviation": "CLE",
-       "shortDisplayName": "Browns",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/cle/cleveland-browns"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/cle/cleveland-browns"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 2432,
-      "type": "team",
-      "uid": "s:20~l:28~t:7",
-      "guid": "51042145-e3c1-0694-ae0d-f720342ff8fc",
-      "description": "Denver Broncos",
-      "sportId": 28,
-      "teamId": 7,
-      "team": {
-       "id": 7,
-       "description": "Denver Broncos",
-       "abbreviation": "DEN",
-       "shortDisplayName": "Broncos",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/den/denver-broncos"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/den/denver-broncos"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 1805,
-      "type": "team",
-      "uid": "s:20~l:28~t:8",
-      "guid": "56caffee-178d-f6f2-a076-b277486b8c32",
-      "description": "Detroit Lions",
-      "sportId": 28,
-      "teamId": 8,
-      "team": {
-       "id": 8,
-       "description": "Detroit Lions",
-       "abbreviation": "DET",
-       "shortDisplayName": "Lions",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/det/detroit-lions"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/det/detroit-lions"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 1861,
-      "type": "team",
-      "uid": "s:20~l:28~t:9",
-      "guid": "06cd3bcf-7a86-53d4-28e7-aa049dd36261",
-      "description": "Green Bay Packers",
-      "sportId": 28,
-      "teamId": 9,
-      "team": {
-       "id": 9,
-       "description": "Green Bay Packers",
-       "abbreviation": "GB",
-       "shortDisplayName": "Packers",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/gb/green-bay-packers"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/gb/green-bay-packers"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 2996,
-      "type": "team",
-      "uid": "s:20~l:28~t:30",
-      "guid": "ca6fb778-cbf6-d9a3-3e93-01230335fcab",
-      "description": "Jacksonville Jaguars",
-      "sportId": 28,
-      "teamId": 30,
-      "team": {
-       "id": 30,
-       "description": "Jacksonville Jaguars",
-       "abbreviation": "JAX",
-       "shortDisplayName": "Jaguars",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/jax/jacksonville-jaguars"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/jax/jacksonville-jaguars"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 2496,
-      "type": "team",
-      "uid": "s:20~l:28~t:12",
-      "guid": "f68f2343-8ceb-7a02-740d-af6338be21d2",
-      "description": "Kansas City Chiefs",
-      "sportId": 28,
-      "teamId": 12,
-      "team": {
-       "id": 12,
-       "description": "Kansas City Chiefs",
-       "abbreviation": "KC",
-       "shortDisplayName": "Chiefs",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/kc/kansas-city-chiefs"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/kc/kansas-city-chiefs"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 1519,
-      "type": "team",
-      "uid": "s:20~l:28~t:14",
-      "guid": "2e1473b2-e269-fd7a-1137-c1edacb85986",
-      "description": "Los Angeles Rams",
-      "sportId": 28,
-      "teamId": 14,
-      "team": {
-       "id": 14,
-       "description": "Los Angeles Rams",
-       "abbreviation": "LAR",
-       "shortDisplayName": "Rams",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 1920,
-      "type": "team",
-      "uid": "s:20~l:28~t:16",
-      "guid": "3db556c9-ed76-a7a5-4ccb-a92fc6db4334",
-      "description": "Minnesota Vikings",
-      "sportId": 28,
-      "teamId": 16,
-      "team": {
-       "id": 16,
-       "description": "Minnesota Vikings",
-       "abbreviation": "MIN",
-       "shortDisplayName": "Vikings",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/min/minnesota-vikings"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/min/minnesota-vikings"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 2321,
-      "type": "team",
-      "uid": "s:20~l:28~t:17",
-      "guid": "0078f353-fe3e-67ed-a42c-43cca0568e21",
-      "description": "New England Patriots",
-      "sportId": 28,
-      "teamId": 17,
-      "team": {
-       "id": 17,
-       "description": "New England Patriots",
-       "abbreviation": "NE",
-       "shortDisplayName": "Patriots",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/ne/new-england-patriots"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/ne/new-england-patriots"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 1352,
-      "type": "team",
-      "uid": "s:20~l:28~t:19",
-      "guid": "378600ea-2397-8364-8399-b7c1606a49a7",
-      "description": "New York Giants",
-      "sportId": 28,
-      "teamId": 19,
-      "team": {
-       "id": 19,
-       "description": "New York Giants",
-       "abbreviation": "NYG",
-       "shortDisplayName": "Giants",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/nyg/new-york-giants"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/nyg/new-york-giants"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 2776,
-      "type": "team",
-      "uid": "s:20~l:28~t:23",
-      "guid": "debcd592-8d53-71f1-fc15-5c8b8ef9df6e",
-      "description": "Pittsburgh Steelers",
-      "sportId": 28,
-      "teamId": 23,
-      "team": {
-       "id": 23,
-       "description": "Pittsburgh Steelers",
-       "abbreviation": "PIT",
-       "shortDisplayName": "Steelers",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/pit/pittsburgh-steelers"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/pit/pittsburgh-steelers"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 1637,
-      "type": "team",
-      "uid": "s:20~l:28~t:25",
-      "guid": "985a261f-296c-c95c-32a5-addc4df75001",
-      "description": "San Francisco 49ers",
-      "sportId": 28,
-      "teamId": 25,
-      "team": {
-       "id": 25,
-       "description": "San Francisco 49ers",
-       "abbreviation": "SF",
-       "shortDisplayName": "49ers",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 1693,
-      "type": "team",
-      "uid": "s:20~l:28~t:26",
-      "guid": "3767a23c-a17d-294f-288a-9086ad1f0680",
-      "description": "Seattle Seahawks",
-      "sportId": 28,
-      "teamId": 26,
-      "team": {
-       "id": 26,
-       "description": "Seattle Seahawks",
-       "abbreviation": "SEA",
-       "shortDisplayName": "Seahawks",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/sea/seattle-seahawks"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/sea/seattle-seahawks"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 1462,
-      "type": "team",
-      "uid": "s:20~l:28~t:28",
-      "guid": "fbeaf73e-6d6c-cca4-0809-713d9d741f90",
-      "description": "Washington Commanders",
-      "sportId": 28,
-      "teamId": 28,
-      "team": {
-       "id": 28,
-       "description": "Washington Commanders",
-       "abbreviation": "WSH",
-       "shortDisplayName": "Commanders",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/wsh/washington-commanders"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/wsh/washington-commanders"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 2258,
-      "type": "team",
-      "uid": "s:20~l:28~t:15",
-      "guid": "af33088b-1e19-d27d-dbc0-354fd7151703",
-      "description": "Miami Dolphins",
-      "sportId": 28,
-      "teamId": 15,
-      "team": {
-       "id": 15,
-       "description": "Miami Dolphins",
-       "abbreviation": "MIA",
-       "shortDisplayName": "Dolphins",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/mia/miami-dolphins"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/mia/miami-dolphins"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 2610,
-      "type": "team",
-      "uid": "s:20~l:28~t:24",
-      "guid": "84caf62b-c753-71ea-a787-44fd224a4294",
-      "description": "Los Angeles Chargers",
-      "sportId": 28,
-      "teamId": 24,
-      "team": {
-       "id": 24,
-       "description": "Los Angeles Chargers",
-       "abbreviation": "LAC",
-       "shortDisplayName": "Chargers",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/lac/los-angeles-chargers"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/lac/los-angeles-chargers"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 2886,
-      "type": "team",
-      "uid": "s:20~l:28~t:10",
-      "guid": "0a0aea59-9a5e-01b3-57a3-0151cf4bf393",
-      "description": "Tennessee Titans",
-      "sportId": 28,
-      "teamId": 10,
-      "team": {
-       "id": 10,
-       "description": "Tennessee Titans",
-       "abbreviation": "TEN",
-       "shortDisplayName": "Titans",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/ten/tennessee-titans"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/ten/tennessee-titans"
-         }
-        }
-       }
-      }
-     }
-    ],
-    "links": {
-     "api": {
-      "self": {
-       "href": "https://content.core.api.espn.com/v1/sports/news/50725352"
-      }
-     },
-     "app": {
-      "sportscenter": {
-       "href": "sportscenter://x-callback-url/showStory?uid=50725352"
-      }
-     },
-     "mobile": {
-      "href": "http://m.espn.go.com/wireless/story?storyId=50725352"
-     },
-     "web": {
-      "href": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances"
-     }
-    },
-    "premium": false
    }
   ]
+ },
+ "scoringPlays": [
+  {
+   "id": "401873124331",
+   "type": {
+    "id": "67",
+    "text": "Passing Touchdown",
+    "abbreviation": "TD"
+   },
+   "text": "Christian McCaffrey 50 Yd pass from Brock Purdy (Eddy Pineiro Kick)",
+   "awayScore": 7,
+   "homeScore": 0,
+   "period": {
+    "number": 1
+   },
+   "clock": {
+    "value": 636.0,
+    "displayValue": "10:36"
+   },
+   "team": {
+    "id": "25",
+    "uid": "s:20~l:28~t:25",
+    "displayName": "San Francisco 49ers",
+    "abbreviation": "SF",
+    "links": [
+     {
+      "href": "https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers",
+      "text": "Clubhouse"
+     },
+     {
+      "href": "https://www.espn.com/nfl/team/schedule/_/name/sf",
+      "text": "Schedule"
+     }
+    ],
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
+    "logos": [
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "default"
+      ],
+      "lastUpdated": "2024-06-25T18:56Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/sf.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "dark"
+      ],
+      "lastUpdated": "2024-06-25T18:56Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "scoreboard"
+      ],
+      "lastUpdated": "2024-06-25T18:56Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/sf.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "scoreboard",
+       "dark"
+      ],
+      "lastUpdated": "2024-06-25T18:57Z"
+     }
+    ]
+   },
+   "scoringType": {
+    "name": "touchdown",
+    "displayName": "Touchdown",
+    "abbreviation": "TD"
+   }
+  },
+  {
+   "id": "401873124649",
+   "type": {
+    "id": "67",
+    "text": "Passing Touchdown",
+    "abbreviation": "TD"
+   },
+   "text": "Charlie Kolar 1 Yd pass from Justin Herbert (Cameron Dicker Kick)",
+   "awayScore": 7,
+   "homeScore": 7,
+   "period": {
+    "number": 1
+   },
+   "clock": {
+    "value": 309.0,
+    "displayValue": "5:09"
+   },
+   "team": {
+    "id": "24",
+    "uid": "s:20~l:28~t:24",
+    "displayName": "Los Angeles Chargers",
+    "abbreviation": "LAC",
+    "links": [
+     {
+      "href": "https://www.espn.com/nfl/team/_/name/lac/los-angeles-chargers",
+      "text": "Clubhouse"
+     },
+     {
+      "href": "https://www.espn.com/nfl/team/schedule/_/name/lac",
+      "text": "Schedule"
+     }
+    ],
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
+    "logos": [
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "default"
+      ],
+      "lastUpdated": "2024-06-25T18:52Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/lac.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "dark"
+      ],
+      "lastUpdated": "2024-06-25T18:52Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "scoreboard"
+      ],
+      "lastUpdated": "2024-06-25T18:51Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/lac.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "scoreboard",
+       "dark"
+      ],
+      "lastUpdated": "2024-06-25T18:52Z"
+     }
+    ]
+   },
+   "scoringType": {
+    "name": "touchdown",
+    "displayName": "Touchdown",
+    "abbreviation": "TD"
+   }
+  },
+  {
+   "id": "401873124864",
+   "type": {
+    "id": "68",
+    "text": "Rushing Touchdown",
+    "abbreviation": "TD"
+   },
+   "text": "Kaelon Black 8 Yd Rush (Eddy Pineiro Kick)",
+   "awayScore": 14,
+   "homeScore": 7,
+   "period": {
+    "number": 1
+   },
+   "clock": {
+    "value": 100.0,
+    "displayValue": "1:40"
+   },
+   "team": {
+    "id": "25",
+    "uid": "s:20~l:28~t:25",
+    "displayName": "San Francisco 49ers",
+    "abbreviation": "SF",
+    "links": [
+     {
+      "href": "https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers",
+      "text": "Clubhouse"
+     },
+     {
+      "href": "https://www.espn.com/nfl/team/schedule/_/name/sf",
+      "text": "Schedule"
+     }
+    ],
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
+    "logos": [
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "default"
+      ],
+      "lastUpdated": "2024-06-25T18:56Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/sf.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "dark"
+      ],
+      "lastUpdated": "2024-06-25T18:56Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "scoreboard"
+      ],
+      "lastUpdated": "2024-06-25T18:56Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/sf.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "scoreboard",
+       "dark"
+      ],
+      "lastUpdated": "2024-06-25T18:57Z"
+     }
+    ]
+   },
+   "scoringType": {
+    "name": "touchdown",
+    "displayName": "Touchdown",
+    "abbreviation": "TD"
+   }
+  },
+  {
+   "id": "4018731241249",
+   "type": {
+    "id": "67",
+    "text": "Passing Touchdown",
+    "abbreviation": "TD"
+   },
+   "text": "George Kittle 6 Yd pass from Brock Purdy (Eddy Pineiro Kick)",
+   "awayScore": 21,
+   "homeScore": 7,
+   "period": {
+    "number": 2
+   },
+   "clock": {
+    "value": 597.0,
+    "displayValue": "9:57"
+   },
+   "team": {
+    "id": "25",
+    "uid": "s:20~l:28~t:25",
+    "displayName": "San Francisco 49ers",
+    "abbreviation": "SF",
+    "links": [
+     {
+      "href": "https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers",
+      "text": "Clubhouse"
+     },
+     {
+      "href": "https://www.espn.com/nfl/team/schedule/_/name/sf",
+      "text": "Schedule"
+     }
+    ],
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
+    "logos": [
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "default"
+      ],
+      "lastUpdated": "2024-06-25T18:56Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/sf.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "dark"
+      ],
+      "lastUpdated": "2024-06-25T18:56Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "scoreboard"
+      ],
+      "lastUpdated": "2024-06-25T18:56Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/sf.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "scoreboard",
+       "dark"
+      ],
+      "lastUpdated": "2024-06-25T18:57Z"
+     }
+    ]
+   },
+   "scoringType": {
+    "name": "touchdown",
+    "displayName": "Touchdown",
+    "abbreviation": "TD"
+   }
+  },
+  {
+   "id": "4018731242468",
+   "type": {
+    "id": "67",
+    "text": "Passing Touchdown",
+    "abbreviation": "TD"
+   },
+   "text": "Kyle Juszczyk 6 Yd pass from Brock Purdy (Eddy Pineiro Kick)",
+   "awayScore": 28,
+   "homeScore": 7,
+   "period": {
+    "number": 3
+   },
+   "clock": {
+    "value": 693.0,
+    "displayValue": "11:33"
+   },
+   "team": {
+    "id": "25",
+    "uid": "s:20~l:28~t:25",
+    "displayName": "San Francisco 49ers",
+    "abbreviation": "SF",
+    "links": [
+     {
+      "href": "https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers",
+      "text": "Clubhouse"
+     },
+     {
+      "href": "https://www.espn.com/nfl/team/schedule/_/name/sf",
+      "text": "Schedule"
+     }
+    ],
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
+    "logos": [
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "default"
+      ],
+      "lastUpdated": "2024-06-25T18:56Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/sf.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "dark"
+      ],
+      "lastUpdated": "2024-06-25T18:56Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "scoreboard"
+      ],
+      "lastUpdated": "2024-06-25T18:56Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/sf.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "scoreboard",
+       "dark"
+      ],
+      "lastUpdated": "2024-06-25T18:57Z"
+     }
+    ]
+   },
+   "scoringType": {
+    "name": "touchdown",
+    "displayName": "Touchdown",
+    "abbreviation": "TD"
+   }
+  },
+  {
+   "id": "4018731243907",
+   "type": {
+    "id": "59",
+    "text": "Field Goal Good",
+    "abbreviation": "FG"
+   },
+   "text": "Eddy Pineiro 25 Yd Field Goal",
+   "awayScore": 31,
+   "homeScore": 7,
+   "period": {
+    "number": 4
+   },
+   "clock": {
+    "value": 293.0,
+    "displayValue": "4:53"
+   },
+   "team": {
+    "id": "25",
+    "uid": "s:20~l:28~t:25",
+    "displayName": "San Francisco 49ers",
+    "abbreviation": "SF",
+    "links": [
+     {
+      "href": "https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers",
+      "text": "Clubhouse"
+     },
+     {
+      "href": "https://www.espn.com/nfl/team/schedule/_/name/sf",
+      "text": "Schedule"
+     }
+    ],
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
+    "logos": [
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "default"
+      ],
+      "lastUpdated": "2024-06-25T18:56Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/sf.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "dark"
+      ],
+      "lastUpdated": "2024-06-25T18:56Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "scoreboard"
+      ],
+      "lastUpdated": "2024-06-25T18:56Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/sf.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "scoreboard",
+       "dark"
+      ],
+      "lastUpdated": "2024-06-25T18:57Z"
+     }
+    ]
+   },
+   "scoringType": {
+    "name": "field-goal",
+    "displayName": "Field Goal",
+    "abbreviation": "FG"
+   }
+  },
+  {
+   "id": "4018731244277",
+   "type": {
+    "id": "67",
+    "text": "Passing Touchdown",
+    "abbreviation": "TD"
+   },
+   "text": "Derius Davis 14 Yd pass from Justin Herbert (Justin Herbert Pass to David Njoku for Two-Point Conversion)",
+   "awayScore": 31,
+   "homeScore": 15,
+   "period": {
+    "number": 4
+   },
+   "clock": {
+    "value": 108.0,
+    "displayValue": "1:48"
+   },
+   "team": {
+    "id": "24",
+    "uid": "s:20~l:28~t:24",
+    "displayName": "Los Angeles Chargers",
+    "abbreviation": "LAC",
+    "links": [
+     {
+      "href": "https://www.espn.com/nfl/team/_/name/lac/los-angeles-chargers",
+      "text": "Clubhouse"
+     },
+     {
+      "href": "https://www.espn.com/nfl/team/schedule/_/name/lac",
+      "text": "Schedule"
+     }
+    ],
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
+    "logos": [
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "default"
+      ],
+      "lastUpdated": "2024-06-25T18:52Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/lac.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "dark"
+      ],
+      "lastUpdated": "2024-06-25T18:52Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "scoreboard"
+      ],
+      "lastUpdated": "2024-06-25T18:51Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/lac.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "scoreboard",
+       "dark"
+      ],
+      "lastUpdated": "2024-06-25T18:52Z"
+     }
+    ]
+   },
+   "scoringType": {
+    "name": "touchdown",
+    "displayName": "Touchdown",
+    "abbreviation": "TD"
+   }
+  },
+  {
+   "id": "4018731244436",
+   "type": {
+    "id": "38",
+    "text": "Blocked Field Goal Touchdown",
+    "abbreviation": "TD"
+   },
+   "text": "Donte Jackson 54 Yd Return of Blocked Field Goal (Two-Point Pass Conversion Failed)",
+   "awayScore": 31,
+   "homeScore": 21,
+   "period": {
+    "number": 4
+   },
+   "clock": {
+    "value": 78.0,
+    "displayValue": "1:18"
+   },
+   "team": {
+    "id": "24",
+    "uid": "s:20~l:28~t:24",
+    "displayName": "Los Angeles Chargers",
+    "abbreviation": "LAC",
+    "links": [
+     {
+      "href": "https://www.espn.com/nfl/team/_/name/lac/los-angeles-chargers",
+      "text": "Clubhouse"
+     },
+     {
+      "href": "https://www.espn.com/nfl/team/schedule/_/name/lac",
+      "text": "Schedule"
+     }
+    ],
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
+    "logos": [
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "default"
+      ],
+      "lastUpdated": "2024-06-25T18:52Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/lac.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "dark"
+      ],
+      "lastUpdated": "2024-06-25T18:52Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "scoreboard"
+      ],
+      "lastUpdated": "2024-06-25T18:51Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/lac.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "scoreboard",
+       "dark"
+      ],
+      "lastUpdated": "2024-06-25T18:52Z"
+     }
+    ]
+   },
+   "scoringType": {
+    "name": "touchdown",
+    "displayName": "Touchdown",
+    "abbreviation": "TD"
+   }
+  }
+ ],
+ "header": {
+  "id": "401873124",
+  "uid": "s:20~l:28~e:401873124",
+  "season": {
+   "year": 2026,
+   "current": true,
+   "type": 2
+  },
+  "timeValid": true,
+  "competitions": [
+   {
+    "id": "401873124",
+    "guid": "a7984ea1-51f7-3ef9-a55e-fb75cf3a9aa3",
+    "uid": "s:20~l:28~e:401873124~c:401873124",
+    "date": "2026-12-18T01:15Z",
+    "neutralSite": false,
+    "conferenceCompetition": false,
+    "boxscoreAvailable": true,
+    "commentaryAvailable": false,
+    "liveAvailable": false,
+    "onWatchESPN": false,
+    "recent": false,
+    "wallclockAvailable": true,
+    "marquee": true,
+    "boxscoreSource": "full",
+    "playByPlaySource": "full",
+    "competitors": [
+     {
+      "id": "24",
+      "uid": "s:20~l:28~t:24",
+      "order": 0,
+      "homeAway": "home",
+      "winner": false,
+      "team": {
+       "id": "24",
+       "guid": "84caf62b-c753-71ea-a787-44fd224a4294",
+       "uid": "s:20~l:28~t:24",
+       "location": "Los Angeles",
+       "name": "Chargers",
+       "nickname": "Chargers",
+       "abbreviation": "LAC",
+       "displayName": "Los Angeles Chargers",
+       "color": "0080c6",
+       "alternateColor": "ffc20e",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "default"
+         ],
+         "lastUpdated": "2024-06-25T18:52Z"
+        },
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/lac.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "dark"
+         ],
+         "lastUpdated": "2024-06-25T18:52Z"
+        },
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "scoreboard"
+         ],
+         "lastUpdated": "2024-06-25T18:51Z"
+        },
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/lac.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "scoreboard",
+          "dark"
+         ],
+         "lastUpdated": "2024-06-25T18:52Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/84caf62b-c753-71ea-a787-44fd224a4294/logos/grayscale.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "grayscale"
+         ],
+         "lastUpdated": "2026-03-31T12:53Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/84caf62b-c753-71ea-a787-44fd224a4294/logos/primary_logo_on_white_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_on_white_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/84caf62b-c753-71ea-a787-44fd224a4294/logos/primary_logo_on_black_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_on_black_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/84caf62b-c753-71ea-a787-44fd224a4294/logos/primary_logo_on_primary_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_on_primary_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/84caf62b-c753-71ea-a787-44fd224a4294/logos/primary_logo_on_secondary_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_on_secondary_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/84caf62b-c753-71ea-a787-44fd224a4294/logos/primary_logo_black.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_black"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/84caf62b-c753-71ea-a787-44fd224a4294/logos/primary_logo_white.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_white"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/84caf62b-c753-71ea-a787-44fd224a4294/logos/secondary_logo_on_white_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_on_white_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/84caf62b-c753-71ea-a787-44fd224a4294/logos/secondary_logo_on_black_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_on_black_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/84caf62b-c753-71ea-a787-44fd224a4294/logos/secondary_logo_on_primary_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_on_primary_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/84caf62b-c753-71ea-a787-44fd224a4294/logos/secondary_logo_on_secondary_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_on_secondary_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/84caf62b-c753-71ea-a787-44fd224a4294/logos/secondary_logo_black.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_black"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/84caf62b-c753-71ea-a787-44fd224a4294/logos/secondary_logo_white.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_white"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        }
+       ],
+       "links": [
+        {
+         "rel": [
+          "clubhouse",
+          "desktop",
+          "team"
+         ],
+         "href": "https://www.espn.com/nfl/team/_/name/lac/los-angeles-chargers",
+         "text": "Clubhouse"
+        }
+       ]
+      },
+      "score": "21",
+      "linescores": [
+       {
+        "displayValue": "7"
+       },
+       {
+        "displayValue": "0"
+       },
+       {
+        "displayValue": "0"
+       },
+       {
+        "displayValue": "14"
+       }
+      ],
+      "record": [
+       {
+        "type": "total",
+        "summary": "2-12",
+        "displayValue": "2-12"
+       },
+       {
+        "type": "home",
+        "summary": "0-7",
+        "displayValue": "0-7"
+       }
+      ],
+      "possession": false
+     },
+     {
+      "id": "25",
+      "uid": "s:20~l:28~t:25",
+      "order": 1,
+      "homeAway": "away",
+      "winner": true,
+      "team": {
+       "id": "25",
+       "guid": "985a261f-296c-c95c-32a5-addc4df75001",
+       "uid": "s:20~l:28~t:25",
+       "location": "San Francisco",
+       "name": "49ers",
+       "nickname": "49ers",
+       "abbreviation": "SF",
+       "displayName": "San Francisco 49ers",
+       "color": "aa0000",
+       "alternateColor": "b3995d",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "default"
+         ],
+         "lastUpdated": "2024-06-25T18:56Z"
+        },
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/sf.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "dark"
+         ],
+         "lastUpdated": "2024-06-25T18:56Z"
+        },
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "scoreboard"
+         ],
+         "lastUpdated": "2024-06-25T18:56Z"
+        },
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/sf.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "scoreboard",
+          "dark"
+         ],
+         "lastUpdated": "2024-06-25T18:57Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/grayscale.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "grayscale"
+         ],
+         "lastUpdated": "2026-03-31T12:54Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/primary_logo_on_white_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_on_white_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/primary_logo_on_black_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_on_black_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/primary_logo_on_primary_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_on_primary_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/primary_logo_on_secondary_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_on_secondary_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/primary_logo_black.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_black"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/primary_logo_white.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_white"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/secondary_logo_on_white_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_on_white_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/secondary_logo_on_black_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_on_black_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/secondary_logo_on_primary_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_on_primary_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/secondary_logo_on_secondary_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_on_secondary_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/secondary_logo_black.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_black"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/secondary_logo_white.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_white"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        }
+       ],
+       "links": [
+        {
+         "rel": [
+          "clubhouse",
+          "desktop",
+          "team"
+         ],
+         "href": "https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers",
+         "text": "Clubhouse"
+        }
+       ]
+      },
+      "score": "31",
+      "linescores": [
+       {
+        "displayValue": "14"
+       },
+       {
+        "displayValue": "7"
+       },
+       {
+        "displayValue": "7"
+       },
+       {
+        "displayValue": "3"
+       }
+      ],
+      "record": [
+       {
+        "type": "total",
+        "summary": "13-1",
+        "displayValue": "13-1"
+       },
+       {
+        "type": "road",
+        "summary": "5-1",
+        "displayValue": "5-1"
+       }
+      ],
+      "possession": false
+     }
+    ],
+    "status": {
+     "type": {
+      "id": "3",
+      "name": "STATUS_FINAL",
+      "state": "post",
+      "completed": true,
+      "description": "Final",
+      "detail": "Final",
+      "shortDetail": "Final"
+     },
+     "isTBDFlex": false
+    },
+    "broadcasts": [
+     {
+      "type": {
+       "id": "4",
+       "shortName": "Streaming"
+      },
+      "market": {
+       "id": "1",
+       "type": "National"
+      },
+      "media": {
+       "shortName": "Prime Video"
+      },
+      "lang": "en",
+      "region": "us",
+      "isNational": true
+     }
+    ],
+    "boxscoreMinutes": true
+   }
+  ],
+  "links": [
+   {
+    "rel": [
+     "summary",
+     "desktop",
+     "event"
+    ],
+    "href": "https://www.espn.com/nfl/game/_/gameId/401873124/49ers-chargers",
+    "text": "Gamecast",
+    "shortText": "Summary",
+    "isExternal": false,
+    "isPremium": false
+   },
+   {
+    "rel": [
+     "recap",
+     "desktop",
+     "event"
+    ],
+    "href": "https://www.espn.com/nfl/recap?gameId=401873124",
+    "text": "Recap",
+    "shortText": "Recap",
+    "isExternal": false,
+    "isPremium": false
+   },
+   {
+    "rel": [
+     "boxscore",
+     "desktop",
+     "event"
+    ],
+    "href": "https://www.espn.com/nfl/boxscore/_/gameId/401873124",
+    "text": "Box Score",
+    "shortText": "Box Score",
+    "isExternal": false,
+    "isPremium": false
+   },
+   {
+    "rel": [
+     "pbp",
+     "desktop",
+     "event"
+    ],
+    "href": "https://www.espn.com/nfl/playbyplay/_/gameId/401873124",
+    "text": "Play-by-Play",
+    "shortText": "Play-by-Play",
+    "isExternal": false,
+    "isPremium": false
+   },
+   {
+    "rel": [
+     "teamstats",
+     "desktop",
+     "event"
+    ],
+    "href": "https://www.espn.com/nfl/matchup?gameId=401873124",
+    "text": "Team Stats",
+    "shortText": "Team Stats",
+    "isExternal": false,
+    "isPremium": false
+   }
+  ],
+  "week": 15,
+  "league": {
+   "id": "28",
+   "uid": "s:20~l:28",
+   "name": "National Football League",
+   "abbreviation": "NFL",
+   "shortName": "NFL",
+   "slug": "nfl",
+   "isTournament": false,
+   "links": [
+    {
+     "rel": [
+      "index",
+      "desktop",
+      "league"
+     ],
+     "href": "https://www.espn.com/nfl/",
+     "text": "Index"
+    },
+    {
+     "rel": [
+      "index",
+      "sportscenter",
+      "app",
+      "league"
+     ],
+     "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28",
+     "text": "Index"
+    },
+    {
+     "rel": [
+      "schedule",
+      "desktop",
+      "league"
+     ],
+     "href": "https://www.espn.com/nfl/schedule",
+     "text": "Schedule"
+    },
+    {
+     "rel": [
+      "schedule",
+      "sportscenter",
+      "app",
+      "league"
+     ],
+     "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28&section=scores",
+     "text": "Schedule"
+    },
+    {
+     "rel": [
+      "standings",
+      "desktop",
+      "league"
+     ],
+     "href": "https://www.espn.com/nfl/standings",
+     "text": "Standings"
+    },
+    {
+     "rel": [
+      "standings",
+      "sportscenter",
+      "app",
+      "league"
+     ],
+     "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28&section=standings",
+     "text": "Standings"
+    },
+    {
+     "rel": [
+      "rankings",
+      "desktop",
+      "league"
+     ],
+     "href": "https://www.espn.com/nfl/powerrankings",
+     "text": "Power Rankings"
+    },
+    {
+     "rel": [
+      "scores",
+      "desktop",
+      "league"
+     ],
+     "href": "https://www.espn.com/nfl/scoreboard",
+     "text": "Scores"
+    },
+    {
+     "rel": [
+      "scores",
+      "sportscenter",
+      "app",
+      "league"
+     ],
+     "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28&section=scores",
+     "text": "Scores"
+    },
+    {
+     "rel": [
+      "stats",
+      "desktop",
+      "league"
+     ],
+     "href": "https://www.espn.com/nfl/stats",
+     "text": "Stats"
+    },
+    {
+     "rel": [
+      "stats",
+      "sportscenter",
+      "app",
+      "league"
+     ],
+     "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28&section=stats",
+     "text": "Stats"
+    },
+    {
+     "rel": [
+      "teams",
+      "desktop",
+      "league"
+     ],
+     "href": "https://www.espn.com/nfl/teams",
+     "text": "Teams"
+    },
+    {
+     "rel": [
+      "athletes",
+      "desktop",
+      "league"
+     ],
+     "href": "https://www.espn.com/nfl/players",
+     "text": "Players"
+    },
+    {
+     "rel": [
+      "injuries",
+      "desktop",
+      "league"
+     ],
+     "href": "https://www.espn.com/nfl/injuries",
+     "text": "Injuries"
+    },
+    {
+     "rel": [
+      "odds",
+      "desktop",
+      "league"
+     ],
+     "href": "https://www.espn.com/nfl/odds",
+     "text": "Odds"
+    },
+    {
+     "rel": [
+      "odds",
+      "sportscenter",
+      "app",
+      "league"
+     ],
+     "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28&section=odds",
+     "text": "Odds"
+    },
+    {
+     "rel": [
+      "playoff-bracket",
+      "desktop",
+      "league"
+     ],
+     "href": "https://www.espn.com/nfl/playoff-bracket",
+     "text": "Bracket"
+    },
+    {
+     "rel": [
+      "playoff-bracket",
+      "sportscenter",
+      "app",
+      "league"
+     ],
+     "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28&section=bracket",
+     "text": "Bracket"
+    },
+    {
+     "rel": [
+      "freeagency",
+      "desktop",
+      "league"
+     ],
+     "href": "https://insider.espn.com/nfl/freeagency/",
+     "text": "Freeagency"
+    }
+   ],
+   "logos": [
+    {
+     "href": "https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png",
+     "rel": [
+      "full",
+      "default"
+     ]
+    },
+    {
+     "href": "https://a.espncdn.com/i/teamlogos/leagues/500-dark/nfl.png",
+     "rel": [
+      "full",
+      "dark"
+     ]
+    }
+   ]
+  },
+  "marquee": {
+   "title": "Super Bowl LXI Champs",
+   "postGameHeadline": "49ers Win!",
+   "colors": {
+    "primary": "8B9497",
+    "secondary": "8B9497",
+    "primaryDark": "8B9497",
+    "secondaryDark": "8B9497"
+   },
+   "eventIcon": {
+    "href": "https://www.espn.com/redesign/assets/img/NFL-Lombardi-Trophy.png",
+    "rel": [
+     "default"
+    ]
+   },
+   "eventIconDark": {
+    "href": "https://www.espn.com/redesign/assets/img/NFL-Lombardi-Trophy.png",
+    "rel": [
+     "dark"
+    ]
+   },
+   "animation": {
+    "url": "https://www.espn.com/redesign/assets/img/gameblockheader_post_v03.riv",
+    "mode": "ONCE"
+   },
+   "animations": {
+    "pre": {
+     "url": "https://www.espn.com/redesign/assets/img/gameblockheader_prelive_v02.riv",
+     "mode": "LOOP"
+    },
+    "post": {
+     "url": "https://www.espn.com/redesign/assets/img/gameblockheader_post_v03.riv",
+     "mode": "ONCE"
+    }
+   },
+   "countdown": {
+    "enabled": false,
+    "colors": {
+     "border": "32BCAD",
+     "borderDark": "32BCAD"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "hq",
+      "desktop",
+      "event",
+      "homefeed"
+     ],
+     "href": "https://www.espn.com/nfl/super-bowl/",
+     "text": "Super Bowl HQ",
+     "shortText": "HQ"
+    },
+    {
+     "rel": [
+      "hq",
+      "sportscenter",
+      "app",
+      "event",
+      "homefeed"
+     ],
+     "href": "sportscenter://x-callback-url/showClubhouse?uid=f123f941-21b0-b3d9-7a2b-25c6029f605b",
+     "text": "Super Bowl HQ",
+     "shortText": "HQ"
+    },
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event",
+      "homefeed"
+     ],
+     "href": "https://www.espn.com/nfl/game/_/gameId/401873124/49ers-chargers",
+     "text": "Gamecast",
+     "shortText": "Summary"
+    },
+    {
+     "rel": [
+      "summary",
+      "sportscenter",
+      "app",
+      "event",
+      "homefeed"
+     ],
+     "href": "sportscenter://x-callback-url/showGame?sportName=football&leagueAbbrev=nfl&gameId=401873124",
+     "text": "Gamecast",
+     "shortText": "Gamecast"
+    },
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event",
+      "pivot"
+     ],
+     "href": "https://www.espn.com/nfl/game/_/gameId/401873124/49ers-chargers",
+     "text": "Gamecast",
+     "shortText": "Summary"
+    },
+    {
+     "rel": [
+      "summary",
+      "sportscenter",
+      "app",
+      "event",
+      "pivot"
+     ],
+     "href": "sportscenter://x-callback-url/showGame?sportName=football&leagueAbbrev=nfl&gameId=401873124",
+     "text": "Gamecast",
+     "shortText": "Gamecast"
+    },
+    {
+     "rel": [
+      "boxscore",
+      "desktop",
+      "event",
+      "pivot"
+     ],
+     "href": "https://www.espn.com/nfl/boxscore/_/gameId/401873124",
+     "text": "Box Score",
+     "shortText": "Box Score"
+    },
+    {
+     "rel": [
+      "boxscore",
+      "sportscenter",
+      "app",
+      "event",
+      "pivot"
+     ],
+     "href": "sportscenter://x-callback-url/showGame?sportName=football&leagueAbbrev=nfl&gameId=401873124",
+     "text": "Box Score",
+     "shortText": "Box Score"
+    }
+   ]
+  }
  },
  "winprobability": [
   {
@@ -30785,969 +31282,6 @@
    "playId": "4018731244554"
   }
  ],
- "header": {
-  "id": "401873124",
-  "uid": "s:20~l:28~e:401873124",
-  "season": {
-   "year": 2026,
-   "current": true,
-   "type": 2
-  },
-  "timeValid": true,
-  "competitions": [
-   {
-    "id": "401873124",
-    "guid": "a7984ea1-51f7-3ef9-a55e-fb75cf3a9aa3",
-    "uid": "s:20~l:28~e:401873124~c:401873124",
-    "date": "2026-12-18T01:15Z",
-    "neutralSite": false,
-    "conferenceCompetition": false,
-    "boxscoreAvailable": true,
-    "commentaryAvailable": false,
-    "liveAvailable": false,
-    "onWatchESPN": false,
-    "recent": false,
-    "wallclockAvailable": true,
-    "marquee": true,
-    "boxscoreSource": "full",
-    "playByPlaySource": "full",
-    "competitors": [
-     {
-      "id": "24",
-      "uid": "s:20~l:28~t:24",
-      "order": 0,
-      "homeAway": "home",
-      "winner": false,
-      "team": {
-       "id": "24",
-       "guid": "84caf62b-c753-71ea-a787-44fd224a4294",
-       "uid": "s:20~l:28~t:24",
-       "location": "Los Angeles",
-       "name": "Chargers",
-       "nickname": "Chargers",
-       "abbreviation": "LAC",
-       "displayName": "Los Angeles Chargers",
-       "color": "0080c6",
-       "alternateColor": "ffc20e",
-       "logos": [
-        {
-         "href": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
-         "width": 500,
-         "height": 500,
-         "alt": "",
-         "rel": [
-          "full",
-          "default"
-         ],
-         "lastUpdated": "2024-06-25T18:52Z"
-        },
-        {
-         "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/lac.png",
-         "width": 500,
-         "height": 500,
-         "alt": "",
-         "rel": [
-          "full",
-          "dark"
-         ],
-         "lastUpdated": "2024-06-25T18:52Z"
-        },
-        {
-         "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
-         "width": 500,
-         "height": 500,
-         "alt": "",
-         "rel": [
-          "full",
-          "scoreboard"
-         ],
-         "lastUpdated": "2024-06-25T18:51Z"
-        },
-        {
-         "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/lac.png",
-         "width": 500,
-         "height": 500,
-         "alt": "",
-         "rel": [
-          "full",
-          "scoreboard",
-          "dark"
-         ],
-         "lastUpdated": "2024-06-25T18:52Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/84caf62b-c753-71ea-a787-44fd224a4294/logos/grayscale.png",
-         "width": 500,
-         "height": 500,
-         "alt": "",
-         "rel": [
-          "full",
-          "grayscale"
-         ],
-         "lastUpdated": "2026-03-31T12:53Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/84caf62b-c753-71ea-a787-44fd224a4294/logos/primary_logo_on_white_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_on_white_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/84caf62b-c753-71ea-a787-44fd224a4294/logos/primary_logo_on_black_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_on_black_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/84caf62b-c753-71ea-a787-44fd224a4294/logos/primary_logo_on_primary_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_on_primary_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/84caf62b-c753-71ea-a787-44fd224a4294/logos/primary_logo_on_secondary_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_on_secondary_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/84caf62b-c753-71ea-a787-44fd224a4294/logos/primary_logo_black.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_black"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/84caf62b-c753-71ea-a787-44fd224a4294/logos/primary_logo_white.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_white"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/84caf62b-c753-71ea-a787-44fd224a4294/logos/secondary_logo_on_white_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_on_white_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/84caf62b-c753-71ea-a787-44fd224a4294/logos/secondary_logo_on_black_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_on_black_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/84caf62b-c753-71ea-a787-44fd224a4294/logos/secondary_logo_on_primary_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_on_primary_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/84caf62b-c753-71ea-a787-44fd224a4294/logos/secondary_logo_on_secondary_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_on_secondary_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/84caf62b-c753-71ea-a787-44fd224a4294/logos/secondary_logo_black.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_black"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/84caf62b-c753-71ea-a787-44fd224a4294/logos/secondary_logo_white.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_white"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        }
-       ],
-       "links": [
-        {
-         "rel": [
-          "clubhouse",
-          "desktop",
-          "team"
-         ],
-         "href": "https://www.espn.com/nfl/team/_/name/lac/los-angeles-chargers",
-         "text": "Clubhouse"
-        }
-       ]
-      },
-      "score": "21",
-      "linescores": [
-       {
-        "displayValue": "7"
-       },
-       {
-        "displayValue": "0"
-       },
-       {
-        "displayValue": "0"
-       },
-       {
-        "displayValue": "14"
-       }
-      ],
-      "record": [
-       {
-        "type": "total",
-        "summary": "2-12",
-        "displayValue": "2-12"
-       },
-       {
-        "type": "home",
-        "summary": "0-7",
-        "displayValue": "0-7"
-       }
-      ],
-      "possession": false
-     },
-     {
-      "id": "25",
-      "uid": "s:20~l:28~t:25",
-      "order": 1,
-      "homeAway": "away",
-      "winner": true,
-      "team": {
-       "id": "25",
-       "guid": "985a261f-296c-c95c-32a5-addc4df75001",
-       "uid": "s:20~l:28~t:25",
-       "location": "San Francisco",
-       "name": "49ers",
-       "nickname": "49ers",
-       "abbreviation": "SF",
-       "displayName": "San Francisco 49ers",
-       "color": "aa0000",
-       "alternateColor": "b3995d",
-       "logos": [
-        {
-         "href": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
-         "width": 500,
-         "height": 500,
-         "alt": "",
-         "rel": [
-          "full",
-          "default"
-         ],
-         "lastUpdated": "2024-06-25T18:56Z"
-        },
-        {
-         "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/sf.png",
-         "width": 500,
-         "height": 500,
-         "alt": "",
-         "rel": [
-          "full",
-          "dark"
-         ],
-         "lastUpdated": "2024-06-25T18:56Z"
-        },
-        {
-         "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
-         "width": 500,
-         "height": 500,
-         "alt": "",
-         "rel": [
-          "full",
-          "scoreboard"
-         ],
-         "lastUpdated": "2024-06-25T18:56Z"
-        },
-        {
-         "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/sf.png",
-         "width": 500,
-         "height": 500,
-         "alt": "",
-         "rel": [
-          "full",
-          "scoreboard",
-          "dark"
-         ],
-         "lastUpdated": "2024-06-25T18:57Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/grayscale.png",
-         "width": 500,
-         "height": 500,
-         "alt": "",
-         "rel": [
-          "full",
-          "grayscale"
-         ],
-         "lastUpdated": "2026-03-31T12:54Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/primary_logo_on_white_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_on_white_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/primary_logo_on_black_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_on_black_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/primary_logo_on_primary_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_on_primary_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/primary_logo_on_secondary_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_on_secondary_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/primary_logo_black.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_black"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/primary_logo_white.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_white"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/secondary_logo_on_white_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_on_white_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/secondary_logo_on_black_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_on_black_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/secondary_logo_on_primary_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_on_primary_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/secondary_logo_on_secondary_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_on_secondary_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/secondary_logo_black.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_black"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/985a261f-296c-c95c-32a5-addc4df75001/logos/secondary_logo_white.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_white"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        }
-       ],
-       "links": [
-        {
-         "rel": [
-          "clubhouse",
-          "desktop",
-          "team"
-         ],
-         "href": "https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers",
-         "text": "Clubhouse"
-        }
-       ]
-      },
-      "score": "31",
-      "linescores": [
-       {
-        "displayValue": "14"
-       },
-       {
-        "displayValue": "7"
-       },
-       {
-        "displayValue": "7"
-       },
-       {
-        "displayValue": "3"
-       }
-      ],
-      "record": [
-       {
-        "type": "total",
-        "summary": "13-1",
-        "displayValue": "13-1"
-       },
-       {
-        "type": "road",
-        "summary": "5-1",
-        "displayValue": "5-1"
-       }
-      ],
-      "possession": false
-     }
-    ],
-    "status": {
-     "type": {
-      "id": "3",
-      "name": "STATUS_FINAL",
-      "state": "post",
-      "completed": true,
-      "description": "Final",
-      "detail": "Final",
-      "shortDetail": "Final"
-     },
-     "isTBDFlex": false
-    },
-    "broadcasts": [
-     {
-      "type": {
-       "id": "4",
-       "shortName": "Streaming"
-      },
-      "market": {
-       "id": "1",
-       "type": "National"
-      },
-      "media": {
-       "shortName": "Prime Video"
-      },
-      "lang": "en",
-      "region": "us",
-      "isNational": true
-     }
-    ],
-    "boxscoreMinutes": true
-   }
-  ],
-  "links": [
-   {
-    "rel": [
-     "summary",
-     "desktop",
-     "event"
-    ],
-    "href": "https://www.espn.com/nfl/game/_/gameId/401873124/49ers-chargers",
-    "text": "Gamecast",
-    "shortText": "Summary",
-    "isExternal": false,
-    "isPremium": false
-   },
-   {
-    "rel": [
-     "recap",
-     "desktop",
-     "event"
-    ],
-    "href": "https://www.espn.com/nfl/recap?gameId=401873124",
-    "text": "Recap",
-    "shortText": "Recap",
-    "isExternal": false,
-    "isPremium": false
-   },
-   {
-    "rel": [
-     "boxscore",
-     "desktop",
-     "event"
-    ],
-    "href": "https://www.espn.com/nfl/boxscore/_/gameId/401873124",
-    "text": "Box Score",
-    "shortText": "Box Score",
-    "isExternal": false,
-    "isPremium": false
-   },
-   {
-    "rel": [
-     "pbp",
-     "desktop",
-     "event"
-    ],
-    "href": "https://www.espn.com/nfl/playbyplay/_/gameId/401873124",
-    "text": "Play-by-Play",
-    "shortText": "Play-by-Play",
-    "isExternal": false,
-    "isPremium": false
-   },
-   {
-    "rel": [
-     "teamstats",
-     "desktop",
-     "event"
-    ],
-    "href": "https://www.espn.com/nfl/matchup?gameId=401873124",
-    "text": "Team Stats",
-    "shortText": "Team Stats",
-    "isExternal": false,
-    "isPremium": false
-   }
-  ],
-  "week": 15,
-  "league": {
-   "id": "28",
-   "uid": "s:20~l:28",
-   "name": "National Football League",
-   "abbreviation": "NFL",
-   "shortName": "NFL",
-   "slug": "nfl",
-   "isTournament": false,
-   "links": [
-    {
-     "rel": [
-      "index",
-      "desktop",
-      "league"
-     ],
-     "href": "https://www.espn.com/nfl/",
-     "text": "Index"
-    },
-    {
-     "rel": [
-      "index",
-      "sportscenter",
-      "app",
-      "league"
-     ],
-     "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28",
-     "text": "Index"
-    },
-    {
-     "rel": [
-      "schedule",
-      "desktop",
-      "league"
-     ],
-     "href": "https://www.espn.com/nfl/schedule",
-     "text": "Schedule"
-    },
-    {
-     "rel": [
-      "schedule",
-      "sportscenter",
-      "app",
-      "league"
-     ],
-     "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28&section=scores",
-     "text": "Schedule"
-    },
-    {
-     "rel": [
-      "standings",
-      "desktop",
-      "league"
-     ],
-     "href": "https://www.espn.com/nfl/standings",
-     "text": "Standings"
-    },
-    {
-     "rel": [
-      "standings",
-      "sportscenter",
-      "app",
-      "league"
-     ],
-     "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28&section=standings",
-     "text": "Standings"
-    },
-    {
-     "rel": [
-      "rankings",
-      "desktop",
-      "league"
-     ],
-     "href": "https://www.espn.com/nfl/powerrankings",
-     "text": "Power Rankings"
-    },
-    {
-     "rel": [
-      "scores",
-      "desktop",
-      "league"
-     ],
-     "href": "https://www.espn.com/nfl/scoreboard",
-     "text": "Scores"
-    },
-    {
-     "rel": [
-      "scores",
-      "sportscenter",
-      "app",
-      "league"
-     ],
-     "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28&section=scores",
-     "text": "Scores"
-    },
-    {
-     "rel": [
-      "stats",
-      "desktop",
-      "league"
-     ],
-     "href": "https://www.espn.com/nfl/stats",
-     "text": "Stats"
-    },
-    {
-     "rel": [
-      "stats",
-      "sportscenter",
-      "app",
-      "league"
-     ],
-     "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28&section=stats",
-     "text": "Stats"
-    },
-    {
-     "rel": [
-      "teams",
-      "desktop",
-      "league"
-     ],
-     "href": "https://www.espn.com/nfl/teams",
-     "text": "Teams"
-    },
-    {
-     "rel": [
-      "athletes",
-      "desktop",
-      "league"
-     ],
-     "href": "https://www.espn.com/nfl/players",
-     "text": "Players"
-    },
-    {
-     "rel": [
-      "injuries",
-      "desktop",
-      "league"
-     ],
-     "href": "https://www.espn.com/nfl/injuries",
-     "text": "Injuries"
-    },
-    {
-     "rel": [
-      "odds",
-      "desktop",
-      "league"
-     ],
-     "href": "https://www.espn.com/nfl/odds",
-     "text": "Odds"
-    },
-    {
-     "rel": [
-      "odds",
-      "sportscenter",
-      "app",
-      "league"
-     ],
-     "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28&section=odds",
-     "text": "Odds"
-    },
-    {
-     "rel": [
-      "playoff-bracket",
-      "desktop",
-      "league"
-     ],
-     "href": "https://www.espn.com/nfl/playoff-bracket",
-     "text": "Bracket"
-    },
-    {
-     "rel": [
-      "playoff-bracket",
-      "sportscenter",
-      "app",
-      "league"
-     ],
-     "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28&section=bracket",
-     "text": "Bracket"
-    },
-    {
-     "rel": [
-      "freeagency",
-      "desktop",
-      "league"
-     ],
-     "href": "https://insider.espn.com/nfl/freeagency/",
-     "text": "Freeagency"
-    }
-   ],
-   "logos": [
-    {
-     "href": "https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png",
-     "rel": [
-      "full",
-      "default"
-     ]
-    },
-    {
-     "href": "https://a.espncdn.com/i/teamlogos/leagues/500-dark/nfl.png",
-     "rel": [
-      "full",
-      "dark"
-     ]
-    }
-   ]
-  },
-  "marquee": {
-   "title": "Super Bowl LXI Champs",
-   "postGameHeadline": "49ers Win!",
-   "colors": {
-    "primary": "8B9497",
-    "secondary": "8B9497",
-    "primaryDark": "8B9497",
-    "secondaryDark": "8B9497"
-   },
-   "eventIcon": {
-    "href": "https://www.espn.com/redesign/assets/img/NFL-Lombardi-Trophy.png",
-    "rel": [
-     "default"
-    ]
-   },
-   "eventIconDark": {
-    "href": "https://www.espn.com/redesign/assets/img/NFL-Lombardi-Trophy.png",
-    "rel": [
-     "dark"
-    ]
-   },
-   "animation": {
-    "url": "https://www.espn.com/redesign/assets/img/gameblockheader_post_v03.riv",
-    "mode": "ONCE"
-   },
-   "animations": {
-    "pre": {
-     "url": "https://www.espn.com/redesign/assets/img/gameblockheader_prelive_v02.riv",
-     "mode": "LOOP"
-    },
-    "post": {
-     "url": "https://www.espn.com/redesign/assets/img/gameblockheader_post_v03.riv",
-     "mode": "ONCE"
-    }
-   },
-   "countdown": {
-    "enabled": false,
-    "colors": {
-     "border": "32BCAD",
-     "borderDark": "32BCAD"
-    }
-   },
-   "links": [
-    {
-     "rel": [
-      "hq",
-      "desktop",
-      "event",
-      "homefeed"
-     ],
-     "href": "https://www.espn.com/nfl/super-bowl/",
-     "text": "Super Bowl HQ",
-     "shortText": "HQ"
-    },
-    {
-     "rel": [
-      "hq",
-      "sportscenter",
-      "app",
-      "event",
-      "homefeed"
-     ],
-     "href": "sportscenter://x-callback-url/showClubhouse?uid=f123f941-21b0-b3d9-7a2b-25c6029f605b",
-     "text": "Super Bowl HQ",
-     "shortText": "HQ"
-    },
-    {
-     "rel": [
-      "summary",
-      "desktop",
-      "event",
-      "homefeed"
-     ],
-     "href": "https://www.espn.com/nfl/game/_/gameId/401873124/49ers-chargers",
-     "text": "Gamecast",
-     "shortText": "Summary"
-    },
-    {
-     "rel": [
-      "summary",
-      "sportscenter",
-      "app",
-      "event",
-      "homefeed"
-     ],
-     "href": "sportscenter://x-callback-url/showGame?sportName=football&leagueAbbrev=nfl&gameId=401873124",
-     "text": "Gamecast",
-     "shortText": "Gamecast"
-    },
-    {
-     "rel": [
-      "summary",
-      "desktop",
-      "event",
-      "pivot"
-     ],
-     "href": "https://www.espn.com/nfl/game/_/gameId/401873124/49ers-chargers",
-     "text": "Gamecast",
-     "shortText": "Summary"
-    },
-    {
-     "rel": [
-      "summary",
-      "sportscenter",
-      "app",
-      "event",
-      "pivot"
-     ],
-     "href": "sportscenter://x-callback-url/showGame?sportName=football&leagueAbbrev=nfl&gameId=401873124",
-     "text": "Gamecast",
-     "shortText": "Gamecast"
-    },
-    {
-     "rel": [
-      "boxscore",
-      "desktop",
-      "event",
-      "pivot"
-     ],
-     "href": "https://www.espn.com/nfl/boxscore/_/gameId/401873124",
-     "text": "Box Score",
-     "shortText": "Box Score"
-    },
-    {
-     "rel": [
-      "boxscore",
-      "sportscenter",
-      "app",
-      "event",
-      "pivot"
-     ],
-     "href": "sportscenter://x-callback-url/showGame?sportName=football&leagueAbbrev=nfl&gameId=401873124",
-     "text": "Box Score",
-     "shortText": "Box Score"
-    }
-   ]
-  }
- },
  "article": {
   "id": 50815509,
   "nowId": "1-50815509",
