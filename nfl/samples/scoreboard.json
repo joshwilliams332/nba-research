@@ -452,6 +452,11 @@
          "value": 3.0,
          "displayValue": "3",
          "period": 2
+        },
+        {
+         "value": 0.0,
+         "displayValue": "0",
+         "period": 3
         }
        ],
        "statistics": [],
@@ -582,7 +587,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
         "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/wsh.png"
        },
-       "score": "3",
+       "score": "10",
        "linescores": [
         {
          "value": 0.0,
@@ -593,6 +598,11 @@
          "value": 3.0,
          "displayValue": "3",
          "period": 2
+        },
+        {
+         "value": 7.0,
+         "displayValue": "7",
+         "period": 3
         }
        ],
        "statistics": [],
@@ -622,71 +632,90 @@
      "notes": [],
      "situation": {
       "lastPlay": {
-       "id": "4018731471959",
+       "id": "-561891",
        "type": {
-        "id": "65",
-        "text": "End of Half",
-        "abbreviation": "EH"
+        "id": "61",
+        "text": "Extra Point Good",
+        "abbreviation": "XP"
        },
-       "text": "END QUARTER 2",
-       "scoreValue": 0,
+       "text": "(Riley Patterson Kick)",
+       "scoreValue": 1,
        "team": {
         "id": "28"
        },
-       "probability": {
-        "tiePercentage": 0.0,
-        "homeWinPercentage": 0.8298,
-        "awayWinPercentage": 0.17020000000000002,
-        "secondsLeft": 0
-       },
        "statYardage": 0,
        "drive": {
-        "description": "1 play, 12 yards, 0:29",
+        "description": "8 plays, 72 yards, 4:14",
         "start": {
-         "yardLine": 90,
-         "text": "WSH 10"
+         "yardLine": 72,
+         "text": "WSH 28"
         },
         "end": {
-         "yardLine": 90,
-         "text": "WSH 10"
+         "yardLine": 0,
+         "text": "MIN 0"
         },
         "timeElapsed": {
-         "displayValue": "0:29"
+         "displayValue": "4:14"
         },
-        "result": "END OF HALF"
+        "result": "TD"
        },
        "start": {
-        "yardLine": 78,
+        "yardLine": 15,
         "team": {
          "id": "28"
         }
        },
        "end": {
-        "yardLine": 78,
+        "yardLine": 65,
         "team": {
          "id": "28"
         }
-       }
+       },
+       "athletesInvolved": [
+        {
+         "id": "4575131",
+         "fullName": "Jacory Croskey-Merritt",
+         "displayName": "Jacory Croskey-Merritt",
+         "shortName": "J. Croskey-Merritt",
+         "links": [
+          {
+           "rel": [
+            "playercard",
+            "desktop",
+            "athlete"
+           ],
+           "href": "https://www.espn.com/nfl/player/_/id/4575131/jacory-croskey-merritt"
+          }
+         ],
+         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4575131.png",
+         "jersey": "22",
+         "position": "RB",
+         "team": {
+          "id": "28"
+         }
+        }
+       ]
       },
       "down": 1,
-      "yardLine": 78,
+      "yardLine": 65,
       "distance": 10,
       "isRedZone": false,
       "homeTimeouts": 3,
-      "awayTimeouts": 3
+      "awayTimeouts": 2,
+      "possession": "28"
      },
      "status": {
-      "clock": 0.0,
-      "displayClock": "0:00",
-      "period": 2,
+      "clock": 646.0,
+      "displayClock": "10:46",
+      "period": 3,
       "type": {
-       "id": "23",
-       "name": "STATUS_HALFTIME",
+       "id": "2",
+       "name": "STATUS_IN_PROGRESS",
        "state": "in",
        "completed": false,
-       "description": "Halftime",
-       "detail": "Halftime",
-       "shortDetail": "Halftime"
+       "description": "In Progress",
+       "detail": "10:46 - 3rd Quarter",
+       "shortDetail": "10:46 - 3rd"
       },
       "isTBDFlex": false
      },
@@ -706,8 +735,8 @@
        "abbreviation": "PYDS",
        "leaders": [
         {
-         "displayValue": "8/10, 137 YDS",
-         "value": 137.0,
+         "displayValue": "10/12, 162 YDS",
+         "value": 162.0,
          "athlete": {
           "id": "4426348",
           "fullName": "Jayden Daniels",
@@ -746,13 +775,13 @@
        "abbreviation": "RYDS",
        "leaders": [
         {
-         "displayValue": "9 CAR, 59 YDS",
-         "value": 59.0,
+         "displayValue": "13 CAR, 78 YDS, 1 TD",
+         "value": 78.0,
          "athlete": {
-          "id": "3042519",
-          "fullName": "Aaron Jones Sr.",
-          "displayName": "Aaron Jones Sr.",
-          "shortName": "A. Jones Sr.",
+          "id": "4575131",
+          "fullName": "Jacory Croskey-Merritt",
+          "displayName": "Jacory Croskey-Merritt",
+          "shortName": "J. Croskey-Merritt",
           "links": [
            {
             "rel": [
@@ -760,21 +789,21 @@
              "desktop",
              "athlete"
             ],
-            "href": "https://www.espn.com/nfl/player/_/id/3042519/aaron-jones-sr"
+            "href": "https://www.espn.com/nfl/player/_/id/4575131/jacory-croskey-merritt"
            }
           ],
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3042519.png",
-          "jersey": "33",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4575131.png",
+          "jersey": "22",
           "position": {
            "abbreviation": "RB"
           },
           "team": {
-           "id": "16"
+           "id": "28"
           },
           "active": true
          },
          "team": {
-          "id": "16"
+          "id": "28"
          }
         }
        ]
@@ -923,17 +952,17 @@
     }
    },
    "status": {
-    "clock": 0.0,
-    "displayClock": "0:00",
-    "period": 2,
+    "clock": 646.0,
+    "displayClock": "10:46",
+    "period": 3,
     "type": {
-     "id": "23",
-     "name": "STATUS_HALFTIME",
+     "id": "2",
+     "name": "STATUS_IN_PROGRESS",
      "state": "in",
      "completed": false,
-     "description": "Halftime",
-     "detail": "Halftime",
-     "shortDetail": "Halftime"
+     "description": "In Progress",
+     "detail": "10:46 - 3rd Quarter",
+     "shortDetail": "10:46 - 3rd"
     }
    }
   },
@@ -4764,6 +4793,116 @@
        "region": "us"
       }
      ],
+     "headlines": [
+      {
+       "type": "Recap",
+       "description": "\u2014 Jarran Reed and Byron Murphy II stuffed Matthew Stafford on a fourth-down quarterback sneak, and Sam Darnold connected with Jaxon Smith-Njigba for the go-ahead touchdown on the next play as the Seattle Seahawks defeated the Los Angeles Rams 20-13 on...",
+       "shortLinkText": "Seahawks capitalize on Rams' costly fourth-down gamble to strengthen playoff position",
+       "video": [
+        {
+         "id": 50882037,
+         "source": "espn",
+         "headline": "Seahawks take down Rams to secure third straight 10-win season",
+         "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1226/7fa1664e-8e09-4b3e-925a-e7cf43396bd4/7fa1664e-8e09-4b3e-925a-e7cf43396bd4.jpg",
+         "duration": 66,
+         "tracking": {
+          "coverageType": "Final Game Highlight",
+          "leagueName": "NFL",
+          "program": "espnnfl",
+          "sportName": "football",
+          "trackingId": "dm_20261226_NFL_seahawks_take_down_rams_to_secure_third_straight_10win_seaon",
+          "trackingName": "NFL_One-Play (Seahawks take down Rams to secure third straight 10-win season) 2026/12/26 ESHEET"
+         },
+         "deviceRestrictions": {
+          "devices": [
+           "settop",
+           "tablet",
+           "handset",
+           "ipad",
+           "desktop"
+          ],
+          "type": "whitelist"
+         },
+         "links": {
+          "api": {
+           "artwork": {
+            "href": "https://artwork.api.espn.com/artwork/collections/media/e0db17b6-8c47-4b6b-ba3e-05a5233daf66"
+           },
+           "self": {
+            "href": "https://content.core.api.espn.com/v1/video/clips/50882037"
+           }
+          },
+          "mobile": {
+           "href": "https://watch.auth.api.espn.com/video/auth/brightcove/e0db17b6-8c47-4b6b-ba3e-05a5233daf66/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50882037/seahawks-take-rams-secure-third-straight-10-win-season",
+           "alert": {
+            "href": "https://m.espn.com/general/video/videoAlert?vid=50882037"
+           },
+           "progressiveDownload": {
+            "href": "https://watch.auth.api.espn.com/video/auth/brightcove/e0db17b6-8c47-4b6b-ba3e-05a5233daf66/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50882037/seahawks-take-rams-secure-third-straight-10-win-season"
+           },
+           "source": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1226/7fa1664e-8e09-4b3e-925a-e7cf43396bd4/7fa1664e-8e09-4b3e-925a-e7cf43396bd4.mp4"
+           },
+           "streaming": {
+            "href": "https://watch.auth.api.espn.com/video/auth/brightcove/e0db17b6-8c47-4b6b-ba3e-05a5233daf66/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50882037/seahawks-take-rams-secure-third-straight-10-win-season"
+           }
+          },
+          "source": {
+           "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1226/7fa1664e-8e09-4b3e-925a-e7cf43396bd4/7fa1664e-8e09-4b3e-925a-e7cf43396bd4.mp4",
+           "HD": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1226/7fa1664e-8e09-4b3e-925a-e7cf43396bd4/7fa1664e-8e09-4b3e-925a-e7cf43396bd4.mp4"
+           },
+           "HLS": {
+            "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1226/7fa1664e-8e09-4b3e-925a-e7cf43396bd4/7fa1664e-8e09-4b3e-925a-e7cf43396bd4/playlist.m3u8",
+            "9x16": {
+             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1226/7fa1664e-8e09-4b3e-925a-e7cf43396bd4/7fa1664e-8e09-4b3e-925a-e7cf43396bd4/playlist.m3u8"
+            },
+            "HD": {
+             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1226/7fa1664e-8e09-4b3e-925a-e7cf43396bd4/7fa1664e-8e09-4b3e-925a-e7cf43396bd4/playlist.m3u8"
+            },
+            "cmaf": {
+             "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1226/7fa1664e-8e09-4b3e-925a-e7cf43396bd4/7fa1664e-8e09-4b3e-925a-e7cf43396bd4/playlist.m3u8",
+             "9x16": {
+              "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1226/7fa1664e-8e09-4b3e-925a-e7cf43396bd4/7fa1664e-8e09-4b3e-925a-e7cf43396bd4/playlist.m3u8"
+             },
+             "cmb": {
+              "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1226/7fa1664e-8e09-4b3e-925a-e7cf43396bd4/7fa1664e-8e09-4b3e-925a-e7cf43396bd4/playlist.m3u8"
+             }
+            },
+            "cmb": {
+             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1226/7fa1664e-8e09-4b3e-925a-e7cf43396bd4/7fa1664e-8e09-4b3e-925a-e7cf43396bd4/playlist.m3u8"
+            },
+            "shield": {
+             "href": "https://watch.auth.api.espn.com/video/auth/media/e0db17b6-8c47-4b6b-ba3e-05a5233daf66/asset"
+            }
+           },
+           "flash": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1226/7fa1664e-8e09-4b3e-925a-e7cf43396bd4/7fa1664e-8e09-4b3e-925a-e7cf43396bd4.mp4"
+           },
+           "full": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1226/7fa1664e-8e09-4b3e-925a-e7cf43396bd4/7fa1664e-8e09-4b3e-925a-e7cf43396bd4.mp4"
+           },
+           "mezzanine": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1226/7fa1664e-8e09-4b3e-925a-e7cf43396bd4/7fa1664e-8e09-4b3e-925a-e7cf43396bd4.mp4"
+           }
+          },
+          "sportscenter": {
+           "href": "sportscenter://x-callback-url/showVideo?videoID=50882037&videoDSI=428ab39d81e43"
+          },
+          "web": {
+           "href": "https://www.espn.com/video/clip/_/id/50882037/seahawks-take-rams-secure-third-straight-10-win-season",
+           "self": {
+            "href": "https://www.espn.com/video/clip/_/id/50882037/seahawks-take-rams-secure-third-straight-10-win-season",
+            "dsi": {
+             "href": "https://www.espn.com/video/clip?id=428ab39d81e43"
+            }
+           }
+          }
+         }
+        }
+       ]
+      }
+     ],
      "highlights": [
       {
        "id": 50882037,
@@ -4877,116 +5016,6 @@
         "trackingId": "dm_20261226_NFL_seahawks_take_down_rams_to_secure_third_straight_10win_seaon",
         "trackingName": "NFL_One-Play (Seahawks take down Rams to secure third straight 10-win season) 2026/12/26 ESHEET"
        }
-      }
-     ],
-     "headlines": [
-      {
-       "type": "Recap",
-       "description": "\u2014 Jarran Reed and Byron Murphy II stuffed Matthew Stafford on a fourth-down quarterback sneak, and Sam Darnold connected with Jaxon Smith-Njigba for the go-ahead touchdown on the next play as the Seattle Seahawks defeated the Los Angeles Rams 20-13 on...",
-       "shortLinkText": "Seahawks capitalize on Rams' costly fourth-down gamble to strengthen playoff position",
-       "video": [
-        {
-         "id": 50882037,
-         "source": "espn",
-         "headline": "Seahawks take down Rams to secure third straight 10-win season",
-         "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1226/7fa1664e-8e09-4b3e-925a-e7cf43396bd4/7fa1664e-8e09-4b3e-925a-e7cf43396bd4.jpg",
-         "duration": 66,
-         "tracking": {
-          "coverageType": "Final Game Highlight",
-          "leagueName": "NFL",
-          "program": "espnnfl",
-          "sportName": "football",
-          "trackingId": "dm_20261226_NFL_seahawks_take_down_rams_to_secure_third_straight_10win_seaon",
-          "trackingName": "NFL_One-Play (Seahawks take down Rams to secure third straight 10-win season) 2026/12/26 ESHEET"
-         },
-         "deviceRestrictions": {
-          "devices": [
-           "settop",
-           "tablet",
-           "handset",
-           "ipad",
-           "desktop"
-          ],
-          "type": "whitelist"
-         },
-         "links": {
-          "api": {
-           "artwork": {
-            "href": "https://artwork.api.espn.com/artwork/collections/media/e0db17b6-8c47-4b6b-ba3e-05a5233daf66"
-           },
-           "self": {
-            "href": "https://content.core.api.espn.com/v1/video/clips/50882037"
-           }
-          },
-          "mobile": {
-           "href": "https://watch.auth.api.espn.com/video/auth/brightcove/e0db17b6-8c47-4b6b-ba3e-05a5233daf66/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50882037/seahawks-take-rams-secure-third-straight-10-win-season",
-           "alert": {
-            "href": "https://m.espn.com/general/video/videoAlert?vid=50882037"
-           },
-           "progressiveDownload": {
-            "href": "https://watch.auth.api.espn.com/video/auth/brightcove/e0db17b6-8c47-4b6b-ba3e-05a5233daf66/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50882037/seahawks-take-rams-secure-third-straight-10-win-season"
-           },
-           "source": {
-            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1226/7fa1664e-8e09-4b3e-925a-e7cf43396bd4/7fa1664e-8e09-4b3e-925a-e7cf43396bd4.mp4"
-           },
-           "streaming": {
-            "href": "https://watch.auth.api.espn.com/video/auth/brightcove/e0db17b6-8c47-4b6b-ba3e-05a5233daf66/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50882037/seahawks-take-rams-secure-third-straight-10-win-season"
-           }
-          },
-          "source": {
-           "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1226/7fa1664e-8e09-4b3e-925a-e7cf43396bd4/7fa1664e-8e09-4b3e-925a-e7cf43396bd4.mp4",
-           "HD": {
-            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1226/7fa1664e-8e09-4b3e-925a-e7cf43396bd4/7fa1664e-8e09-4b3e-925a-e7cf43396bd4.mp4"
-           },
-           "HLS": {
-            "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1226/7fa1664e-8e09-4b3e-925a-e7cf43396bd4/7fa1664e-8e09-4b3e-925a-e7cf43396bd4/playlist.m3u8",
-            "9x16": {
-             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1226/7fa1664e-8e09-4b3e-925a-e7cf43396bd4/7fa1664e-8e09-4b3e-925a-e7cf43396bd4/playlist.m3u8"
-            },
-            "HD": {
-             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1226/7fa1664e-8e09-4b3e-925a-e7cf43396bd4/7fa1664e-8e09-4b3e-925a-e7cf43396bd4/playlist.m3u8"
-            },
-            "cmaf": {
-             "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1226/7fa1664e-8e09-4b3e-925a-e7cf43396bd4/7fa1664e-8e09-4b3e-925a-e7cf43396bd4/playlist.m3u8",
-             "9x16": {
-              "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1226/7fa1664e-8e09-4b3e-925a-e7cf43396bd4/7fa1664e-8e09-4b3e-925a-e7cf43396bd4/playlist.m3u8"
-             },
-             "cmb": {
-              "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1226/7fa1664e-8e09-4b3e-925a-e7cf43396bd4/7fa1664e-8e09-4b3e-925a-e7cf43396bd4/playlist.m3u8"
-             }
-            },
-            "cmb": {
-             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1226/7fa1664e-8e09-4b3e-925a-e7cf43396bd4/7fa1664e-8e09-4b3e-925a-e7cf43396bd4/playlist.m3u8"
-            },
-            "shield": {
-             "href": "https://watch.auth.api.espn.com/video/auth/media/e0db17b6-8c47-4b6b-ba3e-05a5233daf66/asset"
-            }
-           },
-           "flash": {
-            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1226/7fa1664e-8e09-4b3e-925a-e7cf43396bd4/7fa1664e-8e09-4b3e-925a-e7cf43396bd4.mp4"
-           },
-           "full": {
-            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1226/7fa1664e-8e09-4b3e-925a-e7cf43396bd4/7fa1664e-8e09-4b3e-925a-e7cf43396bd4.mp4"
-           },
-           "mezzanine": {
-            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1226/7fa1664e-8e09-4b3e-925a-e7cf43396bd4/7fa1664e-8e09-4b3e-925a-e7cf43396bd4.mp4"
-           }
-          },
-          "sportscenter": {
-           "href": "sportscenter://x-callback-url/showVideo?videoID=50882037&videoDSI=428ab39d81e43"
-          },
-          "web": {
-           "href": "https://www.espn.com/video/clip/_/id/50882037/seahawks-take-rams-secure-third-straight-10-win-season",
-           "self": {
-            "href": "https://www.espn.com/video/clip/_/id/50882037/seahawks-take-rams-secure-third-straight-10-win-season",
-            "dsi": {
-             "href": "https://www.espn.com/video/clip?id=428ab39d81e43"
-            }
-           }
-          }
-         }
-        }
-       ]
       }
      ]
     }
@@ -5771,8 +5800,8 @@
      },
      "tickets": [
       {
-       "summary": "Tickets as low as $24",
-       "numberAvailable": 2731,
+       "summary": "Tickets as low as $28",
+       "numberAvailable": 2634,
        "links": [
         {
          "href": "https://www.vividseats.com/atlanta-falcons-tickets-atlanta-mercedes-benz-stadium-3-3-2026/production/6487139?wsUser=717"
@@ -5806,7 +5835,7 @@
       {
        "provider": {
         "id": "100",
-        "name": "DraftKings",
+        "name": "Draft Kings",
         "priority": 1,
         "logos": [
          {
@@ -5822,7 +5851,7 @@
           ]
          }
         ],
-        "displayName": "DraftKings"
+        "displayName": "Draft Kings"
        },
        "details": "TB -3.5",
        "overUnder": 40.5,
@@ -5865,7 +5894,7 @@
             "home",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118066%3Foutcomes%3D0ML84695499_1",
            "text": "Home Bet",
@@ -5897,7 +5926,7 @@
             "away",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118066%3Foutcomes%3D0ML84695499_3",
            "text": "Away Bet",
@@ -6852,8 +6881,8 @@
      },
      "tickets": [
       {
-       "summary": "Tickets as low as $49",
-       "numberAvailable": 1512,
+       "summary": "Tickets as low as $57",
+       "numberAvailable": 1458,
        "links": [
         {
          "href": "https://www.vividseats.com/miami-dolphins-tickets-miami-gardens-hard-rock-stadium-3-5-2026/production/6492070?wsUser=717"
@@ -6887,7 +6916,7 @@
       {
        "provider": {
         "id": "100",
-        "name": "DraftKings",
+        "name": "Draft Kings",
         "priority": 1,
         "logos": [
          {
@@ -6945,7 +6974,7 @@
             "home",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118192%3Foutcomes%3D0ML84695625_1",
            "text": "Home Bet",
@@ -6977,7 +7006,7 @@
             "away",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118192%3Foutcomes%3D0ML84695625_3",
            "text": "Away Bet",
@@ -7967,7 +7996,7 @@
       {
        "provider": {
         "id": "100",
-        "name": "DraftKings",
+        "name": "Draft Kings",
         "priority": 1,
         "logos": [
          {
@@ -8025,7 +8054,7 @@
             "home",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118007%3Foutcomes%3D0ML84695440_1",
            "text": "Home Bet",
@@ -8057,7 +8086,7 @@
             "away",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118007%3Foutcomes%3D0ML84695440_3",
            "text": "Away Bet",
@@ -9012,8 +9041,8 @@
      },
      "tickets": [
       {
-       "summary": "Tickets as low as $85",
-       "numberAvailable": 1670,
+       "summary": "Tickets as low as $94",
+       "numberAvailable": 1625,
        "links": [
         {
          "href": "https://www.vividseats.com/new-york-jets-tickets-east-rutherford-metlife-stadium-3-8-2027/production/6494617?wsUser=717"
@@ -9047,7 +9076,7 @@
       {
        "provider": {
         "id": "100",
-        "name": "DraftKings",
+        "name": "Draft Kings",
         "priority": 1,
         "logos": [
          {
@@ -9105,7 +9134,7 @@
             "home",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118191%3Foutcomes%3D0ML84695624_1",
            "text": "Home Bet",
@@ -9137,7 +9166,7 @@
             "away",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118191%3Foutcomes%3D0ML84695624_3",
            "text": "Away Bet",
@@ -10127,7 +10156,7 @@
       {
        "provider": {
         "id": "100",
-        "name": "DraftKings",
+        "name": "Draft Kings",
         "priority": 1,
         "logos": [
          {
@@ -10185,7 +10214,7 @@
             "home",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118072%3Foutcomes%3D0ML84695505_1",
            "text": "Home Bet",
@@ -10217,7 +10246,7 @@
             "away",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118072%3Foutcomes%3D0ML84695505_3",
            "text": "Away Bet",
@@ -10623,24 +10652,6 @@
         "current": 99
        },
        "statistics": [],
-       "records": [
-        {
-         "name": "overall",
-         "abbreviation": "Any",
-         "type": "total",
-         "summary": "4-9-1"
-        },
-        {
-         "name": "Home",
-         "type": "home",
-         "summary": "1-5"
-        },
-        {
-         "name": "Road",
-         "type": "road",
-         "summary": "3-4-1"
-        }
-       ],
        "leaders": [
         {
          "name": "passingLeader",
@@ -10761,6 +10772,24 @@
            }
           }
          ]
+        }
+       ],
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "Any",
+         "type": "total",
+         "summary": "4-9-1"
+        },
+        {
+         "name": "Home",
+         "type": "home",
+         "summary": "1-5"
+        },
+        {
+         "name": "Road",
+         "type": "road",
+         "summary": "3-4-1"
         }
        ]
       },
@@ -11207,7 +11236,7 @@
       {
        "provider": {
         "id": "100",
-        "name": "DraftKings",
+        "name": "Draft Kings",
         "priority": 1,
         "logos": [
          {
@@ -11265,7 +11294,7 @@
             "home",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118163%3Foutcomes%3D0ML84695596_1",
            "text": "Home Bet",
@@ -11297,7 +11326,7 @@
             "away",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118163%3Foutcomes%3D0ML84695596_3",
            "text": "Away Bet",
@@ -12287,7 +12316,7 @@
       {
        "provider": {
         "id": "100",
-        "name": "DraftKings",
+        "name": "Draft Kings",
         "priority": 1,
         "logos": [
          {
@@ -12345,7 +12374,7 @@
             "home",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118245%3Foutcomes%3D0ML84695688_1",
            "text": "Home Bet",
@@ -12377,7 +12406,7 @@
             "away",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118245%3Foutcomes%3D0ML84695688_3",
            "text": "Away Bet",
@@ -13367,7 +13396,7 @@
       {
        "provider": {
         "id": "100",
-        "name": "DraftKings",
+        "name": "Draft Kings",
         "priority": 1,
         "logos": [
          {
@@ -13425,7 +13454,7 @@
             "home",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118262%3Foutcomes%3D0ML84695705_1",
            "text": "Home Bet",
@@ -13457,7 +13486,7 @@
             "away",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118262%3Foutcomes%3D0ML84695705_3",
            "text": "Away Bet",
@@ -14413,7 +14442,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $23",
-       "numberAvailable": 2124,
+       "numberAvailable": 2115,
        "links": [
         {
          "href": "https://www.vividseats.com/dallas-cowboys-tickets-arlington-att-stadium-3-4-2026/production/6489520?wsUser=717"
@@ -14447,7 +14476,7 @@
       {
        "provider": {
         "id": "100",
-        "name": "DraftKings",
+        "name": "Draft Kings",
         "priority": 1,
         "logos": [
          {
@@ -14505,7 +14534,7 @@
             "home",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118139%3Foutcomes%3D0ML84695572_1",
            "text": "Home Bet",
@@ -14537,7 +14566,7 @@
             "away",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118139%3Foutcomes%3D0ML84695572_3",
            "text": "Away Bet",
@@ -14567,7 +14596,7 @@
         "home": {
          "close": {
           "line": "+3",
-          "odds": "-101",
+          "odds": "+100",
           "link": {
            "language": "en-US",
            "rel": [
@@ -15547,7 +15576,7 @@
       {
        "provider": {
         "id": "100",
-        "name": "DraftKings",
+        "name": "Draft Kings",
         "priority": 1,
         "logos": [
          {
@@ -15605,7 +15634,7 @@
             "home",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118216%3Foutcomes%3D0ML84695649_1",
            "text": "Home Bet",
@@ -15637,7 +15666,7 @@
             "away",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118216%3Foutcomes%3D0ML84695649_3",
            "text": "Away Bet",
@@ -15896,7 +15925,7 @@
  ],
  "provider": {
   "id": "100",
-  "name": "DraftKings",
+  "name": "Draft Kings",
   "priority": 1,
   "logos": [
    {
@@ -15912,6 +15941,6 @@
     ]
    }
   ],
-  "displayName": "DraftKings"
+  "displayName": "Draft Kings"
  }
 }
