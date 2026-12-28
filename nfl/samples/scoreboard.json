@@ -441,7 +441,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
         "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/dal.png"
        },
-       "score": "17",
+       "score": "24",
        "linescores": [
         {
          "value": 3.0,
@@ -452,6 +452,11 @@
          "value": 14.0,
          "displayValue": "14",
          "period": 2
+        },
+        {
+         "value": 7.0,
+         "displayValue": "7",
+         "period": 3
         }
        ],
        "statistics": [],
@@ -582,7 +587,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
         "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/jax.png"
        },
-       "score": "17",
+       "score": "20",
        "linescores": [
         {
          "value": 14.0,
@@ -590,9 +595,14 @@
          "period": 1
         },
         {
-         "value": 3.0,
-         "displayValue": "3",
+         "value": 6.0,
+         "displayValue": "6",
          "period": 2
+        },
+        {
+         "value": 0.0,
+         "displayValue": "0",
+         "period": 3
         }
        ],
        "statistics": [],
@@ -622,72 +632,93 @@
      "notes": [],
      "situation": {
       "lastPlay": {
-       "id": "4018731542263",
+       "id": "4018731542811",
        "type": {
-        "id": "74",
-        "text": "Official Timeout",
-        "abbreviation": "Off TO"
+        "id": "7",
+        "text": "Sack"
        },
-       "text": "Official Timeout at 00:23.",
+       "text": " (Shotgun) T.Lawrence sacked at JAX 16 for -9 yards (sack split by R.Gary and Q.Williams).",
        "scoreValue": 0,
        "team": {
-        "id": "6"
+        "id": "30"
        },
        "probability": {
         "tiePercentage": 0.0,
-        "homeWinPercentage": 0.4035,
-        "awayWinPercentage": 0.5965,
+        "homeWinPercentage": 0.6082,
+        "awayWinPercentage": 0.39180000000000004,
         "secondsLeft": 0
        },
-       "statYardage": 0,
+       "statYardage": -9,
        "drive": {
-        "description": "6 plays, 70 yards, 1:14",
+        "description": "1 play, -9 yards, 0:05",
         "start": {
-         "yardLine": 30,
-         "text": "DAL 30"
-        },
-        "end": {
-         "yardLine": 100,
-         "text": "JAX 0"
+         "yardLine": 75,
+         "text": "JAX 25"
         },
         "timeElapsed": {
-         "displayValue": "1:14"
-        },
-        "result": "TD"
+         "displayValue": "0:05"
+        }
        },
        "start": {
-        "yardLine": 35,
+        "yardLine": 75,
         "team": {
-         "id": "6"
+         "id": "30"
         }
        },
        "end": {
-        "yardLine": 35,
+        "yardLine": 84,
         "team": {
-         "id": "6"
+         "id": "30"
         }
-       }
+       },
+       "athletesInvolved": [
+        {
+         "id": "4046523",
+         "fullName": "Rashan Gary",
+         "displayName": "Rashan Gary",
+         "shortName": "R. Gary",
+         "links": [
+          {
+           "rel": [
+            "playercard",
+            "desktop",
+            "athlete"
+           ],
+           "href": "https://www.espn.com/nfl/player/_/id/4046523/rashan-gary"
+          }
+         ],
+         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4046523.png",
+         "jersey": "7",
+         "position": "LB",
+         "team": {
+          "id": "6"
+         }
+        }
+       ]
       },
-      "down": -1,
-      "yardLine": 35,
-      "distance": 0,
-      "isRedZone": true,
-      "homeTimeouts": 1,
-      "awayTimeouts": 3,
-      "possession": "6"
+      "down": 2,
+      "yardLine": 84,
+      "distance": 19,
+      "downDistanceText": "2nd & 19 at JAX 16",
+      "shortDownDistanceText": "2nd & 19",
+      "possessionText": "JAX 16",
+      "isRedZone": false,
+      "homeTimeouts": 3,
+      "awayTimeouts": 2,
+      "possession": "30"
      },
      "status": {
-      "clock": 23.0,
-      "displayClock": "0:23",
-      "period": 2,
+      "clock": 656.0,
+      "displayClock": "10:56",
+      "period": 3,
       "type": {
        "id": "2",
        "name": "STATUS_IN_PROGRESS",
        "state": "in",
        "completed": false,
        "description": "In Progress",
-       "detail": "0:23 - 2nd Quarter",
-       "shortDetail": "0:23 - 2nd"
+       "detail": "10:56 - 3rd Quarter",
+       "shortDetail": "10:56 - 3rd"
       },
       "isTBDFlex": false
      },
@@ -707,8 +738,8 @@
        "abbreviation": "PYDS",
        "leaders": [
         {
-         "displayValue": "12/17, 136 YDS, 2 TD, 1 INT",
-         "value": 136.0,
+         "displayValue": "18/24, 191 YDS, 3 TD, 1 INT",
+         "value": 191.0,
          "athlete": {
           "id": "2577417",
           "fullName": "Dak Prescott",
@@ -893,10 +924,10 @@
     }
    ],
    "weather": {
-    "displayValue": "34",
-    "temperature": 44,
-    "highTemperature": 44,
-    "conditionId": "Mostly clear",
+    "displayValue": "35",
+    "temperature": 46,
+    "highTemperature": 46,
+    "conditionId": "Partly cloudy",
     "link": {
      "language": "en-US",
      "rel": [
@@ -910,17 +941,17 @@
     }
    },
    "status": {
-    "clock": 23.0,
-    "displayClock": "0:23",
-    "period": 2,
+    "clock": 656.0,
+    "displayClock": "10:56",
+    "period": 3,
     "type": {
      "id": "2",
      "name": "STATUS_IN_PROGRESS",
      "state": "in",
      "completed": false,
      "description": "In Progress",
-     "detail": "0:23 - 2nd Quarter",
-     "shortDetail": "0:23 - 2nd"
+     "detail": "10:56 - 3rd Quarter",
+     "shortDetail": "10:56 - 3rd"
     }
    }
   },
@@ -3097,116 +3128,6 @@
        "region": "us"
       }
      ],
-     "headlines": [
-      {
-       "type": "Recap",
-       "description": "\u2014 Spencer Rattler is putting a rough start to his NFL career behind him and beginning to fulfill the potential he showed while setting high school passing records in Arizona.",
-       "shortLinkText": "Spencer Rattler's 293 yards and 3 TDs lead the Saints to a 41-16 victory over the Cardinals",
-       "video": [
-        {
-         "id": 50894395,
-         "source": "espn",
-         "headline": "Saints win big over the Cardinals at home",
-         "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/734e0728-493d-4a32-965b-33d76892447f/734e0728-493d-4a32-965b-33d76892447f.jpg",
-         "duration": 76,
-         "tracking": {
-          "coverageType": "Final Game Highlight",
-          "leagueName": "NFL",
-          "program": "espnnfl",
-          "sportName": "football",
-          "trackingId": "dm_20261227_NFL_saints_win_big_over_the_cardinals_at_home",
-          "trackingName": "COM_NFL Highlight (Saints win big over the Cardinals at home) 2026/12/27 ESHEET"
-         },
-         "deviceRestrictions": {
-          "devices": [
-           "settop",
-           "tablet",
-           "handset",
-           "ipad",
-           "desktop"
-          ],
-          "type": "whitelist"
-         },
-         "links": {
-          "api": {
-           "artwork": {
-            "href": "https://artwork.api.espn.com/artwork/collections/media/b1bfd920-2366-4af0-ab79-f5cf6193abfe"
-           },
-           "self": {
-            "href": "https://content.core.api.espn.com/v1/video/clips/50894395"
-           }
-          },
-          "mobile": {
-           "href": "https://watch.auth.api.espn.com/video/auth/brightcove/b1bfd920-2366-4af0-ab79-f5cf6193abfe/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50894395/saints-win-big-cardinals-home",
-           "alert": {
-            "href": "https://m.espn.com/general/video/videoAlert?vid=50894395"
-           },
-           "progressiveDownload": {
-            "href": "https://watch.auth.api.espn.com/video/auth/brightcove/b1bfd920-2366-4af0-ab79-f5cf6193abfe/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50894395/saints-win-big-cardinals-home"
-           },
-           "source": {
-            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/734e0728-493d-4a32-965b-33d76892447f/734e0728-493d-4a32-965b-33d76892447f.mp4"
-           },
-           "streaming": {
-            "href": "https://watch.auth.api.espn.com/video/auth/brightcove/b1bfd920-2366-4af0-ab79-f5cf6193abfe/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50894395/saints-win-big-cardinals-home"
-           }
-          },
-          "source": {
-           "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/734e0728-493d-4a32-965b-33d76892447f/734e0728-493d-4a32-965b-33d76892447f.mp4",
-           "HD": {
-            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/734e0728-493d-4a32-965b-33d76892447f/734e0728-493d-4a32-965b-33d76892447f.mp4"
-           },
-           "HLS": {
-            "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1227/734e0728-493d-4a32-965b-33d76892447f/734e0728-493d-4a32-965b-33d76892447f/playlist.m3u8",
-            "9x16": {
-             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/734e0728-493d-4a32-965b-33d76892447f/734e0728-493d-4a32-965b-33d76892447f/playlist.m3u8"
-            },
-            "HD": {
-             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1227/734e0728-493d-4a32-965b-33d76892447f/734e0728-493d-4a32-965b-33d76892447f/playlist.m3u8"
-            },
-            "cmaf": {
-             "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1227/734e0728-493d-4a32-965b-33d76892447f/734e0728-493d-4a32-965b-33d76892447f/playlist.m3u8",
-             "9x16": {
-              "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1227/734e0728-493d-4a32-965b-33d76892447f/734e0728-493d-4a32-965b-33d76892447f/playlist.m3u8"
-             },
-             "cmb": {
-              "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1227/734e0728-493d-4a32-965b-33d76892447f/734e0728-493d-4a32-965b-33d76892447f/playlist.m3u8"
-             }
-            },
-            "cmb": {
-             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1227/734e0728-493d-4a32-965b-33d76892447f/734e0728-493d-4a32-965b-33d76892447f/playlist.m3u8"
-            },
-            "shield": {
-             "href": "https://watch.auth.api.espn.com/video/auth/media/b1bfd920-2366-4af0-ab79-f5cf6193abfe/asset"
-            }
-           },
-           "flash": {
-            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/734e0728-493d-4a32-965b-33d76892447f/734e0728-493d-4a32-965b-33d76892447f.mp4"
-           },
-           "full": {
-            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/734e0728-493d-4a32-965b-33d76892447f/734e0728-493d-4a32-965b-33d76892447f.mp4"
-           },
-           "mezzanine": {
-            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/734e0728-493d-4a32-965b-33d76892447f/734e0728-493d-4a32-965b-33d76892447f.mp4"
-           }
-          },
-          "sportscenter": {
-           "href": "sportscenter://x-callback-url/showVideo?videoID=50894395&videoDSI=c6065b1f6e9a3"
-          },
-          "web": {
-           "href": "https://www.espn.com/video/clip/_/id/50894395/saints-win-big-cardinals-home",
-           "self": {
-            "href": "https://www.espn.com/video/clip/_/id/50894395/saints-win-big-cardinals-home",
-            "dsi": {
-             "href": "https://www.espn.com/video/clip?id=c6065b1f6e9a3"
-            }
-           }
-          }
-         }
-        }
-       ]
-      }
-     ],
      "highlights": [
       {
        "id": 50894395,
@@ -3323,6 +3244,116 @@
         "trackingId": "dm_20261227_NFL_saints_win_big_over_the_cardinals_at_home",
         "trackingName": "COM_NFL Highlight (Saints win big over the Cardinals at home) 2026/12/27 ESHEET"
        }
+      }
+     ],
+     "headlines": [
+      {
+       "type": "Recap",
+       "description": "\u2014 Spencer Rattler is putting a rough start to his NFL career behind him and beginning to fulfill the potential he showed while setting high school passing records in Arizona.",
+       "shortLinkText": "Spencer Rattler's 293 yards and 3 TDs lead the Saints to a 41-16 victory over the Cardinals",
+       "video": [
+        {
+         "id": 50894395,
+         "source": "espn",
+         "headline": "Saints win big over the Cardinals at home",
+         "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/734e0728-493d-4a32-965b-33d76892447f/734e0728-493d-4a32-965b-33d76892447f.jpg",
+         "duration": 76,
+         "tracking": {
+          "coverageType": "Final Game Highlight",
+          "leagueName": "NFL",
+          "program": "espnnfl",
+          "sportName": "football",
+          "trackingId": "dm_20261227_NFL_saints_win_big_over_the_cardinals_at_home",
+          "trackingName": "COM_NFL Highlight (Saints win big over the Cardinals at home) 2026/12/27 ESHEET"
+         },
+         "deviceRestrictions": {
+          "devices": [
+           "settop",
+           "tablet",
+           "handset",
+           "ipad",
+           "desktop"
+          ],
+          "type": "whitelist"
+         },
+         "links": {
+          "api": {
+           "artwork": {
+            "href": "https://artwork.api.espn.com/artwork/collections/media/b1bfd920-2366-4af0-ab79-f5cf6193abfe"
+           },
+           "self": {
+            "href": "https://content.core.api.espn.com/v1/video/clips/50894395"
+           }
+          },
+          "mobile": {
+           "href": "https://watch.auth.api.espn.com/video/auth/brightcove/b1bfd920-2366-4af0-ab79-f5cf6193abfe/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50894395/saints-win-big-cardinals-home",
+           "alert": {
+            "href": "https://m.espn.com/general/video/videoAlert?vid=50894395"
+           },
+           "progressiveDownload": {
+            "href": "https://watch.auth.api.espn.com/video/auth/brightcove/b1bfd920-2366-4af0-ab79-f5cf6193abfe/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50894395/saints-win-big-cardinals-home"
+           },
+           "source": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/734e0728-493d-4a32-965b-33d76892447f/734e0728-493d-4a32-965b-33d76892447f.mp4"
+           },
+           "streaming": {
+            "href": "https://watch.auth.api.espn.com/video/auth/brightcove/b1bfd920-2366-4af0-ab79-f5cf6193abfe/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50894395/saints-win-big-cardinals-home"
+           }
+          },
+          "source": {
+           "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/734e0728-493d-4a32-965b-33d76892447f/734e0728-493d-4a32-965b-33d76892447f.mp4",
+           "HD": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/734e0728-493d-4a32-965b-33d76892447f/734e0728-493d-4a32-965b-33d76892447f.mp4"
+           },
+           "HLS": {
+            "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1227/734e0728-493d-4a32-965b-33d76892447f/734e0728-493d-4a32-965b-33d76892447f/playlist.m3u8",
+            "9x16": {
+             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/734e0728-493d-4a32-965b-33d76892447f/734e0728-493d-4a32-965b-33d76892447f/playlist.m3u8"
+            },
+            "HD": {
+             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1227/734e0728-493d-4a32-965b-33d76892447f/734e0728-493d-4a32-965b-33d76892447f/playlist.m3u8"
+            },
+            "cmaf": {
+             "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1227/734e0728-493d-4a32-965b-33d76892447f/734e0728-493d-4a32-965b-33d76892447f/playlist.m3u8",
+             "9x16": {
+              "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1227/734e0728-493d-4a32-965b-33d76892447f/734e0728-493d-4a32-965b-33d76892447f/playlist.m3u8"
+             },
+             "cmb": {
+              "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1227/734e0728-493d-4a32-965b-33d76892447f/734e0728-493d-4a32-965b-33d76892447f/playlist.m3u8"
+             }
+            },
+            "cmb": {
+             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1227/734e0728-493d-4a32-965b-33d76892447f/734e0728-493d-4a32-965b-33d76892447f/playlist.m3u8"
+            },
+            "shield": {
+             "href": "https://watch.auth.api.espn.com/video/auth/media/b1bfd920-2366-4af0-ab79-f5cf6193abfe/asset"
+            }
+           },
+           "flash": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/734e0728-493d-4a32-965b-33d76892447f/734e0728-493d-4a32-965b-33d76892447f.mp4"
+           },
+           "full": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/734e0728-493d-4a32-965b-33d76892447f/734e0728-493d-4a32-965b-33d76892447f.mp4"
+           },
+           "mezzanine": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/734e0728-493d-4a32-965b-33d76892447f/734e0728-493d-4a32-965b-33d76892447f.mp4"
+           }
+          },
+          "sportscenter": {
+           "href": "sportscenter://x-callback-url/showVideo?videoID=50894395&videoDSI=c6065b1f6e9a3"
+          },
+          "web": {
+           "href": "https://www.espn.com/video/clip/_/id/50894395/saints-win-big-cardinals-home",
+           "self": {
+            "href": "https://www.espn.com/video/clip/_/id/50894395/saints-win-big-cardinals-home",
+            "dsi": {
+             "href": "https://www.espn.com/video/clip?id=c6065b1f6e9a3"
+            }
+           }
+          }
+         }
+        }
+       ]
       }
      ]
     }
@@ -3930,230 +3961,10 @@
       {
        "type": "Recap",
        "description": "\u2014 Geno Smith went down, Cade Klubnik stepped in and the New York Jets rolled to a rare \u2014 and stunning \u2014 blowout victory over the New England Patriots.",
-       "shortLinkText": "Jets soar past Patriots 34-0 as Cade Klubnik steps in after Geno Smith injures knee",
-       "video": [
-        {
-         "id": 50894556,
-         "source": "espn",
-         "headline": "New England Patriots vs New York Jets: Game Highlights",
-         "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/9ead379a-4918-4543-aa5f-b13a6877c7c9/9ead379a-4918-4543-aa5f-b13a6877c7c9.jpg",
-         "duration": 68,
-         "tracking": {
-          "coverageType": "Final Game Highlight",
-          "leagueName": "NFL",
-          "program": "espnnfl",
-          "sportName": "football",
-          "trackingId": "dm_20261227_NFL_new_england_patriots_vs_new_york_jets_game_highlights",
-          "trackingName": "NFL_One-Play (New England Patriots vs New York Jets: Game Highlights) 2026/12/27 ESHEET"
-         },
-         "deviceRestrictions": {
-          "devices": [
-           "settop",
-           "tablet",
-           "handset",
-           "ipad",
-           "desktop"
-          ],
-          "type": "whitelist"
-         },
-         "links": {
-          "api": {
-           "artwork": {
-            "href": "https://artwork.api.espn.com/artwork/collections/media/8e7342c1-765b-4efc-b5ff-9b9fb1f44098"
-           },
-           "self": {
-            "href": "https://content.core.api.espn.com/v1/video/clips/50894556"
-           }
-          },
-          "mobile": {
-           "href": "https://watch.auth.api.espn.com/video/auth/brightcove/8e7342c1-765b-4efc-b5ff-9b9fb1f44098/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50894556/game-highlights",
-           "alert": {
-            "href": "https://m.espn.com/general/video/videoAlert?vid=50894556"
-           },
-           "progressiveDownload": {
-            "href": "https://watch.auth.api.espn.com/video/auth/brightcove/8e7342c1-765b-4efc-b5ff-9b9fb1f44098/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50894556/game-highlights"
-           },
-           "source": {
-            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/9ead379a-4918-4543-aa5f-b13a6877c7c9/9ead379a-4918-4543-aa5f-b13a6877c7c9.mp4"
-           },
-           "streaming": {
-            "href": "https://watch.auth.api.espn.com/video/auth/brightcove/8e7342c1-765b-4efc-b5ff-9b9fb1f44098/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50894556/game-highlights"
-           }
-          },
-          "source": {
-           "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/9ead379a-4918-4543-aa5f-b13a6877c7c9/9ead379a-4918-4543-aa5f-b13a6877c7c9.mp4",
-           "HD": {
-            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/9ead379a-4918-4543-aa5f-b13a6877c7c9/9ead379a-4918-4543-aa5f-b13a6877c7c9.mp4"
-           },
-           "HLS": {
-            "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1227/9ead379a-4918-4543-aa5f-b13a6877c7c9/9ead379a-4918-4543-aa5f-b13a6877c7c9/playlist.m3u8",
-            "9x16": {
-             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/9ead379a-4918-4543-aa5f-b13a6877c7c9/9ead379a-4918-4543-aa5f-b13a6877c7c9/playlist.m3u8"
-            },
-            "HD": {
-             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1227/9ead379a-4918-4543-aa5f-b13a6877c7c9/9ead379a-4918-4543-aa5f-b13a6877c7c9/playlist.m3u8"
-            },
-            "cmaf": {
-             "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1227/9ead379a-4918-4543-aa5f-b13a6877c7c9/9ead379a-4918-4543-aa5f-b13a6877c7c9/playlist.m3u8",
-             "9x16": {
-              "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1227/9ead379a-4918-4543-aa5f-b13a6877c7c9/9ead379a-4918-4543-aa5f-b13a6877c7c9/playlist.m3u8"
-             },
-             "cmb": {
-              "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1227/9ead379a-4918-4543-aa5f-b13a6877c7c9/9ead379a-4918-4543-aa5f-b13a6877c7c9/playlist.m3u8"
-             }
-            },
-            "cmb": {
-             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1227/9ead379a-4918-4543-aa5f-b13a6877c7c9/9ead379a-4918-4543-aa5f-b13a6877c7c9/playlist.m3u8"
-            },
-            "shield": {
-             "href": "https://watch.auth.api.espn.com/video/auth/media/8e7342c1-765b-4efc-b5ff-9b9fb1f44098/asset"
-            }
-           },
-           "flash": {
-            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/9ead379a-4918-4543-aa5f-b13a6877c7c9/9ead379a-4918-4543-aa5f-b13a6877c7c9.mp4"
-           },
-           "full": {
-            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/9ead379a-4918-4543-aa5f-b13a6877c7c9/9ead379a-4918-4543-aa5f-b13a6877c7c9.mp4"
-           },
-           "mezzanine": {
-            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/9ead379a-4918-4543-aa5f-b13a6877c7c9/9ead379a-4918-4543-aa5f-b13a6877c7c9.mp4"
-           }
-          },
-          "sportscenter": {
-           "href": "sportscenter://x-callback-url/showVideo?videoID=50894556&videoDSI=e9e1c0b65cdcb"
-          },
-          "web": {
-           "href": "https://www.espn.com/video/clip/_/id/50894556/game-highlights",
-           "self": {
-            "href": "https://www.espn.com/video/clip/_/id/50894556/game-highlights",
-            "dsi": {
-             "href": "https://www.espn.com/video/clip?id=e9e1c0b65cdcb"
-            }
-           }
-          }
-         }
-        }
-       ]
+       "shortLinkText": "Jets soar past Patriots 34-0 as Cade Klubnik steps in after Geno Smith injures knee"
       }
      ],
-     "highlights": [
-      {
-       "id": 50894556,
-       "cerebroId": "6b3186d48d07663292d3d2cd",
-       "source": "espn",
-       "headline": "New England Patriots vs New York Jets: Game Highlights",
-       "description": "New England Patriots vs New York Jets: Game Highlights",
-       "lastModified": "2026-12-27T21:46:43Z",
-       "originalPublishDate": "2026-12-27T21:44:53Z",
-       "duration": 68,
-       "timeRestrictions": {
-        "embargoDate": "2026-12-27T21:44:49Z",
-        "expirationDate": "2026-12-29T21:44:49Z"
-       },
-       "deviceRestrictions": {
-        "devices": [
-         "settop",
-         "tablet",
-         "handset",
-         "ipad",
-         "desktop"
-        ],
-        "type": "whitelist"
-       },
-       "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/9ead379a-4918-4543-aa5f-b13a6877c7c9/9ead379a-4918-4543-aa5f-b13a6877c7c9.jpg",
-       "links": {
-        "api": {
-         "artwork": {
-          "href": "https://artwork.api.espn.com/artwork/collections/media/8e7342c1-765b-4efc-b5ff-9b9fb1f44098"
-         },
-         "self": {
-          "href": "https://content.core.api.espn.com/v1/video/clips/50894556"
-         }
-        },
-        "mobile": {
-         "href": "https://watch.auth.api.espn.com/video/auth/brightcove/8e7342c1-765b-4efc-b5ff-9b9fb1f44098/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50894556/game-highlights",
-         "alert": {
-          "href": "https://m.espn.com/general/video/videoAlert?vid=50894556"
-         },
-         "progressiveDownload": {
-          "href": "https://watch.auth.api.espn.com/video/auth/brightcove/8e7342c1-765b-4efc-b5ff-9b9fb1f44098/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50894556/game-highlights"
-         },
-         "source": {
-          "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/9ead379a-4918-4543-aa5f-b13a6877c7c9/9ead379a-4918-4543-aa5f-b13a6877c7c9.mp4"
-         },
-         "streaming": {
-          "href": "https://watch.auth.api.espn.com/video/auth/brightcove/8e7342c1-765b-4efc-b5ff-9b9fb1f44098/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50894556/game-highlights"
-         }
-        },
-        "source": {
-         "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/9ead379a-4918-4543-aa5f-b13a6877c7c9/9ead379a-4918-4543-aa5f-b13a6877c7c9.mp4",
-         "HD": {
-          "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/9ead379a-4918-4543-aa5f-b13a6877c7c9/9ead379a-4918-4543-aa5f-b13a6877c7c9.mp4"
-         },
-         "HLS": {
-          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1227/9ead379a-4918-4543-aa5f-b13a6877c7c9/9ead379a-4918-4543-aa5f-b13a6877c7c9/playlist.m3u8",
-          "9x16": {
-           "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/9ead379a-4918-4543-aa5f-b13a6877c7c9/9ead379a-4918-4543-aa5f-b13a6877c7c9/playlist.m3u8"
-          },
-          "HD": {
-           "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1227/9ead379a-4918-4543-aa5f-b13a6877c7c9/9ead379a-4918-4543-aa5f-b13a6877c7c9/playlist.m3u8"
-          },
-          "cmaf": {
-           "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1227/9ead379a-4918-4543-aa5f-b13a6877c7c9/9ead379a-4918-4543-aa5f-b13a6877c7c9/playlist.m3u8",
-           "9x16": {
-            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1227/9ead379a-4918-4543-aa5f-b13a6877c7c9/9ead379a-4918-4543-aa5f-b13a6877c7c9/playlist.m3u8"
-           },
-           "cmb": {
-            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1227/9ead379a-4918-4543-aa5f-b13a6877c7c9/9ead379a-4918-4543-aa5f-b13a6877c7c9/playlist.m3u8"
-           }
-          },
-          "cmb": {
-           "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1227/9ead379a-4918-4543-aa5f-b13a6877c7c9/9ead379a-4918-4543-aa5f-b13a6877c7c9/playlist.m3u8"
-          },
-          "shield": {
-           "href": "https://watch.auth.api.espn.com/video/auth/media/8e7342c1-765b-4efc-b5ff-9b9fb1f44098/asset"
-          }
-         },
-         "flash": {
-          "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/9ead379a-4918-4543-aa5f-b13a6877c7c9/9ead379a-4918-4543-aa5f-b13a6877c7c9.mp4"
-         },
-         "full": {
-          "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/9ead379a-4918-4543-aa5f-b13a6877c7c9/9ead379a-4918-4543-aa5f-b13a6877c7c9.mp4"
-         },
-         "mezzanine": {
-          "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/9ead379a-4918-4543-aa5f-b13a6877c7c9/9ead379a-4918-4543-aa5f-b13a6877c7c9.mp4"
-         }
-        },
-        "sportscenter": {
-         "href": "sportscenter://x-callback-url/showVideo?videoID=50894556&videoDSI=e9e1c0b65cdcb"
-        },
-        "web": {
-         "href": "https://www.espn.com/video/clip/_/id/50894556/game-highlights",
-         "self": {
-          "href": "https://www.espn.com/video/clip/_/id/50894556/game-highlights",
-          "dsi": {
-           "href": "https://www.espn.com/video/clip?id=e9e1c0b65cdcb"
-          }
-         },
-         "short": {
-          "href": "https://www.espn.com/video/clip/_/id/50894556/game-highlights"
-         }
-        }
-       },
-       "ad": {
-        "bundle": "sportscenter",
-        "sport": "nfl"
-       },
-       "tracking": {
-        "coverageType": "Final Game Highlight",
-        "leagueName": "NFL",
-        "program": "espnnfl",
-        "sportName": "football",
-        "trackingId": "dm_20261227_NFL_new_england_patriots_vs_new_york_jets_game_highlights",
-        "trackingName": "NFL_One-Play (New England Patriots vs New York Jets: Game Highlights) 2026/12/27 ESHEET"
-       }
-      }
-     ]
+     "highlights": []
     }
    ],
    "links": [
@@ -4755,6 +4566,116 @@
        "region": "us"
       }
      ],
+     "headlines": [
+      {
+       "type": "Recap",
+       "description": "\u2014 The Carolina Panthers defense spent most of the past two months largely doing just enough to get by while Bryce Young and the offense powered them to a second straight NFC South title.",
+       "shortLinkText": "Panthers make life miserable for new Steelers QB Will Howard during ugly 16-6 victory",
+       "video": [
+        {
+         "id": 50894926,
+         "source": "espn",
+         "headline": "Carolina Panthers vs. Pittsburgh Steelers Game Highlights",
+         "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19.jpg",
+         "duration": 66,
+         "tracking": {
+          "coverageType": "Final Game Highlight",
+          "leagueName": "NFL",
+          "program": "espnnfl",
+          "sportName": "football",
+          "trackingId": "dm_20261227_NFL_carolina_panthers_vs_pittsburgh_steelers_game_highlights",
+          "trackingName": "NFL_One-Play (Carolina Panthers vs. Pittsburgh Steelers Game Highlights) 2026/12/27 ESHEET"
+         },
+         "deviceRestrictions": {
+          "devices": [
+           "settop",
+           "tablet",
+           "handset",
+           "ipad",
+           "desktop"
+          ],
+          "type": "whitelist"
+         },
+         "links": {
+          "api": {
+           "artwork": {
+            "href": "https://artwork.api.espn.com/artwork/collections/media/7e427df4-790e-421b-968c-823f92e0c74e"
+           },
+           "self": {
+            "href": "https://content.core.api.espn.com/v1/video/clips/50894926"
+           }
+          },
+          "mobile": {
+           "href": "https://watch.auth.api.espn.com/video/auth/brightcove/7e427df4-790e-421b-968c-823f92e0c74e/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50894926/carolina-panthers-vs-pittsburgh-steelers-game-highlights",
+           "alert": {
+            "href": "https://m.espn.com/general/video/videoAlert?vid=50894926"
+           },
+           "progressiveDownload": {
+            "href": "https://watch.auth.api.espn.com/video/auth/brightcove/7e427df4-790e-421b-968c-823f92e0c74e/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50894926/carolina-panthers-vs-pittsburgh-steelers-game-highlights"
+           },
+           "source": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19.mp4"
+           },
+           "streaming": {
+            "href": "https://watch.auth.api.espn.com/video/auth/brightcove/7e427df4-790e-421b-968c-823f92e0c74e/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50894926/carolina-panthers-vs-pittsburgh-steelers-game-highlights"
+           }
+          },
+          "source": {
+           "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19.mp4",
+           "HD": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19.mp4"
+           },
+           "HLS": {
+            "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19/playlist.m3u8",
+            "9x16": {
+             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19/playlist.m3u8"
+            },
+            "HD": {
+             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19/playlist.m3u8"
+            },
+            "cmaf": {
+             "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19/playlist.m3u8",
+             "9x16": {
+              "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19/playlist.m3u8"
+             },
+             "cmb": {
+              "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19/playlist.m3u8"
+             }
+            },
+            "cmb": {
+             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19/playlist.m3u8"
+            },
+            "shield": {
+             "href": "https://watch.auth.api.espn.com/video/auth/media/7e427df4-790e-421b-968c-823f92e0c74e/asset"
+            }
+           },
+           "flash": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19.mp4"
+           },
+           "full": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19.mp4"
+           },
+           "mezzanine": {
+            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19.mp4"
+           }
+          },
+          "sportscenter": {
+           "href": "sportscenter://x-callback-url/showVideo?videoID=50894926&videoDSI=f2a302cb8c5a7"
+          },
+          "web": {
+           "href": "https://www.espn.com/video/clip/_/id/50894926/carolina-panthers-vs-pittsburgh-steelers-game-highlights",
+           "self": {
+            "href": "https://www.espn.com/video/clip/_/id/50894926/carolina-panthers-vs-pittsburgh-steelers-game-highlights",
+            "dsi": {
+             "href": "https://www.espn.com/video/clip?id=f2a302cb8c5a7"
+            }
+           }
+          }
+         }
+        }
+       ]
+      }
+     ],
      "highlights": [
       {
        "id": 50894926,
@@ -4871,116 +4792,6 @@
         "trackingId": "dm_20261227_NFL_carolina_panthers_vs_pittsburgh_steelers_game_highlights",
         "trackingName": "NFL_One-Play (Carolina Panthers vs. Pittsburgh Steelers Game Highlights) 2026/12/27 ESHEET"
        }
-      }
-     ],
-     "headlines": [
-      {
-       "type": "Recap",
-       "description": "\u2014 The Carolina Panthers defense spent most of the past two months largely doing just enough to get by while Bryce Young and the offense powered them to a second straight NFC South title.",
-       "shortLinkText": "Panthers make life miserable for new Steelers QB Will Howard during ugly 16-6 victory",
-       "video": [
-        {
-         "id": 50894926,
-         "source": "espn",
-         "headline": "Carolina Panthers vs. Pittsburgh Steelers Game Highlights",
-         "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19.jpg",
-         "duration": 66,
-         "tracking": {
-          "coverageType": "Final Game Highlight",
-          "leagueName": "NFL",
-          "program": "espnnfl",
-          "sportName": "football",
-          "trackingId": "dm_20261227_NFL_carolina_panthers_vs_pittsburgh_steelers_game_highlights",
-          "trackingName": "NFL_One-Play (Carolina Panthers vs. Pittsburgh Steelers Game Highlights) 2026/12/27 ESHEET"
-         },
-         "deviceRestrictions": {
-          "devices": [
-           "settop",
-           "tablet",
-           "handset",
-           "ipad",
-           "desktop"
-          ],
-          "type": "whitelist"
-         },
-         "links": {
-          "api": {
-           "artwork": {
-            "href": "https://artwork.api.espn.com/artwork/collections/media/7e427df4-790e-421b-968c-823f92e0c74e"
-           },
-           "self": {
-            "href": "https://content.core.api.espn.com/v1/video/clips/50894926"
-           }
-          },
-          "mobile": {
-           "href": "https://watch.auth.api.espn.com/video/auth/brightcove/7e427df4-790e-421b-968c-823f92e0c74e/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50894926/carolina-panthers-vs-pittsburgh-steelers-game-highlights",
-           "alert": {
-            "href": "https://m.espn.com/general/video/videoAlert?vid=50894926"
-           },
-           "progressiveDownload": {
-            "href": "https://watch.auth.api.espn.com/video/auth/brightcove/7e427df4-790e-421b-968c-823f92e0c74e/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50894926/carolina-panthers-vs-pittsburgh-steelers-game-highlights"
-           },
-           "source": {
-            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19.mp4"
-           },
-           "streaming": {
-            "href": "https://watch.auth.api.espn.com/video/auth/brightcove/7e427df4-790e-421b-968c-823f92e0c74e/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50894926/carolina-panthers-vs-pittsburgh-steelers-game-highlights"
-           }
-          },
-          "source": {
-           "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19.mp4",
-           "HD": {
-            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19.mp4"
-           },
-           "HLS": {
-            "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19/playlist.m3u8",
-            "9x16": {
-             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19/playlist.m3u8"
-            },
-            "HD": {
-             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19/playlist.m3u8"
-            },
-            "cmaf": {
-             "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19/playlist.m3u8",
-             "9x16": {
-              "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19/playlist.m3u8"
-             },
-             "cmb": {
-              "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19/playlist.m3u8"
-             }
-            },
-            "cmb": {
-             "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19/playlist.m3u8"
-            },
-            "shield": {
-             "href": "https://watch.auth.api.espn.com/video/auth/media/7e427df4-790e-421b-968c-823f92e0c74e/asset"
-            }
-           },
-           "flash": {
-            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19.mp4"
-           },
-           "full": {
-            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19.mp4"
-           },
-           "mezzanine": {
-            "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19.mp4"
-           }
-          },
-          "sportscenter": {
-           "href": "sportscenter://x-callback-url/showVideo?videoID=50894926&videoDSI=f2a302cb8c5a7"
-          },
-          "web": {
-           "href": "https://www.espn.com/video/clip/_/id/50894926/carolina-panthers-vs-pittsburgh-steelers-game-highlights",
-           "self": {
-            "href": "https://www.espn.com/video/clip/_/id/50894926/carolina-panthers-vs-pittsburgh-steelers-game-highlights",
-            "dsi": {
-             "href": "https://www.espn.com/video/clip?id=f2a302cb8c5a7"
-            }
-           }
-          }
-         }
-        }
-       ]
       }
      ]
     }
@@ -12541,8 +12352,8 @@
      },
      "tickets": [
       {
-       "summary": "Tickets as low as $432",
-       "numberAvailable": 1376,
+       "summary": "Tickets as low as $421",
+       "numberAvailable": 1360,
        "links": [
         {
          "href": "https://www.vividseats.com/detroit-lions-tickets-detroit-ford-field-3-8-2026/production/6489904?wsUser=717"
@@ -12595,7 +12406,7 @@
       {
        "provider": {
         "id": "100",
-        "name": "DraftKings",
+        "name": "Draft Kings",
         "priority": 1,
         "logos": [
          {
@@ -12611,7 +12422,7 @@
           ]
          }
         ],
-        "displayName": "DraftKings"
+        "displayName": "Draft Kings"
        },
        "details": "DET -6.5",
        "overUnder": 50.5,
@@ -12647,14 +12458,14 @@
         "shortDisplayName": "ML",
         "home": {
          "close": {
-          "odds": "-322",
+          "odds": "-323",
           "link": {
            "language": "en-US",
            "rel": [
             "home",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118216%3Foutcomes%3D0ML84695649_1",
            "text": "Home Bet",
@@ -12679,14 +12490,14 @@
         },
         "away": {
          "close": {
-          "odds": "+260",
+          "odds": "+261",
           "link": {
            "language": "en-US",
            "rel": [
             "away",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
            ],
            "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118216%3Foutcomes%3D0ML84695649_3",
            "text": "Away Bet",
@@ -12945,7 +12756,7 @@
  ],
  "provider": {
   "id": "100",
-  "name": "DraftKings",
+  "name": "Draft Kings",
   "priority": 1,
   "logos": [
    {
@@ -12961,6 +12772,6 @@
     ]
    }
   ],
-  "displayName": "DraftKings"
+  "displayName": "Draft Kings"
  }
 }
