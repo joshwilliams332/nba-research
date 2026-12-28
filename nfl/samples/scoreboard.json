@@ -447,6 +447,11 @@
          "value": 3.0,
          "displayValue": "3",
          "period": 1
+        },
+        {
+         "value": 0.0,
+         "displayValue": "0",
+         "period": 2
         }
        ],
        "statistics": [],
@@ -583,6 +588,11 @@
          "value": 14.0,
          "displayValue": "14",
          "period": 1
+        },
+        {
+         "value": 0.0,
+         "displayValue": "0",
+         "period": 2
         }
        ],
        "statistics": [],
@@ -612,70 +622,94 @@
      "notes": [],
      "situation": {
       "lastPlay": {
-       "id": "4018731541023",
+       "id": "4018731541482",
        "type": {
-        "id": "74",
-        "text": "Official Timeout",
-        "abbreviation": "Off TO"
+        "id": "5",
+        "text": "Rush",
+        "abbreviation": "RUSH"
        },
-       "text": "Official Timeout at 00:44.",
+       "text": " J.Williams up the middle to JAX 3 for no gain (V.Miller).",
        "scoreValue": 0,
        "team": {
-        "id": "30"
+        "id": "6"
        },
        "probability": {
         "tiePercentage": 0.0,
-        "homeWinPercentage": 0.1285,
-        "awayWinPercentage": 0.8714999999999999,
+        "homeWinPercentage": 0.2422,
+        "awayWinPercentage": 0.7578,
         "secondsLeft": 0
        },
        "statYardage": 0,
        "drive": {
-        "description": "0 plays, 0 yards, 0:07",
+        "description": "10 plays, 85 yards, 6:24",
         "start": {
-         "yardLine": 0,
-         "text": "DAL 0"
+         "yardLine": 12,
+         "text": "DAL 12"
         },
         "timeElapsed": {
-         "displayValue": "0:07"
+         "displayValue": "6:24"
         }
        },
        "start": {
-        "yardLine": 60,
+        "yardLine": 97,
         "team": {
-         "id": "30"
+         "id": "6"
         }
        },
        "end": {
-        "yardLine": 60,
+        "yardLine": 97,
         "team": {
-         "id": "30"
+         "id": "6"
         }
-       }
+       },
+       "athletesInvolved": [
+        {
+         "id": "4361579",
+         "fullName": "Javonte Williams",
+         "displayName": "Javonte Williams",
+         "shortName": "J. Williams",
+         "links": [
+          {
+           "rel": [
+            "playercard",
+            "desktop",
+            "athlete"
+           ],
+           "href": "https://www.espn.com/nfl/player/_/id/4361579/javonte-williams"
+          }
+         ],
+         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361579.png",
+         "jersey": "33",
+         "position": "RB",
+         "team": {
+          "id": "6"
+         }
+        }
+       ]
       },
-      "down": 1,
-      "yardLine": 60,
-      "distance": 10,
-      "downDistanceText": "1st & 10 at JAX 40",
-      "shortDownDistanceText": "1st & 10",
-      "possessionText": "JAX 40",
-      "isRedZone": false,
+      "down": 2,
+      "yardLine": 97,
+      "distance": 3,
+      "downDistanceText": "2nd & Goal at JAX 3",
+      "shortDownDistanceText": "2nd & Goal",
+      "possessionText": "JAX 3",
+      "isRedZone": true,
       "homeTimeouts": 3,
       "awayTimeouts": 3,
-      "possession": "30"
+      "possession": "6"
      },
      "status": {
-      "clock": 44.0,
-      "displayClock": "0:44",
-      "period": 1,
+      "clock": 499.0,
+      "displayClock": "8:19",
+      "period": 2,
       "type": {
        "id": "2",
        "name": "STATUS_IN_PROGRESS",
        "state": "in",
        "completed": false,
        "description": "In Progress",
-       "detail": "0:44 - 1st Quarter",
-       "shortDetail": "0:44 - 1st"
+       "detail": "8:19 - 2nd Quarter",
+       "shortDetail": "8:19 - 2nd"
       },
       "isTBDFlex": false
      },
@@ -695,13 +729,13 @@
        "abbreviation": "PYDS",
        "leaders": [
         {
-         "displayValue": "4/6, 61 YDS, 1 TD",
-         "value": 61.0,
+         "displayValue": "8/10, 100 YDS, 1 INT",
+         "value": 100.0,
          "athlete": {
-          "id": "4360310",
-          "fullName": "Trevor Lawrence",
-          "displayName": "Trevor Lawrence",
-          "shortName": "T. Lawrence",
+          "id": "2577417",
+          "fullName": "Dak Prescott",
+          "displayName": "Dak Prescott",
+          "shortName": "D. Prescott",
           "links": [
            {
             "rel": [
@@ -709,21 +743,21 @@
              "desktop",
              "athlete"
             ],
-            "href": "https://www.espn.com/nfl/player/_/id/4360310/trevor-lawrence"
+            "href": "https://www.espn.com/nfl/player/_/id/2577417/dak-prescott"
            }
           ],
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360310.png",
-          "jersey": "16",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2577417.png",
+          "jersey": "4",
           "position": {
            "abbreviation": "QB"
           },
           "team": {
-           "id": "30"
+           "id": "6"
           },
           "active": true
          },
          "team": {
-          "id": "30"
+          "id": "6"
          }
         }
        ]
@@ -735,13 +769,13 @@
        "abbreviation": "RYDS",
        "leaders": [
         {
-         "displayValue": "4 CAR, 28 YDS, 1 TD",
-         "value": 28.0,
+         "displayValue": "4 CAR, 26 YDS",
+         "value": 26.0,
          "athlete": {
-          "id": "4882093",
-          "fullName": "Bhayshul Tuten",
-          "displayName": "Bhayshul Tuten",
-          "shortName": "B. Tuten",
+          "id": "4241985",
+          "fullName": "J.K. Dobbins",
+          "displayName": "J.K. Dobbins",
+          "shortName": "J.K. Dobbins",
           "links": [
            {
             "rel": [
@@ -749,11 +783,11 @@
              "desktop",
              "athlete"
             ],
-            "href": "https://www.espn.com/nfl/player/_/id/4882093/bhayshul-tuten"
+            "href": "https://www.espn.com/nfl/player/_/id/4241985/jk-dobbins"
            }
           ],
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4882093.png",
-          "jersey": "33",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241985.png",
+          "jersey": "27",
           "position": {
            "abbreviation": "RB"
           },
@@ -775,13 +809,13 @@
        "abbreviation": "RECYDS",
        "leaders": [
         {
-         "displayValue": "1 REC, 25 YDS",
-         "value": 25.0,
+         "displayValue": "2 REC, 52 YDS",
+         "value": 52.0,
          "athlete": {
-          "id": "4432773",
-          "fullName": "Brian Thomas Jr.",
-          "displayName": "Brian Thomas Jr.",
-          "shortName": "B. Thomas Jr.",
+          "id": "4241389",
+          "fullName": "CeeDee Lamb",
+          "displayName": "CeeDee Lamb",
+          "shortName": "C. Lamb",
           "links": [
            {
             "rel": [
@@ -789,21 +823,21 @@
              "desktop",
              "athlete"
             ],
-            "href": "https://www.espn.com/nfl/player/_/id/4432773/brian-thomas-jr"
+            "href": "https://www.espn.com/nfl/player/_/id/4241389/ceedee-lamb"
            }
           ],
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432773.png",
-          "jersey": "7",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241389.png",
+          "jersey": "88",
           "position": {
            "abbreviation": "WR"
           },
           "team": {
-           "id": "30"
+           "id": "6"
           },
           "active": true
          },
          "team": {
-          "id": "30"
+          "id": "6"
          }
         }
        ]
@@ -881,10 +915,10 @@
     }
    ],
    "weather": {
-    "displayValue": "35",
+    "displayValue": "34",
     "temperature": 44,
     "highTemperature": 44,
-    "conditionId": "Partly cloudy",
+    "conditionId": "Mostly clear",
     "link": {
      "language": "en-US",
      "rel": [
@@ -898,17 +932,17 @@
     }
    },
    "status": {
-    "clock": 44.0,
-    "displayClock": "0:44",
-    "period": 1,
+    "clock": 499.0,
+    "displayClock": "8:19",
+    "period": 2,
     "type": {
      "id": "2",
      "name": "STATUS_IN_PROGRESS",
      "state": "in",
      "completed": false,
      "description": "In Progress",
-     "detail": "0:44 - 1st Quarter",
-     "shortDetail": "0:44 - 1st"
+     "detail": "8:19 - 2nd Quarter",
+     "shortDetail": "8:19 - 2nd"
     }
    }
   },
@@ -940,7 +974,7 @@
      "neutralSite": false,
      "conferenceCompetition": false,
      "playByPlayAvailable": true,
-     "recent": true,
+     "recent": false,
      "venue": {
       "id": "5348",
       "fullName": "Mercedes-Benz Stadium",
@@ -1766,7 +1800,7 @@
      "neutralSite": false,
      "conferenceCompetition": false,
      "playByPlayAvailable": true,
-     "recent": true,
+     "recent": false,
      "venue": {
       "id": "3948",
       "fullName": "Hard Rock Stadium",
@@ -4253,7 +4287,7 @@
      "neutralSite": false,
      "conferenceCompetition": false,
      "playByPlayAvailable": true,
-     "recent": true,
+     "recent": false,
      "venue": {
       "id": "3752",
       "fullName": "Acrisure Stadium",
@@ -12530,7 +12564,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $432",
-       "numberAvailable": 646,
+       "numberAvailable": 1376,
        "links": [
         {
          "href": "https://www.vividseats.com/detroit-lions-tickets-detroit-ford-field-3-8-2026/production/6489904?wsUser=717"
@@ -12601,9 +12635,9 @@
         ],
         "displayName": "DraftKings"
        },
-       "details": "DET -6",
+       "details": "DET -6.5",
        "overUnder": 50.5,
-       "spread": -6.0,
+       "spread": -6.5,
        "awayTeamOdds": {
         "favorite": false,
         "underdog": true,
@@ -12635,7 +12669,7 @@
         "shortDisplayName": "ML",
         "home": {
          "close": {
-          "odds": "-291",
+          "odds": "-310",
           "link": {
            "language": "en-US",
            "rel": [
@@ -12667,7 +12701,7 @@
         },
         "away": {
          "close": {
-          "odds": "+238",
+          "odds": "+252",
           "link": {
            "language": "en-US",
            "rel": [
@@ -12703,8 +12737,8 @@
         "shortDisplayName": "Spread",
         "home": {
          "close": {
-          "line": "-6",
-          "odds": "-111",
+          "line": "-6.5",
+          "odds": "-109",
           "link": {
            "language": "en-US",
            "rel": [
@@ -12712,7 +12746,7 @@
             "desktop",
             "bets"
            ],
-           "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118216%3Foutcomes%3D0HC84695649N600_1",
+           "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118216%3Foutcomes%3D0HC84695649N650_1",
            "text": "Home Point Spread",
            "shortText": "Home Point Spread",
            "isExternal": true,
@@ -12725,7 +12759,7 @@
              "gameId": 401873155,
              "betSide": "none",
              "betType": "straight",
-             "betDetails": "Spread:DET-6"
+             "betDetails": "Spread:DET-6.5"
             }
            }
           }
@@ -12737,8 +12771,8 @@
         },
         "away": {
          "close": {
-          "line": "+6",
-          "odds": "-108",
+          "line": "+6.5",
+          "odds": "-110",
           "link": {
            "language": "en-US",
            "rel": [
@@ -12746,7 +12780,7 @@
             "desktop",
             "bets"
            ],
-           "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118216%3Foutcomes%3D0HC84695649P600_3",
+           "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118216%3Foutcomes%3D0HC84695649P650_3",
            "text": "Away Point Spread",
            "shortText": "Away Point Spread",
            "isExternal": true,
@@ -12759,7 +12793,7 @@
              "gameId": 401873155,
              "betSide": "none",
              "betType": "straight",
-             "betDetails": "Spread:NYG+6"
+             "betDetails": "Spread:NYG+6.5"
             }
            }
           }
