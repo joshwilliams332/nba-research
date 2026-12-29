@@ -356,8 +356,6 @@
      "homeShootoutScore": "0",
      "awayShootoutScore": "0",
      "gameResult": "W",
-     "leagueName": "National Football League",
-     "leagueAbbreviation": "NFL",
      "opponent": {
       "id": "27",
       "uid": "s:20~l:28~t:27",
@@ -422,7 +420,9 @@
        }
       ]
      },
-     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png"
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png",
+     "leagueName": "National Football League",
+     "leagueAbbreviation": "NFL"
     },
     {
      "id": "401873081",
@@ -623,6 +623,8 @@
      "homeShootoutScore": "0",
      "awayShootoutScore": "0",
      "gameResult": "W",
+     "leagueName": "National Football League",
+     "leagueAbbreviation": "NFL",
      "opponent": {
       "id": "10",
       "uid": "s:20~l:28~t:10",
@@ -687,9 +689,7 @@
        }
       ]
      },
-     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
-     "leagueName": "National Football League",
-     "leagueAbbreviation": "NFL"
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png"
     },
     {
      "id": "401873138",
@@ -1048,6 +1048,8 @@
      "homeShootoutScore": "0",
      "awayShootoutScore": "0",
      "gameResult": "L",
+     "leagueName": "National Football League",
+     "leagueAbbreviation": "NFL",
      "opponent": {
       "id": "25",
       "uid": "s:20~l:28~t:25",
@@ -1112,9 +1114,7 @@
        }
       ]
      },
-     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
-     "leagueName": "National Football League",
-     "leagueAbbreviation": "NFL"
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png"
     },
     {
      "id": "401873121",
@@ -1137,6 +1137,8 @@
      "homeShootoutScore": "0",
      "awayShootoutScore": "0",
      "gameResult": "L",
+     "leagueName": "National Football League",
+     "leagueAbbreviation": "NFL",
      "opponent": {
       "id": "26",
       "uid": "s:20~l:28~t:26",
@@ -1201,9 +1203,7 @@
        }
       ]
      },
-     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
-     "leagueName": "National Football League",
-     "leagueAbbreviation": "NFL"
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png"
     },
     {
      "id": "401873130",
@@ -1226,8 +1226,6 @@
      "homeShootoutScore": "0",
      "awayShootoutScore": "0",
      "gameResult": "W",
-     "leagueName": "National Football League",
-     "leagueAbbreviation": "NFL",
      "opponent": {
       "id": "5",
       "uid": "s:20~l:28~t:5",
@@ -1292,7 +1290,9 @@
        }
       ]
      },
-     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png"
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
+     "leagueName": "National Football League",
+     "leagueAbbreviation": "NFL"
     }
    ]
   }
@@ -2773,7 +2773,7 @@
    "awayTeamOdds": {
     "favorite": false,
     "underdog": true,
-    "moneyLine": 275,
+    "moneyLine": 277,
     "spreadOdds": -106.0,
     "team": {
      "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2026/teams/19?lang=en&region=us"
@@ -2784,7 +2784,7 @@
    "homeTeamOdds": {
     "favorite": true,
     "underdog": false,
-    "moneyLine": -343,
+    "moneyLine": -345,
     "spreadOdds": -114.0,
     "team": {
      "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2026/teams/8?lang=en&region=us"
@@ -2956,7 +2956,7 @@
     "shortDisplayName": "ML",
     "home": {
      "close": {
-      "odds": "-343",
+      "odds": "-345",
       "link": {
        "language": "en-US",
        "rel": [
@@ -2988,7 +2988,7 @@
     },
     "away": {
      "close": {
-      "odds": "+275",
+      "odds": "+277",
       "link": {
        "language": "en-US",
        "rel": [
@@ -3328,17 +3328,6 @@
    "records": []
   }
  ],
- "predictor": {
-  "header": "Matchup Predictor",
-  "homeTeam": {
-   "id": "8",
-   "gameProjection": "74.8"
-  },
-  "awayTeam": {
-   "id": "19",
-   "gameProjection": "25"
-  }
- },
  "news": {
   "header": "NFL News",
   "link": {
@@ -5263,17 +5252,6 @@
       "description": "news",
       "sportId": 0,
       "topicId": 781
-     },
-     {
-      "id": 696416,
-      "type": "contributor",
-      "guid": "ff2bd78b-f473-3bf6-bd0e-12c35dabe606",
-      "description": "Josh Weinfuss",
-      "slug": "josh-weinfuss",
-      "contributor": {
-       "id": 2330,
-       "description": "Josh Weinfuss"
-      }
      }
     ],
     "byline": "Josh Weinfuss",
@@ -5412,6 +5390,17 @@
     "premium": false
    }
   ]
+ },
+ "predictor": {
+  "header": "Matchup Predictor",
+  "homeTeam": {
+   "id": "8",
+   "gameProjection": "74.8"
+  },
+  "awayTeam": {
+   "id": "19",
+   "gameProjection": "25"
+  }
  },
  "winprobability": [],
  "header": {
@@ -5933,7 +5922,7 @@
       "awayTeamOdds": {
        "favorite": false,
        "underdog": true,
-       "moneyLine": 275,
+       "moneyLine": 277,
        "spreadOdds": -106.0,
        "open": {
         "favorite": false,
@@ -5972,12 +5961,12 @@
          "american": "-106"
         },
         "moneyLine": {
-         "value": 3.75,
-         "displayValue": "11/4",
-         "alternateDisplayValue": "+275",
-         "decimal": 3.75,
-         "fraction": "11/4",
-         "american": "+275"
+         "value": 3.77,
+         "displayValue": "277/100",
+         "alternateDisplayValue": "+277",
+         "decimal": 3.77,
+         "fraction": "277/100",
+         "american": "+277"
         }
        },
        "team": {
@@ -5987,7 +5976,7 @@
       "homeTeamOdds": {
        "favorite": true,
        "underdog": false,
-       "moneyLine": -343,
+       "moneyLine": -345,
        "spreadOdds": -114.0,
        "open": {
         "favorite": true,
@@ -6026,12 +6015,12 @@
          "american": "-114"
         },
         "moneyLine": {
-         "value": 1.29,
-         "displayValue": "100/343",
-         "alternateDisplayValue": "-343",
-         "decimal": 1.29,
-         "fraction": "100/343",
-         "american": "-343"
+         "value": 1.28,
+         "displayValue": "20/69",
+         "alternateDisplayValue": "-345",
+         "decimal": 1.28,
+         "fraction": "20/69",
+         "american": "-345"
         }
        },
        "team": {
@@ -7171,6 +7160,12 @@
   "premium": false
  },
  "wallclockAvailable": false,
+ "meta": {
+  "gp_topic": "gp-football-nfl-401873155",
+  "gameSwitcherEnabled": true,
+  "picker_topic": "picker-football-nfl",
+  "gameState": "pre"
+ },
  "tuneInPrompt": {
   "id": "9f3f1452eef59",
   "isAutomated": false,
@@ -7230,12 +7225,6 @@
   "color": "0076b6",
   "alternateColor": "bbbbbb",
   "categoryGuid": "d85aed19-e3b8-3788-935e-55f636ad86e9"
- },
- "meta": {
-  "gp_topic": "gp-football-nfl-401873155",
-  "gameSwitcherEnabled": true,
-  "picker_topic": "picker-football-nfl",
-  "gameState": "pre"
  },
  "standings": {
   "fullViewLink": {
