@@ -284,8 +284,6 @@
      "homeShootoutScore": "0",
      "awayShootoutScore": "0",
      "gameResult": "W",
-     "leagueName": "National Football League",
-     "leagueAbbreviation": "NFL",
      "opponent": {
       "id": "18",
       "uid": "s:20~l:28~t:18",
@@ -350,7 +348,9 @@
        }
       ]
      },
-     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png"
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
+     "leagueName": "National Football League",
+     "leagueAbbreviation": "NFL"
     },
     {
      "id": "401873097",
@@ -798,8 +798,6 @@
      "homeShootoutScore": "0",
      "awayShootoutScore": "0",
      "gameResult": "L",
-     "leagueName": "National Football League",
-     "leagueAbbreviation": "NFL",
      "opponent": {
       "id": "29",
       "uid": "s:20~l:28~t:29",
@@ -864,7 +862,9 @@
        }
       ]
      },
-     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png"
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
+     "leagueName": "National Football League",
+     "leagueAbbreviation": "NFL"
     },
     {
      "id": "401873085",
@@ -887,8 +887,6 @@
      "homeShootoutScore": "0",
      "awayShootoutScore": "0",
      "gameResult": "L",
-     "leagueName": "National Football League",
-     "leagueAbbreviation": "NFL",
      "opponent": {
       "id": "34",
       "uid": "s:20~l:28~t:34",
@@ -953,7 +951,9 @@
        }
       ]
      },
-     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png"
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
+     "leagueName": "National Football League",
+     "leagueAbbreviation": "NFL"
     },
     {
      "id": "401873116",
@@ -1065,8 +1065,6 @@
      "homeShootoutScore": "0",
      "awayShootoutScore": "0",
      "gameResult": "T",
-     "leagueName": "National Football League",
-     "leagueAbbreviation": "NFL",
      "opponent": {
       "id": "23",
       "uid": "s:20~l:28~t:23",
@@ -1131,7 +1129,9 @@
        }
       ]
      },
-     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png"
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
+     "leagueName": "National Football League",
+     "leagueAbbreviation": "NFL"
     },
     {
      "id": "401873149",
@@ -1154,8 +1154,6 @@
      "homeShootoutScore": "0",
      "awayShootoutScore": "0",
      "gameResult": "W",
-     "leagueName": "National Football League",
-     "leagueAbbreviation": "NFL",
      "opponent": {
       "id": "5",
       "uid": "s:20~l:28~t:5",
@@ -1220,7 +1218,9 @@
        }
       ]
      },
-     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png"
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
+     "leagueName": "National Football League",
+     "leagueAbbreviation": "NFL"
     }
    ]
   }
@@ -2376,6 +2376,67 @@
    },
    "injuries": [
     {
+     "status": "Questionable",
+     "date": "2026-12-30T00:36Z",
+     "athlete": {
+      "id": "2980153",
+      "uid": "s:20~l:28~a:2980153",
+      "guid": "c5df5ed1-f2cf-aa90-d8ec-09b57cc7f711",
+      "lastName": "Stanley",
+      "fullName": "Ronnie Stanley",
+      "displayName": "Ronnie Stanley",
+      "shortName": "R. Stanley",
+      "links": [
+       {
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/2980153/ronnie-stanley",
+        "text": "Player Card"
+       }
+      ],
+      "headshot": {
+       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/2980153.png",
+       "alt": "Ronnie Stanley"
+      },
+      "jersey": "79",
+      "position": {
+       "name": "Offensive Tackle",
+       "displayName": "Offensive Tackle",
+       "abbreviation": "OT"
+      },
+      "collegeAthlete": {
+       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/535963?lang=en&region=us"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "type": {
+      "id": "2",
+      "name": "INJURY_STATUS_QUESTIONABLE",
+      "description": "questionable",
+      "abbreviation": "Q"
+     },
+     "details": {
+      "fantasyStatus": {
+       "description": "QUESTIONABLE",
+       "abbreviation": "QUESTIONABLE",
+       "displayDescription": "Questionable"
+      },
+      "type": "Ankle",
+      "location": "Leg",
+      "detail": "Not Specified",
+      "side": "Not Specified",
+      "returnDate": "2027-01-03"
+     }
+    },
+    {
      "status": "Injured Reserve",
      "date": "2026-12-29T21:16Z",
      "athlete": {
@@ -2618,67 +2679,6 @@
       "side": "Not Specified",
       "returnDate": "2026-12-31"
      }
-    },
-    {
-     "status": "Injured Reserve",
-     "date": "2026-12-29T00:34Z",
-     "athlete": {
-      "id": "15846",
-      "uid": "s:20~l:28~a:15846",
-      "guid": "6555454b-15de-e4b0-db84-19425ff0855a",
-      "lastName": "Jenkins",
-      "fullName": "John Jenkins",
-      "displayName": "John Jenkins",
-      "shortName": "J. Jenkins",
-      "links": [
-       {
-        "rel": [
-         "playercard",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/_/id/15846/john-jenkins",
-        "text": "Player Card"
-       }
-      ],
-      "headshot": {
-       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/15846.png",
-       "alt": "John Jenkins"
-      },
-      "jersey": "94",
-      "position": {
-       "name": "Defensive Tackle",
-       "displayName": "Defensive Tackle",
-       "abbreviation": "DT"
-      },
-      "collegeAthlete": {
-       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/530936?lang=en&region=us"
-      },
-      "status": {
-       "id": "13",
-       "name": "Day-To-Day",
-       "type": "day-to-day",
-       "abbreviation": "Day-To-Day"
-      }
-     },
-     "type": {
-      "id": "5",
-      "name": "INJURY_STATUS_IR",
-      "description": "Injured Reserve",
-      "abbreviation": "IR"
-     },
-     "details": {
-      "fantasyStatus": {
-       "description": "IR",
-       "abbreviation": "IR",
-       "displayDescription": "IR"
-      },
-      "type": "Undisclosed",
-      "location": "Other",
-      "detail": "Not Specified",
-      "side": "Not Specified",
-      "returnDate": "2027-02-15"
-     }
     }
    ]
   }
@@ -2735,7 +2735,7 @@
    "awayTeamOdds": {
     "favorite": false,
     "underdog": true,
-    "moneyLine": 405,
+    "moneyLine": 398,
     "spreadOdds": -109.0,
     "team": {
      "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2026/teams/33?lang=en&region=us"
@@ -2746,7 +2746,7 @@
    "homeTeamOdds": {
     "favorite": true,
     "underdog": false,
-    "moneyLine": -534,
+    "moneyLine": -523,
     "spreadOdds": -110.0,
     "team": {
      "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2026/teams/4?lang=en&region=us"
@@ -2918,7 +2918,7 @@
     "shortDisplayName": "ML",
     "home": {
      "close": {
-      "odds": "-534",
+      "odds": "-523",
       "link": {
        "language": "en-US",
        "rel": [
@@ -2950,7 +2950,7 @@
     },
     "away": {
      "close": {
-      "odds": "+405",
+      "odds": "+398",
       "link": {
        "language": "en-US",
        "rel": [
@@ -3848,15 +3848,15 @@
     "type": "Story",
     "headline": "Chiefs second-year DE Ashton Gillotte records two sacks, forced fumble vs. 49ers",
     "description": "If Kansas City wants to continue leaning on its defense in the playoffs, Ashton Gillotte will need to continue his stellar play.",
-    "lastModified": "2026-12-30T00:21:18Z",
-    "published": "2026-12-30T00:21:18Z",
+    "lastModified": "2026-12-30T00:45:23Z",
+    "published": "2026-12-30T00:45:23Z",
     "images": [
      {
       "dataSourceIdentifier": "c4594ce5b719f",
       "id": 50914088,
       "type": "header",
       "name": "Ashton Gillotte [608x342]",
-      "caption": "Gillotte recorded two sacks, a forced fumble and a pass breakup in the Chiefs' victory over the 49ers on Sunday.",
+      "caption": "Ashton Gillotte recorded two sacks, a forced fumble and a pass breakup in the Chiefs' victory over the 49ers on Sunday.",
       "alt": "Ashton Gillotte",
       "credit": "Photo by Kevin Sabitus/Getty Images",
       "height": 342,
@@ -4699,7 +4699,7 @@
       "awayTeamOdds": {
        "favorite": false,
        "underdog": true,
-       "moneyLine": 405,
+       "moneyLine": 398,
        "spreadOdds": -109.0,
        "open": {
         "favorite": false,
@@ -4738,12 +4738,12 @@
          "american": "-109"
         },
         "moneyLine": {
-         "value": 5.05,
-         "displayValue": "81/20",
-         "alternateDisplayValue": "+405",
-         "decimal": 5.05,
-         "fraction": "81/20",
-         "american": "+405"
+         "value": 4.98,
+         "displayValue": "199/50",
+         "alternateDisplayValue": "+398",
+         "decimal": 4.98,
+         "fraction": "199/50",
+         "american": "+398"
         }
        },
        "team": {
@@ -4753,7 +4753,7 @@
       "homeTeamOdds": {
        "favorite": true,
        "underdog": false,
-       "moneyLine": -534,
+       "moneyLine": -523,
        "spreadOdds": -110.0,
        "open": {
         "favorite": true,
@@ -4792,12 +4792,12 @@
          "american": "-110"
         },
         "moneyLine": {
-         "value": 1.18,
-         "displayValue": "50/267",
-         "alternateDisplayValue": "-534",
-         "decimal": 1.18,
-         "fraction": "50/267",
-         "american": "-534"
+         "value": 1.19,
+         "displayValue": "100/523",
+         "alternateDisplayValue": "-523",
+         "decimal": 1.19,
+         "fraction": "100/523",
+         "american": "-523"
         }
        },
        "team": {
@@ -5395,12 +5395,12 @@
     "type": "team"
    },
    {
-    "ticketName": "12/31 vs Ravens 1677 tickets left",
+    "ticketName": "12/31 vs Ravens 1651 tickets left",
     "ticketLink": "https://www.vividseats.com/cincinnati-bengals-tickets-cincinnati-paycor-stadium-3-1-2026/production/6488960?wsUser=717",
     "type": "event"
    },
    {
-    "ticketName": "1/10 vs Browns 5352 tickets left",
+    "ticketName": "1/10 vs Browns 5367 tickets left",
     "ticketLink": "https://www.vividseats.com/cincinnati-bengals-tickets-cincinnati-paycor-stadium-3-2-2026/production/6488992?wsUser=717",
     "type": "event"
    }
