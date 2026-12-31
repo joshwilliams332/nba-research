@@ -25220,7 +25220,7 @@
         "status": "Questionable",
         "injuries": {
          "status": "Questionable",
-         "date": "2026-12-30T22:53Z",
+         "date": "2026-12-31T19:41Z",
          "type": {
           "id": "2",
           "name": "INJURY_STATUS_QUESTIONABLE",
@@ -25230,7 +25230,8 @@
          "details": {
           "fantasyStatus": {
            "description": "QUESTIONABLE",
-           "abbreviation": "QUESTIONABLE"
+           "abbreviation": "QUESTIONABLE",
+           "displayDescription": "Questionable"
           },
           "type": "Calf",
           "location": "Leg",
@@ -25477,15 +25478,27 @@
         "team": {
          "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2026/teams/34?lang=en&region=us"
         },
-        "status": "Active",
+        "status": "Questionable",
         "injuries": {
-         "status": "Active",
-         "date": "2026-12-25T03:20Z",
+         "status": "Questionable",
+         "date": "2026-12-31T19:18Z",
          "type": {
-          "id": "0",
-          "name": "INJURY_STATUS_ACTIVE",
-          "description": "active",
-          "abbreviation": "A"
+          "id": "2",
+          "name": "INJURY_STATUS_QUESTIONABLE",
+          "description": "questionable",
+          "abbreviation": "Q"
+         },
+         "details": {
+          "fantasyStatus": {
+           "description": "QUESTIONABLE",
+           "abbreviation": "QUESTIONABLE",
+           "displayDescription": "Questionable"
+          },
+          "type": "Ankle",
+          "location": "Leg",
+          "detail": "Not Specified",
+          "side": "Not Specified",
+          "returnDate": "2027-01-04"
          }
         }
        },
@@ -25745,6 +25758,128 @@
    },
    "injuries": [
     {
+     "status": "Injured Reserve",
+     "date": "2026-12-31T20:02Z",
+     "athlete": {
+      "id": "3139368",
+      "uid": "s:20~l:28~a:3139368",
+      "guid": "dccf3292-7aef-7c30-8077-269d52ff6ccb",
+      "lastName": "Epps",
+      "fullName": "Marcus Epps",
+      "displayName": "Marcus Epps",
+      "shortName": "M. Epps",
+      "links": [
+       {
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/3139368/marcus-epps",
+        "text": "Player Card"
+       }
+      ],
+      "headshot": {
+       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/3139368.png",
+       "alt": "Marcus Epps"
+      },
+      "jersey": "29",
+      "position": {
+       "name": "Safety",
+       "displayName": "Safety",
+       "abbreviation": "S"
+      },
+      "collegeAthlete": {
+       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/3139368?lang=en&region=us"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "type": {
+      "id": "5",
+      "name": "INJURY_STATUS_IR",
+      "description": "Injured Reserve",
+      "abbreviation": "IR"
+     },
+     "details": {
+      "fantasyStatus": {
+       "description": "IR",
+       "abbreviation": "IR",
+       "displayDescription": "IR"
+      },
+      "type": "Shoulder",
+      "location": "Arm",
+      "detail": "Not Specified",
+      "side": "Not Specified",
+      "returnDate": "2027-02-15"
+     }
+    },
+    {
+     "status": "Questionable",
+     "date": "2026-12-31T19:41Z",
+     "athlete": {
+      "id": "4241478",
+      "uid": "s:20~l:28~a:4241478",
+      "guid": "79fe15c5-5f05-f939-c4f5-c55466521a50",
+      "lastName": "Smith",
+      "fullName": "DeVonta Smith",
+      "displayName": "DeVonta Smith",
+      "shortName": "D. Smith",
+      "links": [
+       {
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4241478/devonta-smith",
+        "text": "Player Card"
+       }
+      ],
+      "headshot": {
+       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4241478.png",
+       "alt": "DeVonta Smith"
+      },
+      "jersey": "6",
+      "position": {
+       "name": "Wide Receiver",
+       "displayName": "Wide Receiver",
+       "abbreviation": "WR"
+      },
+      "collegeAthlete": {
+       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/4241478?lang=en&region=us"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "type": {
+      "id": "2",
+      "name": "INJURY_STATUS_QUESTIONABLE",
+      "description": "questionable",
+      "abbreviation": "Q"
+     },
+     "details": {
+      "fantasyStatus": {
+       "description": "QUESTIONABLE",
+       "abbreviation": "QUESTIONABLE",
+       "displayDescription": "Questionable"
+      },
+      "type": "Calf",
+      "location": "Leg",
+      "detail": "Not Specified",
+      "side": "Not Specified",
+      "returnDate": "2027-01-03"
+     }
+    },
+    {
      "status": "Questionable",
      "date": "2026-12-31T00:21Z",
      "athlete": {
@@ -25926,128 +26061,6 @@
       "side": "Not Specified",
       "returnDate": "2027-01-03"
      }
-    },
-    {
-     "status": "Questionable",
-     "date": "2026-12-30T23:43Z",
-     "athlete": {
-      "id": "4431545",
-      "uid": "s:20~l:28~a:4431545",
-      "guid": "13cb89a3-9b63-310f-bc76-fbd92c1fee83",
-      "lastName": "Shipley",
-      "fullName": "Will Shipley",
-      "displayName": "Will Shipley",
-      "shortName": "W. Shipley",
-      "links": [
-       {
-        "rel": [
-         "playercard",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/_/id/4431545/will-shipley",
-        "text": "Player Card"
-       }
-      ],
-      "headshot": {
-       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4431545.png",
-       "alt": "Will Shipley"
-      },
-      "jersey": "28",
-      "position": {
-       "name": "Running Back",
-       "displayName": "Running Back",
-       "abbreviation": "RB"
-      },
-      "collegeAthlete": {
-       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/4431545?lang=en&region=us"
-      },
-      "status": {
-       "id": "1",
-       "name": "Active",
-       "type": "active",
-       "abbreviation": "Active"
-      }
-     },
-     "type": {
-      "id": "2",
-      "name": "INJURY_STATUS_QUESTIONABLE",
-      "description": "questionable",
-      "abbreviation": "Q"
-     },
-     "details": {
-      "fantasyStatus": {
-       "description": "QUESTIONABLE",
-       "abbreviation": "QUESTIONABLE",
-       "displayDescription": "Questionable"
-      },
-      "type": "Abdomen",
-      "location": "Torso",
-      "detail": "Not Specified",
-      "side": "Not Specified",
-      "returnDate": "2027-01-03"
-     }
-    },
-    {
-     "status": "Questionable",
-     "date": "2026-12-30T23:20Z",
-     "athlete": {
-      "id": "4426331",
-      "uid": "s:20~l:28~a:4426331",
-      "guid": "4311bbc5-3781-46d0-dead-636886ced42f",
-      "lastName": "Smith Jr.",
-      "fullName": "Nolan Smith Jr.",
-      "displayName": "Nolan Smith Jr.",
-      "shortName": "N. Smith Jr.",
-      "links": [
-       {
-        "rel": [
-         "playercard",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/_/id/4426331/nolan-smith-jr",
-        "text": "Player Card"
-       }
-      ],
-      "headshot": {
-       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4426331.png",
-       "alt": "Nolan Smith Jr."
-      },
-      "jersey": "3",
-      "position": {
-       "name": "Linebacker",
-       "displayName": "Linebacker",
-       "abbreviation": "LB"
-      },
-      "collegeAthlete": {
-       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/4426331?lang=en&region=us"
-      },
-      "status": {
-       "id": "1",
-       "name": "Active",
-       "type": "active",
-       "abbreviation": "Active"
-      }
-     },
-     "type": {
-      "id": "2",
-      "name": "INJURY_STATUS_QUESTIONABLE",
-      "description": "questionable",
-      "abbreviation": "Q"
-     },
-     "details": {
-      "fantasyStatus": {
-       "description": "QUESTIONABLE",
-       "abbreviation": "QUESTIONABLE",
-       "displayDescription": "Questionable"
-      },
-      "type": "Elbow",
-      "location": "Arm",
-      "detail": "Not Specified",
-      "side": "Not Specified",
-      "returnDate": "2027-01-03"
-     }
     }
    ]
   },
@@ -26117,6 +26130,67 @@
     ]
    },
    "injuries": [
+    {
+     "status": "Questionable",
+     "date": "2026-12-31T19:18Z",
+     "athlete": {
+      "id": "4429059",
+      "uid": "s:20~l:28~a:4429059",
+      "guid": "bd8cfa24-9145-3c9e-b8e7-60669972052c",
+      "lastName": "Marks",
+      "fullName": "Woody Marks",
+      "displayName": "Woody Marks",
+      "shortName": "W. Marks",
+      "links": [
+       {
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4429059/woody-marks",
+        "text": "Player Card"
+       }
+      ],
+      "headshot": {
+       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4429059.png",
+       "alt": "Woody Marks"
+      },
+      "jersey": "4",
+      "position": {
+       "name": "Running Back",
+       "displayName": "Running Back",
+       "abbreviation": "RB"
+      },
+      "collegeAthlete": {
+       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/4429059?lang=en&region=us"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "type": {
+      "id": "2",
+      "name": "INJURY_STATUS_QUESTIONABLE",
+      "description": "questionable",
+      "abbreviation": "Q"
+     },
+     "details": {
+      "fantasyStatus": {
+       "description": "QUESTIONABLE",
+       "abbreviation": "QUESTIONABLE",
+       "displayDescription": "Questionable"
+      },
+      "type": "Ankle",
+      "location": "Leg",
+      "detail": "Not Specified",
+      "side": "Not Specified",
+      "returnDate": "2027-01-04"
+     }
+    },
     {
      "status": "Out",
      "date": "2026-12-29T18:45Z",
@@ -26360,67 +26434,6 @@
       "side": "Not Specified",
       "returnDate": "2027-01-04"
      }
-    },
-    {
-     "status": "Questionable",
-     "date": "2026-12-29T12:07Z",
-     "athlete": {
-      "id": "4366031",
-      "uid": "s:20~l:28~a:4366031",
-      "guid": "dd36357c-436b-f059-d957-ddbb12cf33ab",
-      "lastName": "Dell",
-      "fullName": "Tank Dell",
-      "displayName": "Tank Dell",
-      "shortName": "T. Dell",
-      "links": [
-       {
-        "rel": [
-         "playercard",
-         "desktop",
-         "athlete"
-        ],
-        "href": "https://www.espn.com/nfl/player/_/id/4366031/tank-dell",
-        "text": "Player Card"
-       }
-      ],
-      "headshot": {
-       "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4366031.png",
-       "alt": "Tank Dell"
-      },
-      "jersey": "1",
-      "position": {
-       "name": "Wide Receiver",
-       "displayName": "Wide Receiver",
-       "abbreviation": "WR"
-      },
-      "collegeAthlete": {
-       "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/college-football/athletes/4366031?lang=en&region=us"
-      },
-      "status": {
-       "id": "1",
-       "name": "Active",
-       "type": "active",
-       "abbreviation": "Active"
-      }
-     },
-     "type": {
-      "id": "2",
-      "name": "INJURY_STATUS_QUESTIONABLE",
-      "description": "questionable",
-      "abbreviation": "Q"
-     },
-     "details": {
-      "fantasyStatus": {
-       "description": "QUESTIONABLE",
-       "abbreviation": "QUESTIONABLE",
-       "displayDescription": "Questionable"
-      },
-      "type": "Abdomen",
-      "location": "Torso",
-      "detail": "Not Specified",
-      "side": "Not Specified",
-      "returnDate": "2027-01-04"
-     }
     }
    ]
   }
@@ -26452,7 +26465,7 @@
   {
    "provider": {
     "id": "100",
-    "name": "DraftKings",
+    "name": "Draft Kings",
     "priority": 1,
     "logos": [
      {
@@ -26503,7 +26516,7 @@
       "home",
       "desktop",
       "bets",
-      "draftkings"
+      "draft-kings"
      ],
      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118084%3Foutcomes%3D0ML84695517_1",
      "text": "Home Bet",
@@ -26517,7 +26530,7 @@
       "away",
       "desktop",
       "bets",
-      "draftkings"
+      "draft-kings"
      ],
      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118084%3Foutcomes%3D0ML84695517_3",
      "text": "Away Bet",
@@ -27364,33 +27377,255 @@
   },
   "articles": [
    {
-    "id": 50929617,
-    "nowId": "1-50929617",
-    "contentKey": "50929617-1-5-1",
-    "dataSourceIdentifier": "c3ad792e97c97",
+    "id": 50931954,
+    "nowId": "1-50931954",
+    "contentKey": "50931954-1-5-1",
+    "dataSourceIdentifier": "379140f9b588c",
     "type": "HeadlineNews",
-    "headline": "Source: Falcons' Pearce held out of practice for violating team policies",
-    "description": "Falcons defensive end James Pearce Jr. was held out of practice Wednesday for disciplinary reasons that are unrelated to his pending criminal case in Florida, a league source told ESPN.",
-    "lastModified": "2026-12-31T15:44:47Z",
-    "published": "2026-12-31T15:44:47Z",
+    "headline": "Chiefs WR Worthy (shoulder) out vs. Chargers; misses first game of season",
+    "description": "For the first time this season, the Chiefs will be without receiver Xavier Worthy, who was listed Thursday as out for Saturday's game against the Los Angeles Chargers.",
+    "lastModified": "2026-12-31T21:14:51Z",
+    "published": "2026-12-31T21:14:51Z",
     "images": [
      {
-      "dataSourceIdentifier": "2144604c90f99",
-      "id": 48177121,
+      "dataSourceIdentifier": "dbc5ed554cab2",
+      "id": 50423988,
       "type": "header",
-      "name": "James Pearce Jr.  [600x400]",
-      "credit": "Matthew Huang/Icon Sportswire",
-      "height": 400,
-      "width": 600,
-      "url": "https://a.espncdn.com/photo/2026/0311/r1626981_600x400_3-2.jpg"
+      "name": "Xavier Worthy for TAKEAWAYS [1296x729]",
+      "credit": "Jay Biggerstaff/Imagn Images",
+      "height": 729,
+      "width": 1296,
+      "url": "https://a.espncdn.com/photo/2026/1108/r1743175_1296x729_16-9.jpg"
      },
      {
       "type": "Media",
-      "name": "Falcons making the wrong kind of history this season",
-      "caption": "Marc Raimondi details the Falcons struggling at QB again as they accomplish stuff that hasn't happened since 1962.",
+      "name": "Why Gerald McCoy believes Chiefs are Bills 'biggest threat'",
+      "caption": "Why Gerald McCoy believes Chiefs are Bills 'biggest threat'",
       "height": 324,
       "width": 576,
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/dm_261227_Falcons_lose_to_Bucs_IA/dm_261227_Falcons_lose_to_Bucs_IA.jpg"
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1231/ss_20261231_104625898_3812194659/ss_20261231_104625898_3812194659.jpg"
+     }
+    ],
+    "categories": [
+     {
+      "id": 9572,
+      "type": "league",
+      "uid": "s:20~l:28",
+      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
+      "description": "NFL",
+      "sportId": 28,
+      "leagueId": 28,
+      "league": {
+       "id": 28,
+       "description": "NFL",
+       "abbreviation": "NFL",
+       "links": {
+        "mobile": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        },
+        "web": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 2496,
+      "type": "team",
+      "uid": "s:20~l:28~t:12",
+      "guid": "f68f2343-8ceb-7a02-740d-af6338be21d2",
+      "description": "Kansas City Chiefs",
+      "sportId": 28,
+      "teamId": 12,
+      "team": {
+       "id": 12,
+       "description": "Kansas City Chiefs",
+       "abbreviation": "KC",
+       "shortDisplayName": "Chiefs",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/kc/kansas-city-chiefs"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/kc/kansas-city-chiefs"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 409224,
+      "type": "topic",
+      "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
+      "description": "news",
+      "sportId": 0,
+      "topicId": 781
+     },
+     {
+      "id": 497669,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:4683062",
+      "guid": "36240080-be64-3e8a-a33d-8defd9119656",
+      "description": "Xavier Worthy",
+      "sportId": 28,
+      "athleteId": 4683062,
+      "athlete": {
+       "id": 4683062,
+       "description": "Xavier Worthy",
+       "links": {
+        "mobile": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4683062/xavier-worthy"
+         }
+        },
+        "web": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4683062/xavier-worthy"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 717358,
+      "type": "contributor",
+      "guid": "acbff530-00a1-352d-90d7-82657926ba36",
+      "description": "Nate Taylor",
+      "slug": "nate-taylor",
+      "contributor": {
+       "id": 4230,
+       "description": "Nate Taylor"
+      }
+     }
+    ],
+    "byline": "Nate Taylor",
+    "links": {
+     "api": {
+      "self": {
+       "href": "https://content.core.api.espn.com/v1/sports/news/50931954"
+      }
+     },
+     "app": {
+      "sportscenter": {
+       "href": "sportscenter://x-callback-url/showStory?uid=50931954"
+      }
+     },
+     "mobile": {
+      "href": "http://m.espn.go.com/nfl/story?storyId=50931954"
+     },
+     "web": {
+      "href": "https://www.espn.com/nfl/story/_/id/50931954/chiefs-wr-worthy-shoulder-chargers"
+     }
+    },
+    "premium": false
+   },
+   {
+    "id": 50931956,
+    "nowId": "1-50931956",
+    "contentKey": "50931956-1-22-1",
+    "dataSourceIdentifier": "a783aa5512d85",
+    "type": "Preview",
+    "headline": "Spencer Rattler looks to keep Saints offense moving in rematch vs Falcons, who'll start Daniel Jones",
+    "description": "\u2014 The New Orleans Saints come to Atlanta on Sunday with a two-game winning streak that is a highlight of the team's sixth consecutive season out of the playoffs.",
+    "lastModified": "2026-12-31T20:56:42Z",
+    "published": "2026-12-31T20:56:42Z",
+    "images": [
+     {
+      "type": "stitcher",
+      "name": "espn.applewatch.awayhome.1",
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873164.png?templateId=espn.applewatch.awayhome.1"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.applewatch.homeaway.1",
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873164.png?templateId=espn.applewatch.homeaway.1"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.awayhome.16x9.1",
+      "ratio": "16x9",
+      "height": 173,
+      "width": 308,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873164.png?templateId=espn.all.awayhome.16x9.1"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.homeaway.16x9.1",
+      "ratio": "16x9",
+      "height": 173,
+      "width": 308,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873164.png?templateId=espn.all.homeaway.16x9.1"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.awayhome.1x1.1",
+      "ratio": "1x1",
+      "height": 308,
+      "width": 308,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873164.png?templateId=espn.all.awayhome.1x1.1"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.homeaway.1x1.1",
+      "ratio": "1x1",
+      "height": 308,
+      "width": 308,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873164.png?templateId=espn.all.homeaway.1x1.1"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.awayhome.5x2.1",
+      "ratio": "5x2",
+      "height": 124,
+      "width": 308,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873164.png?templateId=espn.all.awayhome.5x2.1"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.homeaway.5x2.1",
+      "ratio": "5x2",
+      "height": 124,
+      "width": 308,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873164.png?templateId=espn.all.homeaway.5x2.1"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.awayhome.16x9.2",
+      "ratio": "16x9",
+      "height": 353,
+      "width": 628,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873164.png?templateId=espn.all.awayhome.16x9.2"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.homeaway.16x9.2",
+      "ratio": "16x9",
+      "height": 353,
+      "width": 628,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873164.png?templateId=espn.all.homeaway.16x9.2"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.awayhome.5x2.2",
+      "ratio": "5x2",
+      "height": 251,
+      "width": 628,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873164.png?templateId=espn.all.awayhome.5x2.2"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.homeaway.5x2.2",
+      "ratio": "5x2",
+      "height": 251,
+      "width": 628,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873164.png?templateId=espn.all.homeaway.5x2.2"
      }
     ],
     "categories": [
@@ -27448,213 +27683,27 @@
       }
      },
      {
-      "id": 537502,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:5081394",
-      "guid": "87402464-c2ff-30bc-8742-23aaaf9ba9ba",
-      "description": "James Pearce Jr",
-      "sportId": 28,
-      "athleteId": 5081394,
-      "athlete": {
-       "id": 5081394,
-       "description": "James Pearce Jr",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/5081394/james-pearce-jr"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/5081394/james-pearce-jr"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 409224,
-      "type": "topic",
-      "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
-      "description": "news",
-      "sportId": 0,
-      "topicId": 781
-     },
-     {
-      "id": 696353,
-      "type": "contributor",
-      "guid": "99dc8264-cb24-3d5b-b2bf-1a5e36dfeca0",
-      "description": "Marc Raimondi",
-      "slug": "marc-raimondi",
-      "contributor": {
-       "id": 3788,
-       "description": "Marc Raimondi"
-      }
-     }
-    ],
-    "byline": "Marc Raimondi",
-    "links": {
-     "api": {
-      "self": {
-       "href": "https://content.core.api.espn.com/v1/sports/news/50929617"
-      }
-     },
-     "app": {
-      "sportscenter": {
-       "href": "sportscenter://x-callback-url/showStory?uid=50929617"
-      }
-     },
-     "mobile": {
-      "href": "http://m.espn.go.com/nfl/story?storyId=50929617"
-     },
-     "web": {
-      "href": "https://www.espn.com/nfl/story/_/id/50929617/source-discipline-falcons-pearce-unrelated-pending-case"
-     }
-    },
-    "premium": false
-   },
-   {
-    "id": 50929126,
-    "nowId": "1-50929126",
-    "contentKey": "50929126-1-293-1",
-    "dataSourceIdentifier": "20bb015f2502c",
-    "type": "Media",
-    "headline": "Should the Eagles keep Nick Sirianni?",
-    "description": "Should the Eagles keep Nick Sirianni?",
-    "lastModified": "2026-12-31T14:51:18Z",
-    "published": "2026-12-31T14:51:18Z",
-    "images": [
-     {
-      "name": "Should the Eagles keep Nick Sirianni?",
-      "caption": "Should the Eagles keep Nick Sirianni?",
-      "alt": "",
-      "height": 324,
-      "width": 576,
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1231/ss_20261231_093147166_3812157/ss_20261231_093147166_3812157.jpg"
-     }
-    ],
-    "categories": [
-     {
-      "id": 9572,
-      "type": "league",
-      "uid": "s:20~l:28",
-      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
-      "description": "NFL",
-      "sportId": 28,
-      "leagueId": 28,
-      "league": {
-       "id": 28,
-       "description": "NFL",
-       "abbreviation": "NFL",
-       "links": {
-        "mobile": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        },
-        "web": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 711826,
-      "type": "editorialindicator",
-      "guid": "122acb1b-7e9e-31cf-88a1-d2dc784385cf",
-      "description": "2 Star Rating"
-     },
-     {
-      "id": 759728,
-      "type": "socialaccount",
-      "guid": "fff72e7f-a921-362f-b925-610f903c9850",
-      "description": "ESPN Get Up"
-     },
-     {
-      "id": 1407,
+      "id": 2035,
       "type": "team",
-      "uid": "s:20~l:28~t:21",
-      "guid": "d1a9b001-1df7-fbd7-ae4c-6ca7065286ec",
-      "description": "Philadelphia Eagles",
+      "uid": "s:20~l:28~t:18",
+      "guid": "97d2f6c9-2f22-459c-306a-046941ccab2a",
+      "description": "New Orleans Saints",
       "sportId": 28,
-      "teamId": 21,
+      "teamId": 18,
       "team": {
-       "id": 21,
-       "description": "Philadelphia Eagles",
-       "abbreviation": "PHI",
-       "shortDisplayName": "Eagles",
+       "id": 18,
+       "description": "New Orleans Saints",
+       "abbreviation": "NO",
+       "shortDisplayName": "Saints",
        "links": {
         "mobile": {
          "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/phi/philadelphia-eagles"
+          "href": "https://www.espn.com/nfl/team/_/name/no/new-orleans-saints"
          }
         },
         "web": {
          "teams": {
-          "href": "https://www.espn.com/nfl/team/_/name/phi/philadelphia-eagles"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 700682,
-      "type": "contributor",
-      "guid": "ff456499-60fb-3b1e-ba79-a176440f782b",
-      "description": "Mike Greenberg",
-      "slug": "mike-greenberg",
-      "contributor": {
-       "id": 955,
-       "description": "Mike Greenberg"
-      }
-     },
-     {
-      "id": 116089,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:16324",
-      "guid": "1f009d9f-0d14-07e0-644a-5439ec118f06",
-      "description": "Will Compton",
-      "sportId": 28,
-      "athleteId": 16324,
-      "athlete": {
-       "id": 16324,
-       "description": "Will Compton",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/16324/will-compton"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/16324/will-compton"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 92494,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:13958",
-      "guid": "4f61ccbd-9cbc-ff14-a2de-6e19bdd6df3d",
-      "description": "Andrew Hawkins",
-      "sportId": 28,
-      "athleteId": 13958,
-      "athlete": {
-       "id": 13958,
-       "description": "Andrew Hawkins",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/13958/andrew-hawkins"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/13958/andrew-hawkins"
+          "href": "https://www.espn.com/nfl/team/_/name/no/new-orleans-saints"
          }
         }
        }
@@ -27662,63 +27711,138 @@
      },
      {
       "type": "event",
-      "uid": "s:20~l:28~e:401873170",
-      "guid": "b8d249df-05ca-348c-bfaa-2687365eccd9",
-      "description": "Philadelphia Eagles @ San Francisco 49ers",
-      "eventId": 401873170,
+      "uid": "s:20~l:28~e:401873164",
+      "guid": "de92c935-ed41-3820-b92a-ec7f62090bb1",
+      "description": "New Orleans Saints @ Atlanta Falcons",
+      "eventId": 401873164,
       "event": {
-       "id": 401873170,
+       "id": 401873164,
        "sport": "football",
        "league": "nfl",
-       "description": "Philadelphia Eagles @ San Francisco 49ers"
+       "description": "New Orleans Saints @ Atlanta Falcons"
       }
      }
     ],
     "links": {
      "api": {
-      "artwork": {
-       "href": "https://artwork.api.espn.com/artwork/collections/media/be7f263b-a17e-4637-96b9-61e8103c8ad8"
-      },
       "self": {
-       "href": "https://content.core.api.espn.com/v1/video/clips/50929126"
+       "href": "https://content.core.api.espn.com/v1/sports/news/50931956"
       }
      },
-     "sportscenter": {
-      "href": "sportscenter://x-callback-url/showVideo?videoID=50929126&videoDSI=20bb015f2502c"
+     "app": {
+      "sportscenter": {
+       "href": "sportscenter://x-callback-url/showStory?uid=50931956"
+      }
+     },
+     "mobile": {
+      "href": "http://m.espn.go.com/nfl/story?storyId=50931956"
      },
      "web": {
-      "href": "https://www.espn.com/video/clip/_/id/50929126/should-eagles-keep-nick-sirianni",
-      "self": {
-       "href": "https://www.espn.com/video/clip/_/id/50929126/should-eagles-keep-nick-sirianni",
-       "dsi": {
-        "href": "https://www.espn.com/video/clip?id=20bb015f2502c"
-       }
-      }
+      "href": "http://www.espn.com/nfl/preview?gameId=401873164"
      }
     },
     "premium": false
    },
    {
-    "id": 50929118,
-    "nowId": "1-50929118",
-    "contentKey": "50929118-1-5-1",
-    "dataSourceIdentifier": "443a39f40b254",
-    "type": "HeadlineNews",
-    "headline": "Bengals RG Dalton Risner hospitalized after emergency surgery for knee infection",
-    "description": "Bengals right guard Dalton Risner needed emergency surgery ahead of Thursday's game against the Ravens because of a left knee infection.",
-    "lastModified": "2026-12-31T14:41:44Z",
-    "published": "2026-12-31T14:41:44Z",
+    "id": 50931896,
+    "nowId": "1-50931896",
+    "contentKey": "50931896-1-22-1",
+    "dataSourceIdentifier": "75555afe3fe71",
+    "type": "Preview",
+    "headline": "Rams are still clinging to slim playoff hopes entering Sunday's game at Tampa Bay",
+    "description": "\u2014 The Los Angeles Rams are clinging to slim playoff hopes after starting the season as prohibitive favorites to win the Super Bowl.",
+    "lastModified": "2026-12-31T20:42:33Z",
+    "published": "2026-12-31T20:42:33Z",
     "images": [
      {
-      "dataSourceIdentifier": "2008a832ef6db",
-      "id": 47968830,
-      "type": "header",
-      "name": "Dalton Risner [600x400]",
-      "caption": "Dalton Risner came over from the Denver Broncos and held down the right guard spot.",
-      "credit": "Ian Johnson/Icon Sportswire",
-      "height": 400,
-      "width": 600,
-      "url": "https://a.espncdn.com/photo/2026/0218/r1616976_600x400_3-2.jpg"
+      "type": "stitcher",
+      "name": "espn.applewatch.awayhome.1",
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873159.png?templateId=espn.applewatch.awayhome.1"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.applewatch.homeaway.1",
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873159.png?templateId=espn.applewatch.homeaway.1"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.awayhome.16x9.1",
+      "ratio": "16x9",
+      "height": 173,
+      "width": 308,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873159.png?templateId=espn.all.awayhome.16x9.1"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.homeaway.16x9.1",
+      "ratio": "16x9",
+      "height": 173,
+      "width": 308,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873159.png?templateId=espn.all.homeaway.16x9.1"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.awayhome.1x1.1",
+      "ratio": "1x1",
+      "height": 308,
+      "width": 308,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873159.png?templateId=espn.all.awayhome.1x1.1"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.homeaway.1x1.1",
+      "ratio": "1x1",
+      "height": 308,
+      "width": 308,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873159.png?templateId=espn.all.homeaway.1x1.1"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.awayhome.5x2.1",
+      "ratio": "5x2",
+      "height": 124,
+      "width": 308,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873159.png?templateId=espn.all.awayhome.5x2.1"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.homeaway.5x2.1",
+      "ratio": "5x2",
+      "height": 124,
+      "width": 308,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873159.png?templateId=espn.all.homeaway.5x2.1"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.awayhome.16x9.2",
+      "ratio": "16x9",
+      "height": 353,
+      "width": 628,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873159.png?templateId=espn.all.awayhome.16x9.2"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.homeaway.16x9.2",
+      "ratio": "16x9",
+      "height": 353,
+      "width": 628,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873159.png?templateId=espn.all.homeaway.16x9.2"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.awayhome.5x2.2",
+      "ratio": "5x2",
+      "height": 251,
+      "width": 628,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873159.png?templateId=espn.all.awayhome.5x2.2"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.homeaway.5x2.2",
+      "ratio": "5x2",
+      "height": 251,
+      "width": 628,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873159.png?templateId=espn.all.homeaway.5x2.2"
      }
     ],
     "categories": [
@@ -27743,6 +27867,528 @@
         "web": {
          "leagues": {
           "href": "https://www.espn.com/nfl/"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 2091,
+      "type": "team",
+      "uid": "s:20~l:28~t:27",
+      "guid": "13e8b157-a75a-ff24-ae91-fa3d52ddf204",
+      "description": "Tampa Bay Buccaneers",
+      "sportId": 28,
+      "teamId": 27,
+      "team": {
+       "id": 27,
+       "description": "Tampa Bay Buccaneers",
+       "abbreviation": "TB",
+       "shortDisplayName": "Buccaneers",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 1519,
+      "type": "team",
+      "uid": "s:20~l:28~t:14",
+      "guid": "2e1473b2-e269-fd7a-1137-c1edacb85986",
+      "description": "Los Angeles Rams",
+      "sportId": 28,
+      "teamId": 14,
+      "team": {
+       "id": 14,
+       "description": "Los Angeles Rams",
+       "abbreviation": "LAR",
+       "shortDisplayName": "Rams",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams"
+         }
+        }
+       }
+      }
+     },
+     {
+      "type": "event",
+      "uid": "s:20~l:28~e:401873159",
+      "guid": "08067598-27c5-3567-86fd-e53ac7e9fc9b",
+      "description": "Los Angeles Rams @ Tampa Bay Buccaneers",
+      "eventId": 401873159,
+      "event": {
+       "id": 401873159,
+       "sport": "football",
+       "league": "nfl",
+       "description": "Los Angeles Rams @ Tampa Bay Buccaneers"
+      }
+     }
+    ],
+    "links": {
+     "api": {
+      "self": {
+       "href": "https://content.core.api.espn.com/v1/sports/news/50931896"
+      }
+     },
+     "app": {
+      "sportscenter": {
+       "href": "sportscenter://x-callback-url/showStory?uid=50931896"
+      }
+     },
+     "mobile": {
+      "href": "http://m.espn.go.com/nfl/story?storyId=50931896"
+     },
+     "web": {
+      "href": "http://www.espn.com/nfl/preview?gameId=401873159"
+     }
+    },
+    "premium": false
+   },
+   {
+    "id": 50914016,
+    "nowId": "1-50914016",
+    "contentKey": "50914016-1-6-1",
+    "dataSourceIdentifier": "2156a023e2207",
+    "type": "Story",
+    "headline": "NFL Week 17 uniforms: Bengals go all-white, Ravens counter with 'Darkness Falls'",
+    "description": "Here's a look at what each NFL team is wearing in Week 17, led by an alternate look from the Cincinnati Bengals.",
+    "lastModified": "2026-12-31T20:22:37Z",
+    "published": "2026-12-31T20:22:37Z",
+    "images": [
+     {
+      "dataSourceIdentifier": "755e1b8303496",
+      "id": 50920836,
+      "type": "header",
+      "name": "NFL Uniforms week 17 [1296x729]",
+      "caption": "Ravens vs. Bengals",
+      "alt": "Ravens vs Bengals",
+      "credit": "Getty Images; AP",
+      "height": 729,
+      "width": 1296,
+      "url": "https://a.espncdn.com/photo/2026/1230/16x9.jpg"
+     },
+     {
+      "dataSourceIdentifier": "9cefcee792319",
+      "id": 50869085,
+      "type": "header",
+      "name": "NFL Uniforms Week 15 - Cardinals [1295x1296]",
+      "alt": "NFL Uniforms Week 15 - Cardinals",
+      "credit": "Mike Christy/Getty Images",
+      "height": 1296,
+      "width": 1295,
+      "url": "https://a.espncdn.com/photo/2026/1223/r1763742_2_1295x1296cc.jpg"
+     },
+     {
+      "dataSourceIdentifier": "f03ac18976db9",
+      "id": 50455843,
+      "type": "header",
+      "name": "Baltimore Ravens week 10 uni [1296x1296]",
+      "credit": "Baltimore Ravens",
+      "height": 1296,
+      "width": 1296,
+      "url": "https://a.espncdn.com/photo/2026/1111/r1744587_1296x1296cc.jpg"
+     },
+     {
+      "dataSourceIdentifier": "5a4ea761ce38f",
+      "id": 50791536,
+      "type": "header",
+      "name": "Uniforms week 13 - Bills [1296x1296]",
+      "credit": "Winslow Townson/Getty Images",
+      "height": 1296,
+      "width": 1296,
+      "url": "https://a.espncdn.com/photo/2026/1215/r1760429_2_1296x1296cc.jpg"
+     },
+     {
+      "dataSourceIdentifier": "f00c1cc03e8b1",
+      "id": 49957678,
+      "type": "header",
+      "name": "NFL Uniforms week 2 - Bears [1296x1296]",
+      "credit": "Geoff Stellfox/Getty Images",
+      "height": 1296,
+      "width": 1296,
+      "url": "https://a.espncdn.com/photo/2026/0916/r1717585_2_1296x1296_1-1.jpg"
+     },
+     {
+      "dataSourceIdentifier": "eee8da90d8107",
+      "id": 49944514,
+      "type": "header",
+      "name": "NFL Uniforms week 10 - Bengals [1296x1296]",
+      "credit": "Michael Owens/Getty Images",
+      "height": 1296,
+      "width": 1296,
+      "url": "https://a.espncdn.com/photo/2026/0914/r1716787_1296x1296_1-1.jpg"
+     },
+     {
+      "dataSourceIdentifier": "2c97722b80308",
+      "id": 49874689,
+      "type": "header",
+      "name": "Dallas Cowboys week 1 uniforms [1296x1296]",
+      "credit": "Mitchell Leff/Getty Images",
+      "height": 1296,
+      "width": 1296,
+      "url": "https://a.espncdn.com/photo/2026/0909/r1713545_1296x1296_1-1.jpg"
+     },
+     {
+      "dataSourceIdentifier": "520642f45caa3",
+      "id": 49944651,
+      "type": "header",
+      "name": "NFL Uniforms week 2 - Green Bay Packers [1296x1296]",
+      "credit": "Kevin Sabitus/Getty Images",
+      "height": 1296,
+      "width": 1296,
+      "url": "https://a.espncdn.com/photo/2026/0924/r1716797_3_1296x1296_1-1.jpg"
+     },
+     {
+      "dataSourceIdentifier": "e6e02f768479e",
+      "id": 49945994,
+      "type": "header",
+      "name": "NFL Uniforms week 9 - Colts [1296x1296]",
+      "credit": "Tim Warner/Getty Images",
+      "height": 1296,
+      "width": 1296,
+      "url": "https://a.espncdn.com/photo/2026/0915/r1716880_2_1296x1296_1-1.jpg"
+     },
+     {
+      "dataSourceIdentifier": "d26c0e7ca49e3",
+      "id": 50799591,
+      "type": "header",
+      "name": "Uniforms week 13 - Jaguars [1296x1296]",
+      "credit": "Todd Rosenberg/Getty Images",
+      "height": 1296,
+      "width": 1296,
+      "url": "https://a.espncdn.com/photo/2026/1216/r1760441_1296x1296cc.jpg"
+     },
+     {
+      "dataSourceIdentifier": "fda4c0f0848c6",
+      "id": 49944947,
+      "type": "header",
+      "name": "NFL Uniforms week 2 - Raiders [1296x1296]",
+      "credit": "Kenneth Richmond/Getty Images)",
+      "height": 1296,
+      "width": 1296,
+      "url": "https://a.espncdn.com/photo/2026/0915/r1716810_1296x1296_1-1.jpg"
+     },
+     {
+      "dataSourceIdentifier": "1648d5728d5f9",
+      "id": 49944899,
+      "type": "header",
+      "name": "NFL Uniforms week 9 - chargers [1296x1296]",
+      "credit": "Katelyn Mulcahy/Getty Images",
+      "height": 1296,
+      "width": 1296,
+      "url": "https://a.espncdn.com/photo/2026/0915/r1716817_1296x1296_1-1.jpg"
+     },
+     {
+      "dataSourceIdentifier": "17ac33e63930a",
+      "id": 49945204,
+      "type": "header",
+      "name": "NFL Uniforms week 17-dolphins [1296x1296]",
+      "credit": "Marta Lavandier/AP",
+      "height": 1296,
+      "width": 1296,
+      "url": "https://a.espncdn.com/photo/2026/0915/r1716832_1296x1296_1-1.jpg"
+     },
+     {
+      "dataSourceIdentifier": "c6a9b6d27aad7",
+      "id": 50861650,
+      "type": "header",
+      "name": "NFL Uniforms week 16 - Vikings [1296x1296]",
+      "credit": "Minnesota Vikings",
+      "height": 1296,
+      "width": 1296,
+      "url": "https://a.espncdn.com/photo/2026/1222/r1763403_1296x1296cc.jpg"
+     },
+     {
+      "dataSourceIdentifier": "895e49a0e1baf",
+      "id": 49874608,
+      "type": "header",
+      "name": "New York Giants week 1 uniforms [1296x1296]",
+      "credit": "Ron Jenkins/Getty Images",
+      "height": 1296,
+      "width": 1296,
+      "url": "https://a.espncdn.com/photo/2026/0909/r1713555_1296x1296_1-1.jpg"
+     },
+     {
+      "dataSourceIdentifier": "0052e2101ef84",
+      "id": 49946251,
+      "type": "header",
+      "name": "NFL Uniforms week 2 - Steelers [1296x1296]",
+      "credit": "Perry Knotts/Getty Images",
+      "height": 1296,
+      "width": 1296,
+      "url": "https://a.espncdn.com/photo/2026/0915/r1716891_1296x1296_1-1.jpg"
+     },
+     {
+      "dataSourceIdentifier": "887d6b5dbc738",
+      "id": 49946277,
+      "type": "header",
+      "name": "NFL Uniforms week 10 - 49ers [1296x1296]",
+      "credit": "Brooke Sutton/Getty Images",
+      "height": 1296,
+      "width": 1296,
+      "url": "https://a.espncdn.com/photo/2026/0915/r1716893_1296x1296_1-1.jpg"
+     },
+     {
+      "dataSourceIdentifier": "941f08f6bddbc",
+      "id": 50799619,
+      "type": "header",
+      "name": "Uniforms week 12 - Bucs [1296x1296]",
+      "credit": "Parker S. Freedman/Getty Images",
+      "height": 1296,
+      "width": 1296,
+      "url": "https://a.espncdn.com/photo/2026/1216/r1760734_1296x1296cc.jpg"
+     },
+     {
+      "dataSourceIdentifier": "bfa3bf3612b3d",
+      "id": 49916969,
+      "type": "header",
+      "name": "NFL Uniforms week 1 - Tennessee Titans [1296x1296]",
+      "credit": "Donald Page/Tennessee Titans",
+      "height": 1296,
+      "width": 1296,
+      "url": "https://a.espncdn.com/photo/2026/0912/r1715478_1296x1296_1-1.jpg"
+     },
+     {
+      "dataSourceIdentifier": "e0a2f8c4be84f",
+      "id": 49966621,
+      "type": "header",
+      "name": "NFL Uniforms week 2 - Browns [1296x1296]",
+      "credit": "Nathan Ray Seebeck-Imagn Images",
+      "height": 1296,
+      "width": 1296,
+      "url": "https://a.espncdn.com/photo/2026/0930/r1718202_3_1296x1296_1-1.jpg"
+     },
+     {
+      "dataSourceIdentifier": "fbce1a81c1e7b",
+      "id": 49981760,
+      "type": "header",
+      "name": "NFL Uniforms week 2 - Patriots [1296x1296]",
+      "credit": "Michael Owens/Getty Images",
+      "height": 1296,
+      "width": 1296,
+      "url": "https://a.espncdn.com/photo/2026/0919/r1719081_1296x1296_1-1.jpg"
+     },
+     {
+      "dataSourceIdentifier": "7da67e99d002e",
+      "id": 49874615,
+      "type": "header",
+      "name": "New Orleans Saints week 1 uniforms [1296x1296]",
+      "credit": "Lauren Leigh Bacho/Getty Images",
+      "height": 1296,
+      "width": 1296,
+      "url": "https://a.espncdn.com/photo/2026/0909/r1713554_1296x1296_1-1.jpg"
+     },
+     {
+      "dataSourceIdentifier": "dcfb7d0d64e96",
+      "id": 50151660,
+      "type": "header",
+      "name": "NFL Uniforms week 5 - Commanders [1296x1296]",
+      "credit": "G Fiume/Getty Images",
+      "height": 1296,
+      "width": 1296,
+      "url": "https://a.espncdn.com/photo/2026/1010/r1728919_1296x1296cc.jpg"
+     }
+    ],
+    "categories": [
+     {
+      "id": 9572,
+      "type": "league",
+      "uid": "s:20~l:28",
+      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
+      "description": "NFL",
+      "sportId": 28,
+      "leagueId": 28,
+      "league": {
+       "id": 28,
+       "description": "NFL",
+       "abbreviation": "NFL",
+       "links": {
+        "mobile": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        },
+        "web": {
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 1583,
+      "type": "team",
+      "uid": "s:20~l:28~t:22",
+      "guid": "8fc7b962-95e1-3cb8-6a7d-b499de9ad546",
+      "description": "Arizona Cardinals",
+      "sportId": 28,
+      "teamId": 22,
+      "team": {
+       "id": 22,
+       "description": "Arizona Cardinals",
+       "abbreviation": "ARI",
+       "shortDisplayName": "Cardinals",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/ari/arizona-cardinals"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/ari/arizona-cardinals"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 1979,
+      "type": "team",
+      "uid": "s:20~l:28~t:1",
+      "guid": "49fd392a-86fe-4df3-1b77-9bbfa18b2ad5",
+      "description": "Atlanta Falcons",
+      "sportId": 28,
+      "teamId": 1,
+      "team": {
+       "id": 1,
+       "description": "Atlanta Falcons",
+       "abbreviation": "ATL",
+       "shortDisplayName": "Falcons",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/atl/atlanta-falcons"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/atl/atlanta-falcons"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 2830,
+      "type": "team",
+      "uid": "s:20~l:28~t:33",
+      "guid": "38248455-3da4-84e4-8090-98b5cc38ffdc",
+      "description": "Baltimore Ravens",
+      "sportId": 28,
+      "teamId": 33,
+      "team": {
+       "id": 33,
+       "description": "Baltimore Ravens",
+       "abbreviation": "BAL",
+       "shortDisplayName": "Ravens",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/bal/baltimore-ravens"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/bal/baltimore-ravens"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 2203,
+      "type": "team",
+      "uid": "s:20~l:28~t:2",
+      "guid": "232afaf2-01ac-fcc2-8bd6-66550df1703a",
+      "description": "Buffalo Bills",
+      "sportId": 28,
+      "teamId": 2,
+      "team": {
+       "id": 2,
+       "description": "Buffalo Bills",
+       "abbreviation": "BUF",
+       "shortDisplayName": "Bills",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/buf/buffalo-bills"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/buf/buffalo-bills"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 2146,
+      "type": "team",
+      "uid": "s:20~l:28~t:29",
+      "guid": "647c27bf-ab86-550e-5b83-91c29e73e4a9",
+      "description": "Carolina Panthers",
+      "sportId": 28,
+      "teamId": 29,
+      "team": {
+       "id": 29,
+       "description": "Carolina Panthers",
+       "abbreviation": "CAR",
+       "shortDisplayName": "Panthers",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/car/carolina-panthers"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/car/carolina-panthers"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 1750,
+      "type": "team",
+      "uid": "s:20~l:28~t:3",
+      "guid": "19d73366-b5a5-cca2-a176-a2c024ce0bb3",
+      "description": "Chicago Bears",
+      "sportId": 28,
+      "teamId": 3,
+      "team": {
+       "id": 3,
+       "description": "Chicago Bears",
+       "abbreviation": "CHI",
+       "shortDisplayName": "Bears",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/chi/chicago-bears"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/chi/chicago-bears"
          }
         }
        }
@@ -27776,333 +28422,216 @@
       }
      },
      {
-      "id": 380056,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:3125082",
-      "guid": "99c0b88a-957b-9e14-e477-2b74f332d8ea",
-      "description": "Dalton Risner",
+      "id": 2719,
+      "type": "team",
+      "uid": "s:20~l:28~t:5",
+      "guid": "539babc5-e5fb-753b-8ae1-c15032a91ef4",
+      "description": "Cleveland Browns",
       "sportId": 28,
-      "athleteId": 3125082,
-      "athlete": {
-       "id": 3125082,
-       "description": "Dalton Risner",
+      "teamId": 5,
+      "team": {
+       "id": 5,
+       "description": "Cleveland Browns",
+       "abbreviation": "CLE",
+       "shortDisplayName": "Browns",
        "links": {
         "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/3125082/dalton-risner"
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/cle/cleveland-browns"
          }
         },
         "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/3125082/dalton-risner"
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/cle/cleveland-browns"
          }
         }
        }
       }
      },
      {
-      "id": 409224,
-      "type": "topic",
-      "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
-      "description": "news",
-      "sportId": 0,
-      "topicId": 781
-     },
-     {
-      "id": 698667,
-      "type": "contributor",
-      "guid": "5ba7177a-701a-3abe-bdcd-f4d70f8c4cb0",
-      "description": "Ben Baby",
-      "slug": "ben-baby",
-      "contributor": {
-       "id": 3821,
-       "description": "Ben Baby"
-      }
-     }
-    ],
-    "byline": "Ben Baby",
-    "links": {
-     "api": {
-      "self": {
-       "href": "https://content.core.api.espn.com/v1/sports/news/50929118"
-      }
-     },
-     "app": {
-      "sportscenter": {
-       "href": "sportscenter://x-callback-url/showStory?uid=50929118"
-      }
-     },
-     "mobile": {
-      "href": "http://m.espn.go.com/nfl/story?storyId=50929118"
-     },
-     "web": {
-      "href": "https://www.espn.com/nfl/story/_/id/50929118/bengals-rg-dalton-risner-hospitalized-knee-infection"
-     }
-    },
-    "premium": false
-   },
-   {
-    "id": 50929110,
-    "nowId": "1-50929110",
-    "contentKey": "50929110-1-293-1",
-    "dataSourceIdentifier": "cc83639991c79",
-    "type": "Media",
-    "headline": "Get ready for Texans vs. Packers on Monday Night Football",
-    "description": "Get ready for Texans vs. Packers on Monday Night Football",
-    "lastModified": "2026-12-31T14:31:37Z",
-    "published": "2026-12-31T14:31:37Z",
-    "images": [
-     {
-      "name": "Get ready for Texans vs. Packers on Monday Night Football",
-      "caption": "Get ready for Texans vs. Packers on Monday Night Football",
-      "alt": "",
-      "height": 324,
-      "width": 576,
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1231/dm_261231_TexansPackers/dm_261231_TexansPackers.jpg"
-     }
-    ],
-    "categories": [
-     {
-      "id": 9572,
-      "type": "league",
-      "uid": "s:20~l:28",
-      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
-      "description": "NFL",
+      "id": 1298,
+      "type": "team",
+      "uid": "s:20~l:28~t:6",
+      "guid": "b0fc8fb7-9dbe-e574-9008-6f0ee7c6b234",
+      "description": "Dallas Cowboys",
       "sportId": 28,
-      "leagueId": 28,
-      "league": {
-       "id": 28,
-       "description": "NFL",
-       "abbreviation": "NFL",
+      "teamId": 6,
+      "team": {
+       "id": 6,
+       "description": "Dallas Cowboys",
+       "abbreviation": "DAL",
+       "shortDisplayName": "Cowboys",
        "links": {
         "mobile": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/dal/dallas-cowboys"
          }
         },
         "web": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/dal/dallas-cowboys"
          }
         }
        }
       }
      },
      {
-      "id": 177758,
-      "type": "topic",
-      "guid": "17256dc5-749f-706a-efe0-b8d4f205c4f3",
-      "description": "nfl game footage",
-      "sportId": 0,
-      "topicId": 615
-     },
-     {
-      "type": "event",
-      "uid": "s:20~l:28~e:401873171",
-      "guid": "1fa203cb-e59a-3fa5-a975-b4e42cb5f85e",
-      "description": "Houston Texans @ Green Bay Packers",
-      "eventId": 401873171,
-      "event": {
-       "id": 401873171,
-       "sport": "football",
-       "league": "nfl",
-       "description": "Houston Texans @ Green Bay Packers"
-      }
-     }
-    ],
-    "links": {
-     "api": {
-      "artwork": {
-       "href": "https://artwork.api.espn.com/artwork/collections/media/48216ece-5c3f-4875-9670-10b66e3f9842"
-      },
-      "self": {
-       "href": "https://content.core.api.espn.com/v1/video/clips/50929110"
-      }
-     },
-     "sportscenter": {
-      "href": "sportscenter://x-callback-url/showVideo?videoID=50929110&videoDSI=cc83639991c79"
-     },
-     "web": {
-      "href": "https://www.espn.com/video/clip/_/id/50929110/get-ready-texans-vs-packers-monday-night-football",
-      "self": {
-       "href": "https://www.espn.com/video/clip/_/id/50929110/get-ready-texans-vs-packers-monday-night-football",
-       "dsi": {
-        "href": "https://www.espn.com/video/clip?id=cc83639991c79"
-       }
-      }
-     }
-    },
-    "premium": false
-   },
-   {
-    "id": 50921183,
-    "nowId": "1-50921183",
-    "contentKey": "50921183-1-6-1",
-    "dataSourceIdentifier": "58553cf75fa33",
-    "type": "Story",
-    "headline": "Mike Tomlin's Minecraft city, LeBron's hole-in-one and the top moments of 2026",
-    "description": "We're revisiting the moments, milestones and trends that generated buzz across the sports world in 2026.",
-    "lastModified": "2026-12-31T14:14:25Z",
-    "published": "2026-12-31T14:14:25Z",
-    "images": [
-     {
-      "dataSourceIdentifier": "6f83b36d8ff01",
-      "id": 50921347,
-      "type": "header",
-      "name": "kelce swift [1296x729] - Copy",
-      "caption": "Taylor Swift and Travis Kelce's wedding might have been the biggest sports story of 2026.",
-      "credit": "(Photo by David L. Nemec/NBAE via Getty Images)",
-      "height": 729,
-      "width": 1296,
-      "url": "https://a.espncdn.com/photo/2026/0813/r1701114_1296x729_16-9.jpg"
-     },
-     {
-      "dataSourceIdentifier": "cfc00cc9c49db",
-      "id": 48493449,
-      "type": "header",
-      "name": "Washington Commanders Uniform - Hail Raiser [1920x1080]",
-      "caption": "The Commanders also unveiled alternate \"Hail Raiser\" uniforms.",
-      "credit": "Washington Commanders",
-      "height": 1080,
-      "width": 1920,
-      "url": "https://a.espncdn.com/photo/2026/0415/r1643901_1920x1080cc.png"
-     },
-     {
-      "dataSourceIdentifier": "22131ea990420",
-      "id": 49317591,
-      "type": "header",
-      "name": "Anthony Davis [608x342]",
-      "caption": "Anthony Davis' state-of-the-art Los Angeles home was purchased for $7,900,000 below the price at which it hit the market.",
-      "credit": "Zillow",
-      "height": 342,
-      "width": 608,
-      "url": "https://a.espncdn.com/photo/2026/0709/r1686990_608x342_16-9.jpg"
-     },
-     {
-      "dataSourceIdentifier": "5ff2802116df7",
-      "id": 48604881,
-      "type": "header",
-      "name": "Russell Wilson [608x342]",
-      "caption": "Russell Wilson joined the Savannah Bananas at Yankee Stadium on Sunday.",
-      "credit": "Banana Ball/Instagram",
-      "height": 342,
-      "width": 608,
-      "url": "https://a.espncdn.com/photo/2026/0427/r1649778_608x342_16-9.jpg"
-     },
-     {
-      "dataSourceIdentifier": "72218f5d9bd41",
-      "id": 50921381,
-      "type": "header",
-      "name": "belichick sideline [608x342] - Copy",
-      "caption": "Bill Belichick not making the Hall on his first try was one of many reaction-worthy events in 2026.",
-      "credit": "Robert Deutsch-USA TODAY Sports",
-      "height": 342,
-      "width": 608,
-      "url": "https://a.espncdn.com/photo/2025/0305/r1460020_608x342_16-9.jpg"
-     },
-     {
-      "dataSourceIdentifier": "51a903f412cb6",
-      "id": 50921456,
-      "type": "header",
-      "name": "Kiffin",
-      "caption": "Lane Kiffin was the target of one of the year's biggest trolls.",
-      "credit": "Justin Ford/Getty Images",
-      "height": 342,
-      "width": 608,
-      "url": "https://a.espncdn.com/photo/2026/0920/r1719240_608x342_16-9.jpg"
-     },
-     {
-      "dataSourceIdentifier": "14361d83a3028",
-      "id": 50584718,
-      "type": "header",
-      "name": "wake gt couple photo [608x342]",
-      "caption": "A couple in attendance at Wake Forest and Georgia Tech's Week 12 game went viral for being featured in conversation on ESPN's broadcast.",
-      "credit": "ESPNCFB/X",
-      "height": 342,
-      "width": 608,
-      "url": "https://a.espncdn.com/photo/2026/1124/r1750710_608x342_16-9.png"
-     },
-     {
-      "type": "Media",
-      "name": "The biggest sports moments of 2026",
-      "caption": "The biggest sports moments of 2026 ",
-      "height": 324,
-      "width": 576,
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1230/ss_20261230_164542096_3811120/ss_20261230_164542096_3811120.jpg"
-     }
-    ],
-    "categories": [
-     {
-      "id": 9572,
-      "type": "league",
-      "uid": "s:20~l:28",
-      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
-      "description": "NFL",
+      "id": 2432,
+      "type": "team",
+      "uid": "s:20~l:28~t:7",
+      "guid": "51042145-e3c1-0694-ae0d-f720342ff8fc",
+      "description": "Denver Broncos",
       "sportId": 28,
-      "leagueId": 28,
-      "league": {
-       "id": 28,
-       "description": "NFL",
-       "abbreviation": "NFL",
+      "teamId": 7,
+      "team": {
+       "id": 7,
+       "description": "Denver Broncos",
+       "abbreviation": "DEN",
+       "shortDisplayName": "Broncos",
        "links": {
         "mobile": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/den/denver-broncos"
          }
         },
         "web": {
-         "leagues": {
-          "href": "https://www.espn.com/nfl/"
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/den/denver-broncos"
          }
         }
        }
       }
      },
      {
-      "id": 115523,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:15847",
-      "guid": "8af09abf-ebb7-2b77-eda0-f0dfead48cd6",
-      "description": "Travis Kelce",
+      "id": 1805,
+      "type": "team",
+      "uid": "s:20~l:28~t:8",
+      "guid": "56caffee-178d-f6f2-a076-b277486b8c32",
+      "description": "Detroit Lions",
       "sportId": 28,
-      "athleteId": 15847,
-      "athlete": {
-       "id": 15847,
-       "description": "Travis Kelce",
+      "teamId": 8,
+      "team": {
+       "id": 8,
+       "description": "Detroit Lions",
+       "abbreviation": "DET",
+       "shortDisplayName": "Lions",
        "links": {
         "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/15847/travis-kelce"
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/det/detroit-lions"
          }
         },
         "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/15847/travis-kelce"
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/det/detroit-lions"
          }
         }
        }
       }
      },
      {
-      "id": 9385,
-      "type": "athlete",
-      "uid": "s:40~l:46~a:1966",
-      "guid": "1f6592b3-ff53-d321-8dc5-6038d48c1786",
-      "description": "LeBron James",
-      "sportId": 46,
-      "athleteId": 1966,
-      "athlete": {
-       "id": 1966,
-       "description": "LeBron James",
+      "id": 1861,
+      "type": "team",
+      "uid": "s:20~l:28~t:9",
+      "guid": "06cd3bcf-7a86-53d4-28e7-aa049dd36261",
+      "description": "Green Bay Packers",
+      "sportId": 28,
+      "teamId": 9,
+      "team": {
+       "id": 9,
+       "description": "Green Bay Packers",
+       "abbreviation": "GB",
+       "shortDisplayName": "Packers",
        "links": {
         "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nba/player/_/id/1966/lebron-james"
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/gb/green-bay-packers"
          }
         },
         "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nba/player/_/id/1966/lebron-james"
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/gb/green-bay-packers"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 3053,
+      "type": "team",
+      "uid": "s:20~l:28~t:34",
+      "guid": "595690b3-2161-4913-a7a7-814af2fd2621",
+      "description": "Houston Texans",
+      "sportId": 28,
+      "teamId": 34,
+      "team": {
+       "id": 34,
+       "description": "Houston Texans",
+       "abbreviation": "HOU",
+       "shortDisplayName": "Texans",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/hou/houston-texans"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/hou/houston-texans"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 2942,
+      "type": "team",
+      "uid": "s:20~l:28~t:11",
+      "guid": "582d14eb-da61-e505-cc40-d972a1b60ed1",
+      "description": "Indianapolis Colts",
+      "sportId": 28,
+      "teamId": 11,
+      "team": {
+       "id": 11,
+       "description": "Indianapolis Colts",
+       "abbreviation": "IND",
+       "shortDisplayName": "Colts",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/ind/indianapolis-colts"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/ind/indianapolis-colts"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 2996,
+      "type": "team",
+      "uid": "s:20~l:28~t:30",
+      "guid": "ca6fb778-cbf6-d9a3-3e93-01230335fcab",
+      "description": "Jacksonville Jaguars",
+      "sportId": 28,
+      "teamId": 30,
+      "team": {
+       "id": 30,
+       "description": "Jacksonville Jaguars",
+       "abbreviation": "JAX",
+       "shortDisplayName": "Jaguars",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/jax/jacksonville-jaguars"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/jax/jacksonville-jaguars"
          }
         }
        }
@@ -28136,577 +28665,138 @@
       }
      },
      {
-      "id": 166867,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:3139477",
-      "guid": "37d87523-280a-9d4a-0adb-22cfc6d3619c",
-      "description": "Patrick Mahomes",
+      "id": 2553,
+      "type": "team",
+      "uid": "s:20~l:28~t:13",
+      "guid": "b18540eb-6f2b-534c-e7f9-9bd930518da9",
+      "description": "Las Vegas Raiders",
       "sportId": 28,
-      "athleteId": 3139477,
-      "athlete": {
-       "id": 3139477,
-       "description": "Patrick Mahomes",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/3139477/patrick-mahomes"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/3139477/patrick-mahomes"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 1098,
-      "type": "team",
-      "uid": "s:20~l:23~t:99",
-      "guid": "b9a22bd6-7449-92bc-0e95-a6d8da673b3e",
-      "description": "LSU Tigers",
-      "sportId": 23,
-      "teamId": 99,
+      "teamId": 13,
       "team": {
-       "id": 99,
-       "description": "LSU Tigers",
-       "abbreviation": "LSU",
-       "shortDisplayName": "LSU",
+       "id": 13,
+       "description": "Las Vegas Raiders",
+       "abbreviation": "LV",
+       "shortDisplayName": "Raiders",
        "links": {
         "mobile": {
          "teams": {
-          "href": "https://www.espn.com/college-football/team/_/id/99/lsu-tigers"
+          "href": "https://www.espn.com/nfl/team/_/name/lv/las-vegas-raiders"
          }
         },
         "web": {
          "teams": {
-          "href": "https://www.espn.com/college-football/team/_/id/99/lsu-tigers"
+          "href": "https://www.espn.com/nfl/team/_/name/lv/las-vegas-raiders"
          }
         }
        }
       }
      },
      {
-      "id": 99,
+      "id": 2610,
       "type": "team",
-      "guid": "bb1fe57d-d53d-3f5d-a207-281ead34f543",
-      "description": "Louisiana State University",
-      "sportId": 3170,
-      "teamId": 99,
+      "uid": "s:20~l:28~t:24",
+      "guid": "84caf62b-c753-71ea-a787-44fd224a4294",
+      "description": "Los Angeles Chargers",
+      "sportId": 28,
+      "teamId": 24,
       "team": {
-       "id": 99,
-       "description": "Louisiana State University",
-       "abbreviation": "LSU",
-       "shortDisplayName": "LSU"
-      }
-     },
-     {
-      "id": 1099,
-      "type": "team",
-      "uid": "s:20~l:23~t:145",
-      "guid": "f6196074-c394-4821-7b0b-c4271d9467de",
-      "description": "Ole Miss Rebels",
-      "sportId": 23,
-      "teamId": 145,
-      "team": {
-       "id": 145,
-       "description": "Ole Miss Rebels",
-       "abbreviation": "MISS",
-       "shortDisplayName": "Ole Miss",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/college-football/team/_/id/145/ole-miss-rebels"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/college-football/team/_/id/145/ole-miss-rebels"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 145,
-      "type": "team",
-      "guid": "858e51f9-aa4c-36c9-8f15-ff77c703ad51",
-      "description": "University of Mississippi",
-      "sportId": 3170,
-      "teamId": 145,
-      "team": {
-       "id": 145,
-       "description": "University of Mississippi",
-       "abbreviation": "Ole Miss",
-       "shortDisplayName": "Ole Miss"
-      }
-     },
-     {
-      "id": 81497,
-      "type": "league",
-      "uid": "s:600",
-      "guid": "119cfa41-71d4-39bf-a790-6273a52b0259",
-      "description": "Soccer",
-      "sportId": 600,
-      "leagueId": 600,
-      "league": {
-       "id": 600,
-       "description": "Soccer",
-       "links": {
-        "mobile": {
-         "leagues": {
-          "href": "https://www.espn.com/soccer/"
-         }
-        },
-        "web": {
-         "leagues": {
-          "href": "https://www.espn.com/soccer/"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 135133,
-      "type": "team",
-      "uid": "s:600~t:459",
-      "guid": "4084f797-3877-2af0-b70f-570d25a1a141",
-      "description": "Belgium",
-      "sportId": 600,
-      "teamId": 459,
-      "team": {
-       "id": 459,
-       "description": "Belgium",
-       "abbreviation": "BEL",
-       "shortDisplayName": "Belgium",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/soccer/team/_/id/459/belgium"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/soccer/team/_/id/459/belgium"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 407922,
-      "type": "athlete",
-      "uid": "s:600~a:282643",
-      "guid": "2e8fce58-86b5-b7e1-174d-eb785db17a1b",
-      "description": "Folarin Balogun",
-      "sportId": 600,
-      "athleteId": 282643,
-      "athlete": {
-       "id": 282643,
-       "description": "Folarin Balogun",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/soccer/player/_/id/282643/folarin-balogun"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/soccer/player/_/id/282643/folarin-balogun"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 9577,
-      "type": "league",
-      "uid": "s:40~l:46",
-      "guid": "7b3729c9-7f69-308a-bf8a-ee15a6aba154",
-      "description": "NBA",
-      "sportId": 46,
-      "leagueId": 46,
-      "league": {
-       "id": 46,
-       "description": "NBA",
-       "abbreviation": "NBA",
-       "links": {
-        "mobile": {
-         "leagues": {
-          "href": "https://www.espn.com/nba/"
-         }
-        },
-        "web": {
-         "leagues": {
-          "href": "https://www.espn.com/nba/"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 154798,
-      "type": "team",
-      "uid": "s:40~l:46~t:12",
-      "guid": "083a58a6-b849-3501-e67b-059290d12295",
-      "description": "LA Clippers",
-      "sportId": 46,
-      "teamId": 12,
-      "team": {
-       "id": 12,
-       "description": "LA Clippers",
+       "id": 24,
+       "description": "Los Angeles Chargers",
        "abbreviation": "LAC",
-       "shortDisplayName": "Clippers",
+       "shortDisplayName": "Chargers",
        "links": {
         "mobile": {
          "teams": {
-          "href": "https://www.espn.com/nba/team/_/name/lac/la-clippers"
+          "href": "https://www.espn.com/nfl/team/_/name/lac/los-angeles-chargers"
          }
         },
         "web": {
          "teams": {
-          "href": "https://www.espn.com/nba/team/_/name/lac/la-clippers"
+          "href": "https://www.espn.com/nfl/team/_/name/lac/los-angeles-chargers"
          }
         }
        }
       }
      },
      {
-      "id": 4438,
+      "id": 1519,
       "type": "team",
-      "uid": "s:40~l:46~t:11",
-      "guid": "547fc042-3e02-4795-9637-9ab84322b625",
-      "description": "Indiana Pacers",
-      "sportId": 46,
-      "teamId": 11,
-      "team": {
-       "id": 11,
-       "description": "Indiana Pacers",
-       "abbreviation": "IND",
-       "shortDisplayName": "Pacers",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nba/team/_/name/ind/indiana-pacers"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/nba/team/_/name/ind/indiana-pacers"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 168848,
-      "type": "athlete",
-      "uid": "s:40~l:46~a:3908809",
-      "guid": "6482ece5-f903-92e2-ffdd-13901fdd3a49",
-      "description": "Donovan Mitchell",
-      "sportId": 46,
-      "athleteId": 3908809,
-      "athlete": {
-       "id": 3908809,
-       "description": "Donovan Mitchell",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nba/player/_/id/3908809/donovan-mitchell"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nba/player/_/id/3908809/donovan-mitchell"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 168857,
-      "type": "athlete",
-      "uid": "s:40~l:46~a:4066261",
-      "guid": "38b3edc5-57ff-d3ff-9aa2-2865f7f01a4c",
-      "description": "Bam Adebayo",
-      "sportId": 46,
-      "athleteId": 4066261,
-      "athlete": {
-       "id": 4066261,
-       "description": "Bam Adebayo",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nba/player/_/id/4066261/bam-adebayo"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nba/player/_/id/4066261/bam-adebayo"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 4259,
-      "type": "team",
-      "uid": "s:40~l:46~t:14",
-      "guid": "81e3212c-30ef-9b1b-5edb-453b13ff265a",
-      "description": "Miami Heat",
-      "sportId": 46,
+      "uid": "s:20~l:28~t:14",
+      "guid": "2e1473b2-e269-fd7a-1137-c1edacb85986",
+      "description": "Los Angeles Rams",
+      "sportId": 28,
       "teamId": 14,
       "team": {
        "id": 14,
-       "description": "Miami Heat",
-       "abbreviation": "MIA",
-       "shortDisplayName": "Heat",
+       "description": "Los Angeles Rams",
+       "abbreviation": "LAR",
+       "shortDisplayName": "Rams",
        "links": {
         "mobile": {
          "teams": {
-          "href": "https://www.espn.com/nba/team/_/name/mia/miami-heat"
+          "href": "https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams"
          }
         },
         "web": {
          "teams": {
-          "href": "https://www.espn.com/nba/team/_/name/mia/miami-heat"
+          "href": "https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams"
          }
         }
        }
       }
      },
      {
-      "id": 184006,
-      "type": "athlete",
-      "uid": "s:40~l:59~a:3149391",
-      "guid": "9d049a87-30bf-a718-0206-b47ef02f57df",
-      "description": "A'ja Wilson",
-      "sportId": 59,
-      "athleteId": 3149391,
-      "athlete": {
-       "id": 3149391,
-       "description": "A'ja Wilson",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/wnba/player/_/id/3149391/aja-wilson"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/wnba/player/_/id/3149391/aja-wilson"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 9579,
-      "type": "league",
-      "uid": "s:40~l:59",
-      "guid": "f74a6d24-af0c-30a0-bc20-e987c7093a68",
-      "description": "WNBA",
-      "sportId": 59,
-      "leagueId": 59,
-      "league": {
-       "id": 59,
-       "description": "WNBA",
-       "abbreviation": "WNBA",
-       "links": {
-        "mobile": {
-         "leagues": {
-          "href": "https://www.espn.com/wnba/"
-         }
-        },
-        "web": {
-         "leagues": {
-          "href": "https://www.espn.com/wnba/"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 123777,
+      "id": 2258,
       "type": "team",
-      "uid": "s:40~l:59~t:17",
-      "guid": "c97eb968-6e82-9785-a302-0bb1a1c1d064",
-      "description": "Las Vegas Aces",
-      "sportId": 59,
-      "teamId": 17,
-      "team": {
-       "id": 17,
-       "description": "Las Vegas Aces",
-       "abbreviation": "LV",
-       "shortDisplayName": "Aces",
-       "links": {
-        "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/wnba/team/_/name/lv/las-vegas-aces"
-         }
-        },
-        "web": {
-         "teams": {
-          "href": "https://www.espn.com/wnba/team/_/name/lv/las-vegas-aces"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 470130,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:4361423",
-      "guid": "19e0d5a6-9c4e-83d1-c9c2-5cfa322727f5",
-      "description": "Micah Parsons",
+      "uid": "s:20~l:28~t:15",
+      "guid": "af33088b-1e19-d27d-dbc0-354fd7151703",
+      "description": "Miami Dolphins",
       "sportId": 28,
-      "athleteId": 4361423,
-      "athlete": {
-       "id": 4361423,
-       "description": "Micah Parsons",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4361423/micah-parsons"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/4361423/micah-parsons"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 4323,
-      "type": "team",
-      "uid": "s:40~l:46~t:20",
-      "guid": "ca1685ed-b799-53e4-7924-e58ea6eb8f3a",
-      "description": "Philadelphia 76ers",
-      "sportId": 46,
-      "teamId": 20,
+      "teamId": 15,
       "team": {
-       "id": 20,
-       "description": "Philadelphia 76ers",
-       "abbreviation": "PHI",
-       "shortDisplayName": "76ers",
+       "id": 15,
+       "description": "Miami Dolphins",
+       "abbreviation": "MIA",
+       "shortDisplayName": "Dolphins",
        "links": {
         "mobile": {
          "teams": {
-          "href": "https://www.espn.com/nba/team/_/name/phi/philadelphia-76ers"
+          "href": "https://www.espn.com/nfl/team/_/name/mia/miami-dolphins"
          }
         },
         "web": {
          "teams": {
-          "href": "https://www.espn.com/nba/team/_/name/phi/philadelphia-76ers"
+          "href": "https://www.espn.com/nfl/team/_/name/mia/miami-dolphins"
          }
         }
        }
       }
      },
      {
-      "id": 80311,
-      "type": "league",
-      "uid": "s:1~l:10",
-      "guid": "b38f959b-7865-31ac-8841-b88355519e10",
-      "description": "MLB",
-      "sportId": 10,
-      "leagueId": 10,
-      "league": {
-       "id": 10,
-       "description": "MLB",
-       "abbreviation": "MLB",
-       "links": {
-        "mobile": {
-         "leagues": {
-          "href": "https://www.espn.com/mlb/"
-         }
-        },
-        "web": {
-         "leagues": {
-          "href": "https://www.espn.com/mlb/"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 4293,
+      "id": 1920,
       "type": "team",
-      "uid": "s:40~l:46~t:18",
-      "guid": "61719eb2-11c3-4e3d-90c3-0a1319fd850b",
-      "description": "New York Knicks",
-      "sportId": 46,
-      "teamId": 18,
+      "uid": "s:20~l:28~t:16",
+      "guid": "3db556c9-ed76-a7a5-4ccb-a92fc6db4334",
+      "description": "Minnesota Vikings",
+      "sportId": 28,
+      "teamId": 16,
       "team": {
-       "id": 18,
-       "description": "New York Knicks",
-       "abbreviation": "NY",
-       "shortDisplayName": "Knicks",
+       "id": 16,
+       "description": "Minnesota Vikings",
+       "abbreviation": "MIN",
+       "shortDisplayName": "Vikings",
        "links": {
         "mobile": {
          "teams": {
-          "href": "https://www.espn.com/nba/team/_/name/ny/new-york-knicks"
+          "href": "https://www.espn.com/nfl/team/_/name/min/minnesota-vikings"
          }
         },
         "web": {
          "teams": {
-          "href": "https://www.espn.com/nba/team/_/name/ny/new-york-knicks"
+          "href": "https://www.espn.com/nfl/team/_/name/min/minnesota-vikings"
          }
         }
        }
-      }
-     },
-     {
-      "id": 384288,
-      "type": "athlete",
-      "uid": "s:70~l:90~a:4565222",
-      "guid": "2f88918b-3298-ca4b-e0c1-7f045469143d",
-      "description": "Jack Hughes",
-      "sportId": 90,
-      "athleteId": 4565222,
-      "athlete": {
-       "id": 4565222,
-       "description": "Jack Hughes",
-       "links": {
-        "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nhl/player/_/id/4565222"
-         }
-        },
-        "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nhl/player/_/id/4565222"
-         }
-        }
-       }
-      }
-     },
-     {
-      "id": 47714,
-      "type": "league",
-      "guid": "324bfb0e-398c-4946-9a22-7c61691b51f5",
-      "description": "Olympics",
-      "sportId": 3700,
-      "leagueId": 3700,
-      "league": {
-       "id": 3700,
-       "description": "Olympics"
-      }
-     },
-     {
-      "id": 123671,
-      "type": "league",
-      "uid": "s:3700~l:3758",
-      "guid": "79c2a434-4b84-3ea5-93da-2864b0ad812b",
-      "description": "Olympics - Ice Hockey",
-      "sportId": 3758,
-      "leagueId": 3758,
-      "league": {
-       "id": 3758,
-       "description": "Olympics - Ice Hockey"
       }
      },
      {
@@ -28737,91 +28827,243 @@
       }
      },
      {
-      "id": 491713,
-      "type": "athlete",
-      "guid": "a7e3a1f7-a0a9-3674-ba6c-0acb00fbba7b",
-      "description": "Ceyair Wright",
-      "sportId": 0,
-      "athleteId": 4431619,
-      "athlete": {
-       "id": 4431619,
-       "description": "Ceyair Wright"
-      }
-     },
-     {
-      "id": 103823,
-      "type": "athlete",
-      "uid": "s:20~l:28~a:14881",
-      "guid": "f0610946-ceb6-9a99-3bcc-cf110b2078b5",
-      "description": "Russell Wilson",
+      "id": 2035,
+      "type": "team",
+      "uid": "s:20~l:28~t:18",
+      "guid": "97d2f6c9-2f22-459c-306a-046941ccab2a",
+      "description": "New Orleans Saints",
       "sportId": 28,
-      "athleteId": 14881,
-      "athlete": {
-       "id": 14881,
-       "description": "Russell Wilson",
+      "teamId": 18,
+      "team": {
+       "id": 18,
+       "description": "New Orleans Saints",
+       "abbreviation": "NO",
+       "shortDisplayName": "Saints",
        "links": {
         "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/14881/russell-wilson"
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/no/new-orleans-saints"
          }
         },
         "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nfl/player/_/id/14881/russell-wilson"
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/no/new-orleans-saints"
          }
         }
        }
       }
      },
      {
-      "id": 757287,
-      "type": "league",
-      "uid": "s:1~l:24236",
-      "guid": "c72001b5-f5c5-3e2a-b43a-8d6959ff95e6",
-      "description": "Banana Ball",
-      "sportId": 24236,
-      "leagueId": 24236,
-      "league": {
-       "id": 24236,
-       "description": "Banana Ball",
-       "abbreviation": "Banana"
-      }
-     },
-     {
-      "id": 757288,
+      "id": 1352,
       "type": "team",
-      "uid": "s:1~l:24236~t:128259",
-      "guid": "87591ce8-cb8b-3f87-b69e-2361a4932931",
-      "description": "Bananas",
-      "sportId": 24236,
-      "teamId": 128259,
+      "uid": "s:20~l:28~t:19",
+      "guid": "378600ea-2397-8364-8399-b7c1606a49a7",
+      "description": "New York Giants",
+      "sportId": 28,
+      "teamId": 19,
       "team": {
-       "id": 128259,
-       "description": "Bananas",
-       "abbreviation": "Bananas",
-       "shortDisplayName": "Bananas"
-      }
-     },
-     {
-      "id": 106460,
-      "type": "athlete",
-      "uid": "s:40~l:46~a:6583",
-      "guid": "dcf63163-4dbf-c59d-1920-3ecc2f8bd5fb",
-      "description": "Anthony Davis",
-      "sportId": 46,
-      "athleteId": 6583,
-      "athlete": {
-       "id": 6583,
-       "description": "Anthony Davis",
+       "id": 19,
+       "description": "New York Giants",
+       "abbreviation": "NYG",
+       "shortDisplayName": "Giants",
        "links": {
         "mobile": {
-         "athletes": {
-          "href": "https://www.espn.com/nba/player/_/id/6583/anthony-davis"
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/nyg/new-york-giants"
          }
         },
         "web": {
-         "athletes": {
-          "href": "https://www.espn.com/nba/player/_/id/6583/anthony-davis"
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/nyg/new-york-giants"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 2378,
+      "type": "team",
+      "uid": "s:20~l:28~t:20",
+      "guid": "732d3caf-b350-1e34-48c6-b7cebb4a0d88",
+      "description": "New York Jets",
+      "sportId": 28,
+      "teamId": 20,
+      "team": {
+       "id": 20,
+       "description": "New York Jets",
+       "abbreviation": "NYJ",
+       "shortDisplayName": "Jets",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/nyj/new-york-jets"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/nyj/new-york-jets"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 1407,
+      "type": "team",
+      "uid": "s:20~l:28~t:21",
+      "guid": "d1a9b001-1df7-fbd7-ae4c-6ca7065286ec",
+      "description": "Philadelphia Eagles",
+      "sportId": 28,
+      "teamId": 21,
+      "team": {
+       "id": 21,
+       "description": "Philadelphia Eagles",
+       "abbreviation": "PHI",
+       "shortDisplayName": "Eagles",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/phi/philadelphia-eagles"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/phi/philadelphia-eagles"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 2776,
+      "type": "team",
+      "uid": "s:20~l:28~t:23",
+      "guid": "debcd592-8d53-71f1-fc15-5c8b8ef9df6e",
+      "description": "Pittsburgh Steelers",
+      "sportId": 28,
+      "teamId": 23,
+      "team": {
+       "id": 23,
+       "description": "Pittsburgh Steelers",
+       "abbreviation": "PIT",
+       "shortDisplayName": "Steelers",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/pit/pittsburgh-steelers"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/pit/pittsburgh-steelers"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 1637,
+      "type": "team",
+      "uid": "s:20~l:28~t:25",
+      "guid": "985a261f-296c-c95c-32a5-addc4df75001",
+      "description": "San Francisco 49ers",
+      "sportId": 28,
+      "teamId": 25,
+      "team": {
+       "id": 25,
+       "description": "San Francisco 49ers",
+       "abbreviation": "SF",
+       "shortDisplayName": "49ers",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 1693,
+      "type": "team",
+      "uid": "s:20~l:28~t:26",
+      "guid": "3767a23c-a17d-294f-288a-9086ad1f0680",
+      "description": "Seattle Seahawks",
+      "sportId": 28,
+      "teamId": 26,
+      "team": {
+       "id": 26,
+       "description": "Seattle Seahawks",
+       "abbreviation": "SEA",
+       "shortDisplayName": "Seahawks",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/sea/seattle-seahawks"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/sea/seattle-seahawks"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 2091,
+      "type": "team",
+      "uid": "s:20~l:28~t:27",
+      "guid": "13e8b157-a75a-ff24-ae91-fa3d52ddf204",
+      "description": "Tampa Bay Buccaneers",
+      "sportId": 28,
+      "teamId": 27,
+      "team": {
+       "id": 27,
+       "description": "Tampa Bay Buccaneers",
+       "abbreviation": "TB",
+       "shortDisplayName": "Buccaneers",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 2886,
+      "type": "team",
+      "uid": "s:20~l:28~t:10",
+      "guid": "0a0aea59-9a5e-01b3-57a3-0151cf4bf393",
+      "description": "Tennessee Titans",
+      "sportId": 28,
+      "teamId": 10,
+      "team": {
+       "id": 10,
+       "description": "Tennessee Titans",
+       "abbreviation": "TEN",
+       "shortDisplayName": "Titans",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/ten/tennessee-titans"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/ten/tennessee-titans"
          }
         }
        }
@@ -28855,150 +29097,421 @@
       }
      },
      {
-      "id": 4533,
-      "type": "team",
-      "uid": "s:40~l:46~t:16",
-      "guid": "13f727cb-254d-b484-a337-93fcc0047add",
-      "description": "Minnesota Timberwolves",
-      "sportId": 46,
-      "teamId": 16,
-      "team": {
-       "id": 16,
-       "description": "Minnesota Timberwolves",
-       "abbreviation": "MIN",
-       "shortDisplayName": "Timberwolves",
+      "id": 696224,
+      "type": "contributor",
+      "guid": "a64fe5e2-0d9e-3aa3-8dd1-89b39e7d3d95",
+      "description": "Anthony Gharib",
+      "slug": "anthony-gharib",
+      "contributor": {
+       "id": 3959,
+       "description": "Anthony Gharib"
+      }
+     }
+    ],
+    "byline": "Anthony Gharib",
+    "links": {
+     "api": {
+      "self": {
+       "href": "https://content.core.api.espn.com/v1/sports/news/50914016"
+      }
+     },
+     "app": {
+      "sportscenter": {
+       "href": "sportscenter://x-callback-url/showStory?uid=50914016"
+      }
+     },
+     "mobile": {
+      "href": "http://m.espn.go.com/nfl/story?storyId=50914016"
+     },
+     "web": {
+      "href": "https://www.espn.com/nfl/story/_/id/50914016/nfl-week-17-uniforms"
+     }
+    },
+    "premium": false
+   },
+   {
+    "id": 50931630,
+    "nowId": "1-50931630",
+    "contentKey": "50931630-1-22-1",
+    "dataSourceIdentifier": "07b9ab95155ce",
+    "type": "Preview",
+    "headline": "The 49ers pursue the NFC's No. 1 seed, while the Eagles play out the string of a losing season",
+    "description": "\u2014 The stakes when the Philadelphia Eagles and San Francisco 49ers have met in recent years couldn't have been much higher with two...",
+    "lastModified": "2026-12-31T20:09:33Z",
+    "published": "2026-12-31T20:09:33Z",
+    "images": [
+     {
+      "type": "stitcher",
+      "name": "espn.applewatch.awayhome.1",
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873170.png?templateId=espn.applewatch.awayhome.1"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.applewatch.homeaway.1",
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873170.png?templateId=espn.applewatch.homeaway.1"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.awayhome.16x9.1",
+      "ratio": "16x9",
+      "height": 173,
+      "width": 308,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873170.png?templateId=espn.all.awayhome.16x9.1"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.homeaway.16x9.1",
+      "ratio": "16x9",
+      "height": 173,
+      "width": 308,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873170.png?templateId=espn.all.homeaway.16x9.1"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.awayhome.1x1.1",
+      "ratio": "1x1",
+      "height": 308,
+      "width": 308,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873170.png?templateId=espn.all.awayhome.1x1.1"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.homeaway.1x1.1",
+      "ratio": "1x1",
+      "height": 308,
+      "width": 308,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873170.png?templateId=espn.all.homeaway.1x1.1"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.awayhome.5x2.1",
+      "ratio": "5x2",
+      "height": 124,
+      "width": 308,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873170.png?templateId=espn.all.awayhome.5x2.1"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.homeaway.5x2.1",
+      "ratio": "5x2",
+      "height": 124,
+      "width": 308,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873170.png?templateId=espn.all.homeaway.5x2.1"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.awayhome.16x9.2",
+      "ratio": "16x9",
+      "height": 353,
+      "width": 628,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873170.png?templateId=espn.all.awayhome.16x9.2"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.homeaway.16x9.2",
+      "ratio": "16x9",
+      "height": 353,
+      "width": 628,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873170.png?templateId=espn.all.homeaway.16x9.2"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.awayhome.5x2.2",
+      "ratio": "5x2",
+      "height": 251,
+      "width": 628,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873170.png?templateId=espn.all.awayhome.5x2.2"
+     },
+     {
+      "type": "stitcher",
+      "name": "espn.all.homeaway.5x2.2",
+      "ratio": "5x2",
+      "height": 251,
+      "width": 628,
+      "url": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873170.png?templateId=espn.all.homeaway.5x2.2"
+     },
+     {
+      "type": "Media",
+      "name": "Should the Eagles keep Nick Sirianni?",
+      "caption": "Should the Eagles keep Nick Sirianni?",
+      "height": 324,
+      "width": 576,
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1231/ss_20261231_093147166_3812157/ss_20261231_093147166_3812157.jpg"
+     }
+    ],
+    "categories": [
+     {
+      "id": 9572,
+      "type": "league",
+      "uid": "s:20~l:28",
+      "guid": "ad4c3bd2-ddb6-3f8c-8abf-744855a08fa4",
+      "description": "NFL",
+      "sportId": 28,
+      "leagueId": 28,
+      "league": {
+       "id": 28,
+       "description": "NFL",
+       "abbreviation": "NFL",
        "links": {
         "mobile": {
-         "teams": {
-          "href": "https://www.espn.com/nba/team/_/name/min/minnesota-timberwolves"
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
          }
         },
         "web": {
-         "teams": {
-          "href": "https://www.espn.com/nba/team/_/name/min/minnesota-timberwolves"
+         "leagues": {
+          "href": "https://www.espn.com/nfl/"
          }
         }
        }
       }
      },
      {
-      "id": 701887,
-      "type": "contributor",
-      "guid": "3139123a-2bc7-3127-b40d-448cdb859378",
-      "description": "ESPN Staff Profile",
-      "slug": "espn-staff-profile",
-      "contributor": {
-       "id": 2462,
-       "description": "ESPN Staff Profile"
+      "id": 1637,
+      "type": "team",
+      "uid": "s:20~l:28~t:25",
+      "guid": "985a261f-296c-c95c-32a5-addc4df75001",
+      "description": "San Francisco 49ers",
+      "sportId": 28,
+      "teamId": 25,
+      "team": {
+       "id": 25,
+       "description": "San Francisco 49ers",
+       "abbreviation": "SF",
+       "shortDisplayName": "49ers",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 1407,
+      "type": "team",
+      "uid": "s:20~l:28~t:21",
+      "guid": "d1a9b001-1df7-fbd7-ae4c-6ca7065286ec",
+      "description": "Philadelphia Eagles",
+      "sportId": 28,
+      "teamId": 21,
+      "team": {
+       "id": 21,
+       "description": "Philadelphia Eagles",
+       "abbreviation": "PHI",
+       "shortDisplayName": "Eagles",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/phi/philadelphia-eagles"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/phi/philadelphia-eagles"
+         }
+        }
+       }
+      }
+     },
+     {
+      "type": "event",
+      "uid": "s:20~l:28~e:401873170",
+      "guid": "b8d249df-05ca-348c-bfaa-2687365eccd9",
+      "description": "Philadelphia Eagles @ San Francisco 49ers",
+      "eventId": 401873170,
+      "event": {
+       "id": 401873170,
+       "sport": "football",
+       "league": "nfl",
+       "description": "Philadelphia Eagles @ San Francisco 49ers"
       }
      }
     ],
-    "byline": "ESPN Staff",
     "links": {
      "api": {
       "self": {
-       "href": "https://content.core.api.espn.com/v1/sports/news/50921183"
+       "href": "https://content.core.api.espn.com/v1/sports/news/50931630"
       }
      },
      "app": {
       "sportscenter": {
-       "href": "sportscenter://x-callback-url/showStory?uid=50921183"
+       "href": "sportscenter://x-callback-url/showStory?uid=50931630"
       }
      },
      "mobile": {
-      "href": "http://m.espn.go.com/wireless/story?storyId=50921183"
+      "href": "http://m.espn.go.com/nfl/story?storyId=50931630"
      },
      "web": {
-      "href": "https://www.espn.com/espn/story/_/id/50921183/2026-sports-biggest-topics"
+      "href": "http://www.espn.com/nfl/preview?gameId=401873170"
      }
     },
     "premium": false
    },
    {
-    "id": 50902429,
-    "nowId": "1-50902429",
-    "contentKey": "50902429-1-6-1",
-    "dataSourceIdentifier": "179f9d14e302e",
-    "type": "Story",
-    "headline": "Fantasy playbook: Week 17's lineup locks and projected scores for each game",
-    "description": "An all-encompassing look at the matchups to exploit or avoid and lineup locks in fantasy, as well as projected scores for all NFL games.",
-    "lastModified": "2026-12-31T14:15:05Z",
-    "published": "2026-12-31T14:15:05Z",
+    "id": 50931510,
+    "nowId": "1-50931510",
+    "contentKey": "50931510-1-5-1",
+    "dataSourceIdentifier": "fd78b351ba1ab",
+    "type": "HeadlineNews",
+    "headline": "Vikings, with glut of QBs, waive veteran Carson Wentz",
+    "description": "The Vikings waived veteran quarterback Carson Wentz, clearing a logjam of players at the position on their 53-man roster.",
+    "lastModified": "2026-12-31T21:24:52Z",
+    "published": "2026-12-31T21:24:52Z",
     "images": [
      {
-      "dataSourceIdentifier": "a494ff2992925",
-      "id": 50928581,
+      "dataSourceIdentifier": "26e8bf1da1d8c",
+      "id": 50413844,
       "type": "header",
-      "name": "Justice Hill [576x324]",
-      "caption": "Will Justice Hill and the Ravens prevail on Thursday night against Cleveland?",
-      "alt": "Justice Hill #43 of the Baltimore Ravens stiff arms Mekhi Blackmon #29 of the Cleveland Browns.",
-      "credit": "Michael Owens/Getty Images",
-      "height": 324,
-      "width": 576,
-      "url": "https://a.espncdn.com/photo/2026/1231/r1765996_576x324_16-9.jpg"
-     },
-     {
-      "dataSourceIdentifier": "8c01cfae9cadb",
-      "id": 50928617,
-      "type": "header",
-      "name": "Omarion Hampton [576x324]",
-      "caption": "The best spot for Omarion Hampton in Week 17? On your fantasy team's bench.",
-      "alt": "Chargers running back Omarion Hampton, center, runs with the ball past Miami Dolphins linebacker Trey Moore.",
-      "credit": "AP",
-      "height": 324,
-      "width": 576,
-      "url": "https://a.espncdn.com/photo/2026/1231/r1765998_576x324_16-9.jpg"
-     },
-     {
-      "dataSourceIdentifier": "36f505aa29eb7",
-      "id": 50928649,
-      "type": "header",
-      "name": "Savion Williams [576x324]",
-      "caption": "Savion Williams has emerged as a key part of Green Bay's offense, but can you trust him in Week 17?",
-      "alt": "Green Bay Packers wide receiver Savion Williams (83) makes a catch against the Chicago Bears in the second half at Soldier Field.",
-      "credit": "Talia Sprague-Imagn Images",
-      "height": 324,
-      "width": 576,
-      "url": "https://a.espncdn.com/photo/2026/1231/r1765999_576x324_16-9.jpg"
+      "name": "Carson Wentz [1296x729]",
+      "caption": "Carson Wentz will step in at quarterback for the Vikings' Monday night matchup with the Bills.",
+      "alt": "Carson Wentz warms up.",
+      "credit": "Bailey Hillesheim/Icon Sportswire",
+      "height": 729,
+      "width": 1296,
+      "url": "https://a.espncdn.com/photo/2026/1107/r1742710_1296x729_16-9.jpg"
      },
      {
       "type": "Media",
-      "name": "Mike Clay: Pat Bryant is a superstar in fantasy",
-      "caption": "Mike Clay: Pat Bryant is a superstar in fantasy",
+      "name": "Who's most to blame for Vikings' offensive struggles?",
+      "caption": "Who's most to blame for Vikings' offensive struggles?",
       "height": 324,
       "width": 576,
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1228/ss_20261228_105718251_3808293/ss_20261228_105718251_3808293.jpg"
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1230/ss_20261230_091818858_3810731/ss_20261230_091818858_3810731.jpg"
      }
     ],
     "categories": [
      {
-      "id": 152381,
-      "type": "topic",
-      "guid": "dfe97910-82fd-48e0-fe79-12aaa66fd4f2",
-      "description": "news - fantasy football",
-      "sportId": 0,
-      "topicId": 401
+      "id": 152816,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:2573079",
+      "guid": "ed28fa2c-63a1-8258-b6b0-618e79d3e363",
+      "description": "Carson Wentz",
+      "sportId": 28,
+      "athleteId": 2573079,
+      "athlete": {
+       "id": 2573079,
+       "description": "Carson Wentz",
+       "links": {
+        "mobile": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/2573079/carson-wentz"
+         }
+        },
+        "web": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/2573079/carson-wentz"
+         }
+        }
+       }
+      }
      },
      {
-      "id": 141870,
-      "type": "topic",
-      "guid": "ca127063-3a37-f49a-a3fc-0eeb89492361",
-      "description": "news - fantasy",
-      "sportId": 0,
-      "topicId": 240
+      "id": 379780,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:3917315",
+      "guid": "9bef707d-d33f-266b-3020-81900d735915",
+      "description": "Kyler Murray",
+      "sportId": 28,
+      "athleteId": 3917315,
+      "athlete": {
+       "id": 3917315,
+       "description": "Kyler Murray",
+       "links": {
+        "mobile": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/3917315/kyler-murray"
+         }
+        },
+        "web": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/3917315/kyler-murray"
+         }
+        }
+       }
+      }
      },
      {
-      "id": 12024,
-      "type": "league",
-      "uid": "s:20~l:3080",
-      "guid": "a472a0eb-d630-3568-bf2a-59572429de6c",
-      "description": "Fantasy NFL",
-      "sportId": 3080,
-      "leagueId": 3080,
-      "league": {
-       "id": 3080,
-       "description": "Fantasy NFL",
-       "abbreviation": "NFLFD"
+      "id": 396916,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:4573398",
+      "guid": "ab7f8c2e-9cc7-4a28-6250-d1e6f0f2072d",
+      "description": "Max Brosmer",
+      "sportId": 28,
+      "athleteId": 4573398,
+      "athlete": {
+       "id": 4573398,
+       "description": "Max Brosmer",
+       "links": {
+        "mobile": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4573398/max-brosmer"
+         }
+        },
+        "web": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/4573398/max-brosmer"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 103992,
+      "type": "athlete",
+      "uid": "s:20~l:28~a:14880",
+      "guid": "53bec012-c2ed-bc7c-a8d5-438611f9faa1",
+      "description": "Kirk Cousins",
+      "sportId": 28,
+      "athleteId": 14880,
+      "athlete": {
+       "id": 14880,
+       "description": "Kirk Cousins",
+       "links": {
+        "mobile": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/14880/kirk-cousins"
+         }
+        },
+        "web": {
+         "athletes": {
+          "href": "https://www.espn.com/nfl/player/_/id/14880/kirk-cousins"
+         }
+        }
+       }
+      }
+     },
+     {
+      "id": 1920,
+      "type": "team",
+      "uid": "s:20~l:28~t:16",
+      "guid": "3db556c9-ed76-a7a5-4ccb-a92fc6db4334",
+      "description": "Minnesota Vikings",
+      "sportId": 28,
+      "teamId": 16,
+      "team": {
+       "id": 16,
+       "description": "Minnesota Vikings",
+       "abbreviation": "MIN",
+       "shortDisplayName": "Vikings",
+       "links": {
+        "mobile": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/min/minnesota-vikings"
+         }
+        },
+        "web": {
+         "teams": {
+          "href": "https://www.espn.com/nfl/team/_/name/min/minnesota-vikings"
+         }
+        }
+       }
       }
      },
      {
@@ -29028,1010 +29541,47 @@
       }
      },
      {
-      "id": 409228,
+      "id": 409224,
       "type": "topic",
-      "guid": "3d170ccb-7b75-54f1-78c4-cfbf3ee3322d",
-      "description": "fantasy",
+      "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
+      "description": "news",
       "sportId": 0,
-      "topicId": 785
+      "topicId": 781
      },
      {
-      "id": 696414,
+      "id": 698426,
       "type": "contributor",
-      "guid": "a9526b3a-e70d-366c-8a8d-d84a4864a455",
-      "description": "Mike Clay",
-      "slug": "mike-clay",
+      "guid": "5241557e-e83a-3754-aace-665eca5b4994",
+      "description": "Kevin Seifert",
+      "slug": "kevin-seifert",
       "contributor": {
-       "id": 2377,
-       "description": "Mike Clay"
+       "id": 1300,
+       "description": "Kevin Seifert"
       }
      }
     ],
-    "byline": "Mike Clay",
+    "byline": "Kevin Seifert",
     "links": {
      "api": {
       "self": {
-       "href": "https://content.core.api.espn.com/v1/sports/news/50902429"
+       "href": "https://content.core.api.espn.com/v1/sports/news/50931510"
       }
      },
      "app": {
       "sportscenter": {
-       "href": "sportscenter://x-callback-url/showStory?uid=50902429"
+       "href": "sportscenter://x-callback-url/showStory?uid=50931510"
       }
      },
      "mobile": {
-      "href": "http://m.espn.go.com/wireless/story?storyId=50902429"
+      "href": "http://m.espn.go.com/nfl/story?storyId=50931510"
      },
      "web": {
-      "href": "https://www.espn.com/fantasy/football/story/_/id/50902429/fantasy-playbook-projections-lineup-locks-week-17-shadow"
+      "href": "https://www.espn.com/nfl/story/_/id/50931510/vikings-glut-qbs-waive-veteran-carson-wentz"
      }
     },
     "premium": false
    }
   ]
- },
- "header": {
-  "id": "401873140",
-  "uid": "s:20~l:28~e:401873140",
-  "season": {
-   "year": 2026,
-   "current": true,
-   "type": 2
-  },
-  "timeValid": true,
-  "competitions": [
-   {
-    "id": "401873140",
-    "guid": "62efe131-2235-39f5-97f1-82ac9b5225f1",
-    "uid": "s:20~l:28~e:401873140~c:401873140",
-    "date": "2026-12-25T01:15Z",
-    "neutralSite": false,
-    "conferenceCompetition": false,
-    "boxscoreAvailable": true,
-    "commentaryAvailable": false,
-    "liveAvailable": false,
-    "onWatchESPN": false,
-    "recent": false,
-    "wallclockAvailable": true,
-    "marquee": true,
-    "boxscoreSource": "full",
-    "playByPlaySource": "full",
-    "competitors": [
-     {
-      "id": "21",
-      "uid": "s:20~l:28~t:21",
-      "order": 0,
-      "homeAway": "home",
-      "winner": false,
-      "team": {
-       "id": "21",
-       "guid": "d1a9b001-1df7-fbd7-ae4c-6ca7065286ec",
-       "uid": "s:20~l:28~t:21",
-       "location": "Philadelphia",
-       "name": "Eagles",
-       "nickname": "Eagles",
-       "abbreviation": "PHI",
-       "displayName": "Philadelphia Eagles",
-       "color": "06424d",
-       "alternateColor": "000000",
-       "logos": [
-        {
-         "href": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
-         "width": 500,
-         "height": 500,
-         "alt": "",
-         "rel": [
-          "full",
-          "default"
-         ],
-         "lastUpdated": "2024-06-25T18:55Z"
-        },
-        {
-         "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/phi.png",
-         "width": 500,
-         "height": 500,
-         "alt": "",
-         "rel": [
-          "full",
-          "dark"
-         ],
-         "lastUpdated": "2024-06-25T18:56Z"
-        },
-        {
-         "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
-         "width": 500,
-         "height": 500,
-         "alt": "",
-         "rel": [
-          "full",
-          "scoreboard"
-         ],
-         "lastUpdated": "2024-06-25T18:56Z"
-        },
-        {
-         "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/phi.png",
-         "width": 500,
-         "height": 500,
-         "alt": "",
-         "rel": [
-          "full",
-          "scoreboard",
-          "dark"
-         ],
-         "lastUpdated": "2024-06-25T18:56Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/d1a9b001-1df7-fbd7-ae4c-6ca7065286ec/logos/grayscale.png",
-         "width": 500,
-         "height": 500,
-         "alt": "",
-         "rel": [
-          "full",
-          "grayscale"
-         ],
-         "lastUpdated": "2026-03-31T12:53Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/d1a9b001-1df7-fbd7-ae4c-6ca7065286ec/logos/primary_logo_on_white_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_on_white_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/d1a9b001-1df7-fbd7-ae4c-6ca7065286ec/logos/primary_logo_on_black_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_on_black_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/d1a9b001-1df7-fbd7-ae4c-6ca7065286ec/logos/primary_logo_on_primary_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_on_primary_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/d1a9b001-1df7-fbd7-ae4c-6ca7065286ec/logos/primary_logo_on_secondary_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_on_secondary_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/d1a9b001-1df7-fbd7-ae4c-6ca7065286ec/logos/primary_logo_black.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_black"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/d1a9b001-1df7-fbd7-ae4c-6ca7065286ec/logos/primary_logo_white.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_white"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/d1a9b001-1df7-fbd7-ae4c-6ca7065286ec/logos/secondary_logo_on_white_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_on_white_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/d1a9b001-1df7-fbd7-ae4c-6ca7065286ec/logos/secondary_logo_on_black_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_on_black_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/d1a9b001-1df7-fbd7-ae4c-6ca7065286ec/logos/secondary_logo_on_primary_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_on_primary_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/d1a9b001-1df7-fbd7-ae4c-6ca7065286ec/logos/secondary_logo_on_secondary_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_on_secondary_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/d1a9b001-1df7-fbd7-ae4c-6ca7065286ec/logos/secondary_logo_black.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_black"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/d1a9b001-1df7-fbd7-ae4c-6ca7065286ec/logos/secondary_logo_white.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_white"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        }
-       ],
-       "links": [
-        {
-         "rel": [
-          "clubhouse",
-          "desktop",
-          "team"
-         ],
-         "href": "https://www.espn.com/nfl/team/_/name/phi/philadelphia-eagles",
-         "text": "Clubhouse"
-        }
-       ]
-      },
-      "score": "13",
-      "linescores": [
-       {
-        "displayValue": "0"
-       },
-       {
-        "displayValue": "7"
-       },
-       {
-        "displayValue": "3"
-       },
-       {
-        "displayValue": "3"
-       }
-      ],
-      "record": [
-       {
-        "type": "total",
-        "summary": "4-11",
-        "displayValue": "4-11"
-       },
-       {
-        "type": "home",
-        "summary": "2-7",
-        "displayValue": "2-7"
-       }
-      ],
-      "possession": false
-     },
-     {
-      "id": "34",
-      "uid": "s:20~l:28~t:34",
-      "order": 1,
-      "homeAway": "away",
-      "winner": true,
-      "team": {
-       "id": "34",
-       "guid": "595690b3-2161-4913-a7a7-814af2fd2621",
-       "uid": "s:20~l:28~t:34",
-       "location": "Houston",
-       "name": "Texans",
-       "nickname": "Texans",
-       "abbreviation": "HOU",
-       "displayName": "Houston Texans",
-       "color": "021018",
-       "alternateColor": "eb0028",
-       "logos": [
-        {
-         "href": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
-         "width": 500,
-         "height": 500,
-         "alt": "",
-         "rel": [
-          "full",
-          "default"
-         ],
-         "lastUpdated": "2024-06-25T18:50Z"
-        },
-        {
-         "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/hou.png",
-         "width": 500,
-         "height": 500,
-         "alt": "",
-         "rel": [
-          "full",
-          "dark"
-         ],
-         "lastUpdated": "2024-06-25T18:49Z"
-        },
-        {
-         "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
-         "width": 500,
-         "height": 500,
-         "alt": "",
-         "rel": [
-          "full",
-          "scoreboard"
-         ],
-         "lastUpdated": "2024-06-25T18:50Z"
-        },
-        {
-         "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/hou.png",
-         "width": 500,
-         "height": 500,
-         "alt": "",
-         "rel": [
-          "full",
-          "scoreboard",
-          "dark"
-         ],
-         "lastUpdated": "2024-06-25T18:49Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/595690b3-2161-4913-a7a7-814af2fd2621/logos/grayscale.png",
-         "width": 500,
-         "height": 500,
-         "alt": "",
-         "rel": [
-          "full",
-          "grayscale"
-         ],
-         "lastUpdated": "2026-03-31T12:54Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/595690b3-2161-4913-a7a7-814af2fd2621/logos/primary_logo_on_white_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_on_white_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/595690b3-2161-4913-a7a7-814af2fd2621/logos/primary_logo_on_black_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_on_black_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/595690b3-2161-4913-a7a7-814af2fd2621/logos/primary_logo_on_primary_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_on_primary_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/595690b3-2161-4913-a7a7-814af2fd2621/logos/primary_logo_on_secondary_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_on_secondary_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/595690b3-2161-4913-a7a7-814af2fd2621/logos/primary_logo_black.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_black"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/595690b3-2161-4913-a7a7-814af2fd2621/logos/primary_logo_white.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "primary_logo_white"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/595690b3-2161-4913-a7a7-814af2fd2621/logos/secondary_logo_on_white_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_on_white_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/595690b3-2161-4913-a7a7-814af2fd2621/logos/secondary_logo_on_black_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_on_black_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/595690b3-2161-4913-a7a7-814af2fd2621/logos/secondary_logo_on_primary_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_on_primary_color"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/595690b3-2161-4913-a7a7-814af2fd2621/logos/secondary_logo_on_secondary_color.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_on_secondary_color"
-         ],
-         "lastUpdated": "2026-08-11T18:09Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/595690b3-2161-4913-a7a7-814af2fd2621/logos/secondary_logo_black.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_black"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        },
-        {
-         "href": "https://a.espncdn.com/guid/595690b3-2161-4913-a7a7-814af2fd2621/logos/secondary_logo_white.png",
-         "width": 4096,
-         "height": 4096,
-         "alt": "",
-         "rel": [
-          "full",
-          "secondary_logo_white"
-         ],
-         "lastUpdated": "2026-07-22T20:30Z"
-        }
-       ],
-       "links": [
-        {
-         "rel": [
-          "clubhouse",
-          "desktop",
-          "team"
-         ],
-         "href": "https://www.espn.com/nfl/team/_/name/hou/houston-texans",
-         "text": "Clubhouse"
-        }
-       ]
-      },
-      "score": "17",
-      "linescores": [
-       {
-        "displayValue": "7"
-       },
-       {
-        "displayValue": "3"
-       },
-       {
-        "displayValue": "0"
-       },
-       {
-        "displayValue": "7"
-       }
-      ],
-      "record": [
-       {
-        "type": "total",
-        "summary": "6-9",
-        "displayValue": "6-9"
-       },
-       {
-        "type": "road",
-        "summary": "4-4",
-        "displayValue": "4-4"
-       }
-      ],
-      "possession": false
-     }
-    ],
-    "status": {
-     "type": {
-      "id": "3",
-      "name": "STATUS_FINAL",
-      "state": "post",
-      "completed": true,
-      "description": "Final",
-      "detail": "Final",
-      "shortDetail": "Final"
-     },
-     "isTBDFlex": false
-    },
-    "broadcasts": [
-     {
-      "type": {
-       "id": "4",
-       "shortName": "Streaming"
-      },
-      "market": {
-       "id": "1",
-       "type": "National"
-      },
-      "media": {
-       "shortName": "Prime Video"
-      },
-      "lang": "en",
-      "region": "us",
-      "isNational": true
-     }
-    ],
-    "boxscoreMinutes": true
-   }
-  ],
-  "links": [
-   {
-    "rel": [
-     "summary",
-     "desktop",
-     "event"
-    ],
-    "href": "https://www.espn.com/nfl/game/_/gameId/401873140/texans-eagles",
-    "text": "Gamecast",
-    "shortText": "Summary",
-    "isExternal": false,
-    "isPremium": false
-   },
-   {
-    "rel": [
-     "recap",
-     "desktop",
-     "event"
-    ],
-    "href": "https://www.espn.com/nfl/recap?gameId=401873140",
-    "text": "Recap",
-    "shortText": "Recap",
-    "isExternal": false,
-    "isPremium": false
-   },
-   {
-    "rel": [
-     "boxscore",
-     "desktop",
-     "event"
-    ],
-    "href": "https://www.espn.com/nfl/boxscore/_/gameId/401873140",
-    "text": "Box Score",
-    "shortText": "Box Score",
-    "isExternal": false,
-    "isPremium": false
-   },
-   {
-    "rel": [
-     "pbp",
-     "desktop",
-     "event"
-    ],
-    "href": "https://www.espn.com/nfl/playbyplay/_/gameId/401873140",
-    "text": "Play-by-Play",
-    "shortText": "Play-by-Play",
-    "isExternal": false,
-    "isPremium": false
-   },
-   {
-    "rel": [
-     "teamstats",
-     "desktop",
-     "event"
-    ],
-    "href": "https://www.espn.com/nfl/matchup?gameId=401873140",
-    "text": "Team Stats",
-    "shortText": "Team Stats",
-    "isExternal": false,
-    "isPremium": false
-   }
-  ],
-  "week": 16,
-  "league": {
-   "id": "28",
-   "uid": "s:20~l:28",
-   "name": "National Football League",
-   "abbreviation": "NFL",
-   "shortName": "NFL",
-   "slug": "nfl",
-   "isTournament": false,
-   "links": [
-    {
-     "rel": [
-      "index",
-      "desktop",
-      "league"
-     ],
-     "href": "https://www.espn.com/nfl/",
-     "text": "Index"
-    },
-    {
-     "rel": [
-      "index",
-      "sportscenter",
-      "app",
-      "league"
-     ],
-     "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28",
-     "text": "Index"
-    },
-    {
-     "rel": [
-      "schedule",
-      "desktop",
-      "league"
-     ],
-     "href": "https://www.espn.com/nfl/schedule",
-     "text": "Schedule"
-    },
-    {
-     "rel": [
-      "schedule",
-      "sportscenter",
-      "app",
-      "league"
-     ],
-     "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28&section=scores",
-     "text": "Schedule"
-    },
-    {
-     "rel": [
-      "standings",
-      "desktop",
-      "league"
-     ],
-     "href": "https://www.espn.com/nfl/standings",
-     "text": "Standings"
-    },
-    {
-     "rel": [
-      "standings",
-      "sportscenter",
-      "app",
-      "league"
-     ],
-     "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28&section=standings",
-     "text": "Standings"
-    },
-    {
-     "rel": [
-      "rankings",
-      "desktop",
-      "league"
-     ],
-     "href": "https://www.espn.com/nfl/powerrankings",
-     "text": "Power Rankings"
-    },
-    {
-     "rel": [
-      "scores",
-      "desktop",
-      "league"
-     ],
-     "href": "https://www.espn.com/nfl/scoreboard",
-     "text": "Scores"
-    },
-    {
-     "rel": [
-      "scores",
-      "sportscenter",
-      "app",
-      "league"
-     ],
-     "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28&section=scores",
-     "text": "Scores"
-    },
-    {
-     "rel": [
-      "stats",
-      "desktop",
-      "league"
-     ],
-     "href": "https://www.espn.com/nfl/stats",
-     "text": "Stats"
-    },
-    {
-     "rel": [
-      "stats",
-      "sportscenter",
-      "app",
-      "league"
-     ],
-     "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28&section=stats",
-     "text": "Stats"
-    },
-    {
-     "rel": [
-      "teams",
-      "desktop",
-      "league"
-     ],
-     "href": "https://www.espn.com/nfl/teams",
-     "text": "Teams"
-    },
-    {
-     "rel": [
-      "athletes",
-      "desktop",
-      "league"
-     ],
-     "href": "https://www.espn.com/nfl/players",
-     "text": "Players"
-    },
-    {
-     "rel": [
-      "injuries",
-      "desktop",
-      "league"
-     ],
-     "href": "https://www.espn.com/nfl/injuries",
-     "text": "Injuries"
-    },
-    {
-     "rel": [
-      "odds",
-      "desktop",
-      "league"
-     ],
-     "href": "https://www.espn.com/nfl/odds",
-     "text": "Odds"
-    },
-    {
-     "rel": [
-      "odds",
-      "sportscenter",
-      "app",
-      "league"
-     ],
-     "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28&section=odds",
-     "text": "Odds"
-    },
-    {
-     "rel": [
-      "playoff-bracket",
-      "desktop",
-      "league"
-     ],
-     "href": "https://www.espn.com/nfl/playoff-bracket",
-     "text": "Bracket"
-    },
-    {
-     "rel": [
-      "playoff-bracket",
-      "sportscenter",
-      "app",
-      "league"
-     ],
-     "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28&section=bracket",
-     "text": "Bracket"
-    },
-    {
-     "rel": [
-      "freeagency",
-      "desktop",
-      "league"
-     ],
-     "href": "https://insider.espn.com/nfl/freeagency/",
-     "text": "Freeagency"
-    }
-   ],
-   "logos": [
-    {
-     "href": "https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png",
-     "rel": [
-      "full",
-      "default"
-     ]
-    },
-    {
-     "href": "https://a.espncdn.com/i/teamlogos/leagues/500-dark/nfl.png",
-     "rel": [
-      "full",
-      "dark"
-     ]
-    }
-   ]
-  },
-  "marquee": {
-   "title": "Super Bowl LXI Champs",
-   "postGameHeadline": "Texans Win!",
-   "colors": {
-    "primary": "8B9497",
-    "secondary": "8B9497",
-    "primaryDark": "8B9497",
-    "secondaryDark": "8B9497"
-   },
-   "eventIcon": {
-    "href": "https://www.espn.com/redesign/assets/img/NFL-Lombardi-Trophy.png",
-    "rel": [
-     "default"
-    ]
-   },
-   "eventIconDark": {
-    "href": "https://www.espn.com/redesign/assets/img/NFL-Lombardi-Trophy.png",
-    "rel": [
-     "dark"
-    ]
-   },
-   "animation": {
-    "url": "https://www.espn.com/redesign/assets/img/gameblockheader_post_v03.riv",
-    "mode": "ONCE"
-   },
-   "animations": {
-    "pre": {
-     "url": "https://www.espn.com/redesign/assets/img/gameblockheader_prelive_v02.riv",
-     "mode": "LOOP"
-    },
-    "post": {
-     "url": "https://www.espn.com/redesign/assets/img/gameblockheader_post_v03.riv",
-     "mode": "ONCE"
-    }
-   },
-   "countdown": {
-    "enabled": false,
-    "colors": {
-     "border": "32BCAD",
-     "borderDark": "32BCAD"
-    }
-   },
-   "links": [
-    {
-     "rel": [
-      "hq",
-      "desktop",
-      "event",
-      "homefeed"
-     ],
-     "href": "https://www.espn.com/nfl/super-bowl/",
-     "text": "Super Bowl HQ",
-     "shortText": "HQ"
-    },
-    {
-     "rel": [
-      "hq",
-      "sportscenter",
-      "app",
-      "event",
-      "homefeed"
-     ],
-     "href": "sportscenter://x-callback-url/showClubhouse?uid=f123f941-21b0-b3d9-7a2b-25c6029f605b",
-     "text": "Super Bowl HQ",
-     "shortText": "HQ"
-    },
-    {
-     "rel": [
-      "summary",
-      "desktop",
-      "event",
-      "homefeed"
-     ],
-     "href": "https://www.espn.com/nfl/game/_/gameId/401873140/texans-eagles",
-     "text": "Gamecast",
-     "shortText": "Summary"
-    },
-    {
-     "rel": [
-      "summary",
-      "sportscenter",
-      "app",
-      "event",
-      "homefeed"
-     ],
-     "href": "sportscenter://x-callback-url/showGame?sportName=football&leagueAbbrev=nfl&gameId=401873140",
-     "text": "Gamecast",
-     "shortText": "Gamecast"
-    },
-    {
-     "rel": [
-      "summary",
-      "desktop",
-      "event",
-      "pivot"
-     ],
-     "href": "https://www.espn.com/nfl/game/_/gameId/401873140/texans-eagles",
-     "text": "Gamecast",
-     "shortText": "Summary"
-    },
-    {
-     "rel": [
-      "summary",
-      "sportscenter",
-      "app",
-      "event",
-      "pivot"
-     ],
-     "href": "sportscenter://x-callback-url/showGame?sportName=football&leagueAbbrev=nfl&gameId=401873140",
-     "text": "Gamecast",
-     "shortText": "Gamecast"
-    },
-    {
-     "rel": [
-      "boxscore",
-      "desktop",
-      "event",
-      "pivot"
-     ],
-     "href": "https://www.espn.com/nfl/boxscore/_/gameId/401873140",
-     "text": "Box Score",
-     "shortText": "Box Score"
-    },
-    {
-     "rel": [
-      "boxscore",
-      "sportscenter",
-      "app",
-      "event",
-      "pivot"
-     ],
-     "href": "sportscenter://x-callback-url/showGame?sportName=football&leagueAbbrev=nfl&gameId=401873140",
-     "text": "Box Score",
-     "shortText": "Box Score"
-    }
-   ]
-  }
  },
  "winprobability": [
   {
@@ -31205,6 +30755,969 @@
   "premium": false
  },
  "videos": [],
+ "header": {
+  "id": "401873140",
+  "uid": "s:20~l:28~e:401873140",
+  "season": {
+   "year": 2026,
+   "current": true,
+   "type": 2
+  },
+  "timeValid": true,
+  "competitions": [
+   {
+    "id": "401873140",
+    "guid": "62efe131-2235-39f5-97f1-82ac9b5225f1",
+    "uid": "s:20~l:28~e:401873140~c:401873140",
+    "date": "2026-12-25T01:15Z",
+    "neutralSite": false,
+    "conferenceCompetition": false,
+    "boxscoreAvailable": true,
+    "commentaryAvailable": false,
+    "liveAvailable": false,
+    "onWatchESPN": false,
+    "recent": false,
+    "wallclockAvailable": true,
+    "marquee": true,
+    "boxscoreSource": "full",
+    "playByPlaySource": "full",
+    "competitors": [
+     {
+      "id": "21",
+      "uid": "s:20~l:28~t:21",
+      "order": 0,
+      "homeAway": "home",
+      "winner": false,
+      "team": {
+       "id": "21",
+       "guid": "d1a9b001-1df7-fbd7-ae4c-6ca7065286ec",
+       "uid": "s:20~l:28~t:21",
+       "location": "Philadelphia",
+       "name": "Eagles",
+       "nickname": "Eagles",
+       "abbreviation": "PHI",
+       "displayName": "Philadelphia Eagles",
+       "color": "06424d",
+       "alternateColor": "000000",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "default"
+         ],
+         "lastUpdated": "2024-06-25T18:55Z"
+        },
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/phi.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "dark"
+         ],
+         "lastUpdated": "2024-06-25T18:56Z"
+        },
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "scoreboard"
+         ],
+         "lastUpdated": "2024-06-25T18:56Z"
+        },
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/phi.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "scoreboard",
+          "dark"
+         ],
+         "lastUpdated": "2024-06-25T18:56Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/d1a9b001-1df7-fbd7-ae4c-6ca7065286ec/logos/grayscale.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "grayscale"
+         ],
+         "lastUpdated": "2026-03-31T12:53Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/d1a9b001-1df7-fbd7-ae4c-6ca7065286ec/logos/primary_logo_on_white_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_on_white_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/d1a9b001-1df7-fbd7-ae4c-6ca7065286ec/logos/primary_logo_on_black_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_on_black_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/d1a9b001-1df7-fbd7-ae4c-6ca7065286ec/logos/primary_logo_on_primary_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_on_primary_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/d1a9b001-1df7-fbd7-ae4c-6ca7065286ec/logos/primary_logo_on_secondary_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_on_secondary_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/d1a9b001-1df7-fbd7-ae4c-6ca7065286ec/logos/primary_logo_black.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_black"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/d1a9b001-1df7-fbd7-ae4c-6ca7065286ec/logos/primary_logo_white.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_white"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/d1a9b001-1df7-fbd7-ae4c-6ca7065286ec/logos/secondary_logo_on_white_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_on_white_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/d1a9b001-1df7-fbd7-ae4c-6ca7065286ec/logos/secondary_logo_on_black_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_on_black_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/d1a9b001-1df7-fbd7-ae4c-6ca7065286ec/logos/secondary_logo_on_primary_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_on_primary_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/d1a9b001-1df7-fbd7-ae4c-6ca7065286ec/logos/secondary_logo_on_secondary_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_on_secondary_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/d1a9b001-1df7-fbd7-ae4c-6ca7065286ec/logos/secondary_logo_black.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_black"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/d1a9b001-1df7-fbd7-ae4c-6ca7065286ec/logos/secondary_logo_white.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_white"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        }
+       ],
+       "links": [
+        {
+         "rel": [
+          "clubhouse",
+          "desktop",
+          "team"
+         ],
+         "href": "https://www.espn.com/nfl/team/_/name/phi/philadelphia-eagles",
+         "text": "Clubhouse"
+        }
+       ]
+      },
+      "score": "13",
+      "linescores": [
+       {
+        "displayValue": "0"
+       },
+       {
+        "displayValue": "7"
+       },
+       {
+        "displayValue": "3"
+       },
+       {
+        "displayValue": "3"
+       }
+      ],
+      "record": [
+       {
+        "type": "total",
+        "summary": "4-11",
+        "displayValue": "4-11"
+       },
+       {
+        "type": "home",
+        "summary": "2-7",
+        "displayValue": "2-7"
+       }
+      ],
+      "possession": false
+     },
+     {
+      "id": "34",
+      "uid": "s:20~l:28~t:34",
+      "order": 1,
+      "homeAway": "away",
+      "winner": true,
+      "team": {
+       "id": "34",
+       "guid": "595690b3-2161-4913-a7a7-814af2fd2621",
+       "uid": "s:20~l:28~t:34",
+       "location": "Houston",
+       "name": "Texans",
+       "nickname": "Texans",
+       "abbreviation": "HOU",
+       "displayName": "Houston Texans",
+       "color": "021018",
+       "alternateColor": "eb0028",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "default"
+         ],
+         "lastUpdated": "2024-06-25T18:50Z"
+        },
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/hou.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "dark"
+         ],
+         "lastUpdated": "2024-06-25T18:49Z"
+        },
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "scoreboard"
+         ],
+         "lastUpdated": "2024-06-25T18:50Z"
+        },
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/hou.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "scoreboard",
+          "dark"
+         ],
+         "lastUpdated": "2024-06-25T18:49Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/595690b3-2161-4913-a7a7-814af2fd2621/logos/grayscale.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "grayscale"
+         ],
+         "lastUpdated": "2026-03-31T12:54Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/595690b3-2161-4913-a7a7-814af2fd2621/logos/primary_logo_on_white_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_on_white_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/595690b3-2161-4913-a7a7-814af2fd2621/logos/primary_logo_on_black_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_on_black_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/595690b3-2161-4913-a7a7-814af2fd2621/logos/primary_logo_on_primary_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_on_primary_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/595690b3-2161-4913-a7a7-814af2fd2621/logos/primary_logo_on_secondary_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_on_secondary_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/595690b3-2161-4913-a7a7-814af2fd2621/logos/primary_logo_black.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_black"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/595690b3-2161-4913-a7a7-814af2fd2621/logos/primary_logo_white.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_white"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/595690b3-2161-4913-a7a7-814af2fd2621/logos/secondary_logo_on_white_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_on_white_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/595690b3-2161-4913-a7a7-814af2fd2621/logos/secondary_logo_on_black_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_on_black_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/595690b3-2161-4913-a7a7-814af2fd2621/logos/secondary_logo_on_primary_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_on_primary_color"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/595690b3-2161-4913-a7a7-814af2fd2621/logos/secondary_logo_on_secondary_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_on_secondary_color"
+         ],
+         "lastUpdated": "2026-08-11T18:09Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/595690b3-2161-4913-a7a7-814af2fd2621/logos/secondary_logo_black.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_black"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/595690b3-2161-4913-a7a7-814af2fd2621/logos/secondary_logo_white.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "secondary_logo_white"
+         ],
+         "lastUpdated": "2026-07-22T20:30Z"
+        }
+       ],
+       "links": [
+        {
+         "rel": [
+          "clubhouse",
+          "desktop",
+          "team"
+         ],
+         "href": "https://www.espn.com/nfl/team/_/name/hou/houston-texans",
+         "text": "Clubhouse"
+        }
+       ]
+      },
+      "score": "17",
+      "linescores": [
+       {
+        "displayValue": "7"
+       },
+       {
+        "displayValue": "3"
+       },
+       {
+        "displayValue": "0"
+       },
+       {
+        "displayValue": "7"
+       }
+      ],
+      "record": [
+       {
+        "type": "total",
+        "summary": "6-9",
+        "displayValue": "6-9"
+       },
+       {
+        "type": "road",
+        "summary": "4-4",
+        "displayValue": "4-4"
+       }
+      ],
+      "possession": false
+     }
+    ],
+    "status": {
+     "type": {
+      "id": "3",
+      "name": "STATUS_FINAL",
+      "state": "post",
+      "completed": true,
+      "description": "Final",
+      "detail": "Final",
+      "shortDetail": "Final"
+     },
+     "isTBDFlex": false
+    },
+    "broadcasts": [
+     {
+      "type": {
+       "id": "4",
+       "shortName": "Streaming"
+      },
+      "market": {
+       "id": "1",
+       "type": "National"
+      },
+      "media": {
+       "shortName": "Prime Video"
+      },
+      "lang": "en",
+      "region": "us",
+      "isNational": true
+     }
+    ],
+    "boxscoreMinutes": true
+   }
+  ],
+  "links": [
+   {
+    "rel": [
+     "summary",
+     "desktop",
+     "event"
+    ],
+    "href": "https://www.espn.com/nfl/game/_/gameId/401873140/texans-eagles",
+    "text": "Gamecast",
+    "shortText": "Summary",
+    "isExternal": false,
+    "isPremium": false
+   },
+   {
+    "rel": [
+     "recap",
+     "desktop",
+     "event"
+    ],
+    "href": "https://www.espn.com/nfl/recap?gameId=401873140",
+    "text": "Recap",
+    "shortText": "Recap",
+    "isExternal": false,
+    "isPremium": false
+   },
+   {
+    "rel": [
+     "boxscore",
+     "desktop",
+     "event"
+    ],
+    "href": "https://www.espn.com/nfl/boxscore/_/gameId/401873140",
+    "text": "Box Score",
+    "shortText": "Box Score",
+    "isExternal": false,
+    "isPremium": false
+   },
+   {
+    "rel": [
+     "pbp",
+     "desktop",
+     "event"
+    ],
+    "href": "https://www.espn.com/nfl/playbyplay/_/gameId/401873140",
+    "text": "Play-by-Play",
+    "shortText": "Play-by-Play",
+    "isExternal": false,
+    "isPremium": false
+   },
+   {
+    "rel": [
+     "teamstats",
+     "desktop",
+     "event"
+    ],
+    "href": "https://www.espn.com/nfl/matchup?gameId=401873140",
+    "text": "Team Stats",
+    "shortText": "Team Stats",
+    "isExternal": false,
+    "isPremium": false
+   }
+  ],
+  "week": 16,
+  "league": {
+   "id": "28",
+   "uid": "s:20~l:28",
+   "name": "National Football League",
+   "abbreviation": "NFL",
+   "shortName": "NFL",
+   "slug": "nfl",
+   "isTournament": false,
+   "links": [
+    {
+     "rel": [
+      "index",
+      "desktop",
+      "league"
+     ],
+     "href": "https://www.espn.com/nfl/",
+     "text": "Index"
+    },
+    {
+     "rel": [
+      "index",
+      "sportscenter",
+      "app",
+      "league"
+     ],
+     "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28",
+     "text": "Index"
+    },
+    {
+     "rel": [
+      "schedule",
+      "desktop",
+      "league"
+     ],
+     "href": "https://www.espn.com/nfl/schedule",
+     "text": "Schedule"
+    },
+    {
+     "rel": [
+      "schedule",
+      "sportscenter",
+      "app",
+      "league"
+     ],
+     "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28&section=scores",
+     "text": "Schedule"
+    },
+    {
+     "rel": [
+      "standings",
+      "desktop",
+      "league"
+     ],
+     "href": "https://www.espn.com/nfl/standings",
+     "text": "Standings"
+    },
+    {
+     "rel": [
+      "standings",
+      "sportscenter",
+      "app",
+      "league"
+     ],
+     "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28&section=standings",
+     "text": "Standings"
+    },
+    {
+     "rel": [
+      "rankings",
+      "desktop",
+      "league"
+     ],
+     "href": "https://www.espn.com/nfl/powerrankings",
+     "text": "Power Rankings"
+    },
+    {
+     "rel": [
+      "scores",
+      "desktop",
+      "league"
+     ],
+     "href": "https://www.espn.com/nfl/scoreboard",
+     "text": "Scores"
+    },
+    {
+     "rel": [
+      "scores",
+      "sportscenter",
+      "app",
+      "league"
+     ],
+     "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28&section=scores",
+     "text": "Scores"
+    },
+    {
+     "rel": [
+      "stats",
+      "desktop",
+      "league"
+     ],
+     "href": "https://www.espn.com/nfl/stats",
+     "text": "Stats"
+    },
+    {
+     "rel": [
+      "stats",
+      "sportscenter",
+      "app",
+      "league"
+     ],
+     "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28&section=stats",
+     "text": "Stats"
+    },
+    {
+     "rel": [
+      "teams",
+      "desktop",
+      "league"
+     ],
+     "href": "https://www.espn.com/nfl/teams",
+     "text": "Teams"
+    },
+    {
+     "rel": [
+      "athletes",
+      "desktop",
+      "league"
+     ],
+     "href": "https://www.espn.com/nfl/players",
+     "text": "Players"
+    },
+    {
+     "rel": [
+      "injuries",
+      "desktop",
+      "league"
+     ],
+     "href": "https://www.espn.com/nfl/injuries",
+     "text": "Injuries"
+    },
+    {
+     "rel": [
+      "odds",
+      "desktop",
+      "league"
+     ],
+     "href": "https://www.espn.com/nfl/odds",
+     "text": "Odds"
+    },
+    {
+     "rel": [
+      "odds",
+      "sportscenter",
+      "app",
+      "league"
+     ],
+     "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28&section=odds",
+     "text": "Odds"
+    },
+    {
+     "rel": [
+      "playoff-bracket",
+      "desktop",
+      "league"
+     ],
+     "href": "https://www.espn.com/nfl/playoff-bracket",
+     "text": "Bracket"
+    },
+    {
+     "rel": [
+      "playoff-bracket",
+      "sportscenter",
+      "app",
+      "league"
+     ],
+     "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28&section=bracket",
+     "text": "Bracket"
+    },
+    {
+     "rel": [
+      "freeagency",
+      "desktop",
+      "league"
+     ],
+     "href": "https://insider.espn.com/nfl/freeagency/",
+     "text": "Freeagency"
+    }
+   ],
+   "logos": [
+    {
+     "href": "https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png",
+     "rel": [
+      "full",
+      "default"
+     ]
+    },
+    {
+     "href": "https://a.espncdn.com/i/teamlogos/leagues/500-dark/nfl.png",
+     "rel": [
+      "full",
+      "dark"
+     ]
+    }
+   ]
+  },
+  "marquee": {
+   "title": "Super Bowl LXI Champs",
+   "postGameHeadline": "Texans Win!",
+   "colors": {
+    "primary": "8B9497",
+    "secondary": "8B9497",
+    "primaryDark": "8B9497",
+    "secondaryDark": "8B9497"
+   },
+   "eventIcon": {
+    "href": "https://www.espn.com/redesign/assets/img/NFL-Lombardi-Trophy.png",
+    "rel": [
+     "default"
+    ]
+   },
+   "eventIconDark": {
+    "href": "https://www.espn.com/redesign/assets/img/NFL-Lombardi-Trophy.png",
+    "rel": [
+     "dark"
+    ]
+   },
+   "animation": {
+    "url": "https://www.espn.com/redesign/assets/img/gameblockheader_post_v03.riv",
+    "mode": "ONCE"
+   },
+   "animations": {
+    "pre": {
+     "url": "https://www.espn.com/redesign/assets/img/gameblockheader_prelive_v02.riv",
+     "mode": "LOOP"
+    },
+    "post": {
+     "url": "https://www.espn.com/redesign/assets/img/gameblockheader_post_v03.riv",
+     "mode": "ONCE"
+    }
+   },
+   "countdown": {
+    "enabled": false,
+    "colors": {
+     "border": "32BCAD",
+     "borderDark": "32BCAD"
+    }
+   },
+   "links": [
+    {
+     "rel": [
+      "hq",
+      "desktop",
+      "event",
+      "homefeed"
+     ],
+     "href": "https://www.espn.com/nfl/super-bowl/",
+     "text": "Super Bowl HQ",
+     "shortText": "HQ"
+    },
+    {
+     "rel": [
+      "hq",
+      "sportscenter",
+      "app",
+      "event",
+      "homefeed"
+     ],
+     "href": "sportscenter://x-callback-url/showClubhouse?uid=f123f941-21b0-b3d9-7a2b-25c6029f605b",
+     "text": "Super Bowl HQ",
+     "shortText": "HQ"
+    },
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event",
+      "homefeed"
+     ],
+     "href": "https://www.espn.com/nfl/game/_/gameId/401873140/texans-eagles",
+     "text": "Gamecast",
+     "shortText": "Summary"
+    },
+    {
+     "rel": [
+      "summary",
+      "sportscenter",
+      "app",
+      "event",
+      "homefeed"
+     ],
+     "href": "sportscenter://x-callback-url/showGame?sportName=football&leagueAbbrev=nfl&gameId=401873140",
+     "text": "Gamecast",
+     "shortText": "Gamecast"
+    },
+    {
+     "rel": [
+      "summary",
+      "desktop",
+      "event",
+      "pivot"
+     ],
+     "href": "https://www.espn.com/nfl/game/_/gameId/401873140/texans-eagles",
+     "text": "Gamecast",
+     "shortText": "Summary"
+    },
+    {
+     "rel": [
+      "summary",
+      "sportscenter",
+      "app",
+      "event",
+      "pivot"
+     ],
+     "href": "sportscenter://x-callback-url/showGame?sportName=football&leagueAbbrev=nfl&gameId=401873140",
+     "text": "Gamecast",
+     "shortText": "Gamecast"
+    },
+    {
+     "rel": [
+      "boxscore",
+      "desktop",
+      "event",
+      "pivot"
+     ],
+     "href": "https://www.espn.com/nfl/boxscore/_/gameId/401873140",
+     "text": "Box Score",
+     "shortText": "Box Score"
+    },
+    {
+     "rel": [
+      "boxscore",
+      "sportscenter",
+      "app",
+      "event",
+      "pivot"
+     ],
+     "href": "sportscenter://x-callback-url/showGame?sportName=football&leagueAbbrev=nfl&gameId=401873140",
+     "text": "Box Score",
+     "shortText": "Box Score"
+    }
+   ]
+  }
+ },
  "wallclockAvailable": true,
  "meta": {
   "gp_topic": "gp-football-nfl-401873140",
