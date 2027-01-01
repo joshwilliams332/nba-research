@@ -441,7 +441,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
         "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/cin.png"
        },
-       "score": "17",
+       "score": "20",
        "linescores": [
         {
          "value": 7.0,
@@ -452,6 +452,11 @@
          "value": 10.0,
          "displayValue": "10",
          "period": 2
+        },
+        {
+         "value": 3.0,
+         "displayValue": "3",
+         "period": 3
         }
        ],
        "statistics": [],
@@ -582,7 +587,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
         "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/bal.png"
        },
-       "score": "17",
+       "score": "24",
        "linescores": [
         {
          "value": 0.0,
@@ -593,6 +598,11 @@
          "value": 17.0,
          "displayValue": "17",
          "period": 2
+        },
+        {
+         "value": 7.0,
+         "displayValue": "7",
+         "period": 3
         }
        ],
        "statistics": [],
@@ -622,71 +632,93 @@
      "notes": [],
      "situation": {
       "lastPlay": {
-       "id": "4018731562149",
+       "id": "4018731562603",
        "type": {
-        "id": "65",
-        "text": "End of Half",
-        "abbreviation": "EH"
+        "id": "53",
+        "text": "Kickoff",
+        "abbreviation": "K"
        },
-       "text": "END QUARTER 2",
+       "text": "T.Loop kicks 63 yards from BLT 35 to CIN 2. D.Meyers ran ob at CIN 30 for 28 yards (T.Simpson).",
        "scoreValue": 0,
        "team": {
-        "id": "33"
+        "id": "4"
        },
        "probability": {
         "tiePercentage": 0.0,
-        "homeWinPercentage": 0.7491,
-        "awayWinPercentage": 0.2509,
+        "homeWinPercentage": 0.6176,
+        "awayWinPercentage": 0.38239999999999996,
         "secondsLeft": 0
        },
-       "statYardage": 0,
+       "statYardage": 28,
        "drive": {
-        "description": "3 plays, 28 yards, 0:25",
+        "description": "0 plays, 0 yards, 0:00",
         "start": {
-         "yardLine": 69,
-         "text": "BAL 31"
-        },
-        "end": {
-         "yardLine": 60,
-         "text": "BAL 40"
+         "yardLine": 0,
+         "text": "CIN 0"
         },
         "timeElapsed": {
-         "displayValue": "0:25"
-        },
-        "result": "END OF HALF"
+         "displayValue": "0:00"
+        }
        },
        "start": {
-        "yardLine": 41,
+        "yardLine": 65,
         "team": {
          "id": "33"
         }
        },
        "end": {
-        "yardLine": 41,
+        "yardLine": 30,
         "team": {
-         "id": "33"
+         "id": "4"
         }
-       }
+       },
+       "athletesInvolved": [
+        {
+         "id": "4384852",
+         "fullName": "Dohnte Meyers",
+         "displayName": "Dohnte Meyers",
+         "shortName": "D. Meyers",
+         "links": [
+          {
+           "rel": [
+            "playercard",
+            "desktop",
+            "athlete"
+           ],
+           "href": "https://www.espn.com/nfl/player/_/id/4384852/dohnte-meyers"
+          }
+         ],
+         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4384852.png",
+         "jersey": "81",
+         "position": "WR",
+         "team": {
+          "id": "4"
+         }
+        }
+       ]
       },
       "down": 1,
-      "yardLine": 41,
+      "yardLine": 30,
       "distance": 10,
+      "downDistanceText": "1st & 10 at CIN 30",
+      "shortDownDistanceText": "1st & 10",
+      "possessionText": "CIN 30",
       "isRedZone": false,
       "homeTimeouts": 3,
       "awayTimeouts": 3
      },
      "status": {
-      "clock": 0.0,
-      "displayClock": "0:00",
-      "period": 2,
+      "clock": 442.0,
+      "displayClock": "7:22",
+      "period": 3,
       "type": {
-       "id": "23",
-       "name": "STATUS_HALFTIME",
+       "id": "2",
+       "name": "STATUS_IN_PROGRESS",
        "state": "in",
        "completed": false,
-       "description": "Halftime",
-       "detail": "Halftime",
-       "shortDetail": "Halftime"
+       "description": "In Progress",
+       "detail": "7:22 - 3rd Quarter",
+       "shortDetail": "7:22 - 3rd"
       },
       "isTBDFlex": false
      },
@@ -706,8 +738,8 @@
        "abbreviation": "PYDS",
        "leaders": [
         {
-         "displayValue": "13/17, 178 YDS",
-         "value": 178.0,
+         "displayValue": "16/20, 235 YDS, 1 TD",
+         "value": 235.0,
          "athlete": {
           "id": "2578570",
           "fullName": "Jacoby Brissett",
@@ -746,8 +778,8 @@
        "abbreviation": "RYDS",
        "leaders": [
         {
-         "displayValue": "7 CAR, 55 YDS, 2 TD",
-         "value": 55.0,
+         "displayValue": "9 CAR, 63 YDS, 2 TD",
+         "value": 63.0,
          "athlete": {
           "id": "3043078",
           "fullName": "Derrick Henry",
@@ -786,8 +818,8 @@
        "abbreviation": "RECYDS",
        "leaders": [
         {
-         "displayValue": "5 REC, 89 YDS",
-         "value": 89.0,
+         "displayValue": "6 REC, 97 YDS",
+         "value": 97.0,
          "athlete": {
           "id": "4239993",
           "fullName": "Tee Higgins",
@@ -892,10 +924,10 @@
     }
    ],
    "weather": {
-    "displayValue": "34",
-    "temperature": 34,
-    "highTemperature": 34,
-    "conditionId": "Mostly clear",
+    "displayValue": "35",
+    "temperature": 32,
+    "highTemperature": 32,
+    "conditionId": "Partly cloudy",
     "link": {
      "language": "en-US",
      "rel": [
@@ -909,17 +941,17 @@
     }
    },
    "status": {
-    "clock": 0.0,
-    "displayClock": "0:00",
-    "period": 2,
+    "clock": 442.0,
+    "displayClock": "7:22",
+    "period": 3,
     "type": {
-     "id": "23",
-     "name": "STATUS_HALFTIME",
+     "id": "2",
+     "name": "STATUS_IN_PROGRESS",
      "state": "in",
      "completed": false,
-     "description": "Halftime",
-     "detail": "Halftime",
-     "shortDetail": "Halftime"
+     "description": "In Progress",
+     "detail": "7:22 - 3rd Quarter",
+     "shortDetail": "7:22 - 3rd"
     }
    }
   },
@@ -1623,7 +1655,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $168",
-       "numberAvailable": 911,
+       "numberAvailable": 904,
        "links": [
         {
          "href": "https://www.vividseats.com/jacksonville-jaguars-tickets-jacksonville-everbank-stadium-3-7-2026/production/6490168?wsUser=717"
@@ -1709,7 +1741,7 @@
         "shortDisplayName": "ML",
         "home": {
          "close": {
-          "odds": "-313",
+          "odds": "-315",
           "link": {
            "language": "en-US",
            "rel": [
@@ -1741,7 +1773,7 @@
         },
         "away": {
          "close": {
-          "odds": "+254",
+          "odds": "+255",
           "link": {
            "language": "en-US",
            "rel": [
@@ -2405,6 +2437,24 @@
         "current": 99
        },
        "statistics": [],
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "Any",
+         "type": "total",
+         "summary": "10-5"
+        },
+        {
+         "name": "Home",
+         "type": "home",
+         "summary": "6-1"
+        },
+        {
+         "name": "Road",
+         "type": "road",
+         "summary": "4-4"
+        }
+       ],
        "leaders": [
         {
          "name": "passingLeader",
@@ -2525,24 +2575,6 @@
            }
           }
          ]
-        }
-       ],
-       "records": [
-        {
-         "name": "overall",
-         "abbreviation": "Any",
-         "type": "total",
-         "summary": "10-5"
-        },
-        {
-         "name": "Home",
-         "type": "home",
-         "summary": "6-1"
-        },
-        {
-         "name": "Road",
-         "type": "road",
-         "summary": "4-4"
         }
        ]
       }
@@ -2703,8 +2735,8 @@
      },
      "tickets": [
       {
-       "summary": "Tickets as low as $46",
-       "numberAvailable": 3068,
+       "summary": "Tickets as low as $47",
+       "numberAvailable": 3064,
        "links": [
         {
          "href": "https://www.vividseats.com/los-angeles-chargers-tickets-inglewood-sofi-stadium-3-2-2026/production/6491352?wsUser=717"
@@ -3784,7 +3816,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $55",
-       "numberAvailable": 2675,
+       "numberAvailable": 2676,
        "links": [
         {
          "href": "https://www.vividseats.com/atlanta-falcons-tickets-atlanta-mercedes-benz-stadium-3-2-2026/production/6487101?wsUser=717"
@@ -4314,24 +4346,6 @@
         "current": 99
        },
        "statistics": [],
-       "records": [
-        {
-         "name": "overall",
-         "abbreviation": "Any",
-         "type": "total",
-         "summary": "8-7"
-        },
-        {
-         "name": "Home",
-         "type": "home",
-         "summary": "6-1"
-        },
-        {
-         "name": "Road",
-         "type": "road",
-         "summary": "2-6"
-        }
-       ],
        "leaders": [
         {
          "name": "passingLeader",
@@ -4452,6 +4466,24 @@
            }
           }
          ]
+        }
+       ],
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "Any",
+         "type": "total",
+         "summary": "8-7"
+        },
+        {
+         "name": "Home",
+         "type": "home",
+         "summary": "6-1"
+        },
+        {
+         "name": "Road",
+         "type": "road",
+         "summary": "2-6"
         }
        ]
       },
@@ -4864,7 +4896,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $34",
-       "numberAvailable": 6291,
+       "numberAvailable": 6236,
        "links": [
         {
          "href": "https://www.vividseats.com/cleveland-browns-tickets-cleveland-huntington-bank-field-3-5-2026/production/6489430?wsUser=717"
@@ -5944,7 +5976,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $30",
-       "numberAvailable": 4557,
+       "numberAvailable": 4507,
        "links": [
         {
          "href": "https://www.vividseats.com/dallas-cowboys-tickets-arlington-att-stadium-3-3-2026/production/6489518?wsUser=717"
@@ -7023,8 +7055,8 @@
      },
      "tickets": [
       {
-       "summary": "Tickets as low as $195",
-       "numberAvailable": 1288,
+       "summary": "Tickets as low as $205",
+       "numberAvailable": 1293,
        "links": [
         {
          "href": "https://www.vividseats.com/tennessee-titans-tickets-nashville-nissan-stadium-3-5-2027/production/6493546?wsUser=717"
@@ -8115,8 +8147,8 @@
      },
      "tickets": [
       {
-       "summary": "Tickets as low as $141",
-       "numberAvailable": 2977,
+       "summary": "Tickets as low as $138",
+       "numberAvailable": 2966,
        "links": [
         {
          "href": "https://www.vividseats.com/miami-dolphins-tickets-miami-gardens-hard-rock-stadium-3-1-2026/production/6492054?wsUser=717"
@@ -8201,7 +8233,7 @@
         "shortDisplayName": "ML",
         "home": {
          "close": {
-          "odds": "+920",
+          "odds": "+930",
           "link": {
            "language": "en-US",
            "rel": [
@@ -9196,7 +9228,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $61",
-       "numberAvailable": 4054,
+       "numberAvailable": 4070,
        "links": [
         {
          "href": "https://www.vividseats.com/new-york-jets-tickets-east-rutherford-metlife-stadium-3-2-2027/production/6494597?wsUser=717"
@@ -10276,7 +10308,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $50",
-       "numberAvailable": 4933,
+       "numberAvailable": 4927,
        "links": [
         {
          "href": "https://www.vividseats.com/tampa-bay-buccaneers-tickets-tampa-raymond-james-stadium-3-6-2027/production/6496275?wsUser=717"
@@ -12447,8 +12479,8 @@
      },
      "tickets": [
       {
-       "summary": "Tickets as low as $101",
-       "numberAvailable": 1172,
+       "summary": "Tickets as low as $102",
+       "numberAvailable": 1163,
        "links": [
         {
          "href": "https://www.vividseats.com/arizona-cardinals-tickets-glendale-state-farm-stadium-3-4-2026/production/6486979?wsUser=717"
@@ -12565,7 +12597,7 @@
         },
         "away": {
          "close": {
-          "odds": "-239",
+          "odds": "-240",
           "link": {
            "language": "en-US",
            "rel": [
@@ -13528,7 +13560,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $496",
-       "numberAvailable": 1857,
+       "numberAvailable": 1837,
        "links": [
         {
          "href": "https://www.vividseats.com/chicago-bears-tickets-chicago-soldier-field-3-1-2026/production/6488759?wsUser=717"
@@ -13579,9 +13611,9 @@
          }
         ]
        },
-       "details": "CHI -5.5",
+       "details": "CHI -6",
        "overUnder": 49.5,
-       "spread": -5.5,
+       "spread": -6.0,
        "awayTeamOdds": {
         "favorite": false,
         "underdog": true,
@@ -13613,7 +13645,7 @@
         "shortDisplayName": "ML",
         "home": {
          "close": {
-          "odds": "-237",
+          "odds": "-233",
           "link": {
            "language": "en-US",
            "rel": [
@@ -13645,7 +13677,7 @@
         },
         "away": {
          "close": {
-          "odds": "+197",
+          "odds": "+193",
           "link": {
            "language": "en-US",
            "rel": [
@@ -13681,8 +13713,8 @@
         "shortDisplayName": "Spread",
         "home": {
          "close": {
-          "line": "-5.5",
-          "odds": "-114",
+          "line": "-6",
+          "odds": "-108",
           "link": {
            "language": "en-US",
            "rel": [
@@ -13690,7 +13722,7 @@
             "desktop",
             "bets"
            ],
-           "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118227%3Foutcomes%3D0HC84695660N550_1",
+           "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118227%3Foutcomes%3D0HC84695660N600_1",
            "text": "Home Point Spread",
            "shortText": "Home Point Spread",
            "isExternal": true,
@@ -13703,7 +13735,7 @@
              "gameId": 401873169,
              "betSide": "none",
              "betType": "straight",
-             "betDetails": "Spread:CHI-5.5"
+             "betDetails": "Spread:CHI-6"
             }
            }
           }
@@ -13715,8 +13747,8 @@
         },
         "away": {
          "close": {
-          "line": "+5.5",
-          "odds": "-105",
+          "line": "+6",
+          "odds": "-111",
           "link": {
            "language": "en-US",
            "rel": [
@@ -13724,7 +13756,7 @@
             "desktop",
             "bets"
            ],
-           "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118227%3Foutcomes%3D0HC84695660P550_3",
+           "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118227%3Foutcomes%3D0HC84695660P600_3",
            "text": "Away Point Spread",
            "shortText": "Away Point Spread",
            "isExternal": true,
@@ -13737,7 +13769,7 @@
              "gameId": 401873169,
              "betSide": "none",
              "betType": "straight",
-             "betDetails": "Spread:DET+5.5"
+             "betDetails": "Spread:DET+6"
             }
            }
           }
@@ -14608,7 +14640,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $115",
-       "numberAvailable": 3074,
+       "numberAvailable": 3032,
        "links": [
         {
          "href": "https://www.vividseats.com/san-francisco-49ers-tickets-santa-clara-levis-stadium-3-6-2027/production/6495887?wsUser=717"
@@ -15688,7 +15720,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $85",
-       "numberAvailable": 1787,
+       "numberAvailable": 1790,
        "links": [
         {
          "href": "https://www.vividseats.com/new-england-patriots-tickets-foxborough-gillette-stadium-3-2-2027/production/6492604?wsUser=717"
@@ -15773,7 +15805,7 @@
         "shortDisplayName": "ML",
         "home": {
          "close": {
-          "odds": "+120",
+          "odds": "+123",
           "link": {
            "language": "en-US",
            "rel": [
@@ -15805,7 +15837,7 @@
         },
         "away": {
          "close": {
-          "odds": "-142",
+          "odds": "-145",
           "link": {
            "language": "en-US",
            "rel": [
@@ -16469,24 +16501,6 @@
         "current": 99
        },
        "statistics": [],
-       "records": [
-        {
-         "name": "overall",
-         "abbreviation": "Any",
-         "type": "total",
-         "summary": "6-9"
-        },
-        {
-         "name": "Home",
-         "type": "home",
-         "summary": "2-5"
-        },
-        {
-         "name": "Road",
-         "type": "road",
-         "summary": "4-4"
-        }
-       ],
        "leaders": [
         {
          "name": "passingLeader",
@@ -16607,6 +16621,24 @@
            }
           }
          ]
+        }
+       ],
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "Any",
+         "type": "total",
+         "summary": "6-9"
+        },
+        {
+         "name": "Home",
+         "type": "home",
+         "summary": "2-5"
+        },
+        {
+         "name": "Road",
+         "type": "road",
+         "summary": "4-4"
         }
        ]
       }
@@ -16767,8 +16799,8 @@
      },
      "tickets": [
       {
-       "summary": "Tickets as low as $40",
-       "numberAvailable": 1142,
+       "summary": "Tickets as low as $42",
+       "numberAvailable": 1121,
        "links": [
         {
          "href": "https://www.vividseats.com/green-bay-packers-tickets-green-bay-lambeau-field-3-8-2026/production/6489962?wsUser=717"
