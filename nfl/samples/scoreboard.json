@@ -441,7 +441,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
         "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/cin.png"
        },
-       "score": "7",
+       "score": "17",
        "linescores": [
         {
          "value": 7.0,
@@ -449,8 +449,8 @@
          "period": 1
         },
         {
-         "value": 0.0,
-         "displayValue": "0",
+         "value": 10.0,
+         "displayValue": "10",
          "period": 2
         }
        ],
@@ -582,7 +582,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
         "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/bal.png"
        },
-       "score": "7",
+       "score": "17",
        "linescores": [
         {
          "value": 0.0,
@@ -590,8 +590,8 @@
          "period": 1
         },
         {
-         "value": 7.0,
-         "displayValue": "7",
+         "value": 17.0,
+         "displayValue": "17",
          "period": 2
         }
        ],
@@ -622,94 +622,71 @@
      "notes": [],
      "situation": {
       "lastPlay": {
-       "id": "4018731561191",
+       "id": "4018731562149",
        "type": {
-        "id": "5",
-        "text": "Rush",
-        "abbreviation": "RUSH"
+        "id": "65",
+        "text": "End of Half",
+        "abbreviation": "EH"
        },
-       "text": " Z.Flowers left end to CIN 21 for 39 yards (D.Turner).",
+       "text": "END QUARTER 2",
        "scoreValue": 0,
        "team": {
         "id": "33"
        },
        "probability": {
         "tiePercentage": 0.0,
-        "homeWinPercentage": 0.6963,
-        "awayWinPercentage": 0.30369999999999997,
+        "homeWinPercentage": 0.7491,
+        "awayWinPercentage": 0.2509,
         "secondsLeft": 0
        },
-       "statYardage": 39,
+       "statYardage": 0,
        "drive": {
-        "description": "4 plays, 20 yards, 2:06",
+        "description": "3 plays, 28 yards, 0:25",
         "start": {
-         "yardLine": 80,
-         "text": "BAL 20"
+         "yardLine": 69,
+         "text": "BAL 31"
+        },
+        "end": {
+         "yardLine": 60,
+         "text": "BAL 40"
         },
         "timeElapsed": {
-         "displayValue": "2:06"
-        }
+         "displayValue": "0:25"
+        },
+        "result": "END OF HALF"
        },
        "start": {
-        "yardLine": 60,
+        "yardLine": 41,
         "team": {
          "id": "33"
         }
        },
        "end": {
-        "yardLine": 21,
+        "yardLine": 41,
         "team": {
          "id": "33"
         }
-       },
-       "athletesInvolved": [
-        {
-         "id": "4429615",
-         "fullName": "Zay Flowers",
-         "displayName": "Zay Flowers",
-         "shortName": "Z. Flowers",
-         "links": [
-          {
-           "rel": [
-            "playercard",
-            "desktop",
-            "athlete"
-           ],
-           "href": "https://www.espn.com/nfl/player/_/id/4429615/zay-flowers"
-          }
-         ],
-         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429615.png",
-         "jersey": "4",
-         "position": "WR",
-         "team": {
-          "id": "33"
-         }
-        }
-       ]
+       }
       },
       "down": 1,
-      "yardLine": 21,
+      "yardLine": 41,
       "distance": 10,
-      "downDistanceText": "1st & 10 at CIN 21",
-      "shortDownDistanceText": "1st & 10",
-      "possessionText": "CIN 21",
       "isRedZone": false,
       "homeTimeouts": 3,
-      "awayTimeouts": 3,
-      "possession": "33"
+      "awayTimeouts": 3
      },
      "status": {
-      "clock": 673.0,
-      "displayClock": "11:13",
+      "clock": 0.0,
+      "displayClock": "0:00",
       "period": 2,
       "type": {
-       "id": "2",
-       "name": "STATUS_IN_PROGRESS",
+       "id": "23",
+       "name": "STATUS_HALFTIME",
        "state": "in",
        "completed": false,
-       "description": "In Progress",
-       "detail": "11:13 - 2nd Quarter",
-       "shortDetail": "11:13 - 2nd"
+       "description": "Halftime",
+       "detail": "Halftime",
+       "shortDetail": "Halftime"
       },
       "isTBDFlex": false
      },
@@ -729,8 +706,8 @@
        "abbreviation": "PYDS",
        "leaders": [
         {
-         "displayValue": "7/10, 109 YDS",
-         "value": 109.0,
+         "displayValue": "13/17, 178 YDS",
+         "value": 178.0,
          "athlete": {
           "id": "2578570",
           "fullName": "Jacoby Brissett",
@@ -769,13 +746,13 @@
        "abbreviation": "RYDS",
        "leaders": [
         {
-         "displayValue": "1 CAR, 39 YDS",
-         "value": 39.0,
+         "displayValue": "7 CAR, 55 YDS, 2 TD",
+         "value": 55.0,
          "athlete": {
-          "id": "4429615",
-          "fullName": "Zay Flowers",
-          "displayName": "Zay Flowers",
-          "shortName": "Z. Flowers",
+          "id": "3043078",
+          "fullName": "Derrick Henry",
+          "displayName": "Derrick Henry",
+          "shortName": "D. Henry",
           "links": [
            {
             "rel": [
@@ -783,13 +760,13 @@
              "desktop",
              "athlete"
             ],
-            "href": "https://www.espn.com/nfl/player/_/id/4429615/zay-flowers"
+            "href": "https://www.espn.com/nfl/player/_/id/3043078/derrick-henry"
            }
           ],
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429615.png",
-          "jersey": "4",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3043078.png",
+          "jersey": "22",
           "position": {
-           "abbreviation": "WR"
+           "abbreviation": "RB"
           },
           "team": {
            "id": "33"
@@ -809,13 +786,13 @@
        "abbreviation": "RECYDS",
        "leaders": [
         {
-         "displayValue": "2 REC, 54 YDS",
-         "value": 54.0,
+         "displayValue": "5 REC, 89 YDS",
+         "value": 89.0,
          "athlete": {
-          "id": "4432260",
-          "fullName": "Matt Hibner",
-          "displayName": "Matt Hibner",
-          "shortName": "M. Hibner",
+          "id": "4239993",
+          "fullName": "Tee Higgins",
+          "displayName": "Tee Higgins",
+          "shortName": "T. Higgins",
           "links": [
            {
             "rel": [
@@ -823,21 +800,21 @@
              "desktop",
              "athlete"
             ],
-            "href": "https://www.espn.com/nfl/player/_/id/4432260/matt-hibner"
+            "href": "https://www.espn.com/nfl/player/_/id/4239993/tee-higgins"
            }
           ],
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432260.png",
-          "jersey": "88",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4239993.png",
+          "jersey": "5",
           "position": {
-           "abbreviation": "TE"
+           "abbreviation": "WR"
           },
           "team": {
-           "id": "33"
+           "id": "4"
           },
           "active": true
          },
          "team": {
-          "id": "33"
+          "id": "4"
          }
         }
        ]
@@ -915,10 +892,10 @@
     }
    ],
    "weather": {
-    "displayValue": "38",
-    "temperature": 35,
-    "highTemperature": 35,
-    "conditionId": "Mostly cloudy",
+    "displayValue": "34",
+    "temperature": 34,
+    "highTemperature": 34,
+    "conditionId": "Mostly clear",
     "link": {
      "language": "en-US",
      "rel": [
@@ -932,17 +909,17 @@
     }
    },
    "status": {
-    "clock": 673.0,
-    "displayClock": "11:13",
+    "clock": 0.0,
+    "displayClock": "0:00",
     "period": 2,
     "type": {
-     "id": "2",
-     "name": "STATUS_IN_PROGRESS",
+     "id": "23",
+     "name": "STATUS_HALFTIME",
      "state": "in",
      "completed": false,
-     "description": "In Progress",
-     "detail": "11:13 - 2nd Quarter",
-     "shortDetail": "11:13 - 2nd"
+     "description": "Halftime",
+     "detail": "Halftime",
+     "shortDetail": "Halftime"
     }
    }
   },
@@ -1646,7 +1623,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $168",
-       "numberAvailable": 921,
+       "numberAvailable": 911,
        "links": [
         {
          "href": "https://www.vividseats.com/jacksonville-jaguars-tickets-jacksonville-everbank-stadium-3-7-2026/production/6490168?wsUser=717"
@@ -2428,24 +2405,6 @@
         "current": 99
        },
        "statistics": [],
-       "records": [
-        {
-         "name": "overall",
-         "abbreviation": "Any",
-         "type": "total",
-         "summary": "10-5"
-        },
-        {
-         "name": "Home",
-         "type": "home",
-         "summary": "6-1"
-        },
-        {
-         "name": "Road",
-         "type": "road",
-         "summary": "4-4"
-        }
-       ],
        "leaders": [
         {
          "name": "passingLeader",
@@ -2566,6 +2525,24 @@
            }
           }
          ]
+        }
+       ],
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "Any",
+         "type": "total",
+         "summary": "10-5"
+        },
+        {
+         "name": "Home",
+         "type": "home",
+         "summary": "6-1"
+        },
+        {
+         "name": "Road",
+         "type": "road",
+         "summary": "4-4"
         }
        ]
       }
@@ -2727,7 +2704,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $46",
-       "numberAvailable": 3112,
+       "numberAvailable": 3068,
        "links": [
         {
          "href": "https://www.vividseats.com/los-angeles-chargers-tickets-inglewood-sofi-stadium-3-2-2026/production/6491352?wsUser=717"
@@ -3807,7 +3784,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $55",
-       "numberAvailable": 2700,
+       "numberAvailable": 2675,
        "links": [
         {
          "href": "https://www.vividseats.com/atlanta-falcons-tickets-atlanta-mercedes-benz-stadium-3-2-2026/production/6487101?wsUser=717"
@@ -4887,7 +4864,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $34",
-       "numberAvailable": 6287,
+       "numberAvailable": 6291,
        "links": [
         {
          "href": "https://www.vividseats.com/cleveland-browns-tickets-cleveland-huntington-bank-field-3-5-2026/production/6489430?wsUser=717"
@@ -5967,7 +5944,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $30",
-       "numberAvailable": 4566,
+       "numberAvailable": 4557,
        "links": [
         {
          "href": "https://www.vividseats.com/dallas-cowboys-tickets-arlington-att-stadium-3-3-2026/production/6489518?wsUser=717"
@@ -7047,7 +7024,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $195",
-       "numberAvailable": 1275,
+       "numberAvailable": 1288,
        "links": [
         {
          "href": "https://www.vividseats.com/tennessee-titans-tickets-nashville-nissan-stadium-3-5-2027/production/6493546?wsUser=717"
@@ -8139,7 +8116,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $141",
-       "numberAvailable": 2986,
+       "numberAvailable": 2977,
        "links": [
         {
          "href": "https://www.vividseats.com/miami-dolphins-tickets-miami-gardens-hard-rock-stadium-3-1-2026/production/6492054?wsUser=717"
@@ -9218,8 +9195,8 @@
      },
      "tickets": [
       {
-       "summary": "Tickets as low as $62",
-       "numberAvailable": 4070,
+       "summary": "Tickets as low as $61",
+       "numberAvailable": 4054,
        "links": [
         {
          "href": "https://www.vividseats.com/new-york-jets-tickets-east-rutherford-metlife-stadium-3-2-2027/production/6494597?wsUser=717"
@@ -10299,7 +10276,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $50",
-       "numberAvailable": 4945,
+       "numberAvailable": 4933,
        "links": [
         {
          "href": "https://www.vividseats.com/tampa-bay-buccaneers-tickets-tampa-raymond-james-stadium-3-6-2027/production/6496275?wsUser=717"
@@ -11379,7 +11356,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $109",
-       "numberAvailable": 2112,
+       "numberAvailable": 2093,
        "links": [
         {
          "href": "https://www.vividseats.com/carolina-panthers-tickets-charlotte-bank-of-america-stadium-3-8-2026/production/6488727?wsUser=717"
@@ -12470,8 +12447,8 @@
      },
      "tickets": [
       {
-       "summary": "Tickets as low as $97",
-       "numberAvailable": 1179,
+       "summary": "Tickets as low as $101",
+       "numberAvailable": 1172,
        "links": [
         {
          "href": "https://www.vividseats.com/arizona-cardinals-tickets-glendale-state-farm-stadium-3-4-2026/production/6486979?wsUser=717"
@@ -13551,7 +13528,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $496",
-       "numberAvailable": 1865,
+       "numberAvailable": 1857,
        "links": [
         {
          "href": "https://www.vividseats.com/chicago-bears-tickets-chicago-soldier-field-3-1-2026/production/6488759?wsUser=717"
@@ -14631,7 +14608,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $115",
-       "numberAvailable": 3107,
+       "numberAvailable": 3074,
        "links": [
         {
          "href": "https://www.vividseats.com/san-francisco-49ers-tickets-santa-clara-levis-stadium-3-6-2027/production/6495887?wsUser=717"
@@ -14716,7 +14693,7 @@
         "shortDisplayName": "ML",
         "home": {
          "close": {
-          "odds": "-1340",
+          "odds": "-1360",
           "link": {
            "language": "en-US",
            "rel": [
@@ -14748,7 +14725,7 @@
         },
         "away": {
          "close": {
-          "odds": "+810",
+          "odds": "+820",
           "link": {
            "language": "en-US",
            "rel": [
@@ -15711,7 +15688,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $85",
-       "numberAvailable": 1786,
+       "numberAvailable": 1787,
        "links": [
         {
          "href": "https://www.vividseats.com/new-england-patriots-tickets-foxborough-gillette-stadium-3-2-2027/production/6492604?wsUser=717"
@@ -16791,7 +16768,7 @@
      "tickets": [
       {
        "summary": "Tickets as low as $40",
-       "numberAvailable": 1126,
+       "numberAvailable": 1142,
        "links": [
         {
          "href": "https://www.vividseats.com/green-bay-packers-tickets-green-bay-lambeau-field-3-8-2026/production/6489962?wsUser=717"
